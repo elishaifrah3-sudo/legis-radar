@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:58:18.380221+00:00",
+  "generated_at": "2026-11-29T02:51:42.833368+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -130,7 +130,7 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 88194,
+          "Id": 88195,
           "ItemID": 2201202,
           "PlenumSessionID": 2203483,
           "ItemTypeID": 2,
@@ -142,19 +142,19 @@
           "LastUpdatedDate": "2026-11-26T16:39:37.047+02:00"
         },
         {
-          "Id": 70431,
-          "ItemID": 241021,
-          "PlenumSessionID": 398851,
+          "Id": 87924,
+          "ItemID": 2201089,
+          "PlenumSessionID": 2202528,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "חוק לתיקון פקודת העיריות (מס' 121), התשע\"א-2010",
+          "Name": "חוק סדר הדין הפלילי (סמכויות אכיפה – חיפוש בגוף ונטילת אמצעי זיהוי) (תיקון מס' 8), התשפ\"ג-2023",
           "StatusID": 130,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-11-26T12:17:30.947+02:00"
+          "LastUpdatedDate": "2026-11-26T13:40:54.173+02:00"
         },
         {
-          "Id": 70617,
+          "Id": 70616,
           "ItemID": 402744,
           "PlenumSessionID": 419972,
           "ItemTypeID": 2,
@@ -166,7 +166,19 @@
           "LastUpdatedDate": "2026-11-26T11:12:13.273+02:00"
         },
         {
-          "Id": 85784,
+          "Id": 89043,
+          "ItemID": 2205253,
+          "PlenumSessionID": 2207081,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק התקשורת (בזק ושידורים) (תיקון מס' 82 – הוראת שעה), התשפ\"ה–2025",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-11-26T11:11:55.317+02:00"
+        },
+        {
+          "Id": 85785,
           "ItemID": 2199044,
           "PlenumSessionID": 2199595,
           "ItemTypeID": 2,
@@ -178,7 +190,7 @@
           "LastUpdatedDate": "2026-11-26T10:23:05.517+02:00"
         },
         {
-          "Id": 83463,
+          "Id": 83462,
           "ItemID": 2196342,
           "PlenumSessionID": 2198207,
           "ItemTypeID": 2,
@@ -188,10 +200,34 @@
           "StatusID": 104,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-11-26T10:15:40.91+02:00"
+        },
+        {
+          "Id": 52061,
+          "ItemID": 76027,
+          "PlenumSessionID": 161492,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק מקרקעי ציבור (סילוק פולשים) (תיקון), התשס\"ה-2005",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-11-26T09:42:47.377+02:00"
+        },
+        {
+          "Id": 52076,
+          "ItemID": 77958,
+          "PlenumSessionID": 161492,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 2,
+          "Name": "חוק שיפוט בענייני התרת נישואין (מקרים מיוחדים וסמכות בינלאומית) (תיקוני חקיקה), התשס\"ה-2005",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-11-26T09:42:47.377+02:00"
         }
       ],
       "modified_records": [],
-      "added_count": 5,
+      "added_count": 8,
       "modified_count": 0
     },
     "bill_initiators": {
