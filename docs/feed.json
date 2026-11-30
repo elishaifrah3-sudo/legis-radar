@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:46:23.509881+00:00",
+  "generated_at": "2026-11-30T01:43:54.187060+00:00",
   "leg_status": {
     "knesset": "ok",
     "gov": "stale_fallback",
@@ -11,6 +11,16 @@
     "news": 138
   },
   "knesset_bills": [
+    {
+      "id": "kns-2240450",
+      "title": "הצעת חוק שמירת הסביבה החופית (תיקון - איסור הכנסת מוצרים חד-פעמיים לתחום הסביבה החופית), התשפ\"ו-2026",
+      "stage": "פרטית",
+      "tier": 1,
+      "source_type": "knesset",
+      "outlet": "אתר הכנסת (OData רשמי)",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2240450",
+      "updated": "2026-11-30T00:28:47.697"
+    },
     {
       "id": "kns-563840",
       "title": "הצעת חוק הביטוח הלאומי (תיקון - השוואת קצבת נכות לשכר המינימום), התשע\"ה-2015",
@@ -250,20 +260,20 @@
       "outlet": "אתר הכנסת (OData רשמי)",
       "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=154704",
       "updated": "2026-11-29T09:25:51.68"
-    },
-    {
-      "id": "kns-2143625",
-      "title": "חוק לתיקון פקודת העיריות (מס' 151), התשפ\"ב–2022 ",
-      "stage": "ממשלתית",
-      "tier": 1,
-      "source_type": "knesset",
-      "outlet": "אתר הכנסת (OData רשמי)",
-      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2143625",
-      "updated": "2026-11-29T08:22:38.67"
     }
   ],
   "gov_announcements": [],
   "news_feed": [
+    {
+      "id": "news-bcae166996a6e9da",
+      "title": "נפגעתם מעסק קטן? הצעת החוק שתחסום את הדרך לתביעה ייצוגית - פואנטה",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "פואנטה",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nVENQWDE0Tk5vZGdXQUNyTV9GMVdUd3BzckVHTlUyRnRZaGY4aHdCOW9qX1kxZVRlUG52a3dla0ZTTG8yak4yalVBdFRJSkdCUkpva1FfemFMb1lyTVFZdUxjOU5VVkRmZXZEVFB3?oc=5",
+      "updated": "Sat, 17 Oct 2026 07:00:00 GMT"
+    },
     {
       "id": "news-c9a9922e7c9e0ee4",
       "title": "משתמטים כן, עסקים קטנים לא: 4 רפורמות כלכליות שנותרו מאחור - כלכליסט",
@@ -285,6 +295,16 @@
       "updated": "Fri, 29 May 2026 17:31:40 GMT"
     },
     {
+      "id": "news-9ec8b3d1972dd1e7",
+      "title": "הצעת החוק שתאפשר למתנחלים לרכוש קרק... - שלום עכשיו",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "שלום עכשיו",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEY3g4SkFucC05cG1XbWktY2JwSFZRQVJtNDNKRjkxX0pVVGwxZzRPYkFtWGFxRHFnTl9VSXoxZmlvM0xtMGRHR0ZYOFc3SlpudFl6VmUzMEt4Y0tJSWhXTUE2QWlha0pQZU1N?oc=5",
+      "updated": "Thu, 14 Nov 2024 08:00:00 GMT"
+    },
+    {
       "id": "news-252b105991ec1958",
       "title": "השרים אישרו את החוק לאיסור פתיחת עסקים בשבת - גלובס",
       "stage": "סיקור תקשורתי",
@@ -293,6 +313,16 @@
       "outlet": "גלובס",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tXzhYSDBEUXd4UjN6cFR4T1FRdGZVcFFLcVpsTW9ORTVHcUFwUWxGR0FEeE94RUItcVlDbHR2bVctYWJuZTNMem9EY0xhU2JxekMzU3lQOHVlWDJ0M25IZFBTTnp1Nkk3?oc=5",
       "updated": "Sun, 20 Dec 2015 08:00:00 GMT"
+    },
+    {
+      "id": "news-3ac1e1b03aabdfb3",
+      "title": "איסור הצגת חמץ כמעט שאינו נאכף ברוב הארץ - המכון הישראלי לדמוקרטיה",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "המכון הישראלי לדמוקרטיה",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tU3kwemdUYmIyUXJ2T21PdjViMjVmX25idjdaaG5uVExac0NBaS1hUUhOWC1FZ1kzVG85VkhKdjV4S3I0VDBPNndZajJodw?oc=5",
+      "updated": "Wed, 29 Mar 2023 07:00:00 GMT"
     },
     {
       "id": "news-b3b31735ace7231a",
@@ -315,84 +345,24 @@
       "updated": "Mon, 17 Jun 2024 07:00:00 GMT"
     },
     {
-      "id": "news-3ac1e1b03aabdfb3",
-      "title": "איסור הצגת חמץ כמעט שאינו נאכף ברוב הארץ - המכון הישראלי לדמוקרטיה",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "המכון הישראלי לדמוקרטיה",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tU3kwemdUYmIyUXJ2T21PdjViMjVmX25idjdaaG5uVExac0NBaS1hUUhOWC1FZ1kzVG85VkhKdjV4S3I0VDBPNndZajJodw?oc=5",
-      "updated": "Wed, 29 Mar 2023 07:00:00 GMT"
-    },
-    {
-      "id": "news-9ec8b3d1972dd1e7",
-      "title": "הצעת החוק שתאפשר למתנחלים לרכוש קרק... - שלום עכשיו",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "שלום עכשיו",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEY3g4SkFucC05cG1XbWktY2JwSFZRQVJtNDNKRjkxX0pVVGwxZzRPYkFtWGFxRHFnTl9VSXoxZmlvM0xtMGRHR0ZYOFc3SlpudFl6VmUzMEt4Y0tJSWhXTUE2QWlha0pQZU1N?oc=5",
-      "updated": "Thu, 14 Nov 2024 08:00:00 GMT"
-    },
-    {
-      "id": "news-35813255e8fdd0e7",
-      "title": "בקואליציה מקדמים חקיקה שתמנע פתיחה של מרכולים בשבת - הארץ",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "הארץ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSl8zNVIwZjNCdFBET2xJZC1UYVNQVm9adzB5MnU4MTNONEh2ZDF3cnk1S01Cb3ZPWDF4bXBySFFMNVdJRHUtQ2wwNDQzVFl1aFZXRHlEemNIUFdHZmxwVjVrZ1NOWldsUjB2RkRzOEdXcTBCeUpCTTZpb05XVmVjbnZFcXNheFhfMGYxei1XY3U2Y3htaGtJeElnY3dUVHI0?oc=5",
-      "updated": "Thu, 26 Oct 2017 07:00:00 GMT"
-    },
-    {
-      "id": "news-b4f81f4013d4ea2a",
-      "title": "אילו עסקים קטנים יהיו מוגנים מתובענות ייצוגיות? הכנסת דנה בתיקון החוק - גלובס",
+      "id": "news-cdbdbd8ad4c0bc7d",
+      "title": "מסתמן: לפחות 93% מהעסקים יוחרגו מחוק תביעות ייצוגיות - גלובס",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
       "outlet": "גלובס",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RT1Z5RGpvbkFKUHNGcDZaNXBPU2ZwRnVmb2R2UjlDVFRPenRGTEM1TnBLR190MlJYQTdRVlhNVmdCclNKZG5xRnN4RWhveU5hTTgwaDV2bHh5MTRkTGEwUlotTkx6SlJx?oc=5",
-      "updated": "Wed, 16 Sep 2026 07:00:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43MTE2QmxNSVlESHRydU8xTDY3ejNrT0J5YUV1NkdWU1hYUGhhYllhSnplSlVsVGpNTVUwcUljSm5ZaE1MZC1fbUZIQnVwTG1jY1RLbGtlNVN0X1RuaE1ZQmRkZXZKX2ZN?oc=5",
+      "updated": "Sun, 23 Aug 2026 07:00:00 GMT"
     },
     {
-      "id": "news-9fac80e354e58688",
-      "title": "דורון רדעי: בשם הגנה על עסקים קטנים, מחלישים את הציבור כולו - זמן ישראל",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "זמן ישראל",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PeDBxMWJyNm1IMmdua3o5cDlseXlVYWlQaWp4dDNiWHJvMVpQelBibS0yVjRzRXZxOEZQZVVOdUFLeFdi?oc=5",
-      "updated": "Wed, 19 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-bcae166996a6e9da",
-      "title": "נפגעתם מעסק קטן? הצעת החוק שתחסום את הדרך לתביעה ייצוגית - פואנטה",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "פואנטה",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nVENQWDE0Tk5vZGdXQUNyTV9GMVdUd3BzckVHTlUyRnRZaGY4aHdCOW9qX1kxZVRlUG52a3dla0ZTTG8yak4yalVBdFRJSkdCUkpva1FfemFMb1lyTVFZdUxjOU5VVkRmZXZEVFB3?oc=5",
-      "updated": "Sat, 17 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-583036a017c052c9",
-      "title": "עסקים קטנים יקבלו הגנה מתובענות ייצוגיות - ומה עם עמותות? - כלכליסט",
+      "id": "news-2e3f19f1114868e7",
+      "title": "הרפורמה שתגן על עסקים קטנים מפני תובעים סדרתיים תקודם באופן חריג - גלובס",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
-      "outlet": "כלכליסט",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sME83NkpqWU54NEtnMHdKZ3JyTVQ0ZFo2UE9nMFBDbXBNbHRIaTJJUHFzdVVUeEhZNGlPUG9pc0pJSzZHN1VrRVFSSXRrWGFoRGVTdFVYd3FZM3YwdUVtdnVTc0VJUHhm?oc=5",
-      "updated": "Tue, 06 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-5f699407cce42341",
-      "title": "הכנסת אישרה: החוק החדש שיחייב עסקים לתעד שיחות - או לשלם ביוקר בבית המשפט - מעריב",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "מעריב",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UEtFSWZnUi1ac2dfdjY3bkF6dXItbHMzSV9lS2lZOFZELU0zMlBjcmlPMlA5bFZWaXN0djFhaVBEWUcwaVJSWEZZZ2s3eGJscGFtMVpLZTFBQ0RKV00tNFZyLXRsUQ?oc=5",
-      "updated": "Fri, 17 Jul 2026 07:00:00 GMT"
+      "outlet": "גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FVzFDLVkyc1A2UUxmWG1yU3hsX3lTNzZoV2NheDNoVWdpOWhmSDNiNVUxOG5KblZ6Y3lMY2ZMRDgxT2l5S2RCRHpyeTJETnBmUjJEM1RmeEI3WTNRT2pfMVpUNzFDazZN?oc=5",
+      "updated": "Mon, 27 Jul 2026 07:00:00 GMT"
     },
     {
       "id": "news-2e12dce604e8285b",
@@ -405,54 +375,44 @@
       "updated": "Tue, 02 Jun 2026 07:00:00 GMT"
     },
     {
-      "id": "news-7fb627da59d19adf",
-      "title": "\"סתימת פיות\": משפיעני השקעות נגד הצעת החוק שמקדמת רשות ניירות ערך - שוק ההון - TheMarker - TheMarker",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "TheMarker",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHdzZnJrMXpHOGQzRGZJTWEwV2w5WTc1VjJLWkFmVHlFbG5UdzVncVhxZTYzZFBrVlZ5OHdESVNZanlfUUJsTWNnUnZmNjFsTnZuMS1fcXh1X0hFdmFpMlZ1ZHJQSlZTZVpOa3BoRlFzMjNVV1kwZnRmNnYzMzZaRDU1NjloMk5lRDl1ZHpybjBSSmVWd2lFTUdkcEV0bThyMUQ4?oc=5",
-      "updated": "Sun, 04 Jan 2026 08:00:00 GMT"
-    },
-    {
-      "id": "news-b3555924edc1be42",
-      "title": "חוק המשרתים והגבלת כהונה: אילו חוקים מקדם גוש השינוי? - גלובס",
+      "id": "news-ae059c524c10f37d",
+      "title": "יו\"ר הקואליציה הגיש הצעת חוק לפיזור הכנסת - כאן 11",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
-      "outlet": "גלובס",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yaU51dFhYLW9RQVlQV3ZxdHBKOTU3VXR5NUZ0VThUS1c2MzVRMlo5b1JJUzdYOWg4V2U4OE1ibGpRQS02S2JlUnJMR2x5T1pRdlBBLXdCQzJfRkw3VWVkWWtCRU9sRXpB?oc=5",
-      "updated": "Wed, 11 Nov 2026 08:00:00 GMT"
+      "outlet": "כאן 11",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MEJYRVloM2tKTjBHLUI2OU9jcjlRbWNucEhxQ2d0dFp3eU0xc19SSmx6LUVlRjhhWGlYanlVdWl0dDVaZHNPVHFiVU5MZktmSU12UXVDVVNCV0dwNEZoaVFhVUxjdGs?oc=5",
+      "updated": "Wed, 13 May 2026 22:36:09 GMT"
     },
     {
-      "id": "news-366c8b9cc7c0d573",
-      "title": "שלושה חוקים הספיקו כדי לקבוע שיא: ההישג העצוב של בן ארי ומלינובסקי - TheMarker",
+      "id": "news-405e2937b6198e63",
+      "title": "הקבינט בשורה של החלטות להשתלטות על קרקעות והפקעת סמכויות מהרשות הפלסטינית - שלום עכשיו",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
-      "outlet": "TheMarker",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUnA2WjJlZU5nOFB0OUhaTl9iV0gwaWNJbmIwLTlWb1FNZm9rT0VYWFZnYUVJV0FPX2FoclZTODh3aElwS0hGT21UeW9HRTJxdmxwLWdjeG4xb2Zzd2ZTSjlPbGU3VFJXVllEZWsyM0hjY1NPVnhqRVF0TW1jT19OT0luWVJmQUF4azBxcTFCZjZ5Q3FEcERJdzFpVG9Odw?oc=5",
-      "updated": "Tue, 22 Sep 2026 07:00:00 GMT"
+      "outlet": "שלום עכשיו",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zX1llRzMyRl9CZEVLR20ydmVOMVFId3VteXpwYW55cThVNTFPVHc5a1Bjd0FnemNTRnJsVUItNFA1U3drOVROZFlkREpzTEhEUDJJaVowSkc0cnc?oc=5",
+      "updated": "Sun, 08 Feb 2026 08:00:00 GMT"
     },
     {
-      "id": "news-50ec0aa59ee06064",
-      "title": "אילינוי מקדמת חוק רגולציה ממוקד על מודלי AI - Israel Defense",
+      "id": "news-1eba6a875bec4fe1",
+      "title": "הצעת החוק להקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר אושרה בקריאה טרומית - YNET",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "YNET",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Zd0ZyWUxQNEZuLW5jNWNXa21pZWd6UllMRzZLUUhwVFF1bGhad0FoRXp5cHJ1YWZuVHRqNlpWN1daTlVrUWo1bjlqUEFYNktXcDVfemNEUmd5UQ?oc=5",
+      "updated": "Wed, 25 Nov 2026 12:16:27 GMT"
+    },
+    {
+      "id": "news-90d6d604732bd673",
+      "title": "עדכון תקנות התעבורה - שיטת הניקוד הרשות הלאומית לבטיחות בדרכים - GOV.IL",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
-      "outlet": "Israel Defense",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02dllrQ3NOSzBCcUZ0WVg4RFhiWmZxTWJSTGhzVkI2OW9JR0MzZFdfX3JxNERqWGFvMFU4VjNlVW1seldHSEVteGlBaFdjaGRQYVNvNw?oc=5",
-      "updated": "Tue, 29 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-b034ffb9a32c2304",
-      "title": "הדרישה לבלום את תקנות קרעי: \"רגולציה שנתפרה למידותיו של ערוץ 14\" - mako",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "mako",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1VGQWRIdmQwWVJOYXRPcDFFNEV4b3BBcnpJaVBGZ2FnUkdNQWw2SXFnR29YRWRUZDdOaE1UelhPTGV6dlpqTHN2NmFONlNpcVlSeFdDSmc2Y2tEQ0RCWGdOaUdVOXhZaU81azZ2Z2R5M0pROTN1MUdpRTdFTU9jVDVaZW5ENk0?oc=5",
-      "updated": "Thu, 02 Jul 2026 07:00:00 GMT"
+      "outlet": "GOV.IL",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMQ1diWDhTR0JmdWpQTDRxUm9GS3dIM2NZWUJOajBKZGF6dFBIeUtBcWNBblo3V3Ayc3VoN3NyYmJucmcwcHVseVEwMEd4SmM2WjU2SA?oc=5",
+      "updated": "Thu, 20 Aug 2026 07:00:00 GMT"
     },
     {
       "id": "news-30984db4e8d69b41",
@@ -465,34 +425,64 @@
       "updated": "Wed, 20 Oct 2021 07:00:00 GMT"
     },
     {
-      "id": "news-2a485d046e26320c",
-      "title": "מעכשיו זה חובה: בעקבות יוזמה משותפת של משרד האנרגיה והתשתיות ומינהל התכנון, שר הפנים משה ארבל חתם על תקנות מחייבות להקמת מתקנים לייצור אנרגיה סולארית על גגות - GOV.IL",
+      "id": "news-f82efd31f36ba5c4",
+      "title": "שבעים וחמש שנות חקיקה בכנסת - הכנסת",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "הכנסת",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHVvanlNbk9JS1g3WTFfa3BIQnNjb3hLVkpKMFA1YmplN3I4cmw3bW5GZWs4SWZyR0pCUEg5ZHZ1U0Q5M0l2ekc0UnpsSFB6dHZIWHFrSjhvNEtlM0dnTXFBSzRHRmtZRzhkU0k0UVJWclcycmc0U3ZlLXVoVGxBcg?oc=5",
+      "updated": "Sun, 09 Jun 2024 16:20:05 GMT"
+    },
+    {
+      "id": "news-3fc221d85bef932f",
+      "title": "הצעת חוק התקשורת יוצרת קרבה פסולה בין רגולציה לפוליטיקה - המכון הישראלי לדמוקרטיה",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "המכון הישראלי לדמוקרטיה",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxNkNHNy1WZk5lbTgzV3Nua0dsRWlFaVN2UzBmdnJ0NXdUQ3VXVGg5M0FLdklsazZpU3RBRWJzUmM4M2NpOTR3MVpGQ0pOV0xKT3g2S1Yxbld2VDg?oc=5",
+      "updated": "Tue, 22 Aug 2023 07:00:00 GMT"
+    },
+    {
+      "id": "news-98896e30894ee9f8",
+      "title": "עדכון תקנות עובדים זרים החל מ-1.9.2026 משרד העבודה - GOV.IL",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
       "outlet": "GOV.IL",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjT25jUnJDaXZJN1o3R2pCQjVZcWhwWVA5VjlBa1prZEVCV0gxbjVQQWVvb2paTlJFVnFfUktIdTdTcVM1WWhLNmVvRm9YRkE4?oc=5",
-      "updated": "Thu, 26 Jun 2025 07:00:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ld0JIeVlDczIxdXJGdkRLS0hoNjlKcnJIRGNEZXItMlVsb3pwVmF4eF9hSGdzbVEzaXFWc0ItVzc2NEc2MDNUYl96OW5PZW8ycFhuaTI2SGY?oc=5",
+      "updated": "Mon, 07 Sep 2026 07:00:00 GMT"
     },
     {
-      "id": "news-46fa10d6f5375e6f",
-      "title": "מודל ה-Digital Markets Act לרגולציה של תחרות והגנת צרכן בשירותים מקוונים – סקירה מתעדכנת - ISOC-IL",
+      "id": "news-7e52259e35790a5f",
+      "title": "כמה חוקים נפסלו עד היום על ידי בג\"ץ? - המכון הישראלי לדמוקרטיה",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
-      "outlet": "ISOC-IL",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHRDUDVTYWFaNndqM09rYTBGTkhEMmRZa1AzQlI2c3VTM3lLbTZDaUNvMWxRZzc1cVFwOGNtdkRfSW1RU0pWcjdNR3Z2ZEpGMmtNbG84bmFWdmVmdjFmdzl4V1BfNzNBb1dkd29Udk1iQVFiaVd0eWk2UUt1STlRd0xHN2RVUmst?oc=5",
-      "updated": "Sun, 13 Jul 2025 21:00:32 GMT"
+      "outlet": "המכון הישראלי לדמוקרטיה",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92VGI5TTQ3dDNfMTZNRl9CMTdXc1VpeTJ0U2ZjT1pqc3dybEp5RW10ekQwM25QcWd3bEUyUnUxb0lFVmxkNUZCX1BwLUlLQQ?oc=5",
+      "updated": "Fri, 05 Jan 2024 08:00:00 GMT"
     },
     {
-      "id": "news-3fc07d8ab36ba732",
-      "title": "יעקב אשר, אופיר כץ ויוליה מלינובסקי: אלו שיאני החקיקה | וואלה חדשות - וואלה",
+      "id": "news-6f193f3bd75b1757",
+      "title": "פורסמו תקנות ההנחות בארנונה לשנת 2026 משרד הפנים - GOV.IL",
       "stage": "סיקור תקשורתי",
-      "tier": 2,
+      "tier": 3,
       "source_type": "news",
-      "outlet": "וואלה",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oWGNla2VLRndiZDFrdWpxUVRUXzhVN2F5NmJaeENLbHdDSTU1V0YxYVdIa2UtM2pYMGZOVWgwNk1CdmxjU3dFeFFKU0szc3ctalpKbzJNd0c?oc=5",
-      "updated": "Thu, 28 May 2026 07:00:00 GMT"
+      "outlet": "GOV.IL",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15aHhTZjhRemZnbkNrcVlIcjhVU2duVDE4UFhUbFpRVEQybG1pVm9FY1paazV1Y1RwczdPbDQ3bXZjWDNMWlVDM21haDlYUmdUUUhz?oc=5",
+      "updated": "Thu, 30 Apr 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-b1d9bf42056d4779",
+      "title": "הרפורמה ברגולציה - רק בהליך חקיקה ראוי - המכון הישראלי לדמוקרטיה",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "המכון הישראלי לדמוקרטיה",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QNjRuMVpQWlRNRS1hNVlaSW5WeS1iOGdBYk1BemZTcC1iMzY3Q3NRUTRER1V5UXFKT3hLeVJObkdfY1hjZ00zczJtbFRmNDBTMWdyRk5zaHZyTE5KeVJGbg?oc=5",
+      "updated": "Thu, 05 Aug 2021 07:00:00 GMT"
     },
     {
       "id": "news-197a5d3598388647",
@@ -555,16 +545,6 @@
       "updated": "Wed, 25 Nov 2026 19:15:00 GMT"
     },
     {
-      "id": "news-a35a6acaec939d8e",
-      "title": "הערב בערוץ 14: מי את, ח\"כ לירן אבישר בן חורין? - ערוץ 14 | C14 - C14",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "C14",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YZWZJVFZLa1FvWDFjendWVUxLc083M01BTHROWDJjbmZmTEZlRVdWZFlETnJkNFNyemRROVY5SWx1Q3U4UlNYQTRlaW15UQ?oc=5",
-      "updated": "Sun, 29 Nov 2026 17:34:21 GMT"
-    },
-    {
       "id": "news-4787a6de77a533f5",
       "title": "שגית אפיק: יו\"ר ועדת הכספים לא מחויבת בהסדר ניגוד עניינים - אמס",
       "stage": "סיקור תקשורתי",
@@ -573,6 +553,46 @@
       "outlet": "אמס",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BNTRqazNDVzFYTjVEb1lHY3pPRy0tcDVtQzBaVFVoTHloZDk0YnBRUkxHYTBHN1NYdVZuclI2dUJYRWlQdjNNT29wUjd3QQ?oc=5",
       "updated": "Wed, 25 Nov 2026 19:23:26 GMT"
+    },
+    {
+      "id": "news-a44bf098d45857e9",
+      "title": "השנה הקרובה תיפתח ללא תקציב. מי יופקד על ניהול הכספים? - גלובס",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iZ3JWY1FsXzFqcjRZajBaUHVoQXpVNUtIYjZrRnZWbTg1Q3NjbTl6dnVzMUxZaEp6SlRYaUVPS2IxeDdXU19aanpHU291R3Z4S0J0TW05Q1BLQ0dvQmwwbWhvZmZBTnNk?oc=5",
+      "updated": "Sat, 28 Nov 2026 17:05:24 GMT"
+    },
+    {
+      "id": "news-79e6436f63046674",
+      "title": "אין אף עילה למנוע מאבישר בן חורין את ראשות ועדת הכספים - זמן ישראל",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "זמן ישראל",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBXWTBLQVpjMzVhbEtUYnRJazlKaUttY2h6c2FvOWQ2TFc3cWptbWRMTEd5b2FWY2hKVUkzV2dETU9tOUln?oc=5",
+      "updated": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "news-2428cac13c1880d8",
+      "title": "לעצור את רפורמת הסתרת המידע של בנק ישראל - המחדש",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "המחדש",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4aGlHVmtIRHJNVzdVbERCcW1PZ04wQ2pHUUF2Z3FqMFBPdW40WThTWDktMjdJWnZiaERkbEVCUXhVc3c?oc=5",
+      "updated": "Tue, 24 Nov 2026 07:43:24 GMT"
+    },
+    {
+      "id": "news-39656966eef1257c",
+      "title": "ועדת הכלכלה והתקציב של מועצת העם העיר קיימה ישיבה כדי לבחון את הדוחות והטיוטות של ההחלטות שהוגשו. - Vietnam.vn",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaDRBVzZHcTZrdXM1RU1NVUxkOUJfUG11bm1mTHBkT0hkSXh4cVR4eFdpMXcwVXBWeXN1NlhVNWtic0Y4Z0lfWXJBLUJBOVQtNUR5aEtRaTBuQ1g1d2pUY21DaVV1WnZQTV9QU3hZWHJsMkdReDdaNGUxdldLcjZGTmdOc0tyRWZ6enp6Sk1QMWdhWHduWHdfN1pEUGpwMldnbWlXQnBGU05hWWc?oc=5",
+      "updated": "Sat, 28 Nov 2026 13:36:12 GMT"
     },
     {
       "id": "news-47eba63af90d90e3",
@@ -585,6 +605,16 @@
       "updated": "Thu, 19 Nov 2026 08:00:00 GMT"
     },
     {
+      "id": "news-727ed47ebd5c5d90",
+      "title": "עקפה את המועמדים המובילים: האישה הראשונה שצפויה לכהן כיו\"ר ועדת הכספים - YNET",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "YNET",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vcFhPcW9fTHp2eXh3RGlmZ1g0YVF2c0RVdlF2U2gwQUc0T3pxQlhjSE9uSHNabTNfM0hsNU51Y3pBWDM0MGZqekNrQTBOOWloMGNEOE1nQXR5dkNVdXc?oc=5",
+      "updated": "Tue, 10 Nov 2026 08:00:00 GMT"
+    },
+    {
       "id": "news-8af78ac1cb84faf2",
       "title": "מה שטוב לארצות הברית - טוב לישראל משרד הכלכלה והתעשייה - GOV.IL",
       "stage": "סיקור תקשורתי",
@@ -595,34 +625,94 @@
       "updated": "Mon, 22 Jun 2026 07:00:00 GMT"
     },
     {
-      "id": "news-f44eefd07aa00c32",
-      "title": "בעלה של בן חורין מייצג את בנק מזרחי ואת עמית בכר - והיא תנהל את ועדת הכספים - C14",
+      "id": "news-2e330a5613dd1884",
+      "title": "\"לפי החלטת הממשלה אין מנכ\"ל לרשות השנייה\": אושרה רפורמת ענק ברדיו - TheMarker",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYkhIVkhTMXRmNXhCVmhBX2FzNnNtN1daYWVsVXFSV09aWVY1U3M3V3psT2RRMG42b3l4QkZ5bWF2WXNvT0tMZzZQT3p1eVdlV29GZXpTa2JCQnBGcTlKRnlscUpZWXBCWGdHMFhEQnJQa1RCVm1KOElWdTVuaERSVUl0R1pOSDZhT0pjS2FXT0RlVzlJNkRUb1o3aEFGdk0?oc=5",
+      "updated": "Sun, 12 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-0a7c4666a5a00bd6",
+      "title": "סיום עגום למאבק לקידום חוק שירותי הרווחה לאנשים עם מוגב | וואלה חדשות - וואלה",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "וואלה",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aSkNpbUJpM3Q4UlhVTS1XVVBIOVd4TG9CN3NKeWZWR0xYM0RPeTZ5YjFGb19BSWJJemxKenNsU21QcHAyMWtmTGMxS1NSWlpVdnRMMVN3?oc=5",
+      "updated": "Tue, 08 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-b13eeef08437203d",
+      "title": "יו\"ר ועדת העבודה והרווחה מיכל וולדיגר מגיבה לדברי צביקה כהן - שווים",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "שווים",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNa2ItM1o3Vl9Ucy14bUZ6Y0NBMzFNdkFLQ3JQR2s3SHAtVjlJNENMNVBQdHRCT2tDc1diR3h4M2Fad3daVmY0cHBjblhFb19vZlZRX2ZNb0xIRmxZTzNxN1RUWmQ4SW1TSEpuZS1UTUszYUVieVl5VEhkZHVBWEZ1MlZmNHFhaXF6ODAzUlY2NzNsTS0tVmN3Q0ZlODVHLU80N083NnEzMWo5RXhuSGtVR3FOa3dJcnZRVXE5TzB2dGQ2QnlYR0Y5aWQ4QnRpUkVJckJvSHQ0T1VBTFY2c29aVmxBR2FWUTVfS2t5NzF1YThNZUJ0YTFYYnJlZy1DcW5XZ3RqRzNlOFlFOVh6VE5sQkZYNjNLNFVkMlVyaFFYZnA1akF5WFMzalNocTN3V0NsRklOdFdXNzhsZGUtSGZVU3V5cFduek1aY0E?oc=5",
+      "updated": "Sun, 05 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-55b38ed46dc57f3d",
+      "title": "התקנות אושרו: מיגוניות חדשות יהיו חייבות להיות מונגשות לנכים - מקור ראשון",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "מקור ראשון",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mZGxXclpzbTh3eVNsM2FtS3dxRkR4a0pHTlhlclpmWUV3UU52NEFoNmVvcjhwQzM1bXBhZUpFenA2VWU5ZTZYcWxyZVNxLUhvdVktT2pPRTJaR296MlByLUVvc2VXalVJ?oc=5",
+      "updated": "Tue, 07 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-77a4639af0f03842",
+      "title": "\"מחוקקים חוקים ולא חושבים על ההשלכות\": עימות בצמרת הרווחה - היום",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "היום",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdkJWcTJIa2VWdnZqX0h1R2ZRWWotR0dGZnZnNF90MnM3TTIyLVN1MXVkeHJvQWxzNWhMM2Z5REZZWmUzcFFqSngzaWRmRXdwdVNJamM4cTM3aDV3cEVCZERVbjRoaDdmRVBv?oc=5",
+      "updated": "Mon, 07 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-a46e0c5df4d0d96d",
+      "title": "באופן רשמי: נציבות שוויון הזדמנויות בעבודה מוסמכת לאכוף זכויות של משרתי מילואים ובני זוגם - אתר החדשות דבר",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "אתר החדשות דבר",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VV2hBZzRCcFdGbXExN1M3NkxWMXZVUjdZWExKLTRlckItT0I1NVZWRUFtSUJ4Z1c4QUpFakRlUzFEaTUxQ2RZ?oc=5",
+      "updated": "Thu, 18 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-b5d3346a3b40a27d",
+      "title": "ועדת העבודה אישרה: אלו הסכומים החדשים שמעסיקים יורשו לנכות - אמס",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "אמס",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUenJOczFlclM0eW0xdEItVUYwdHdTWUplc0JkQkhvTWtadlAxQTFVb1FqY0dMQlRTU2wtSE5YWHl4MlU2NFlQMHNmTDdNUQ?oc=5",
+      "updated": "Tue, 07 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-4b3b9c338351aac6",
+      "title": "אחרי הדיון בוועדה: הצעת החוק שתעצור את ההטבות למשפחות הפוליגמיות - ערוץ 7",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "ערוץ 7",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkQ2VtTGxzNF9yMk83eGFVUGdqMlFQMHdXTmtBZjRUSGdkQlI4R2doUVdPYVdxbmtEbHg5LTBaVGhadWdTN0RKUQ?oc=5",
+      "updated": "Sun, 28 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-217acaddd04b2966",
+      "title": "ח\"כ וולדיגר חושפת את המשבר האישי כבת משפחה למתמודד נפש - C14",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
       "outlet": "C14",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zSnR3TnBHc1c1Q0cwSTJSdTVTZFJWOGR5ZGtWYUVTczNzR1h5VTZEZHdYOVFZRENmNVF6VFRncFhGbVR2ZE9jUURFRnhzdw?oc=5",
-      "updated": "Tue, 10 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "news-b5a6634ff0661fb8",
-      "title": "עדכון סדר יום ועדת הכלכלה בראשות ח\"כ דוד ביטן למחר (יום שני כ' באדר התשפ\"ו 9 במרץ 2026): - אתר הכנסת",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "אתר הכנסת",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90ZDJ5UmV4TENzR2Y3NG1iRU5tT196ZjBpc1VubTdPckpyVWxoOU1YZzYta1lVSm1nMVVBN3lrOWdfU01ocEt1Sk5MQzZZOFktTUpORTY2b285UTZUd1VOQW5IOHduR0xPY1g4?oc=5",
-      "updated": "Sun, 08 Mar 2026 08:00:00 GMT"
-    },
-    {
-      "id": "news-ae461931b4b3e079",
-      "title": "ועדת הכלכלה דורשת מתווה פיצויים לענף התעופה בעקבות \"שאגת הארי\" – היו\"ר ביטן: אם לא יצא הצו לצמצום הפיצוי המדינה תצטרך לשלם לחברות הרבה יותר - הכנסת",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "הכנסת",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xRGxCblRJM2NGcjEtaVdoRzZyci1FQi1VU3B0RzVoSkd1eDRwQ2NGQVI5Y0gzZ2xFVmtoRGJnbmRsZGR2M09ROVl4bGl4NGhiR0VkWktCNXNGb3hSNk90eGNWRUl3TVhmR2dIQmV6MnVUZU9JMEQ2RHlVSQ?oc=5",
-      "updated": "Sun, 10 May 2026 07:00:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TZ1lncFZPLThyOFQzU083ei0ydmNXSTRoalltVVdEYWhnSzlHd1pwZjZwczRnenRUYXh0WWxHNmpOTnhFSGd5NjkxUWh0QQ?oc=5",
+      "updated": "Tue, 21 Jul 2026 07:00:00 GMT"
     },
     {
       "id": "news-ddc7073d8ef24c4b",
@@ -643,96 +733,6 @@
       "outlet": "גלובס",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rM2FVN0RBZlVJR0Ewb2ZMWjhlU1VBTzduYmFZZy0tZlJPLWxOcHNDSVNyakMzcWZCUHcxcW0wXzEtaG9hZ1dvMjlhMzBWbWlab05zX1pUWV8yZVBTZXZGY2VFY090NHMt?oc=5",
       "updated": "Mon, 23 Nov 2026 10:32:21 GMT"
-    },
-    {
-      "id": "news-5d4b0a72919ab213",
-      "title": "הזעם באיראן גובר: קריסת הכלכלה עשויה להביא לחידוש המחאות - מקור ראשון",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "מקור ראשון",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41OGtBMUtpRFBaZExQeDlWaFlteUJSYmtESGlpRFdZS3JGTnU3cVd1eTQ5eVNWQm5Wb01naTFjeGUzZkF2SEN5T3BIRU9GanVBQUpkVWRiZlYyNExYRkpMRFJxYzU2N0dtMU5fUg?oc=5",
-      "updated": "Sun, 29 Nov 2026 09:17:12 GMT"
-    },
-    {
-      "id": "news-93333e9dcb0563da",
-      "title": "אלי כהן, מנכ\"ל תרמוקיר, מונה לסגן נשיא התאחדות התעשיינים - אתר החדשות דבר",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "אתר החדשות דבר",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kd0RiU3lkaXZaRFZ0SDFaQTlrOHJSZENsUUdiX2RzMjRKWUU0c3U5d0pSMzlkcnJLWG9ib1c1blVscFNaaURV?oc=5",
-      "updated": "Sun, 29 Nov 2026 14:30:00 GMT"
-    },
-    {
-      "id": "news-0a6117d2e4fcef09",
-      "title": "יותר מדי ועדות, ממשלה מנופחת ומחסור חמור בזמן: מה מקשה על הח\"כים לעבוד - הארץ",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "הארץ",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmJfRDdScDNqQ0FuMVRBQ0ZhelR0dk5sS1NRNnZ4VWtqSm9CTTVoR0lBQXJfLTVMU3BPX0xuWDFjaVZYZkFrUmczUDhvY0gwVm41LTFZclVCSkFGZDBfeDg5WGw4Z05fSlZVLUZSdmk2d1pZNFJGTXBNS3FNYXMtNEFscjVMVXdSZzFpS2tVT3RBejZxNlZqei16MWpEZ1U4akl4MjZfMDFGdDhGSGZ1NU9MVi1xRzQ?oc=5",
-      "updated": "Wed, 25 Nov 2026 04:01:00 GMT"
-    },
-    {
-      "id": "news-d7b074787a61249b",
-      "title": "ועד המפלגה של הקונפדרציה הכללית של העבודה של וייטנאם ארגנה מפגש לימודי כדי ללמוד ולהבין לעומק את החלטה מספר 4 של הוועד המרכזי. - Vietnam.vn",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHdpaExLSzdoWGlQVnZVbjNid2lHNzlQX2lVVzMzOURQbEdPNW9IeWs0T0VMLXAxY1hIbFM0OF8xcEI0YWtFTXdBdk16ZDV6SkoyQlZ6VkNKTXRPRFJ0dGE3UEpDTml6UFJVcU1hOHRqZTVEcUJYWElQMk1fbE1fWG5sOE1rUHRZLXAtZnhkTmtuaGtJeGhBR2MzaU1jcTAzZGlnNzFraTNSZk0?oc=5",
-      "updated": "Fri, 27 Nov 2026 06:14:23 GMT"
-    },
-    {
-      "id": "news-b13eeef08437203d",
-      "title": "יו\"ר ועדת העבודה והרווחה מיכל וולדיגר מגיבה לדברי צביקה כהן - שווים",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "שווים",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNa2ItM1o3Vl9Ucy14bUZ6Y0NBMzFNdkFLQ3JQR2s3SHAtVjlJNENMNVBQdHRCT2tDc1diR3h4M2Fad3daVmY0cHBjblhFb19vZlZRX2ZNb0xIRmxZTzNxN1RUWmQ4SW1TSEpuZS1UTUszYUVieVl5VEhkZHVBWEZ1MlZmNHFhaXF6ODAzUlY2NzNsTS0tVmN3Q0ZlODVHLU80N083NnEzMWo5RXhuSGtVR3FOa3dJcnZRVXE5TzB2dGQ2QnlYR0Y5aWQ4QnRpUkVJckJvSHQ0T1VBTFY2c29aVmxBR2FWUTVfS2t5NzF1YThNZUJ0YTFYYnJlZy1DcW5XZ3RqRzNlOFlFOVh6VE5sQkZYNjNLNFVkMlVyaFFYZnA1akF5WFMzalNocTN3V0NsRklOdFdXNzhsZGUtSGZVU3V5cFduek1aY0E?oc=5",
-      "updated": "Sun, 05 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-dc158f3807e70c79",
-      "title": "חשיבה ושיטות ניהול חדשניות להשגת יעדי צמיחה דו-ספרתיים. - Vietnam.vn",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaHliVVNKZ3BtanhiTklCLVBvNms1a3ZQRENMbGRHb3JWNXN4blFNYXQ1TktPZWdsNUlHMGNDVld6dWdRZWVTNVlhRnhWU0tFejBySkZuOGNKLWRfT1VzZjU3RWFIb0Y4Q0VNQVJscjItTWxVRmpYXzVIQjgtaHdiY3JudFRudXlnSXJTamdtRy1waExXR3M3VHFxNmJ1RzBhRnlaSkZWemg?oc=5",
-      "updated": "Sat, 28 Nov 2026 11:55:35 GMT"
-    },
-    {
-      "id": "news-77997611b7ce774b",
-      "title": "סנכרון הארגון מחדש והייעול של ארגוני המפלגה כדי לשפר את יכולת המנהיגות. - Vietnam.vn",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb1FJSlNqYjlRcDJScGNETmhDNjRDTmVURm9xaDBRVG4yV1lwdmdwTzVncUN6YTdZeGtDNjlIRW1YX3dub1U0UjItZTVodUpoUHdDV0xvNDNkZ0VIMEdub1N1R3dnWlNEV0hUT3JuU0VnZTFzTGQ4ZHc0YU9SaUNsMVhERE8xWjBJX2hDam1JMTgycHNLRlE?oc=5",
-      "updated": "Sat, 28 Nov 2026 00:01:08 GMT"
-    },
-    {
-      "id": "news-8557e4c2ab7b3dd2",
-      "title": "ועדת העבודה והרווחה אישרה את תקנות האיתנות הפיננסית לבתי דיור מוגן משרד הרווחה והביטחון החברתי - GOV.IL",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "GOV.IL",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQbVk2Z1A3YTlQM2lfQXpRY3luV2J1YW9RcEk4NUhHenBTZUlmaVhvdDNmUWQ2QXdhRW5ZRFZnT0pLVWx6R1U2S1lhQ1FMSkFIel9tREpTcXgwdDlsODlISl9QdXNta2J3el9JSHBmQU0?oc=5",
-      "updated": "Tue, 24 Mar 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-2f6688e39f7c7fed",
-      "title": "משלחת האסיפה הלאומית המחוזית נפגשה עם מצביעים בקהילת שואן טרונג לאחר המושב השני של האסיפה הלאומית ה-16. - Vietnam.vn",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWxyQ254Tm9fRXJmZW9lRVRXX2R2d2JRWGM3Qk9OQW1fbTQ1ZlBualB6eVY5a09sWFR5WmdTWFdjZTRDZ0c2TEo3V0hHdXZBSjUyYnBpMzlHV0huYmNhRUJhWFFFaUE1NGpaVDhxNUdvd0NWQlBvWWpPclg5dXg3SGQ4YlU5bUVwV1gtazUyNkJPT3JjckUtaFdmcVp0c01yM0dlblJ0Sk1EeFZDQzZ2cTdBTVZJUGhqNThPVzZ2ZDY?oc=5",
-      "updated": "Fri, 27 Nov 2026 05:23:50 GMT"
     },
     {
       "id": "news-9cd5d802667538d3",
@@ -795,6 +795,16 @@
       "updated": "Tue, 17 Feb 2026 08:00:00 GMT"
     },
     {
+      "id": "news-72460758ad45b242",
+      "title": "יותר מ־300 אלף עובדים זרים מציפים את המשק: \"מתייחסים אליהם כאל סחורה\" - זמן ישראל",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "זמן ישראל",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9LVDJMRmdqRTRnREFOdnRld3hKOVlZWWpMRkFKbHBiOE4tNENLeEw0cXN2ZTBjYzg5WjB0ckhNNU5MRTFm?oc=5",
+      "updated": "Sun, 15 Nov 2026 08:00:00 GMT"
+    },
+    {
       "id": "news-381dbf8c5418bca6",
       "title": "יום לפני המועד: הכנסת דחתה את תחילת הפקדת הפיקדונות לעובדים זרים בענפי המסחר והמסעדות - אתר החדשות דבר",
       "stage": "סיקור תקשורתי",
@@ -805,6 +815,56 @@
       "updated": "Tue, 30 Jun 2026 07:00:00 GMT"
     },
     {
+      "id": "news-9b1cdbb72e531c0b",
+      "title": "חצי מיליארד שקל: השכר בשחור לעובדים זרים עולה למדינה ביוקר - מקור ראשון",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "מקור ראשון",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zVnpscDJsLV9oNmp4X3lydEE1WmV3VXc0V1R5VEdLV1FKZzZBb3JVT2h2dnRIR2FPRUxLOUhQWWdBTWo4eEhmaWZLRy1WMS1DVnpVOW1yenhEdnFpbTNBZU9TNHZjVW1R?oc=5",
+      "updated": "Mon, 13 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-215cbabbbd54a219",
+      "title": "1.83 מיליארד ש\"ח נכנס למדינה ממסים של עובדים זרים - איך חצי מיליארד נעלם? - כיכר השבת",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "כיכר השבת",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdHNXeWFwelRMZjBaOU84emZoWmpRVVNzZ2dlS0QtTGtiODVieG5hOFB6SUhEX1N6RGd3WTBVcVVIRHVfampRYWE0MDJtaVhNeUdTb3dpb0dkRWVtaFJuS1M4UmRxaWxtLTNFOGJUVndleFVaYjNpVng5SG9zSWFHaUw4OXVfYWN2cl9tOERIVEpUOUE?oc=5",
+      "updated": "Mon, 13 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-711ec61b22f5b05e",
+      "title": "נתניהו אישר הכנסת 50 אלף עובדים זרים במקום עובדים פלסטינים - - شبكة يافا الإخبارية",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "شبكة يافا الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42VkRCZGtBeEZFTFg2QnJQUTM5anpvOHZKeVBmMzRkMkY4ZzdnV2NtLWh1NE1GRFJsQ1Zoc3BFYXRWVmJuVHlyRTI0NFVpbEdz?oc=5",
+      "updated": "Thu, 06 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-8d0cb82ce8ee6b73",
+      "title": "יו״ר מועצת המובילים בכנסת: ״קרוב ל-30% מהנהגים מסוכנים - מעסיקים אותם בלית ברירה״ - PORT2PORT",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "PORT2PORT",
+      "url": "https://news.google.com/rss/articles/CBMilgZBVV95cUxOUDVCbnpiYmdBZHpzSkZ1czlYUDF3cm5DbWxWRlE5QTd3SDQzcHFNM2xYR2dZaTVKM3JsVG9XT3dGWXRBaHI5RDMyWmFUbUdUVERCXzFXNnRUc2FmbklONTMxY0NFV0dmdEZtaG5KLUdVRHhNN2o3R1BaLTZzUjlDd3dVekQ5ZjNPVHVGRUMta1N6SE4tZm9KcXNLbXA2c1h2ZDB5QXhJS2s4dWQ3dEltMGZhT195M1RTTjZOWko0M29uNWJnVEpNc2FhRG1xS2tSU2VkbFNMUXhzd1ZfMGdRQkc0X29VYjNVS2NQcEhyYWZUMVBQRkQtaWNJZXB6ZmxfekJBcHNiWGJVcnlieFJFbnY3MzNudF81aXRWbFFyV09SdGl3Q3pHUnhXM2xrZmcxa1RrNlFuU0RRcGpCU0U4VGMxWWpMSFlHTEhWN1pubUswd0kxRHowTnFRRG91SkMyRlNMRFlUbUxPYWJUTTVyU21aNFNPTWZPOU5Zem14UUU0X1h6dUo5SkpUbVlhSzdRNTB3WGNnNGRtanRGVERwSVlBa0h5YkF0QnVNd2JscmFGaW9PVmZRUjBNUHZ3bmlGSU9ZdEV1Q2J3a19RYTVkV1FWcHVuQ2EtS0V6WXA5X1ltcWptejlSbGNWUGdUVk5vMXNHalFsTlFOZ0drdkhCYlV3MERheDlGTTJIRWQxVERqM0FzRWtrNmphR0x4OFJpaENNSzU4RGp1MUZrSkVqN3V5U1JkODduRnpYZ2NVaWRRSXVNbTJvMnBtME1UMVo3NnpHOXRVMU54ZEg5Zk8xeG5BV3M1R0JNWWJ1Ump3LTF6S0c5eFVTUXBjRGhQa2hUOG83bzNkQmtjdFZjMkRtQlotaklvY2FMOE96clQ5bzZFQmY1Qy11RHFYcGJwa1VVcV85MXUzVlFFZC0xcVJBVmRUb0JsQWR1VVlkWTRZQmVQOVVuc0U2eFVEcmExQWJqbkhtMmo2N1NDWGtKWnp4OXQxZ2QzaXFVaXNDMS0xdGxzX0wyVmtJcjQtNEZTZ1lTRUhQb1Vn?oc=5",
+      "updated": "Tue, 09 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-5246d5a9dfdfbf91",
+      "title": "הפתרון אושר, המשכורות תקועות: אלפי עובדים זרים עדיין מחכים לכספם - זמן ישראל",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "זמן ישראל",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8xRXFYQ2VCSnd3amktTnJtUDZTUWJvVjRIdS00R3dHTkNrNTdaZENFYTVwcWVGWWNJbWlkN1JFMHowSTUw?oc=5",
+      "updated": "Tue, 23 Jun 2026 07:00:00 GMT"
+    },
+    {
       "id": "news-4b064e50c309113b",
       "title": "שיא במספר העובדים הזרים: \"חושבים שזה מוצר שמביאים מעלי אקספרס\" - שומרים",
       "stage": "סיקור תקשורתי",
@@ -813,66 +873,6 @@
       "outlet": "שומרים",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mSWE1QkxDNXNWZm92SUJqSC15cU1BYjVjWEFhVV9PY0N1a2FaNHZwdmtoZlNrZFE4Sm04RXVpdk9yR1IzT0ZmUVpFMUtSbm9MZktGRWloN3F2WFF0RjBMeGFNX1NEZw?oc=5",
       "updated": "Mon, 30 Mar 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-6a67b5eb65df09fc",
-      "title": "\"חושבים שהביאו מוצר מעלי אקספרס\" - זמן ישראל",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "זמן ישראל",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9URVRrd2VQbmtGTHQtU1Y3OVNQaWdzdlhsUHRUaE9Va1FJTXBZcmNmQW1aUjhOWkdfbE1ad3RpRTVZYm1p?oc=5",
-      "updated": "Thu, 29 Jan 2026 08:00:00 GMT"
-    },
-    {
-      "id": "news-3c3b1034267c2c1d",
-      "title": "האם מניעת גירוש ילדי עובדים זרים שנשארו בארץ ללא היתר היא מעשה חמלה אנושי שאינו מאיים על איש, או שהוא פותח פתח ל\"גרין קארד אנושי\", שיעודד זרים ללדת ילדים על מנת להישאר בארץ? - הכנסת",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "הכנסת",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xTF9uUDZJX0VkRGdjR1VqckotUHp5bTNibUVNbHdkM3NoZ3k4M1J5eThlak1ndzdtUldzQWZyc2JzbERMaHotUUFLZll3aC12Mk0wSEkyaWk0N0stbll1LTVuMUZTWlN0anBpS2R4XzJOZndicTloZ2h3MXU?oc=5",
-      "updated": "Tue, 03 Nov 2020 08:00:00 GMT"
-    },
-    {
-      "id": "news-bd039942b10dda86",
-      "title": "מצוקת העובדים הסיעודים | שקד: אנחנו במגעים עם מרוקו - כאן 11",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "כאן 11",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwLVdUUDl0TTRJR3htcUw5UHlwSjhBWkxBRUVnNFAxbGRJVVpjQlR0dmV2UnhEZ093a2RFODF1d3p3TTNVN3h6ZjQ0cHV2Q3JEbTd4N2xBYzl3M3NHTTFKMmdhTXJhdw?oc=5",
-      "updated": "Sat, 22 Feb 2025 03:15:27 GMT"
-    },
-    {
-      "id": "news-bf4967e62f0526de",
-      "title": "ילדי עובדים זרים העידו בוועדה המיוחדת לעובדים זרים: עצרו אותנו, אנחנו מפחדים - אתר הכנסת",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "אתר הכנסת",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONmZpcHQwZVB6a2pfcEwtQ0luRVhidDdNUVRNbWtMUGw5U3pCWjNiXzB1WHJIY2lBLTdvODFKQ1ZsYmlwUUd6VWFRYXpRMkU0aS1VcUlqRFFlM09VanM0b3FONmJ5QkhqSXF5RmRtYmdwUU1LVU1CYnRuUFk?oc=5",
-      "updated": "Mon, 13 Dec 2021 08:00:00 GMT"
-    },
-    {
-      "id": "news-251a242ac9dd5c4e",
-      "title": "עובדים זרים בישראל - המכון הישראלי לדמוקרטיה",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "המכון הישראלי לדמוקרטיה",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uc1ZEblV4Z1VCQVVKRWVqRE9UUGhDMGp1R0VQUmU0dHZuZ3I2TFNiNWlVUkNkaVFBcHFpdlVSTldfVmNQTHJEdTZvY2Y1SXpDN2hsYjZraUl3UQ?oc=5",
-      "updated": "Wed, 29 Dec 2010 08:00:00 GMT"
-    },
-    {
-      "id": "news-a174ecd0ba9e6761",
-      "title": "ח\"כ אתי עטיה תעמוד בראש הוועדה לעובדים זרים בכנסת - אתר החדשות דבר",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "אתר החדשות דבר",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SYV9UQzdETUE1WXNyQ293Tmp1aXFJSURDYnAzT08wcmEtZ09DZnhaZU55NkZrckhHR08wS0kyUnJhNWpHM2lJ?oc=5",
-      "updated": "Tue, 18 Feb 2025 08:00:00 GMT"
     },
     {
       "id": "news-1aae82061829f6a8",
@@ -1005,6 +1005,16 @@
       "updated": "Tue, 04 Aug 2026 07:00:00 GMT"
     },
     {
+      "id": "news-c5d15d50e45d5d7a",
+      "title": "הח\"כים שחשפו בכנסת את פרשת האסיר X יישפטו? - וואלה",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "וואלה",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04MG01WTk3T2NtSUNncnN3YUVIaXNDVFBveWd3MlRiR0lzZlg1M3ZSMGtzV0k3RDFFQUs3bDFIY3N6dUpfRV90ejZ2d1E3ZzloQjhtcGhn?oc=5",
+      "updated": "Tue, 22 Sep 2026 13:57:32 GMT"
+    },
+    {
       "id": "news-d641e881d43b612e",
       "title": "זלזול בכנסת: בן גביר מסנן פניות מחברי האופוזיציה - YNET",
       "stage": "סיקור תקשורתי",
@@ -1015,24 +1025,14 @@
       "updated": "Thu, 04 Jun 2026 07:00:00 GMT"
     },
     {
-      "id": "news-525dc696bf760c09",
-      "title": "גלנט מאחר במענה על 75 שאילתות: הנזיפה של מזכיר הכנסת - כאן 11",
+      "id": "news-05a963804c343cbb",
+      "title": "כץ לא ענה על עשרות שאילתות על אלימות מתנחלים ומדיניות צה\"ל בעזה ובגדה - הארץ",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
-      "outlet": "כאן 11",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QdmNHa2NObGVFem1pbDRSaGwzaVRoUVhVNkpEZFlDLWJsR1R3TTBTZkEtTG5RWDVEMEswRmVPQnZJd3lNenAyT3Y0ZTJCRE1CNzBQcnFqZWIwc2pyaUpCZ3dfUkJsdw?oc=5",
-      "updated": "Thu, 23 May 2024 07:00:00 GMT"
-    },
-    {
-      "id": "news-338190ae777d927c",
-      "title": "נתונים שחשפה התנועה מראים: כך מנצל אוחנה את תפקידו כיו\"ר הכנסת כדי לשרת את הממשלה - התנועה לחופש המידע",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "התנועה לחופש המידע",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqUFd5U0I3akVMeC1oOGstalBwWXQzNUxTTHZhcE8yZFdaT1JVcEUtWkpmTm5CcWhDR3ladkZjTlhPaG4y?oc=5",
-      "updated": "Fri, 06 Dec 2024 08:00:00 GMT"
+      "outlet": "הארץ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOFo3SlU2enFoMldYcHBYbldyQy10NVJ4NmlEQ0o3REF5M2VoRTRnMVpNLWhZM2VSdUwxbjdnenQ5RG1uaHFsQ3NPQ3c1amZ4aVZ2LW5wTTl4Z0ZHOGF2Yldia3E4eTd6N0diUFpZM21QWjhBR3hvZ3JhQXpfaHJnclg4WlRxdm9HZXRkOGJUZDJHNWFkZlkyUFk0ZDAzb0RKYXpvQmZFVF9hTFpr?oc=5",
+      "updated": "Mon, 03 Aug 2026 07:00:00 GMT"
     },
     {
       "id": "news-e0116c08b375caac",
@@ -1053,16 +1053,6 @@
       "outlet": "הכנסת",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kektkY1ppbXJkVjNPVHlTLU5xRnJCV1dyZWZIT3hsa0s5VkE0Mkt0a0VMb2pMNm83U3FvWF9kTFhjSzZKQmhUQ3U5UGhOWVo4Sk1LNUpZOUNyUzkxbVV5b25hVm9feGVYbGxxVThiTF8?oc=5",
       "updated": "Sat, 30 May 2026 01:30:44 GMT"
-    },
-    {
-      "id": "news-c6e54ed91a40a999",
-      "title": "חוק איסור הונאה בכשרות (תיקון מס' 5), התשפ\"ו-2026 במאגר החקיקה הלאומי - הכנסת",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "הכנסת",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByQzBEX0pJU0M0VEJaNjEwZnNUNnc3OFJNOThhb0ZvRlE5SUczekxsRjFiZE5TX2VTTmw0ci1vR0pMUHg1aWtUQlk5STRpeC12eEthZnhvT1dEdTVORXlMUnF0WmFJQjlpS2hFSG8tc2Q?oc=5",
-      "updated": "Tue, 02 Jun 2026 10:58:41 GMT"
     },
     {
       "id": "news-a13d6b9f0c2b2b30",
@@ -1095,16 +1085,6 @@
       "updated": "Thu, 15 Jan 2026 08:00:00 GMT"
     },
     {
-      "id": "news-073876c417aa4e41",
-      "title": "מליאת הכנסת אישרה בקריאה ראשונה את ביטול חוק התקשורת - אתר החדשות דבר",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "אתר החדשות דבר",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01V3dZRmJJQk1aYnc2bXM5c09Ld2stUmhDQk9xVjBtYkVDc212eV9FX2pxbzlQRjQ0d0x3QXdsYm16VjBaSmVZ?oc=5",
-      "updated": "Thu, 26 Nov 2026 05:25:00 GMT"
-    },
-    {
       "id": "news-c3a82bc7c8740c17",
       "title": "חוק-יסוד: השפיטה (תיקון מס' 4) במאגר החקיקה הלאומי - הכנסת",
       "stage": "סיקור תקשורתי",
@@ -1113,6 +1093,16 @@
       "outlet": "הכנסת",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkFDalRSaEpMQkdrT3NaRnJOLVgwTnJtMnZINnExZFZITEt0S0txYmpETnBZanI0bmp2cUdXa2pYQzFNWnNFb1pNUzl1S3JnTWJZQ08tS2MwUnRIdGp6dzlDM3RnYXhZVWpmc244YnozZVBRVVprWkdzVWdZSmN2YzVIMTRXS1IxNTFTMlQ2M3ZjeWJ2N0VOT2ctSGVfc1lzdHB6NzdOdThDMkFBSjNFQkJ3dw?oc=5",
       "updated": "Wed, 17 May 2023 02:18:23 GMT"
+    },
+    {
+      "id": "news-073876c417aa4e41",
+      "title": "מליאת הכנסת אישרה בקריאה ראשונה את ביטול חוק התקשורת - אתר החדשות דבר",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "אתר החדשות דבר",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01V3dZRmJJQk1aYnc2bXM5c09Ld2stUmhDQk9xVjBtYkVDc212eV9FX2pxbzlQRjQ0d0x3QXdsYm16VjBaSmVZ?oc=5",
+      "updated": "Thu, 26 Nov 2026 05:25:00 GMT"
     },
     {
       "id": "news-ba7286972e79945f",
@@ -1135,14 +1125,14 @@
       "updated": "Sun, 09 Aug 2026 07:00:00 GMT"
     },
     {
-      "id": "news-a66f7429c4c15d12",
-      "title": "סמוטריץ' חתם על הצו: ממחר - הפטור ממע\"מ על חבילות מחו\"ל יעלה ל-150 דולר - גלובס",
+      "id": "news-8eb12c50eba79032",
+      "title": "מתי בכל זאת נשלם? סימני השאלה שעולים סביב רפורמת היבוא האישי - גלובס",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
       "outlet": "גלובס",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlNnd3UWw0YVNvd05BN2RfTVB3bF9YUmI1MnJBUG5MaURwbF9GNEtTM2s1TElHZ3d5M0dsSk5iRTRoR19DbXhCUm80QmViSGRzX2w1MF8tUmJXeWwybFRwNjc0WG5JM2Uy?oc=5",
-      "updated": "Tue, 23 Dec 2025 08:00:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4ek9HaGRiUzhDcjlkSGtPaVNZdkJlSmp3RFozX2hLR0lTS3YzUXhrNHBJM3ZaZGpsVzBhWTZPSV9qQXhFY0owdkJuYmpxalUxRlZjanhyTXJmc0thQnhLY1VoRWczX01n?oc=5",
+      "updated": "Tue, 06 Jan 2026 08:00:00 GMT"
     },
     {
       "id": "news-868736d765f85c1a",
@@ -1165,6 +1155,16 @@
       "updated": "Sun, 18 May 2025 07:00:00 GMT"
     },
     {
+      "id": "news-a66f7429c4c15d12",
+      "title": "סמוטריץ' חתם על הצו: ממחר - הפטור ממע\"מ על חבילות מחו\"ל יעלה ל-150 דולר - גלובס",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlNnd3UWw0YVNvd05BN2RfTVB3bF9YUmI1MnJBUG5MaURwbF9GNEtTM2s1TElHZ3d5M0dsSk5iRTRoR19DbXhCUm80QmViSGRzX2w1MF8tUmJXeWwybFRwNjc0WG5JM2Uy?oc=5",
+      "updated": "Tue, 23 Dec 2025 08:00:00 GMT"
+    },
+    {
       "id": "news-cb935d02e610b22c",
       "title": "החל מ-16.8.2020- יש לכלול את ערך אגרות הנמל בערך העסקה לצורך מיסי יבוא - לשכת המסחר",
       "stage": "סיקור תקשורתי",
@@ -1183,16 +1183,6 @@
       "outlet": "כלכליסט",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NbnZPSVVOUTNPU25zTHMzU3YtdTN5SUpIc0ZIekloaFpZSUgwZVRZaGhnNGsyYVJmLTdha1BpR3lKd2pQS0xha2dLRDR5aDk2QmxSamM1MEc0WHJsU0NPRl9TZlF6UmZH?oc=5",
       "updated": "Mon, 28 Feb 2022 08:00:00 GMT"
-    },
-    {
-      "id": "news-8efade862175dd7a",
-      "title": "הזמנתם מוצרים ביבוא אישי? שימו לב שאגרות המכס התייקרו - YNET",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "YNET",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51dmpxbGJGNzVKZWh6ODYzQzJydVQzdnc5b3I1aldBa1d2WEJ0NmtuOGpRMFVXWmVPSDZ2ZUxqMjd1TEloWnNJTy1rV0ppS016NU9wNEtmdzBueXdh?oc=5",
-      "updated": "Sun, 01 Jan 2023 08:00:00 GMT"
     },
     {
       "id": "news-110d07b104ff7376",
@@ -1235,16 +1225,6 @@
       "updated": "Fri, 30 Oct 2026 04:36:47 GMT"
     },
     {
-      "id": "news-bd5470674ffb6356",
-      "title": "\"בין העוקבים יוגרל אייפון\": הקלות בתנאי ההגרלות בעסקים קטנים ובעמותות - כלכליסט",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "כלכליסט",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lOEJqVWVsOE9oSHZVVEE1MkF6S2pqY2hZV0IwODZCREhOMEZBbzMyR0I2RVpJRTlRM0RYdGNQaU9SZUVOQlhlanN4SlJKZS1KYzF3RF9TVjlmc2dOcng3YjlXbUczTXU0?oc=5",
-      "updated": "Sun, 08 Nov 2026 08:00:00 GMT"
-    },
-    {
       "id": "news-c717a5252a170d8f",
       "title": "הישג משמעותי לאיגוד לשכות המסחר: בשורה למאות אלפי עסקים קטנים ובינוניים - לשכת המסחר",
       "stage": "סיקור תקשורתי",
@@ -1263,6 +1243,26 @@
       "outlet": "פתח תקווה NEWS",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE91d0RzTU5VT3JJSVpncE9GQkZsQVZiTHVNdERZOHdFSTRucVRvRlRydi1MZlFrZmY0UF85MXI1VXRwa1Js?oc=5",
       "updated": "Tue, 17 Nov 2026 13:27:06 GMT"
+    },
+    {
+      "id": "news-bd5470674ffb6356",
+      "title": "\"בין העוקבים יוגרל אייפון\": הקלות בתנאי ההגרלות בעסקים קטנים ובעמותות - כלכליסט",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lOEJqVWVsOE9oSHZVVEE1MkF6S2pqY2hZV0IwODZCREhOMEZBbzMyR0I2RVpJRTlRM0RYdGNQaU9SZUVOQlhlanN4SlJKZS1KYzF3RF9TVjlmc2dOcng3YjlXbUczTXU0?oc=5",
+      "updated": "Sun, 08 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "news-b4f81f4013d4ea2a",
+      "title": "אילו עסקים קטנים יהיו מוגנים מתובענות ייצוגיות? הכנסת דנה בתיקון החוק - גלובס",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RT1Z5RGpvbkFKUHNGcDZaNXBPU2ZwRnVmb2R2UjlDVFRPenRGTEM1TnBLR190MlJYQTdRVlhNVmdCclNKZG5xRnN4RWhveU5hTTgwaDV2bHh5MTRkTGEwUlotTkx6SlJx?oc=5",
+      "updated": "Wed, 16 Sep 2026 07:00:00 GMT"
     },
     {
       "id": "news-a59a48aeaf9893a3",
@@ -1335,14 +1335,14 @@
       "updated": "Fri, 12 Mar 2021 08:00:00 GMT"
     },
     {
-      "id": "news-e064e4c8765fde91",
-      "title": "מחדל פליי דובאי: דרישה לדיון דחוף בכנסת - לפני חידוש אפשרי של הטיסות - כלכליסט",
+      "id": "news-11c2a601266b4381",
+      "title": "כביש גהה, נתיבי איילון וכביש 6: אזרחי ישראל מפסידים 110 מיליון שקל ביום - מעריב",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
-      "outlet": "כלכליסט",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00YmxDbkxuczcwZWZaZDFzZElLSDFPbmJHRllNY1VxN0UxaURwbVdaR1NOdzlZTVYxTDU3cFE5Q0FQNkltV3VfYVhRUi1qYzRQRlNEaHpGaXRJN2hoTTZpLTZBSnVaTDBW?oc=5",
-      "updated": "Tue, 17 Nov 2026 08:00:00 GMT"
+      "outlet": "מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCbTl0SDlOb1h5WVJhVm4yTTZsbzh5YnBYb2hKaTBsMlJTVFVvc2pKcXJSTmI3ZGJNNzZtWHR4cmowMFEyMUlJekNCNkE1VjdZdEZxcVd1ck9nQUtBX19xMVdR?oc=5",
+      "updated": "Thu, 19 Nov 2026 08:00:00 GMT"
     },
     {
       "id": "news-1894e6d67ce616c3",
@@ -1355,63 +1355,63 @@
       "updated": "Tue, 06 Oct 2026 07:00:00 GMT"
     },
     {
-      "id": "news-6dc3c32f12607e6f",
-      "title": "לאחר 4 ימים, נתניהו הורה לראש המל\"ל לבחון את אבטחת התעופה האזרחית הזרה - הארץ",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "הארץ",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTzl0ODgwMklhdXdiTEtNbE5LVVc3aUdqdVRhNi0yYjZpd3JuZC1Iemtpd0k2Z2FIU294TG5KQ0F6Vm5scmNwZ2tfeWR6NVpQNF9OVmVKeGtNMURUSllJWk5WOFhEcjBHdURTM2RGSl8zUUZzaGNTcGxzQkE2djA4WXNBRnQyckNJZXdUcG02a2NVYzltLVpuZVNUdDY5V0h6QlplYVF2dDRFX0E?oc=5",
-      "updated": "Sun, 04 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-ee3b838f077de3d3",
-      "title": "רגב לנתניהו: \"2.4 מיליון כרטיסים יבוטלו בגלל המטוסים האמריקאים\" - גלובס",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "גלובס",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HTVUxQS1LNGdSTWNRcHV0X0I2UlRNMDJkYTdHWl9PaDBEclZILWN3a1ktREdGRTlHcUMxekwxckpUN3ZQWmZ5LThBbjZQeVlQazdRcUR0OEV6ejJQOGxtZXAzVEY3Nm1L?oc=5",
-      "updated": "Sun, 14 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-347f9ff9585cd641",
-      "title": "להביא 70 אלף ישראלים מחו\"ל לבחירות: היוזמה שמפחידה את הממשלה - תיירות ותעופה - TheMarker - TheMarker",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "TheMarker",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGg3WDM5UkZMVHY2blV1QjRmdG1WSVhBZktGVFhkSE5LUm1UY1E5T3U3N0owSndsOFhlSFdlMjR1cUJiSTVrMWt6czE3UXg1ZElpdkJZVXpzZjdrS3NFU2tYRDM3T1VxMy0yVmdjTGNyZXhaX09YR09nQnQtdWhBTkd3Y040dk9Sc0UyeUdVWkdJck1yUUZqd3pzQlhPZXJnTzVmMmZfS2g4UFU?oc=5",
-      "updated": "Wed, 15 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-89f8d38f5f5f7db7",
-      "title": "מחדל מתמשך: כך המדינה לא נערכה למשבר תעופה במלחמה - YNET",
+      "id": "news-3e80b9f2e9c888d2",
+      "title": "הפניות שקדמו למחדל פליי דובאי - והמידע שמשרד התחבורה \"נזכר\" לדרוש אחריו - YNET",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
       "outlet": "YNET",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fMXB2MVRXRUx5T2RjQnBrN2pGRGdLY1BvQkdqUXg4MERnLW5jemoxM1k5Ql9NOUlFbnY4cnBfLUZ3Q3B4b09GWnduSzREZks1N3NrTnlNcWVJQmYzQ0wzWGJtY2dQQ0VxaEVV?oc=5",
-      "updated": "Wed, 15 Apr 2026 07:00:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83SC1jLTFhYlVIQURXTl9JenRPczFPR3JwanZYVm1oNmYwS2daXzVRNkJFaFE1a3dOSzdNTXNpN1p0T3lEaWVIR28tMnd6S2pXOE10c2NmVnVWUQ?oc=5",
+      "updated": "Thu, 08 Oct 2026 07:00:00 GMT"
     },
     {
-      "id": "news-20b314dcf93e2ffe",
-      "title": "שרת התחבורה מירי רגב: השבת הישראלים מהאמירויות תושלם עד מוצאי שבת - גלובס",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "גלובס",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ieDFuV0JLSnJjQVMxQnlfZmF2T3czb2o2NDlRSHhicTFLMXpoMENzNUwtOGU1LUEzMHlYa2FVeEFUSUY0bTdGeDNJZk5GeHRiQzR3czZmQU42TzZST29oQWZ2cTNieWdn?oc=5",
-      "updated": "Thu, 12 Mar 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-437eb0359b7613e5",
-      "title": "המל\"ל התריע בשנה שעברה: משרד התחבורה אינו בודק כראוי טיסות זרות - הארץ",
+      "id": "news-3908fe0fbf69661a",
+      "title": "אפשר כבר לדמיין את רגב משתטחת על האספלט בנתב\"ג. שמאלנים נוהרים במטוסים - הארץ",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
       "outlet": "הארץ",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONkhfMWs5N3ZOVG05OEZFcjAtUnhaZGxRS09sQkN4UnBxTndLSDNyNThobHNyaXYtVDRXREYyWTF2QVZIX081cGcwRkRfMjVzTG4xX0cxbHJlaWtjM05uT3dQN3pVWVlJdkYwMDZwVFZORTlhTmxNcl9hZFJBcGp5XzA3d2ZSU2JrelB4MEJ6bzYtYllnS0JBcWhheG5wa1k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOTQtUmZBb2xqNW82NG01b3JZaEFTSE5sZ2thUExjSXZSNVBsbzNUZDRvaUZTVTVxVFZXTjF3LXdDOTUyS1Y4eHg3WGFpYnR4b1c4Vk5nZGFPRlpWSk5penpfS3RObS0wR0xsUDM4cm1jZUZacTQ4RVRKN0ZqVkQ4M1J4T2laeHc1cHhxcmVKZWNTZG85RGMtNEFxbDNSSTVWdF93NFBpTzc5WE1iWkxwTTd6cnhEcGc?oc=5",
+      "updated": "Thu, 16 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-3aa266f61245a24f",
+      "title": "מירי רגב עולה למתקפה בבוקר הפריימריז: \"מנסים לעשות לי חיסול פוליטי\" - i24NEWS",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tcGJkc3RyQjV1SFNJTmp0cktPVFp0eXVXWUQ2Z3N5LXppZW5mYjV0czk5RFlxdThJRHJiY3FIY2lZazNCd1dYSEFTX18taC1PN2F4N0xVekVDbFlYUzJlMkVJX3A2OUMzTWc?oc=5",
+      "updated": "Sun, 16 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-48cb73a05cf4e62f",
+      "title": "המחדל נחשף: 1,240 אנשי צוות ממדינות ללא יחסים עם ישראל נכנסו לארץ בשנה האחרונה - כלכליסט",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10bWJfVkRhUDJXd3ltTGlPVjdFQUNJUmdnVkJzUUQtYWVubUhPVnZndFczNEc0SlpuWjR0cnVqR191YWZkZVdOOGROMUF5bTBCczh5UWRkUlh1bm5pOGRCUUVTUl8zcFBQ?oc=5",
+      "updated": "Tue, 06 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-d8a441b4bdeace07",
+      "title": "הנוסעים של פליי דובאי נחתו בישראל; נתניהו שוחח עם בן זאיד בעניין אבטחת המטוסים - גלובס",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rMll3cXppVXZQd0x0QUZOSDJ0WGgwZXhMdnBScmlGZ3BSR3BYTkhHQURfQ1ZwOVE4S2tvZUlYbFZTcXd0aUtPQWQxSTFsQWJfT2pLQWpQRDdNY1FEZ0Z6SHgzTmpUY2VS?oc=5",
+      "updated": "Wed, 30 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-1b72b24ee57ca4e6",
+      "title": "הגיע ליועמ\"שית: רייטן, בן ברק ולזימי דורשים בדיקה של מחדל אבטחת התעופה הזרה - מעריב",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56UDY4Sm1HZDJ2OWplVDNUTzJYYi1sR1k4Q3FQZE1Wd2pnTGpVcl9NVjcyaV9CMlNEbE1fRFg0X1JQUEVhYkdDSDJOY3p3M24xWExPdHpzSDdUa2xMdHF1NDdCVHo?oc=5",
       "updated": "Sun, 04 Oct 2026 07:00:00 GMT"
     },
     {
@@ -1495,16 +1495,6 @@
       "updated": "Tue, 10 Feb 2026 08:00:00 GMT"
     },
     {
-      "id": "news-13b6f33ce3aad38d",
-      "title": "הוקמו הוועדות החדשות של גוש איזנקוט: העומדים בראש, החוקים הסוערים והמחאה בכנסת - YNET",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "YNET",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHZHNvM0t5cFM3N08zYWdLU2tTTS11RWNlaTJnZ1EzQVhwaXFEWk9RUjR3allPWEp5bjVDTmFEMUhCUjV5eGcxdFNtOW80T05QSDhKQlc3bHNndw?oc=5",
-      "updated": "Mon, 23 Nov 2026 10:32:53 GMT"
-    },
-    {
       "id": "news-00f406d982b54463",
       "title": "מה יכולה כנסת חדשה לעשות בלי ממשלה? - המכון הישראלי לדמוקרטיה",
       "stage": "סיקור תקשורתי",
@@ -1513,16 +1503,6 @@
       "outlet": "המכון הישראלי לדמוקרטיה",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sS2hzV2FtQnUtOXFpVVV3UXp6N2Z0SlN3UTVRY2dyR19hTUNjQ0JkSnd6YnNPSGdiaHZCSTlGRE9Ib3R5SUxxVnU5U21KZw?oc=5",
       "updated": "Sun, 01 Nov 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-c67f7a56a01d5b74",
-      "title": "\"למה סתימת פיות?\": מנעו כניסה של משפחות שכולות לוועדה והן זעקו כדי לדבר • צפו - חרדים10",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "חרדים10",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oVlAyOHV0TmlZeHVrbXdVbHJWazAyV1o2emNYNnhld2J3X083Wi13T3VYZlhvR3otSzdkVzZaMThoTDNPRHpZ?oc=5",
-      "updated": "Mon, 23 Nov 2026 10:39:53 GMT"
     },
     {
       "id": "news-35f3d588722c9b6b",
@@ -1545,14 +1525,14 @@
       "updated": "Thu, 11 Dec 2025 08:00:00 GMT"
     },
     {
-      "id": "news-23817349926339b1",
-      "title": "הוועדה המיוחדת לביטול השינויים במערכת המשפט מתכנסת; תצביע על מינוי גלעד קריב ליו\"ר - אתר החדשות דבר",
+      "id": "news-13b6f33ce3aad38d",
+      "title": "הוקמו הוועדות החדשות של גוש איזנקוט: העומדים בראש, החוקים הסוערים והמחאה בכנסת - YNET",
       "stage": "סיקור תקשורתי",
-      "tier": 3,
+      "tier": 2,
       "source_type": "news",
-      "outlet": "אתר החדשות דבר",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51dTdpRlFJVTk0MERuUWVfRlQtVUl6VURkbm9zd2JUMWFSWVFTM2JTaXBmYXY5Zk82S3p2MlZHeWxjTl8zckZN?oc=5",
-      "updated": "Mon, 23 Nov 2026 08:08:00 GMT"
+      "outlet": "YNET",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHZHNvM0t5cFM3N08zYWdLU2tTTS11RWNlaTJnZ1EzQVhwaXFEWk9RUjR3allPWEp5bjVDTmFEMUhCUjV5eGcxdFNtOW80T05QSDhKQlc3bHNndw?oc=5",
+      "updated": "Mon, 23 Nov 2026 10:32:53 GMT"
     },
     {
       "id": "news-b7ab918fc8bceb66",
@@ -1565,14 +1545,44 @@
       "updated": "Thu, 19 Mar 2020 07:00:00 GMT"
     },
     {
-      "id": "news-1b1b7fdf4ba4cad6",
-      "title": "הפצצה של האוצר: התוכנית לביטול קרנות ההשתלמות חוזרת לשולחן - YNET",
+      "id": "news-260dff01b9cb02a9",
+      "title": "הוועדות לביטול חוקי ההפיכה המשטרית החלו בדיונים; נבחר מנכ\"ל חדש לכנסת - הארץ",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
-      "outlet": "YNET",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PX1c4cDd5b2tTZnBFVkh4TDZ3VzdJOVluci10R1AtU0E0N3dxaF8zeXFZVXdDc0ExU3hZQVZtZTZBQ0M5T3ZKbXIzMFJxR1VMNnVjUjB6ODdYUk0xMm12X2Fn?oc=5",
-      "updated": "Sun, 29 Nov 2026 05:13:35 GMT"
+      "outlet": "הארץ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckZEWkdpa3lfWEU5SjY4SWFadTZ4ZDhCWHlYcC1WWE0xdlYzeGJldFNNeDNmeFYyQUVUVWJqOF9GLWEzX2FzYXQ4dkU2eEJ4RHpuaTUxZGY4RkxHUFFMVjVPZDB0ZngzN09zUWpnRHlhMkkzbUZFZHFZYXF5QmtIenVxUlJ4bGdUYlN4NzJEUGROSjJCRjlBQWJ5bTROQUxH?oc=5",
+      "updated": "Mon, 23 Nov 2026 08:50:00 GMT"
+    },
+    {
+      "id": "news-62d4cfac3a2e1263",
+      "title": "הצעת חוק העונשין (תיקון מס' 160) (עונש מוות למחבלים), התשפ\"ו-2025 במאגר החקיקה הלאומי - אתר הכנסת",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "אתר הכנסת",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUk4TlpjVk9DY2s5N0xoQURjdjNLMFY0cG5lSG5KV1RvdXhIUEZGQm8xNUlhVWRvdGRIYlp3QklkSzZGaVpEa2dhamxuclJKY0R4VHRINEVQeTFMRHBEa19oeTVHaHpTSlpBdjVfRDU1RGlYeVBteDFUaFZRWUpTWThMUnlNY2RzeFcyNklocWFZOHZQc1RvZlRrUTFmeDV6WXBiWDZEcGlaSTFXcmZMOEhiRQ?oc=5",
+      "updated": "Sat, 17 Jun 2023 03:38:15 GMT"
+    },
+    {
+      "id": "news-c67f7a56a01d5b74",
+      "title": "\"למה סתימת פיות?\": מנעו כניסה של משפחות שכולות לוועדה והן זעקו כדי לדבר • צפו - חרדים10",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "חרדים10",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oVlAyOHV0TmlZeHVrbXdVbHJWazAyV1o2emNYNnhld2J3X083Wi13T3VYZlhvR3otSzdkVzZaMThoTDNPRHpZ?oc=5",
+      "updated": "Mon, 23 Nov 2026 10:39:53 GMT"
+    },
+    {
+      "id": "news-0f42354ef11a49e0",
+      "title": "לאחר המפלה בתיקי נתניהו: הצעת חוק לועדת חקירה נגד היועמ\"שית - כיכר השבת",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "כיכר השבת",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEZxb1BablFzbTNSZWVpR3ZYQURaVWdfYXlXY1lfNHJudVJsLU1jMDRJa2M1eldIeFEzWFFqWF8zc1lKQ3oyVWV4M1QwUktWOFFJYnMwNkJHRTVnZy1vYUdYMFp2anlfX0lhaWFKV2xpalZoZVpRRk1HYkIxOEdjYlJnZUswbHJzaTFuRTdn?oc=5",
+      "updated": "Sun, 29 Nov 2026 20:43:22 GMT"
     },
     {
       "id": "news-ceca667dd1bf5b63",
@@ -1602,7 +1612,7 @@
       "source_type": "news",
       "outlet": "גלובס",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qbW9oWmcxc0xEZUZGZERWbTFXVlR0M29uYVhFRHdjOTN0bXhEblM0THV1ZmV5Tkk4WlhwTDJabHQ4VE9QMF9fME9KaVZaeUU4SVdrdUJFOF9lMHVuejRMQldZMTZUXzBx?oc=5",
-      "updated": "Sun, 29 Nov 2026 16:02:46 GMT"
+      "updated": "Sun, 29 Nov 2026 16:01:33 GMT"
     },
     {
       "id": "news-0a1483061c033dc3",
@@ -1615,6 +1625,16 @@
       "updated": "Sun, 29 Nov 2026 09:44:00 GMT"
     },
     {
+      "id": "news-23be6b22587310bc",
+      "title": "גוש השמאל הפיל את הצעת חוק הקפאת מעצרי לומדי התורה - חב\"ד אינפו",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "חב\"ד אינפו",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VSUZwRFhQbTNud0dBazM4dUZTQlZMZ2Nfa2VkOUJEcDl1VjFTYlJvbktuMGtpUVlvYVNLUUxuWGtBdElYWVhPVg?oc=5",
+      "updated": "Wed, 25 Nov 2026 15:20:51 GMT"
+    },
+    {
       "id": "news-7be7fe05e2dcf284",
       "title": "עימותים בוועדה לביטול חוק היועמ\"ש לקראת הצבעה מחר - JDN",
       "stage": "סיקור תקשורתי",
@@ -1623,26 +1643,6 @@
       "outlet": "JDN",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PSHdzU0dQdTAwSEpCZDRzT2wtNmZSVXFac3Q0elBYbmZmbUpVTk9pR0tWdEE5M0RIaEZ0VFBfWFRydVp1ODBQS2F2cGllVDNWN0h3aFNnQQ?oc=5",
       "updated": "Sun, 29 Nov 2026 15:06:42 GMT"
-    },
-    {
-      "id": "news-4496f6962ddf7a01",
-      "title": "מאחורי הקלעים של מה שקרה עם הגדרת חמאס כארגון טרור ואמירת עבאס: \"לא עשיתי ויתורים בחינם\" - כיכר השבת",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "כיכר השבת",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHRBQmVzMWtkVGRvR1hNRWJkY0NLeXlrRmt6ak9fd3RQenBhQnViNVc3MWJjUFJfSkJnWEhNRzRYZ2NFaHdKY1A3OWdpSW5EVVdWSTRSa3Itc3F2WDVxcHhRWjN3LXRqV3l4NFZjWjZKektBaV9Hal9qbndTQlNSbWVNNHBWSnBXRVVyTTBBeC1mZw?oc=5",
-      "updated": "Sun, 29 Nov 2026 08:13:24 GMT"
-    },
-    {
-      "id": "news-750c8a45db9c3990",
-      "title": "הצהרת עבאס: החוק שלא עלה להצבעה ודרישת הח\"כים הערבים - רשת 13",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "רשת 13",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OdGtTRWtWSHBQN0c4M0hZVExWcTJmV1V1SzlON3MwQUlDR1REdU1lcW54X2lvSUM0Sk5ReWJyTE1WdkpCZERNTDFGcHNnejMzanE4dktUN3dBOS13X1psS19aR2lEX05NWTJiMi1VTGs?oc=5",
-      "updated": "Sun, 29 Nov 2026 08:07:45 GMT"
     }
   ]
 }

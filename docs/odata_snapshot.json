@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-11-29T19:46:23.608249+00:00",
+  "generated_at": "2026-11-30T01:43:54.318580+00:00",
   "entities": {
     "bills": {
+      "2240450": {
+        "hash": "8bbbffb953076ad8bdbe75ea90156f9952f73aab937fb52426b284b339a74e2a",
+        "record": {
+          "Id": 2240450,
+          "KnessetNum": 25,
+          "Name": "הצעת חוק שמירת הסביבה החופית (תיקון - איסור הכנסת מוצרים חד-פעמיים לתחום הסביבה החופית), התשפ\"ו-2026",
+          "TypeID": 2,
+          "TypeDesc": "הצעת חוק",
+          "SubTypeID": 54,
+          "SubTypeDesc": "פרטית",
+          "PrivateNumber": 6605,
+          "CommitteeID": -1,
+          "StatusID": 104,
+          "Number": null,
+          "PostponementReasonID": null,
+          "PostponementReasonDesc": null,
+          "PublicationDate": null,
+          "PublicationSeriesID": null,
+          "PublicationSeriesDesc": null,
+          "PublicationSeriesFirstCallID": null,
+          "PublicationSeriesFirstCallDesc": null,
+          "MagazineNumber": null,
+          "PageNumber": null,
+          "IsContinuationBill": null,
+          "SummaryLaw": null,
+          "LastUpdatedDate": "2026-11-30T00:28:47.697+02:00"
+        }
+      },
       "563840": {
         "hash": "f349a93d4cdfc7b1ee783538376825a06b930b016b5c7e443a75d04bee3c7afc",
         "record": {
@@ -2772,34 +2800,6 @@
           "IsContinuationBill": null,
           "SummaryLaw": null,
           "LastUpdatedDate": "2026-11-24T11:25:40.133+02:00"
-        }
-      },
-      "2228652": {
-        "hash": "90f7675833ebd47490613f94f1177397f8b2b83773bffa3c0b8d0576da45a0c6",
-        "record": {
-          "Id": 2228652,
-          "KnessetNum": 25,
-          "Name": "הצעת חוק השיפוט הצבאי (תיקון מס' 82) (הארכת משך תחולת החוק לגבי עבירות מין), התשפ\"ה-2025 ",
-          "TypeID": 2,
-          "TypeDesc": "הצעת חוק",
-          "SubTypeID": 53,
-          "SubTypeDesc": "ממשלתית",
-          "PrivateNumber": null,
-          "CommitteeID": 4190,
-          "StatusID": 113,
-          "Number": 1837,
-          "PostponementReasonID": null,
-          "PostponementReasonDesc": null,
-          "PublicationDate": null,
-          "PublicationSeriesID": null,
-          "PublicationSeriesDesc": null,
-          "PublicationSeriesFirstCallID": 462,
-          "PublicationSeriesFirstCallDesc": "הצעות חוק הממשלה - 1837 ,מיום 16:00:00",
-          "MagazineNumber": null,
-          "PageNumber": null,
-          "IsContinuationBill": null,
-          "SummaryLaw": null,
-          "LastUpdatedDate": "2026-11-24T11:15:52.053+02:00"
         }
       }
     },
@@ -13816,6 +13816,21 @@
       }
     },
     "plenum_items": {
+      "106511": {
+        "hash": "637cbf824e0d2d218bd3c842638744d0eeb7740e575c66ae0b1e3c311cdf838c",
+        "record": {
+          "Id": 106511,
+          "ItemID": 2240450,
+          "PlenumSessionID": 2240935,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק שמירת הסביבה החופית (תיקון - איסור הכנסת מוצרים חד-פעמיים לתחום הסביבה החופית), התשפ\"ו-2026",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-11-30T00:28:47.69+02:00"
+        }
+      },
       "36176": {
         "hash": "d6d2907a9855aeae7eddf2bf17a347f33b22cd0206836a71e7d6eef064defff2",
         "record": {
@@ -13831,10 +13846,10 @@
           "LastUpdatedDate": "2026-11-29T17:18:05.833+02:00"
         }
       },
-      "50006": {
-        "hash": "1ec4f664541ec97d0b334b85e80eadcb995be3f2c0d47a4d05c16f296796d8c9",
+      "50005": {
+        "hash": "ac59e0dd20c857006d762570de9958cacbaadb5ed0e6d524e021a01097b1d0ea",
         "record": {
-          "Id": 50006,
+          "Id": 50005,
           "ItemID": 563840,
           "PlenumSessionID": 571943,
           "ItemTypeID": 2,
@@ -13876,10 +13891,10 @@
           "LastUpdatedDate": "2026-11-29T17:16:30.68+02:00"
         }
       },
-      "75340": {
-        "hash": "116444e1bb4b9684108671b81dd282410e04bd67b9aa4c3c7c5e6aee48564714",
+      "75339": {
+        "hash": "bef2b247222208410fde75790e27ebf028d0a009d6f74745d5e1929109b41c8a",
         "record": {
-          "Id": 75340,
+          "Id": 75339,
           "ItemID": 2156485,
           "PlenumSessionID": 2158211,
           "ItemTypeID": 2,
@@ -15031,10 +15046,10 @@
           "LastUpdatedDate": "2026-11-29T12:13:27.647+02:00"
         }
       },
-      "81134": {
-        "hash": "eca9bffc0dd5a51243e15643020af57d92382b5c6d2497a5cce63d3707976f23",
+      "81135": {
+        "hash": "3cdf6b7550787350d5d81760ab604dbc929d9a226efed9c6c0fb051550330382",
         "record": {
-          "Id": 81134,
+          "Id": 81135,
           "ItemID": 157705,
           "PlenumSessionID": 160731,
           "ItemTypeID": 2,
@@ -15046,10 +15061,10 @@
           "LastUpdatedDate": "2026-11-29T12:13:27.647+02:00"
         }
       },
-      "82997": {
-        "hash": "a69ffc9815aa7204121d8abea4d19f91d6e1bc99ab5b8d0a653a332a866d9fac",
+      "82998": {
+        "hash": "6c64cb8d91f19cdda0c80db98c1c1c08e6537cbc50045332515646a88a880cc6",
         "record": {
-          "Id": 82997,
+          "Id": 82998,
           "ItemID": 159514,
           "PlenumSessionID": 160731,
           "ItemTypeID": 2,
@@ -15121,10 +15136,10 @@
           "LastUpdatedDate": "2026-11-29T11:19:59.307+02:00"
         }
       },
-      "79103": {
-        "hash": "8c90ae56f230499a9ea4841c0d88bb12db2013037bbbb428081daa183b105a78",
+      "79102": {
+        "hash": "0a3d77b121186f414639369c77a0e074f75336720875200b5d03f9d54b88eba3",
         "record": {
-          "Id": 79103,
+          "Id": 79102,
           "ItemID": 154418,
           "PlenumSessionID": 437359,
           "ItemTypeID": 2,
@@ -15166,10 +15181,10 @@
           "LastUpdatedDate": "2026-11-29T11:18:39.403+02:00"
         }
       },
-      "81259": {
-        "hash": "2af8c737e4acb0c0ff577098e35e29b3d5d6c2ee089d88f815ec3e4b0d4b1669",
+      "81258": {
+        "hash": "911b92cd03c159245b0a6ef4ff3b0026dd770b03f3f40d3696f9da17109618c7",
         "record": {
-          "Id": 81259,
+          "Id": 81258,
           "ItemID": 157743,
           "PlenumSessionID": 437359,
           "ItemTypeID": 2,
@@ -15211,10 +15226,10 @@
           "LastUpdatedDate": "2026-11-29T11:18:39.403+02:00"
         }
       },
-      "84086": {
-        "hash": "aec2ba6ecb9a952c6b6369c718f7f3453beebcfcff3addae8b2514565ecb3540",
+      "84087": {
+        "hash": "5a98d521f13208461da75ab8e5b2f707fe2cc2d7445ded44c018820d83434cf1",
         "record": {
-          "Id": 84086,
+          "Id": 84087,
           "ItemID": 159701,
           "PlenumSessionID": 437359,
           "ItemTypeID": 2,
@@ -15299,21 +15314,6 @@
           "StatusID": 114,
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-11-29T11:18:39.403+02:00"
-        }
-      },
-      "89233": {
-        "hash": "a5d0a7db357b2dc5a80fdb330050bec3e8f19e4c23774564e35ff87818012fba",
-        "record": {
-          "Id": 89233,
-          "ItemID": 2207472,
-          "PlenumSessionID": 2207568,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק-יסוד: השפיטה (תיקון מס' 3) ",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-11-29T11:08:16.947+02:00"
         }
       }
     },
