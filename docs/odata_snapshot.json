@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:49:06.178629+00:00",
+  "generated_at": "2026-12-04T17:36:05.721117+00:00",
   "entities": {
     "bills": {
       "2209033": {
@@ -7108,6 +7108,26 @@
       }
     },
     "committee_sessions": {
+      "2248030": {
+        "hash": "4a5c3ea4df5dd6b7df68253f5dabdb4a0eca9dfcfe914cd35734e37a0c5e6cd8",
+        "record": {
+          "Id": 2248030,
+          "Number": null,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4290,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248030",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-07T09:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-04T14:31:54.757+02:00"
+        }
+      },
       "2036935": {
         "hash": "a70e572a79d7ee7a4563d9ea1a71256058f97013e677b23494e778934a1c3f1d",
         "record": {
@@ -9087,29 +9107,22 @@
           "Note": "המלצת הוועדה על בחירת יושב-ראש ועדת הכלכלה ויושב-ראש ועדת החוקה חוק ומשפט; העברה לוועדה מתאימה-1. אכלוס ירושלים העתיקה - הצעה לסה\"י של חבר-הכנסת מ. צ. נריה: 2. הצורך בהחשת פיתוחה ואיכלוסה של ירושלים השלמה - הצעה לסה\"י של חבר-הכנסת א. כץ; סדרי הפעלת שידורי הטלוויזיה בכנסת; שונות",
           "LastUpdatedDate": "2026-12-01T11:17:34.327+02:00"
         }
-      },
-      "2176712": {
-        "hash": "74f0dc181267401a5abd0f5621ee608dc57d3095377ec6c3da1b275077544bc3",
-        "record": {
-          "Id": 2176712,
-          "Number": 3,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2176712",
-          "BroadcastUrl": null,
-          "StartDate": "1973-03-04T13:30:00+02:00",
-          "FinishDate": "1973-03-04T15:30:00+02:00",
-          "Note": "סיכום הדיון בוועדת הכנסת על דו״ח נציב תלונות הציבור.",
-          "LastUpdatedDate": "2026-12-01T11:08:07.943+02:00"
-        }
       }
     },
     "committee_agenda": {
+      "927689": {
+        "hash": "0912484e2f150e7c67669853cf12212cc91eabd27261bc95f684dad46d0fa87a",
+        "record": {
+          "Id": 927689,
+          "ItemID": 2246768,
+          "CommitteeSessionID": 2248030,
+          "Ordinal": 1,
+          "StatusID": null,
+          "Name": "שינויים בתקציב לשנת 2026",
+          "ItemTypeID": 11,
+          "LastUpdatedDate": "2026-12-04T14:31:54.743+02:00"
+        }
+      },
       "927681": {
         "hash": "98221f962e82c9004de16b49c8b132949e94eb6caa4c336400dd3db082681b59",
         "record": {
@@ -10390,19 +10403,6 @@
           "Id": 923166,
           "ItemID": 2226845,
           "CommitteeSessionID": 2238672,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "הצעת חוק פיצול תפקיד היועץ המשפטי לממשלה, התשפ\"ה-2025",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-02T17:22:28+02:00"
-        }
-      },
-      "923175": {
-        "hash": "a1a2b2d37282032a15101c67e078e777f01fafe6a7041c8e12cf1f49770251a6",
-        "record": {
-          "Id": 923175,
-          "ItemID": 2226845,
-          "CommitteeSessionID": 2238675,
           "Ordinal": 1,
           "StatusID": 108,
           "Name": "הצעת חוק פיצול תפקיד היועץ המשפטי לממשלה, התשפ\"ה-2025",
@@ -14026,10 +14026,10 @@
           "LastUpdatedDate": "2026-12-03T14:17:09.053+02:00"
         }
       },
-      "90023": {
-        "hash": "7d120eb291f9043d7b06a06f1c2db173252ae26af68d1ba19856f5041a9a2473",
+      "90022": {
+        "hash": "8b4e1b2d4b3784f31086b3dc7dd2edbee7ed314e9d9fbba3542fb325dfc38029",
         "record": {
-          "Id": 90023,
+          "Id": 90022,
           "ItemID": 2209033,
           "PlenumSessionID": 2208849,
           "ItemTypeID": 2,
@@ -14086,10 +14086,10 @@
           "LastUpdatedDate": "2026-12-03T13:52:54.57+02:00"
         }
       },
-      "90980": {
-        "hash": "ae46b20d0ab1c614f511413b9b8bb2889392a156bd4176bc43e1a2a638301bf5",
+      "90981": {
+        "hash": "13b27225415f0b588ba0b60dc11631118c01a1f76e439e6b731943fe6682d299",
         "record": {
-          "Id": 90980,
+          "Id": 90981,
           "ItemID": 123693,
           "PlenumSessionID": 123514,
           "ItemTypeID": 2,
@@ -14101,10 +14101,10 @@
           "LastUpdatedDate": "2026-12-03T13:42:52.827+02:00"
         }
       },
-      "90971": {
-        "hash": "0f4c14a40ab6af471336f9258ff56bbf08c598931e8c7063ee07a5ef03d89228",
+      "90970": {
+        "hash": "a1f81e1bc521d7945c0bae56f21a4bb24641c9fef5d4672eea2e1d665fe885ea",
         "record": {
-          "Id": 90971,
+          "Id": 90970,
           "ItemID": 89110,
           "PlenumSessionID": 98199,
           "ItemTypeID": 2,
@@ -14191,10 +14191,10 @@
           "LastUpdatedDate": "2026-12-03T13:39:36.977+02:00"
         }
       },
-      "90979": {
-        "hash": "e970da4ff0997a08d9b44e765725bcfcc7e89a8342ca4aab165dd436a68033c2",
+      "90978": {
+        "hash": "c839aebc3264747ffcb4b434934edca321530b6869e3e8e310866fdd87d17ab4",
         "record": {
-          "Id": 90979,
+          "Id": 90978,
           "ItemID": 115077,
           "PlenumSessionID": 113883,
           "ItemTypeID": 2,
@@ -14236,10 +14236,10 @@
           "LastUpdatedDate": "2026-12-03T13:37:11.987+02:00"
         }
       },
-      "90975": {
-        "hash": "acb6c0d21c773ad82866017f63e750d30f030b0afdb6716700ecbc155a643c8f",
+      "90974": {
+        "hash": "380dddb497e16c7e1888d8a82631fb86bb7811896187d0f6860e6e6c7b361843",
         "record": {
-          "Id": 90975,
+          "Id": 90974,
           "ItemID": 126693,
           "PlenumSessionID": 126379,
           "ItemTypeID": 2,
@@ -14251,10 +14251,10 @@
           "LastUpdatedDate": "2026-12-03T13:36:20.157+02:00"
         }
       },
-      "90986": {
-        "hash": "56359be07ed77b34dac494a8bf91c6b89863f3edd1d728e209b14e2132d068c0",
+      "90987": {
+        "hash": "143e4b16f08b5075aba579accbcf610143664f6a4f0ba8278ecbba4de346a507",
         "record": {
-          "Id": 90986,
+          "Id": 90987,
           "ItemID": 124332,
           "PlenumSessionID": 124030,
           "ItemTypeID": 2,
