@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:39:59.524158+00:00",
+  "generated_at": "2026-12-05T17:38:49.385965+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -130,7 +130,7 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 90022,
+          "Id": 90023,
           "ItemID": 2209033,
           "PlenumSessionID": 2208849,
           "ItemTypeID": 2,
@@ -142,7 +142,7 @@
           "LastUpdatedDate": "2026-12-03T14:03:17.78+02:00"
         },
         {
-          "Id": 90981,
+          "Id": 90980,
           "ItemID": 123693,
           "PlenumSessionID": 123514,
           "ItemTypeID": 2,
@@ -154,31 +154,19 @@
           "LastUpdatedDate": "2026-12-03T13:42:52.827+02:00"
         },
         {
-          "Id": 90977,
-          "ItemID": 103736,
+          "Id": 90978,
+          "ItemID": 115077,
           "PlenumSessionID": 113883,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "הצעת חוק נכי רדיפות הנאצים (תיקון - כפל קצבה), התשס\"ה-2005",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-03T13:40:35.187+02:00"
-        },
-        {
-          "Id": 90973,
-          "ItemID": 126192,
-          "PlenumSessionID": 125624,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הכניסה לישראל (תיקון מס' 18), התשס\"ו-2005",
+          "Name": "הצעת חוק הרופאים (הליכי בדיקת תלונות ואמצעי משמעת) (תיקוני חקיקה), התשס\"ה-2005",
           "StatusID": 141,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-03T13:37:11.987+02:00"
+          "LastUpdatedDate": "2026-12-03T13:39:00.087+02:00"
         },
         {
-          "Id": 90987,
+          "Id": 90986,
           "ItemID": 124332,
           "PlenumSessionID": 124030,
           "ItemTypeID": 2,
@@ -191,7 +179,7 @@
         }
       ],
       "modified_records": [],
-      "added_count": 5,
+      "added_count": 4,
       "modified_count": 0
     },
     "bill_initiators": {
