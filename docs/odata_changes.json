@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:36:05.721117+00:00",
+  "generated_at": "2026-12-05T00:26:10.841906+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -100,45 +100,16 @@
     },
     "committee_sessions": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 2248030,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248030",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-07T09:30:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-04T14:31:54.757+02:00"
-        }
-      ],
+      "added_to_sample_not_necessarily_new": [],
       "modified_records": [],
-      "added_count": 1,
+      "added_count": 0,
       "modified_count": 0
     },
     "committee_agenda": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 927689,
-          "ItemID": 2246768,
-          "CommitteeSessionID": 2248030,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "שינויים בתקציב לשנת 2026",
-          "ItemTypeID": 11,
-          "LastUpdatedDate": "2026-12-04T14:31:54.743+02:00"
-        }
-      ],
+      "added_to_sample_not_necessarily_new": [],
       "modified_records": [],
-      "added_count": 1,
+      "added_count": 0,
       "modified_count": 0
     },
     "positions": {
@@ -159,7 +130,7 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 90022,
+          "Id": 90023,
           "ItemID": 2209033,
           "PlenumSessionID": 2208849,
           "ItemTypeID": 2,
@@ -171,7 +142,7 @@
           "LastUpdatedDate": "2026-12-03T14:03:17.78+02:00"
         },
         {
-          "Id": 90981,
+          "Id": 90980,
           "ItemID": 123693,
           "PlenumSessionID": 123514,
           "ItemTypeID": 2,
@@ -183,7 +154,7 @@
           "LastUpdatedDate": "2026-12-03T13:42:52.827+02:00"
         },
         {
-          "Id": 90970,
+          "Id": 90971,
           "ItemID": 89110,
           "PlenumSessionID": 98199,
           "ItemTypeID": 2,
@@ -195,7 +166,7 @@
           "LastUpdatedDate": "2026-12-03T13:41:57.33+02:00"
         },
         {
-          "Id": 90978,
+          "Id": 90979,
           "ItemID": 115077,
           "PlenumSessionID": 113883,
           "ItemTypeID": 2,
@@ -207,7 +178,7 @@
           "LastUpdatedDate": "2026-12-03T13:39:00.087+02:00"
         },
         {
-          "Id": 90974,
+          "Id": 90975,
           "ItemID": 126693,
           "PlenumSessionID": 126379,
           "ItemTypeID": 2,
@@ -219,7 +190,7 @@
           "LastUpdatedDate": "2026-12-03T13:36:20.157+02:00"
         },
         {
-          "Id": 90987,
+          "Id": 90986,
           "ItemID": 124332,
           "PlenumSessionID": 124030,
           "ItemTypeID": 2,
