@@ -1,0 +1,1753 @@
+{
+  "schema_version": "1.0.0",
+  "language": "he",
+  "study": "ניסוי איסוף מודיעין פרלמנטרי, ממשלתי ועסקי",
+  "time_zone": "Asia/Jerusalem",
+  "knesset": 26,
+  "collection": {
+    "requested_at": "2026-12-07T06:54:24.633047Z",
+    "original_activity": {
+      "start": "2026-12-06T00:00:00+02:00",
+      "end_exclusive": "2026-12-07T00:00:00+02:00"
+    },
+    "delta_since_previous_delivery": {
+      "start_exclusive": "2026-12-07T06:45:23.691593Z",
+      "end": "2026-12-07T06:58:48.426Z",
+      "note": "חלון ההשוואה מתחיל בהודעת דוח 08:45; חיתוכי המקורות בפועל נבדלים, ורענון המחקר התבצע עד מועד ההשלמה. פריטים שהתגלו כעת אבל פורסמו ב־6.12 מופרדים מאירועים לאחר הדוח."
+    },
+    "fetched_at": "2026-12-07T06:55:18.611973+00:00",
+    "forward_committee_calendar": {
+      "start": "2026-12-07",
+      "end_inclusive": "2026-12-20"
+    },
+    "previous_complete_machine_snapshot_at": "2026-12-07T06:44:31.095075+00:00",
+    "limitations": "לא נשמר צילום השוואה מלא לפני 6.12. הדוח מבדיל בין מה שנמצא אצל מקורות פומביים, מה שהשתנה מאז הדוח שנמסר, ומה שלא אומת.",
+    "completed_at": "2026-12-07T06:58:48.426Z"
+  },
+  "baseline": {
+    "current_id_set_sha256": "c53fe7a1cedd2197bd7972b625649205bbe8b383645430630bdaaf2f582c621d",
+    "prior_id_set_sha256": "c53fe7a1cedd2197bd7972b625649205bbe8b383645430630bdaaf2f582c621d",
+    "entities": {
+      "bills": {
+        "complete": true,
+        "attempts": [],
+        "api": 3,
+        "entity": "KNS_Bill",
+        "pages": 6,
+        "count": 541,
+        "verified_count": 541
+      },
+      "questions": {
+        "complete": true,
+        "attempts": [],
+        "api": 4,
+        "entity": "KNS_Query",
+        "pages": 1,
+        "count": 0,
+        "verified_count": 0
+      },
+      "motions": {
+        "complete": true,
+        "attempts": [],
+        "api": 4,
+        "entity": "KNS_Agenda",
+        "pages": 1,
+        "count": 0,
+        "verified_count": 0
+      },
+      "sessions": {
+        "complete": true,
+        "attempts": [],
+        "api": 4,
+        "entity": "KNS_CommitteeSession",
+        "pages": 1,
+        "count": 88,
+        "verified_count": 88
+      },
+      "positions": {
+        "complete": true,
+        "attempts": [],
+        "api": 4,
+        "entity": "KNS_PersonToPosition",
+        "pages": 5,
+        "count": 494,
+        "verified_count": 494
+      },
+      "committees": {
+        "complete": true,
+        "attempts": [],
+        "api": 4,
+        "entity": "KNS_Committee",
+        "pages": 1,
+        "count": 16,
+        "verified_count": 16
+      }
+    },
+    "changes_since_snapshot": {
+      "bills": {
+        "prior": "2026-12-07T06:44:31.095075+00:00",
+        "added": [],
+        "missing": [],
+        "changed": {}
+      },
+      "questions": {
+        "prior": "2026-12-07T06:44:31.095075+00:00",
+        "added": [],
+        "missing": [],
+        "changed": {}
+      },
+      "motions": {
+        "prior": "2026-12-07T06:44:31.095075+00:00",
+        "added": [],
+        "missing": [],
+        "changed": {}
+      },
+      "sessions": {
+        "prior": "2026-12-07T06:44:31.095075+00:00",
+        "added": [],
+        "missing": [],
+        "changed": {}
+      },
+      "positions": {
+        "prior": "2026-12-07T06:44:31.095075+00:00",
+        "added": [],
+        "missing": [],
+        "changed": {}
+      },
+      "committees": {
+        "prior": "2026-12-07T06:44:31.095075+00:00",
+        "added": [],
+        "missing": [],
+        "changed": {}
+      }
+    },
+    "v4_crosscheck": {
+      "same_id_set": true,
+      "count": 541,
+      "server_counts": [
+        541,
+        541,
+        541,
+        541,
+        541,
+        541
+      ],
+      "count_documents": 1104,
+      "documents_with_available_technical_timestamp": 1104,
+      "documents_with_technical_edits_yesterday": 0
+    },
+    "comparison_rule": "Full matching IDs and meaningful fields in both snapshots. No technical LastUpdatedDate presumed to be an intake date. IDs hashed as UTF-8 comma-separated ascending decimal IDs; V3 and V4 expose the same parliamentary upstream."
+  },
+  "legislation": {
+    "new_bills": [],
+    "new_bills_observation": {
+      "status": "no_new_public_ids_since_previous_snapshot",
+      "confirmed_new_published_ids_since_previous_snapshot": 0,
+      "yesterday_true_intake_count": null,
+      "yesterday_laying_count": null,
+      "explanation": "Both live endpoints returned the same complete set as the 08:44 previous snapshot. This cannot reconstruct the complete Dec 6 intake/laying count. No qualifying new bill was verified; no technical date substituted."
+    },
+    "advances": [
+      {
+        "bill_id": 2245641,
+        "bill_number": "פ/102/26",
+        "publication_series_number": "כ/1215",
+        "title": "הצעת חוק בתי המשפט (תיקון מס׳ 105) (תיקון – ביטול החוק), התשפ״ז–2026",
+        "initiators": [
+          {
+            "person_id": 30808,
+            "name": "אפרת רייטן מרום",
+            "faction_official_snapshot": "הדמוקרטים"
+          },
+          {
+            "person_id": 560,
+            "name": "אחמד טיבי",
+            "faction_official_snapshot": "הרשימה המשותפת"
+          },
+          {
+            "person_id": 30693,
+            "name": "איתן גינזבורג",
+            "faction_official_snapshot": "ביחד בראשות נפתלי בנט"
+          },
+          {
+            "person_id": 30840,
+            "name": "ואליד אלהואשלה",
+            "faction_official_snapshot": "רע״מ"
+          },
+          {
+            "person_id": 30084,
+            "name": "רועי פולקמן",
+            "faction_official_snapshot": "ישר!"
+          },
+          {
+            "person_id": 30121,
+            "name": "עודד פורר",
+            "faction_official_snapshot": "ישראל ביתנו"
+          }
+        ],
+        "filed_on_in_official_text": "2026-11-17",
+        "registration_date": null,
+        "status_id": 113,
+        "source_metadata_last_edited": "2026-12-06T16:42:41.737",
+        "source_metadata_timezone": "not supplied by V3 field",
+        "event_date": "2026-12-06",
+        "event_status": "verified_special_plenary_procedure",
+        "committee_id": 4294,
+        "business_impact": "התפתחות מוסדית בעלת השלכה עקיפה; אין בה חובת ציות חדשה לעסקים.",
+        "notes": "הוועדה המסדרת קבעה סדרי דיון מיוחדים, ובהם פטור מחובת הנחה לקראת קריאות שנייה ושלישית. לא מדובר בהגשה חדשה או בהצבעה סופית.",
+        "bill_url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2245641",
+        "official_original_pdf": "https://fs.knesset.gov.il/26/law/26_lst_16237690.pdf",
+        "legislative_tracker_url": "https://public.org.il/bills/2245641",
+        "sources": [
+          "https://fs.knesset.gov.il/26/law/26_lst_16237690.pdf",
+          "https://fs.knesset.gov.il/26/Committees/26_cs_dec_16745262.pdf",
+          "https://public.org.il/sessions/2248014"
+        ]
+      },
+      {
+        "bill_id": 2245672,
+        "bill_number": "פ/59/26",
+        "publication_series_number": "כ/1215",
+        "title": "הצעת חוק־יסוד: השפיטה (תיקון מס׳ 4) (תיקון – ביטול החוק)",
+        "initiators": [
+          {
+            "person_id": 30808,
+            "name": "אפרת רייטן מרום",
+            "faction_official_snapshot": "הדמוקרטים"
+          },
+          {
+            "person_id": 560,
+            "name": "אחמד טיבי",
+            "faction_official_snapshot": "הרשימה המשותפת"
+          },
+          {
+            "person_id": 30693,
+            "name": "איתן גינזבורג",
+            "faction_official_snapshot": "ביחד בראשות נפתלי בנט"
+          },
+          {
+            "person_id": 30840,
+            "name": "ואליד אלהואשלה",
+            "faction_official_snapshot": "רע״מ"
+          },
+          {
+            "person_id": 30084,
+            "name": "רועי פולקמן",
+            "faction_official_snapshot": "ישר!"
+          },
+          {
+            "person_id": 30121,
+            "name": "עודד פורר",
+            "faction_official_snapshot": "ישראל ביתנו"
+          }
+        ],
+        "filed_on_in_official_text": "2026-11-17",
+        "registration_date": null,
+        "status_id": 113,
+        "source_metadata_last_edited": "2026-12-06T16:43:08.663",
+        "source_metadata_timezone": "not supplied by V3 field",
+        "event_date": "2026-12-06",
+        "event_status": "verified_special_plenary_procedure",
+        "committee_id": 4294,
+        "business_impact": "התפתחות מוסדית בעלת השלכה עקיפה; אין בה חובת ציות חדשה לעסקים.",
+        "notes": "הוועדה המסדרת קבעה סדרי דיון מיוחדים, ובהם פטור מחובת הנחה לקראת קריאות שנייה ושלישית. לא מדובר בהגשה חדשה או בהצבעה סופית.",
+        "bill_url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2245672",
+        "official_original_pdf": "https://fs.knesset.gov.il/26/law/26_lst_16237909.pdf",
+        "legislative_tracker_url": "https://public.org.il/bills/2245672",
+        "sources": [
+          "https://fs.knesset.gov.il/26/law/26_lst_16237909.pdf",
+          "https://fs.knesset.gov.il/26/Committees/26_cs_dec_16745262.pdf",
+          "https://public.org.il/sessions/2248014"
+        ]
+      },
+      {
+        "bill_id": 2245767,
+        "bill_number": "פ/10/26",
+        "publication_series_number": "כ/1213",
+        "title": "הצעת חוק התקשורת (שידורים) (תיקון - ביטול החוק), התשפ\"ז-2026",
+        "initiators": [
+          {
+            "person_id": 30693,
+            "name": "איתן גינזבורג",
+            "faction_official_snapshot": "ביחד בראשות נפתלי בנט"
+          },
+          {
+            "person_id": 30808,
+            "name": "אפרת רייטן מרום",
+            "faction_official_snapshot": "הדמוקרטים"
+          },
+          {
+            "person_id": 560,
+            "name": "אחמד טיבי",
+            "faction_official_snapshot": "הרשימה המשותפת"
+          },
+          {
+            "person_id": 30840,
+            "name": "ואליד אלהואשלה",
+            "faction_official_snapshot": "רע״מ"
+          },
+          {
+            "person_id": 30084,
+            "name": "רועי פולקמן",
+            "faction_official_snapshot": "ישר!"
+          },
+          {
+            "person_id": 30121,
+            "name": "עודד פורר",
+            "faction_official_snapshot": "ישראל ביתנו"
+          }
+        ],
+        "filed_on_in_official_text": "2026-11-17",
+        "registration_date": null,
+        "status_id": 178,
+        "source_metadata_last_edited": "2026-12-02T19:29:02.013",
+        "source_metadata_timezone": "not supplied by V3 field",
+        "event_date": "2026-12-06",
+        "event_status": "procedural_request_on_agenda_result_not_verified",
+        "committee_id": 4293,
+        "business_impact": "הצעת הביטול עשויה לשנות את מסגרת האסדרה בענף השידורים; אין עדות שהוכרע דיון ההקדמה בישיבה זו.",
+        "notes": "אישור בוועדה לקריאה שנייה ושלישית מ־2.12 בלבד. מסמך 16745262 אינו מתייחס להצעה זו.",
+        "bill_url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2245767",
+        "official_original_pdf": "https://fs.knesset.gov.il/26/law/26_lst_16237698.pdf",
+        "legislative_tracker_url": "https://public.org.il/bills/2245767",
+        "sources": [
+          "https://fs.knesset.gov.il/26/law/26_lst_16237698.pdf",
+          "https://main.knesset.gov.il/News/PressReleases/pages/press02122026p.aspx",
+          "https://public.org.il/sessions/2248015"
+        ]
+      }
+    ]
+  },
+  "caucuses": {
+    "new": [],
+    "status": "no_published_records_in_official_register_not_evidence_of_no_foundations",
+    "reported_published_k26_count": 0,
+    "checked_at": "2026-12-07T08:57:00+02:00",
+    "sources": [
+      "https://main.knesset.gov.il/mk/apps/lobby/lobby",
+      "https://main.knesset.gov.il/News/PressReleases/Pages/default.aspx"
+    ]
+  },
+  "parliamentary_questions": {
+    "records": [],
+    "officially_published_count": 0,
+    "status": "no_published_records_not_evidence_of_no_submissions",
+    "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Query?$filter=KnessetNum%20eq%2026&$count=true"
+  },
+  "agenda_motions": {
+    "records": [],
+    "officially_published_count": 0,
+    "status": "no_published_records_not_evidence_of_no_submissions",
+    "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Agenda?$filter=KnessetNum%20eq%2026&$count=true"
+  },
+  "committee_activity": {
+    "changes_since_previous_delivery": [],
+    "window_count_published_including_nonpublic_metadata": 10,
+    "window_open_and_public_items": [
+      {
+        "session_id": 2247410,
+        "committee_id": 4289,
+        "committee": "הוועדה הזמנית לענייני חוץ וביטחון",
+        "starts_at": "2026-12-16T09:00:00+02:00",
+        "location": "אולם ועדת החוץ והביטחון (קומה 2, אגף הוועדות)",
+        "official_status": "פעילה",
+        "status_id": 192,
+        "observation": "active_future_open",
+        "source_last_updated": "2026-12-02T20:47:11.903+02:00",
+        "invitees": null,
+        "agenda_items": [
+          {
+            "item_id": 927511,
+            "title": "הקמת הרשות הלאומית לטיפול ושיקום פצועי צה״ל וכוחות הביטחון"
+          }
+        ],
+        "official_url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247410",
+        "corroborating_url": "https://public.org.il/sessions/2247410",
+        "related_session_id": null,
+        "prior_same_topic_start": null
+      },
+      {
+        "session_id": 2247991,
+        "committee_id": 4290,
+        "committee": "הוועדה הזמנית לענייני כספים",
+        "starts_at": "2026-12-06T10:00:00+02:00",
+        "location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
+        "official_status": "מבוטלת",
+        "status_id": 193,
+        "observation": "canceled_no_replacement_verified",
+        "source_last_updated": "2026-12-02T18:44:32.723+02:00",
+        "invitees": null,
+        "agenda_items": [
+          {
+            "item_id": 927671,
+            "title": "הצעת צו לעידוד השקעות הון (קביעת תחומי אזורים מיוחדים לעניין מפעלי התיירות) (הוראת שעה), התשפ״ו–2026"
+          }
+        ],
+        "official_url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247991",
+        "corroborating_url": "https://public.org.il/sessions/2247991",
+        "related_session_id": null,
+        "prior_same_topic_start": null
+      },
+      {
+        "session_id": 2247992,
+        "committee_id": 4290,
+        "committee": "הוועדה הזמנית לענייני כספים",
+        "starts_at": "2026-12-06T10:15:00+02:00",
+        "location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
+        "official_status": "מבוטלת",
+        "status_id": 193,
+        "observation": "canceled_separate_session_same_topic_as_2248030",
+        "source_last_updated": "2026-12-02T18:44:45.037+02:00",
+        "invitees": null,
+        "agenda_items": [
+          {
+            "item_id": 927672,
+            "title": "שינויים בתקציב לשנת 2026"
+          }
+        ],
+        "official_url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247992",
+        "corroborating_url": "https://public.org.il/sessions/2247992",
+        "related_session_id": 2248030,
+        "prior_same_topic_start": null
+      },
+      {
+        "session_id": 2248009,
+        "committee_id": 4298,
+        "committee": "הוועדה המיוחדת לדיון בביטול חוק היועץ המשפטי לממשלה",
+        "starts_at": "2026-12-06T09:15:00+02:00",
+        "location": "אולם ועדת הפנים והגנת הסביבה (קומה 1, אגף הוועדות)",
+        "official_status": "פעילה",
+        "status_id": 192,
+        "observation": "public_agenda_no_result_verified",
+        "source_last_updated": "2026-12-06T13:25:54.77+02:00",
+        "invitees": null,
+        "agenda_items": [
+          {
+            "item_id": 927676,
+            "title": "הצעת חוק היועץ המשפטי לממשלה (חוות דעת, ייצוג ופיקוח) (תיקון – ביטול החוק)"
+          }
+        ],
+        "official_url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248009",
+        "corroborating_url": "https://public.org.il/sessions/2248009",
+        "related_session_id": null,
+        "prior_same_topic_start": null
+      },
+      {
+        "session_id": 2248014,
+        "committee_id": 4294,
+        "committee": "הוועדה המיוחדת לדיון בהצעות חוק השפיטה ובתי המשפט",
+        "starts_at": "2026-12-06T09:15:00+02:00",
+        "location": "אולם ועדת החוקה, חוק ומשפט (קומה 1, אגף הוועדות)",
+        "official_status": "פעילה",
+        "status_id": 192,
+        "observation": "public_agenda_see_procedural_decision",
+        "source_last_updated": "2026-12-06T14:18:52.547+02:00",
+        "invitees": null,
+        "agenda_items": [
+          {
+            "item_id": 927679,
+            "title": "הצעת חוק־יסוד: השפיטה (תיקון מס׳ 4) (ביטול)"
+          },
+          {
+            "item_id": 927680,
+            "title": "הצעת חוק בתי המשפט (תיקון מס׳ 105) (ביטול)"
+          }
+        ],
+        "official_url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248014",
+        "corroborating_url": "https://public.org.il/sessions/2248014",
+        "related_session_id": null,
+        "prior_same_topic_start": null
+      },
+      {
+        "session_id": 2248015,
+        "committee_id": 4288,
+        "committee": "הוועדה המסדרת",
+        "starts_at": "2026-12-06T10:00:00+02:00",
+        "location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+        "official_status": "פעילה",
+        "status_id": 192,
+        "observation": "agenda_verified_decision_only_for_judiciary",
+        "source_last_updated": "2026-12-06T14:56:31.457+02:00",
+        "invitees": null,
+        "agenda_items": [
+          {
+            "item_id": 927681,
+            "title": "ביטול חוק השידורים"
+          },
+          {
+            "item_id": 927682,
+            "title": "ביטול תיקון חוק־יסוד: השפיטה"
+          },
+          {
+            "item_id": 927683,
+            "title": "ביטול תיקון חוק בתי המשפט"
+          },
+          {
+            "item_id": 927684,
+            "title": "ביטול חוק היועץ המשפטי לממשלה"
+          },
+          {
+            "item_id": 927685,
+            "title": "ביטול חוק היועץ המשפטי לממשלה"
+          },
+          {
+            "item_id": 927686,
+            "title": "ביטול תיקון חוק בתי המשפט"
+          },
+          {
+            "item_id": 927687,
+            "title": "ביטול תיקון חוק־יסוד: השפיטה"
+          },
+          {
+            "item_id": 927688,
+            "title": "ביטול חוק השידורים"
+          }
+        ],
+        "official_url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248015",
+        "corroborating_url": "https://public.org.il/sessions/2248015",
+        "related_session_id": null,
+        "prior_same_topic_start": null
+      },
+      {
+        "session_id": 2248030,
+        "committee_id": 4290,
+        "committee": "הוועדה הזמנית לענייני כספים",
+        "starts_at": "2026-12-07T09:30:00+02:00",
+        "location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
+        "official_status": "פעילה",
+        "status_id": 192,
+        "observation": "confirmed_active_open_at_0857",
+        "source_last_updated": "2026-12-04T14:31:54.757+02:00",
+        "invitees": null,
+        "agenda_items": [
+          {
+            "item_id": 927689,
+            "title": "שינויים בתקציב לשנת 2026"
+          }
+        ],
+        "official_url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248030",
+        "corroborating_url": "https://public.org.il/sessions/2248030",
+        "related_session_id": 2247992,
+        "prior_same_topic_start": "2026-12-06T10:15:00+02:00"
+      }
+    ],
+    "restricted_details_omitted": true,
+    "related_decisions": [
+      {
+        "decision_id": 16745262,
+        "reference": "2026-133625",
+        "session_id": 2248015,
+        "bills": [
+          2245672,
+          2245641
+        ],
+        "status": "verified_signed_procedure_not_vote",
+        "issued_on": "2026-12-06",
+        "plenum_starts_at": "2026-12-07T12:30:00+02:00",
+        "continuation_at": "2026-12-08T09:00:00+02:00",
+        "source": "https://fs.knesset.gov.il/26/Committees/26_cs_dec_16745262.pdf"
+      }
+    ]
+  },
+  "government_regulation": [
+    {
+      "id": "labor-import-order-reporting",
+      "title": "פרסום ערוץ דיווח על חשד למוצר שיוצר בעבודת כפייה",
+      "authority": "המועצה הלאומית לכלכלה",
+      "published_at": "2026-12-06",
+      "status": "published_implementation_guidance",
+      "url": "https://www.gov.il/he/pages/news-import061226",
+      "business_impact": "פרסום מנגנון יישום לצו קיים; לא אותר פריט שנוסף לצו. יבואנים: לבדוק את התוספת, פרטי הספק ושרשרת האספקה.",
+      "record_ids": [
+        "4171",
+        "4416",
+        "ק״ת 12505"
+      ],
+      "deadline": null,
+      "sources": [
+        "https://www.gov.il/he/pages/news-import061226"
+      ]
+    },
+    {
+      "id": "accessibility-events-draft",
+      "title": "טיוטת תקנות נגישות לאירועים בנוכחות קהל",
+      "authority": "משרד המשפטים",
+      "published_at": "2026-12-06T14:14:00+02:00",
+      "status": "public_consultation",
+      "url": "https://tazkirim.gov.il/s/legislativeworkactivity/a13Wn00000FDEffIAH?language=iw",
+      "business_impact": "הסדרה מוצעת של התאמות נגישות באירועי תרבות ופנאי; רלוונטית למקומות אירוח ומפיקים. טרם אושרה.",
+      "record_ids": [
+        "a13Wn00000FDEffIAH"
+      ],
+      "deadline": "2026-12-27T14:14:00+02:00",
+      "sources": [
+        "https://tazkirim.gov.il/s/legislativeworkactivity/a13Wn00000FDEffIAH?language=iw"
+      ]
+    },
+    {
+      "id": "biodiversity-2030",
+      "title": "טיוטת התוכנית הלאומית לשמירה על המגוון הביולוגי",
+      "authority": "המשרד להגנת הסביבה",
+      "published_at": "2026-12-06",
+      "status": "public_consultation",
+      "url": "https://www.gov.il/he/pages/preserving_biodiversity",
+      "business_impact": "שיקולי מגוון ביולוגי בתכנון, תשתיות ובמגזר העסקי. זהו מסמך מדיניות מוצע, לא חובה בתוקף.",
+      "record_ids": [],
+      "deadline": "2027-01-31",
+      "sources": [
+        "https://www.gov.il/he/pages/preserving_biodiversity"
+      ]
+    },
+    {
+      "id": "post-quantum",
+      "title": "היערכות לעידן הפוסט־קוונטי",
+      "authority": "מערך הסייבר הלאומי",
+      "published_at": "2026-12-05",
+      "status": "advisory_updated_2026_12_06",
+      "url": "https://www.gov.il/he/pages/quantum061226",
+      "business_impact": "המלצה להאיץ היערכות להצפנה פוסט־קוונטית, ללא חובה חדשה או הכרזה על איום מיידי נרחב.",
+      "record_ids": [],
+      "deadline": null,
+      "sources": [
+        "https://www.gov.il/he/pages/quantum061226"
+      ]
+    },
+    {
+      "id": "truck-27-3006",
+      "title": "הוראת רישום כללית 27-3006",
+      "authority": "משרד התחבורה",
+      "published_at": "2026-12-06",
+      "status": "official_listing_attachment_scope_unverified",
+      "url": "https://www.gov.il/he/pages/27-3006",
+      "business_impact": "רישום רכב משא N2–N3 מעל 3.5 טונות. הרשומה הרשמית אומתה; לא הוסק שינוי כללי מהכותרת בלבד.",
+      "record_ids": [
+        "27-3006"
+      ],
+      "deadline": null,
+      "sources": [
+        "https://www.gov.il/he/pages/27-3006"
+      ]
+    },
+    {
+      "id": "crossing-tech-20",
+      "title": "ניסוי 20: טכנולוגיות לבטיחות במעברי חצייה",
+      "authority": "משרד התחבורה",
+      "published_at": "2026-12-06",
+      "status": "pilot_findings_not_approved_standard",
+      "url": "https://www.gov.il/he/pages/experiment-20-insights",
+      "business_impact": "לספקי תשתיות: הומלץ להמשיך בבדיקת מערכת ההתרעה, בכפוף לאישור לפני שילובה ברשימת ההתקנים המאושרים.",
+      "record_ids": [
+        "20"
+      ],
+      "deadline": null,
+      "sources": [
+        "https://www.gov.il/he/pages/experiment-20-insights"
+      ]
+    },
+    {
+      "id": "india-fta-round-3",
+      "title": "סבב שלישי במשא ומתן להסכם סחר חופשי ישראל–הודו",
+      "authority": "משרד הכלכלה",
+      "published_at": "2026-12-03",
+      "status": "round_scheduled_for_2026_12_06_no_outcome_verified",
+      "url": "https://www.gov.il/he/pages/economy-news-israel-india-031226",
+      "business_impact": "נושאים: גישה לשווקים, מכסים ושירותים. לא אומתו תוצאה, חתימה או שינוי מכס.",
+      "record_ids": [],
+      "deadline": null,
+      "sources": [
+        "https://www.gov.il/he/pages/economy-news-israel-india-031226",
+        "https://newsonair.gov.in/india-israel-to-resume-fta-negotiations-in-jerusalem-today-focusing-on-tariff-cuts-market-access-and-services-trade/"
+      ]
+    },
+    {
+      "id": "food-quotas-annex5",
+      "title": "מכסות ליבוא מזון 2027, נספח 5",
+      "authority": "משרד הכלכלה",
+      "published_at": "2026-11-26",
+      "status": "existing_initial_application_window",
+      "url": "https://www.gov.il/he/pages/quotas-241126",
+      "business_impact": "הקצאה לפי כל הקודם זוכה. יש לוודא רישום ומסמכים; מועד קרוב, לא פרסום חדש.",
+      "record_ids": [
+        "2.7",
+        "נספח 5"
+      ],
+      "deadline": "2026-12-09",
+      "sources": [
+        "https://www.gov.il/he/pages/quotas-241126",
+        "https://www.gov.il/he/service/food_quotas"
+      ]
+    },
+    {
+      "id": "space-draft",
+      "title": "הערות לטיוטת חוק החלל",
+      "authority": "סוכנות החלל הישראלית",
+      "published_at": null,
+      "status": "existing_public_consultation",
+      "url": "https://www.space.gov.il/kolkore/135038",
+      "business_impact": "על ספקי ויזמי החלל לבדוק את השלכות האסדרה המוצעת ולהעיר לפני סגירת החלון.",
+      "record_ids": [
+        "135038"
+      ],
+      "deadline": "2026-12-13T23:59:00+02:00",
+      "sources": [
+        "https://www.space.gov.il/kolkore/135038"
+      ]
+    },
+    {
+      "id": "protected-rooms-draft",
+      "title": "טיוטת תיקון לחישוב שטחי בנייה בהקשר של מרחבים מוגנים",
+      "authority": "מינהל התכנון",
+      "published_at": null,
+      "status": "existing_public_consultation",
+      "url": "https://tazkirim.gov.il/s/legislativeworkactivity/a13Wn00000EqgUdIAJ?language=iw",
+      "business_impact": "השפעה אפשרית על תכנון והרחבות. רלוונטי ליזמים ולבעלי נכסים עסקיים.",
+      "record_ids": [
+        "a13Wn00000EqgUdIAJ"
+      ],
+      "deadline": "2026-12-14T09:08:00+02:00",
+      "sources": [
+        "https://tazkirim.gov.il/s/legislativeworkactivity/a13Wn00000EqgUdIAJ?language=iw"
+      ]
+    },
+    {
+      "id": "stadium-19965",
+      "title": "מודל חלוקת תמיכות ושדרוג תכנון אצטדיוני כדורגל",
+      "authority": "משרד התרבות והספורט",
+      "published_at": "2026-12-06",
+      "status": "interim_subject_to_objections",
+      "url": "https://www.gov.il/he/pages/modelstadums2026",
+      "business_impact": "רלוונטי לספקי תכנון והקמה. אין מדובר בהקצאה סופית.",
+      "record_ids": [
+        "19965"
+      ],
+      "deadline": null,
+      "sources": [
+        "https://www.gov.il/he/pages/modelstadums2026"
+      ]
+    },
+    {
+      "id": "supply-chain-space",
+      "title": "דיווח על חסמי רכש וסירובי ספקים בענף החלל",
+      "authority": "סוכנות החלל הישראלית",
+      "published_at": "2026-11-29",
+      "status": "existing_deadline_today_time_not_published",
+      "url": "https://www.space.gov.il/kolkore/135077",
+      "business_impact": "לחברות שחוו סירובי ספקים או צמצום שיתופי פעולה. אין שינוי רגולטורי חדש.",
+      "record_ids": [
+        "135077"
+      ],
+      "deadline": "2026-12-07",
+      "sources": [
+        "https://www.space.gov.il/kolkore/135077"
+      ]
+    },
+    {
+      "id": "datacenter-grid-74506",
+      "title": "מועד הסיום המקורי של השהיית טיפול בחיבור חוות שרתים",
+      "authority": "רשות החשמל",
+      "published_at": "2026-07-15",
+      "status": "due_today_no_new_final_decision_verified",
+      "url": "https://www.gov.il/BlobFolder/policy/74506/he/74506.pdf#page=1",
+      "business_impact": "8 מו״א ומעלה. טיוטה מציעה המשך השהיה בהיעדר החלטה אחרת; אין להסיק שנפתחו חיבורים.",
+      "record_ids": [
+        "74506"
+      ],
+      "deadline": "2026-12-07",
+      "sources": [
+        "https://www.gov.il/BlobFolder/policy/74506/he/74506.pdf#page=1",
+        "https://www.gov.il/BlobFolder/rfp/shim_sharatim_202610/he/Files_Shimuah_shim_sharatim_malle.pdf#page=10"
+      ]
+    },
+    {
+      "id": "industry-land-g8791",
+      "title": "בקשות להמלצה להקצאת קרקע באזור התעשייה כסרא־סמיע–פקיעין",
+      "authority": "משרד הכלכלה",
+      "published_at": "2026-12-06",
+      "status": "official_index_listed_deadline_not_independently_verified",
+      "url": "https://www.gov.il/he/Departments/ministry_of_economy?ID=43",
+      "business_impact": "רלוונטי למפעלי תעשייה ומלאכה; תנאי ההליך ומספר המגרשים מצריכים אימות במסמך המכרז.",
+      "record_ids": [
+        "ג/8791"
+      ],
+      "deadline": null,
+      "sources": [
+        "https://www.gov.il/he/Departments/ministry_of_economy?ID=43",
+        "https://www.gov.il/he/service/application_for_allocation_of_land"
+      ]
+    }
+  ],
+  "appointments": {
+    "verified_new": [],
+    "eligibility": "Official decision/appointment required, not coalition negotiation or job posting.",
+    "status": "no_verified_new_business_appointment_in_checked_sources_partial",
+    "official_factions": {
+      "registered_active": {
+        "beyachad": 12,
+        "yashar": 21,
+        "likud": 27
+      },
+      "as_of": "2026-12-07T08:57:00+02:00",
+      "sources": [
+        "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition",
+        "https://main.knesset.gov.il/mk/elections/pages/electionsresults26.aspx"
+      ],
+      "classification": "Published official register, not necessarily the effective political alignment. Coalition transfer reported and not yet reflected or established here as ratified."
+    },
+    "media_reference": "https://www.mako.co.il/news-politics/2026_q4/Article-3b508f0f35a42a1026.htm"
+  },
+  "media": {
+    "records": [
+      {
+        "event_id": "coalition-notice",
+        "outlet": "ערוץ 14",
+        "title": "התפתחויות בהרכבת הממשלה",
+        "published_at": "2026-12-06",
+        "url": "https://www.c14.co.il/timeline/1828627",
+        "status": "secondary_live_coverage",
+        "business_impact": "סיקור משלים, לא מקור לכניסה לתפקיד.",
+        "updated_at": null,
+        "title_as_published": false
+      },
+      {
+        "event_id": "cabinet-negotiations",
+        "outlet": "N12",
+        "title": "המהלך הפוליטי של פורשי ״ביחד״",
+        "published_at": "2026-12-06",
+        "url": "https://www.mako.co.il/news-politics/2026_q4/Article-3b508f0f35a42a1026.htm",
+        "status": "reported_split_pending_approval",
+        "business_impact": "המעבר הוכרז אך לא נמצא אישור ועדה או שינוי במרשם הרשמי בריצה.",
+        "updated_at": null,
+        "title_as_published": false
+      },
+      {
+        "event_id": "post-quantum",
+        "outlet": "גלובס",
+        "title": "החשש משבירת ההצפנה: מערך הסייבר הלאומי בהודעה חריגה לארגונים בישראל",
+        "published_at": "2026-12-06",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001566384",
+        "status": "news_with_primary_source",
+        "business_impact": "קריאת היערכות, לא חובת ציות חדשה.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "nutrilon-price",
+        "outlet": "וואלה",
+        "title": "עוד התייקרות בשוק מוצרי התינוקות: מחירי נוטרילון יעלו ב-9% בינואר",
+        "published_at": "2026-12-06",
+        "url": "https://finance.walla.co.il/item/3878711",
+        "status": "commercial_announcement_reported",
+        "business_impact": "עליית מחיר לסוחרים שתגלגולה לצרכן תלוי בקמעונאים.",
+        "updated_at": "2026-12-06T18:31:00+02:00",
+        "title_as_published": true
+      },
+      {
+        "event_id": "retail-private-label",
+        "outlet": "וואלה",
+        "title": "שופרסל מרחיבה את המותג הפרטי בענף דגני הבוקר",
+        "published_at": "2026-12-06",
+        "url": "https://finance.walla.co.il/item/3878673",
+        "status": "commercial_development",
+        "business_impact": "תחרות קמעונאית; לא רפורמה.",
+        "updated_at": "2026-12-06T11:08:00+02:00",
+        "title_as_published": false
+      },
+      {
+        "event_id": "airport-disruption",
+        "outlet": "ביזפורטל",
+        "title": "שיבושים בטיסות בנתב״ג",
+        "published_at": "2026-12-06",
+        "updated_at": null,
+        "url": "https://www.bizportal.co.il/general/news/article/20051970",
+        "status": "corroborated_news",
+        "business_impact": "מקור נוסף לאותו אירוע.",
+        "title_as_published": false
+      },
+      {
+        "event_id": "coalition-notice",
+        "outlet": "עמית סגל / טלגרם",
+        "title": "תיעוד שיחת הודעת ״עלה בידי״",
+        "published_at": "2026-12-06",
+        "updated_at": null,
+        "url": "https://t.me/amitsegal/68126",
+        "status": "public_social_corroboration",
+        "business_impact": "תיעוד משלים לאירוע הפוליטי; לא מינוי.",
+        "title_as_published": false
+      },
+      {
+        "event_id": "cabinet-negotiations",
+        "outlet": "כאן",
+        "title": "איזנקוט ופורשי ׳ביחד׳ סיכמו: לירן אבישר בן חורין תהיה שרת האוצר",
+        "published_at": "2026-12-06T00:10:00+02:00",
+        "url": "https://www.kan.org.il/newsflash/?item=1e46d04de03548fbb525d174d1e75949",
+        "status": "indexed_report_not_appointment",
+        "business_impact": "דף מבזק דינמי; כותרת ומועד מהאינדקס בלבד. אין מינוי רשמי.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "cabinet-negotiations",
+        "outlet": "דה מרקר",
+        "title": "אבישר בן חורין תהיה שרת האוצר הראשונה; איתן גינזבורג — שר הבריאות",
+        "published_at": "2026-12-06T01:36:00+02:00",
+        "url": "https://www.themarker.com/news/politics/2026-12-06/ty-article/.premium/000001a2-4889-df29-afbb-7fcdd1800000",
+        "status": "indexed_report_not_appointment",
+        "business_impact": "דיווח על חלוקת תיקים במו״מ, לא אישור רשמי.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "tnuva-ownership",
+        "outlet": "כלכליסט",
+        "title": "לאומי פרטנרס וכלל ביטוח במשא ומתן מתקדם להשקעת ענק בתנובה",
+        "published_at": "2026-12-06T06:00:00+02:00",
+        "updated_at": null,
+        "url": "https://www.calcalist.co.il/market/article/byrvsawgmg",
+        "status": "corroborated_report_negotiation_not_deal",
+        "business_impact": "שינוי בעלות אפשרי בענף המזון, אין עסקה סופית.",
+        "title_as_published": true
+      },
+      {
+        "event_id": "tnuva-ownership",
+        "outlet": "דה מרקר",
+        "title": "אקזיט בחברת תנובה? ברייטפוד רוצה למכור לפי שווי של 12 מיליארד שקל",
+        "published_at": "2026-12-06T11:54:00+02:00",
+        "url": "https://www.themarker.com/markets/2026-12-06/ty-article/.premium/000001a2-4aba-deb1-adee-fefff5580000",
+        "status": "indexed_report_unconfirmed_transaction",
+        "business_impact": "שינוי בעלות אפשרי בענף המזון; אין עסקה מאומתת.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "cleaning-labor",
+        "outlet": "כלכליסט",
+        "title": "חסרים עובדים זרים, אבל המדינה מתקשה לממש אפילו את המכסות שאישרה",
+        "published_at": "2026-12-06T14:54:00+02:00",
+        "url": "https://www.calcalist.co.il/local_news/article/sjp8e0fg7x",
+        "status": "opinion",
+        "business_impact": "קשיי מימוש מכסות בענף הניקיון; מספרי המאמר אינם נתוני ממשלה מאומתים.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "nutrilon-price",
+        "outlet": "דה מרקר",
+        "title": "מחיר תחליף החלב נוטרילון יעלה ב-9% מינואר",
+        "published_at": "2026-12-06T16:29:00+02:00",
+        "url": "https://www.themarker.com/consumer/2026-12-06/ty-article/.premium/000001a2-4bb4-d3d1-a3a3-efbe91550000",
+        "status": "indexed_metadata_corroborated",
+        "business_impact": "אותו אירוע; כותרת ומועד באינדקס בלבד.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "nutrilon-price",
+        "outlet": "ישראל היום",
+        "title": "מחירי נוטרילון יעלו בינואר",
+        "published_at": "2026-12-06T16:31:00+02:00",
+        "url": "https://www.israelhayom.co.il/business/consumers/article/22007771",
+        "status": "commercial_announcement_reported",
+        "business_impact": "אימות תקשורתי נוסף; לא שינוי רגולטורי.",
+        "updated_at": null,
+        "title_as_published": false
+      },
+      {
+        "event_id": "imec-il",
+        "outlet": "כלכליסט",
+        "title": "השקת יוזמת IMEC-IL",
+        "published_at": "2026-12-06T18:51:00+02:00",
+        "url": "https://www.calcalist.co.il/local_news/article/rjxdrwmexg",
+        "status": "late_reporting_event_on_2026_12_03",
+        "business_impact": "תשתיות וקשרי מסחר אזוריים; השקת יוזמה אינה אישור פרויקט או התחייבות ממשלתית.",
+        "updated_at": null,
+        "title_as_published": false
+      },
+      {
+        "event_id": "fiscal-analysis",
+        "outlet": "גלובס",
+        "title": "חובות של מערכת הביטחון וחבילת גזירות: המבחנים הראשונים שמחכים לאבישר בן חורין באוצר",
+        "published_at": "2026-12-06T19:47:00+02:00",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001566459",
+        "status": "analysis",
+        "business_impact": "ניתוח לחצי תקציב, לא צעדים שאושרו.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "airport-disruption",
+        "outlet": "פספורטניוז",
+        "title": "לילה של שיבושים בנתב״ג: אחרי שעות של עיכובים ובור שנפער במסלול - זה העדכון האחרון",
+        "published_at": "2026-12-06T20:22:00+02:00",
+        "updated_at": "2026-12-06T22:57:00+02:00",
+        "url": "https://passportnews.co.il/article/213204",
+        "status": "reported_disruption_not_assumed_current",
+        "business_impact": "השפעה זמנית אפשרית על תעופה ולוגיסטיקה; לא הוסק שהשיבוש נמשך.",
+        "title_as_published": true
+      },
+      {
+        "event_id": "housing-compensation",
+        "outlet": "N12 / ביזפורטל",
+        "title": "עמית מרחיב את הפיצוי בזמן אמת לרוכשי דירות על איחור במסירתן",
+        "published_at": "2026-12-06T20:56:00+02:00",
+        "url": "https://www.mako.co.il/news-money/2026_q4/Article-423750ac0ac42a1032.htm",
+        "status": "reported_interim_case_specific_order",
+        "business_impact": "החלטת ביניים בנסיבות כינוס בפרויקט תמ״א 38; לא הלכה כללית סופית בדבר פיצוי.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "coalition-notice",
+        "outlet": "N12",
+        "title": "איזנקוט הודיע לנשיא שעלה בידו להרכיב ממשלה",
+        "published_at": "2026-12-06T21:10:00+02:00",
+        "url": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm",
+        "status": "corroborated_news",
+        "business_impact": "לא השבעה ולא מינוי. לעקוב אחר פרסום ההסכמים ומועד הצבעת אמון.",
+        "updated_at": "2026-12-07T00:35:00+02:00",
+        "title_as_published": true
+      },
+      {
+        "event_id": "coalition-notice",
+        "outlet": "ynet",
+        "title": "עלה בידו: איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה",
+        "published_at": "2026-12-06T21:12:00+02:00",
+        "url": "https://www.ynet.co.il/news/article/hkoz26iyqe",
+        "status": "canonical_metadata_event_corroborated",
+        "business_impact": "הכותרת ומועד הפרסום נתמכים באינדקס; האירוע אומת גם במקורות נוספים.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "airport-disruption",
+        "outlet": "דה מרקר",
+        "title": "עיכובים בטיסות בנתב״ג עקב בור שנפער באחד משני מסלולי ההמראה",
+        "published_at": "2026-12-06T21:20:00+02:00",
+        "updated_at": null,
+        "url": "https://www.themarker.com/consumer/tourism/2026-12-06/ty-article/000001a2-4cc1-d276-abae-dfd3e1720000",
+        "status": "indexed_metadata_corroborated",
+        "business_impact": "מקור משלים לאותו אירוע.",
+        "title_as_published": true
+      },
+      {
+        "event_id": "coalition-notice",
+        "outlet": "ערוץ 7",
+        "title": "תגובות להודעת ״עלה בידי״",
+        "published_at": "2026-12-06T21:21:00+02:00",
+        "url": "https://www.inn.co.il/news/712500",
+        "status": "secondary_news",
+        "business_impact": "תגובות פוליטיות; אין בכך אימות להסכמות מדיניות.",
+        "updated_at": null,
+        "title_as_published": false
+      },
+      {
+        "event_id": "coalition-notice",
+        "outlet": "כלכליסט",
+        "title": "גדי איזנקוט הודיע על הקמת הממשלה - מה צפוי עכשיו?",
+        "published_at": "2026-12-06T21:22:00+02:00",
+        "url": "https://www.calcalist.co.il/local_news/article/b1msf3ze7e",
+        "status": "corroborated_news",
+        "business_impact": "חשיבות לחלוקת התיקים הכלכליים ולתזמון תקציב 2027.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "coalition-notice",
+        "outlet": "מעריב",
+        "title": "נתניהו עדיין לא אורז את המזוודות: כל מה שעלול לסכל את השבעת ממשלת איזנקוט",
+        "published_at": "2026-12-06T21:35:07+02:00",
+        "url": "https://www.maariv.co.il/news/politics/article-1395985",
+        "status": "publisher_rss_metadata_only",
+        "business_impact": "הכותרת והמועד אומתו ב־RSS של המו״ל; אין אימות מלא של הטקסט.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "finance-rumoured-line",
+        "outlet": "דה מרקר",
+        "title": "צדיק, אחרי ש'עלה בידך' – לא תפרגן לנו 67 מיליון שקל?",
+        "published_at": "2026-12-06T22:19:00+02:00",
+        "url": "https://www.themarker.com/news/politics/2026-12-06/ty-article/.premium/000001a2-4ce7-d276-abae-dff7577a0000",
+        "status": "indexed_report_transfer_not_confirmed",
+        "business_impact": "סעיף העברה שדווח; לא אומת במסמכי הזימון ולא אושר.",
+        "updated_at": null,
+        "title_as_published": true
+      },
+      {
+        "event_id": "coalition-notice",
+        "outlet": "ישראל היום",
+        "title": "הצעדים הבאים בדרך להקמת ממשלת איזנקוט",
+        "published_at": "2026-12-06T22:31:00+02:00",
+        "url": "https://www.israelhayom.co.il/news/politics/article/22010409",
+        "status": "corroborated_news",
+        "business_impact": "תיקים ולוחות זמנים אינם מינויים סופיים.",
+        "updated_at": "2026-12-06T22:35:00+02:00",
+        "title_as_published": false
+      }
+    ],
+    "leads_not_counted": [
+      {
+        "event_id": "zim-transaction",
+        "outlet": "PORT2PORT",
+        "title": "התנגדות ועד העובדים לחידוש מגעים לרכישת צים",
+        "published_at": null,
+        "url": "https://www.port2port.co.il/",
+        "status": "trade_homepage_lead_only",
+        "business_impact": "אות מעקב ללוגיסטיקה; כתבה קנונית ותאריך לא אומתו, לא נספר כממצא בחלון.",
+        "updated_at": null,
+        "title_as_published": false
+      }
+    ],
+    "completeness": "partial; articles share event_id for deduplication. Exact outlet title is marked explicitly. Media-only claims may not reflect outcomes.",
+    "distinct_reported_events": 12,
+    "report_count": 26
+  },
+  "late_discoveries_from_previous_day": [
+    "labor-import-order-reporting",
+    "accessibility-events-draft",
+    "crossing-tech-20",
+    "stadium-19965",
+    "airport-disruption",
+    "tnuva-ownership",
+    "industry-land-g8791"
+  ],
+  "new_post_report_events": {
+    "items": [],
+    "status": "no_qualifying_material_new_event_verified_in_checked_slice; media/government/social coverage partial"
+  },
+  "coverage": {
+    "fully_complete_across_all_categories": false,
+    "sources": [
+      {
+        "source_id": "knesset_bill_v3",
+        "url": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill",
+        "status": "full_official_published_dataset",
+        "method_and_result": "Knesset 26; 6 pages; 541 identical IDs to V4 and previous snapshot; full official count.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_bill_v4",
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill",
+        "status": "full_official_published_dataset",
+        "method_and_result": "Six pages with expanded documents: 1,104 linked records. Same upstream as V3, not independent. Document technical edit time is not a laying date.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "national_legislation_ui",
+        "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawSuggestionsSearch.aspx",
+        "status": "partial_independent_access_path",
+        "method_and_result": "Tried canonical user portal, indexed lookup and signed original PDFs. Not a historical intake export.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_presidium",
+        "url": "https://main.knesset.gov.il/About/Departments/Pages/SG/SGPresidium.aspx",
+        "status": "partial",
+        "method_and_result": "Index and dated-file pattern checked. Prior signed decision corroborates approval to lay, not intake/actual laying; next document not certified for this Monday window.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_committee_sessions",
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession",
+        "status": "full_official_published_dataset",
+        "method_and_result": "Main run fetched 88 K26 rows; exact date-window filtered to 10. Confidential meetings excluded from item-level reporting.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_committee_items",
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CmtSessionItem",
+        "status": "targeted_confirmed",
+        "method_and_result": "Exact relevant open-session records fetched, with item IDs.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_committee_documents",
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_DocumentCommitteeSession",
+        "status": "targeted_confirmed",
+        "method_and_result": "Relevant session documents queried; 2248015 only decision 16745262 relates to K/1215; PDF retrieved directly and read. No result from inaccessible/unpublished protocol inferred.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_roles",
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition",
+        "status": "full_official_published_dataset",
+        "method_and_result": "494 K26 source records compared with last delivered snapshot; specific active-faction counts verified. Not a complete government appointment register.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_caucus_register",
+        "url": "https://main.knesset.gov.il/mk/apps/lobby/lobby",
+        "status": "no_published_rows",
+        "method_and_result": "Official live browser Knesset 26 filter applied around 08:56–08:57; no results, older Knessets populated.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": "2026-12-07T08:57:00+02:00",
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "caucus_announcements",
+        "url": "https://main.knesset.gov.il/News/PressReleases/Pages/default.aspx",
+        "status": "partial",
+        "method_and_result": "Targeted dated formation searches in official releases, media and open social; unpublished notices not discoverable.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_questions",
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Query?$filter=KnessetNum%20eq%2026&$count=true",
+        "status": "no_published_rows",
+        "method_and_result": "Filtered query: 0, independently requested from motions; V3 gives same underlying result, K25 populated control.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_agenda_motions",
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Agenda?$filter=KnessetNum%20eq%2026&$count=true",
+        "status": "no_published_rows",
+        "method_and_result": "Filtered query: 0, separately requested; V3 gives same upstream result, K25 populated.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "pumbi",
+        "url": "https://public.org.il/?week=2026-12-06",
+        "status": "targeted_confirmed",
+        "method_and_result": "Committee calendar and bill timelines. Usually same parliamentary upstream, not separate outcome confirmation.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "bochrim_barur",
+        "url": "https://bochrim.org/parliament",
+        "status": "partial",
+        "method_and_result": "Inspected activity and source timestamps; corroborative same-upstream reach only.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "knesset_shkufa",
+        "url": "https://knessetshkufa.org/browse?knesset=26&sort=newest&type=bill",
+        "status": "partial",
+        "method_and_result": "Cross-checked bills and P/10 stage, not independent underlying data.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "goinfo_archive",
+        "url": "https://goinfo.co.il/knesset/protocols/knesset/term-26.html",
+        "status": "stale_or_partial",
+        "method_and_result": "Only 287 bills visible, questions module pending; unsuitable as completeness control.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "legis_radar",
+        "url": "https://github.com/elishaifrah3-sudo/legis-radar/tree/main/docs",
+        "status": "sample_only",
+        "method_and_result": "03:55 UTC Dec 7 feed, change file and snapshot all reachable in earlier trial; white-box limit of 100 rows per source and old Knesset records prevent baseline use.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "gov_policies",
+        "url": "https://www.gov.il/he/collectors/policies",
+        "status": "partial",
+        "method_and_result": "Canonical publication lookups and date-targeted catalog yielded transport results; direct terminal requests may get 403, recovered selected records through indexed official pages.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "gov_decisions",
+        "url": "https://www.gov.il/he/departments/dynamiccollectors/gov_decision",
+        "status": "partial",
+        "method_and_result": "Direct catalog and date-targeted official/other indexed lookup; visible older Dec 3 notices, no full Dec 6–7 register export confirmed.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "official_gazette",
+        "url": "https://www.gov.il/he/departments/topics/official_gazette/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Date-targeted primary document search, no complete Dec 6–7 issue list obtained; verified cite of older K.T. 12505 only as background.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "tazkirim",
+        "url": "https://tazkirim.gov.il/s/?language=iw",
+        "status": "partial",
+        "method_and_result": "Direct dynamic list not reliable; indexed direct legislative records worked, including new accessibility draft. Cannot certify full corpus.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "economy",
+        "url": "https://www.gov.il/he/departments/ministry_of_economy/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Direct indexed releases and individual documents for import quotas and India negotiations; release list/API access not fully verified.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "finance",
+        "url": "https://www.gov.il/he/departments/ministry_of_finance/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Indexed ministry releases and fee/decision queries; direct RSS blocked in terminal and replaced with source/metadata checks, not full archive.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "labor",
+        "url": "https://www.gov.il/he/departments/ministry_of_labor/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Targeted current policy and foreign-worker searches; direct feed not recovered; no independently verified business policy change, not zero.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "population",
+        "url": "https://www.gov.il/he/departments/population_and_immigration_authority/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Official latest and sector collector returned Dec 3 agriculture permits; not Dec 6 and not commerce/services.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "tax",
+        "url": "https://www.gov.il/he/departments/israel_tax_authority/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Direct indexed notices and source-date cross-checks; Dec 2 joint action does not become new because another office republished Dec 6.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "competition",
+        "url": "https://www.gov.il/he/departments/competition_authority/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Indexed authority and topic/date queries. Dec 1 draft merge procedure is an existing consultation, not new to Dec 6.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "transport",
+        "url": "https://www.gov.il/he/departments/ministry_of_transport_and_road_safety/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Used individual official policy listings as alternative. 27-3006 subject and date verified; full PDF scope unverified.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "environment",
+        "url": "https://www.gov.il/he/departments/ministry_of_environmental_protection/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Official direct release on biodiversity verified; no full release export.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "cyber",
+        "url": "https://www.gov.il/he/departments/israel_national_cyber_directorate/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Confirmed publication date and separate date of revision on official bulletin.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "energy",
+        "url": "https://www.gov.il/he/departments/electricity_authority/govil-landing-page",
+        "status": "partial",
+        "method_and_result": "Direct older decision and draft obtained; no new final filing certified.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "globes",
+        "url": "https://www.globes.co.il/news/allheadlines.aspx",
+        "status": "partial",
+        "method_and_result": "Publisher headlines, direct dated items and RSS. No certifiable full edition for Dec 6.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "calcalist",
+        "url": "https://www.calcalist.co.il/",
+        "status": "partial",
+        "method_and_result": "Direct articles, separate topical/date indexes; distinguish opinion, prior event and news.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "themarker",
+        "url": "https://www.themarker.com/",
+        "status": "partial_metadata",
+        "method_and_result": "Original and https://www.themarker.com/srv/tm-all-articles blocked or premium. Fallback dated canonical metadata https://freenewsapi.ai/sources/themarker-com (~81 minute estimated crawl lag); not a substitute for real-time/final text.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "ynet",
+        "url": "https://www.ynet.co.il/economy",
+        "status": "partial",
+        "method_and_result": "Publisher economy RSS and topical search; accessible feed, some exact article pages only canonical metadata.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "n12",
+        "url": "https://www.mako.co.il/news-money",
+        "status": "partial",
+        "method_and_result": "Direct stories, news landing and mobile alternate; title/date checked where readable.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "israel_hayom",
+        "url": "https://www.israelhayom.co.il/business",
+        "status": "partial",
+        "method_and_result": "Direct politics/business/consumer articles and dated index.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "maariv",
+        "url": "https://www.maariv.co.il/rss/rssfeeds",
+        "status": "partial_metadata",
+        "method_and_result": "Publisher homepage RSS produced dated headlines; individual article in web reader unavailable. Cannot claim full political/economic coverage.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "walla",
+        "url": "https://finance.walla.co.il/",
+        "status": "partial",
+        "method_and_result": "Read original stories and publisher RSS; prefer canonical on-page updated time; feed chronology differed and some future publication timestamps not eligible.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "channel7",
+        "url": "https://www.inn.co.il/news",
+        "status": "partial",
+        "method_and_result": "Direct article and topic/date search; limited outlet archive not assumed complete.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "channel14",
+        "url": "https://www.c14.co.il/",
+        "status": "partial",
+        "method_and_result": "Direct timeline and indexed search. Included as coverage of same political event, not second event.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "kan",
+        "url": "https://www.kan.org.il/content/kan-news/",
+        "status": "partial_metadata",
+        "method_and_result": "Outlet/newsflash, direct page and alternate index; dynamic page did not return full article text.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "passportnews",
+        "url": "https://passportnews.co.il/article/213204",
+        "status": "partial",
+        "method_and_result": "Direct sector article and another independent report; no full sector scan certification.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "port2port",
+        "url": "https://www.port2port.co.il/",
+        "status": "partial",
+        "method_and_result": "Home/index, targeted logistics check; unverified direct ZIM story date held as a lead only.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "bizportal",
+        "url": "https://www.bizportal.co.il/",
+        "status": "partial",
+        "method_and_result": "Direct indexed financial and sector sources, selected material only.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "social_telegram",
+        "url": "https://t.me/amitsegal/68126",
+        "status": "partial",
+        "method_and_result": "Representative open reporting channels and targeted search; broadcaster footage corroborates political event.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "social_x_and_official_accounts",
+        "url": "https://x.com/",
+        "status": "partial",
+        "method_and_result": "Targeted open-source account searches; no complete timeline for all members, ministers and regulators.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      },
+      {
+        "source_id": "legal_data",
+        "url": "https://data.gov.il/he/datasets?orgs=knesset",
+        "status": "catalog_only",
+        "method_and_result": "Catalog confirms official entities, not a separately synchronized historical archive for this run.",
+        "window": "2026-12-06 Israel and follow-up since last report unless otherwise labeled",
+        "checked_at_precision": "run interval unless checked_at present",
+        "checked_at": null,
+        "check_time_range": {
+          "start": "2026-12-07T08:54:24+02:00",
+          "end": "2026-12-07T06:58:48.426Z"
+        }
+      }
+    ],
+    "targeted_retry_summary": [
+      "Knesset signed PDF retrieved over direct HTTP after search reader failed.",
+      "Dynamic caucus register checked in browser following static challenge response.",
+      "Identical full bill sets from V3/V4, with V4 document expansion and previous ID snapshot.",
+      "Gov.il direct indexing and public PDFs used when feed, dynamic list or terminal would not render.",
+      "Date-stamped publisher RSS and public metadata alternative used for some media; original articles not claimed where inaccessible."
+    ]
+  }
+}
