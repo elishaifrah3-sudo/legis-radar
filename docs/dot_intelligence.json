@@ -10058,7 +10058,9 @@
               "official_faction": "הרשימה הערבית המאוחדת - רע\"מ"
             }
           ],
-          "business_note": null
+          "business_note": "נוסח אופרטיבי זהה לפ/573/26: לעוסקים שבתוספת השנייה שכבר כפופים לסעיף 18ב, מענה אנושי לאזרח ותיק מיד לאחר זיהויו הראשוני. עשוי לחייב התאמת מערכות ניתוב למוקדי שירות, לא כל העסקים.",
+          "official_pdf_rechecked_at": "2026-12-07T15:47:53.309Z",
+          "identical_operating_text_group": "consumer-senior-phone-service-k26"
         },
         {
           "id": 2247533,
@@ -10075,7 +10077,9 @@
               "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה"
             }
           ],
-          "business_note": null
+          "business_note": "נוסח אופרטיבי זהה לפ/572/26: לעוסקים שבתוספת השנייה שכבר כפופים לסעיף 18ב, מענה אנושי לאזרח ותיק מיד לאחר זיהויו הראשוני.",
+          "official_pdf_rechecked_at": "2026-12-07T15:47:53.309Z",
+          "identical_operating_text_group": "consumer-senior-phone-service-k26"
         },
         {
           "id": 2247013,
@@ -11088,7 +11092,8 @@
               "official_faction": "הציונות הדתית"
             }
           ],
-          "business_note": null
+          "business_note": "במיסוי מקרקעין, להתנות אישור מסוים להעברת זכויות באסמכתאות על אמצעי תשלום מרוכש הזכויות, במקום דיווח בדיעבד; חריג בשיקול דעת המנהל. לא חל כתנאי לאישור כל עסקה מסחרית.",
+          "official_pdf_rechecked_at": "2026-12-07T15:47:53.309Z"
         },
         {
           "id": 2245884,
@@ -12379,7 +12384,8 @@
               "official_faction": "ביחד בראשות נפתלי בנט"
             }
           ],
-          "business_note": "פטור מאגרה לשלוש שנים לעסקים חדשים והפחתת אגרות שירות מסוימות לעסקים זעירים וקטנים."
+          "business_note": "לעסקים זעירים, קטנים ובינוניים, פטור מאגרות הקמה שמנויות בתוספת ומחצית אגרות שירות שמנויות בה בשלוש השנים הראשונות לפעילות, לצד הוראות מעבר. התוספת בנוסח שהונח ריקה; אין בסיס לקבוע שרישוי עסקים מקומי כלול. טרם התקבל.",
+          "official_pdf_rechecked_at": "2026-12-07T15:47:53.309Z"
         },
         {
           "id": 2246134,
@@ -14309,7 +14315,13 @@
           ],
           "business_note": null
         }
-      ]
+      ],
+      "presidium_corroboration": {
+        "official_pdf": "https://main.knesset.gov.il/About/Departments/SGPresDecisions/%D7%94%D7%97%D7%9C%D7%98%D7%95%D7%AA%20%D7%9E%D7%99%D7%A9%D7%99%D7%91%D7%AA%20%D7%A0%D7%A9%D7%99%D7%90%D7%95%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20-%207.12.26.pdf",
+        "internal_date": "2026-12-07",
+        "reference": "133553",
+        "matched_private_numbers": 238
+      }
     },
     "comparison_rule": "Separate from main Dec 6 activity window; preserve for the Dec 8 handoff. Older numeric order does not equal earlier date. Technical timestamp is not an exact registration or laying time.",
     "status_changes": [
@@ -14685,6 +14697,68 @@
         "context": "מתואר כמקורב לליברמן ומיועד בעצמו לתיק העלייה והקליטה, לא לתפקיד במשרד הביטחון.",
         "sources": [
           "https://www.ynet.co.il/news/article/sk40qn7gqe"
+        ]
+      }
+    ]
+  },
+  "next_reporting_window_material": {
+    "window": {
+      "start": "2026-12-07T00:00:00+02:00",
+      "end_exclusive": "2026-12-08T00:00:00+02:00"
+    },
+    "status": "verified_material_staged_not_complete_daily_coverage",
+    "updated_at": "2026-12-07T15:47:53.309Z",
+    "legislation_reconciliation": {
+      "records_path": "supplemental_parliamentary_observation.published_batch.records",
+      "identity_field": "id",
+      "official_date_field": "official_laying_date",
+      "verified_unique_ids": 238,
+      "note": "מזג מול נתוני הבוקר לפי מזהה ותאריך הנחה. צילום הביניים כבר כולל את האצווה, ולכן השוואה המבוססת בלעדית על הוספת מזהים עלולה להחזיר אפס. 238 הוא כלל האצווה; ספר בנפרד את ההצעות בעלות רלוונטיות עסקית. אל תחשב את האצווה כחלק מיום 6.12."
+    },
+    "tuesday_documents": {
+      "presidium": {
+        "status": "verified_current",
+        "title": "החלטות מישיבת נשיאות הכנסת",
+        "meeting_date": "2026-12-07",
+        "reference": "133553",
+        "pages": 8,
+        "url": "https://main.knesset.gov.il/About/Departments/SGPresDecisions/%D7%94%D7%97%D7%9C%D7%98%D7%95%D7%AA%20%D7%9E%D7%99%D7%A9%D7%99%D7%91%D7%AA%20%D7%A0%D7%A9%D7%99%D7%90%D7%95%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20-%207.12.26.pdf",
+        "sha256": "cb5c31618f765d22591c1330c030f155dc96be31d85992a7105d8bb62665efe1",
+        "content_summary": "נשיאות הכנסת אישרה להניח על שולחן הכנסת 238 הצעות חוק פרטיות לפי סעיף 75(ה) לתקנון; פ/542–779/26. כל מספר תואם לרשומת האצווה; הרשימה המלאה במסמך ובנתוני החקיקה שבקובץ."
+      },
+      "weekly_plenum_agenda": {
+        "status": "unverified_recheck_before_delivery",
+        "official_index": "https://main.knesset.gov.il/Activity/plenum/Pages/WeeklyAgenda.aspx",
+        "window": "2026-12-06/2026-12-12",
+        "note": "האתרים הרשמיים הראשי והמובייל לא החזירו תוכן נגיש בבדיקה. דיווח התקשורת על סדר היום שהופץ אינו תחליף למסמך.",
+        "context_source": "https://www.israelhayom.co.il/news/politics/article/22011701"
+      }
+    },
+    "older_context": [
+      {
+        "id": "tourism-investment-region-map",
+        "date": "2026-12-03",
+        "status": "committee_approved_gazette_not_verified",
+        "summary": "ועדת הכספים הזמנית אישרה להאריך את מפת אזורי הפיתוח הקיימת לתיירות רטרואקטיבית מתחילת 2026 ועד 31.12.2027. אין להסיק מביטול דיון מאוחר שהאישור בוטל, ואין להסיק שהצו פורסם ברשומות.",
+        "sources": [
+          "https://m.knesset.gov.il/News/PressReleases/Pages/press03122026.aspx",
+          "https://fs.knesset.gov.il/26/SecondaryLaw/26_scl_r_16294391.pdf"
+        ]
+      }
+    ],
+    "conflicting_press_leads": [
+      {
+        "name": "מיכל נגרי",
+        "status": "conflicting_unconfirmed_prospective_roles",
+        "reports": [
+          {
+            "role": "שרה ללא תיק שזוהה בדיווח",
+            "source": "https://13tv.co.il/item/news/politics/politics/xhh2k-905501745/"
+          },
+          {
+            "role": "יו״ר ועדת הכלכלה",
+            "source": "https://www.mako.co.il/news-politics/2026_q4/liveblog-74a123b93d842a1026.htm?pId=294620603&sCh=4fb2cc2308a9c110"
+          }
         ]
       }
     ]
