@@ -1273,12 +1273,24 @@
         ],
         "title_as_published": true,
         "late_discovery": true
+      },
+      {
+        "event_id": "finance-outgoing-offices",
+        "outlet": "וואלה",
+        "title": "לקראת חילופי הממשלה: עובדי לשכות סמוטריץ' ואלקין זומנו לשיחות סיום העסקה",
+        "published_at": "2026-12-06",
+        "event_date": "2026-12-06",
+        "url": "https://www.walla.co.il/news/politics/383964781",
+        "status": "reported_transition_not_new_staff",
+        "business_impact": "סימן להיערכות לחילופי לשכת האוצר; אינו מעיד על זהות מחליפים.",
+        "title_as_published": true,
+        "late_discovery": true
       }
     ],
     "leads_not_counted": [],
     "completeness": "partial; articles share event_id for deduplication. Exact outlet title is marked explicitly. Media-only claims may not reflect outcomes.",
-    "distinct_reported_events": 16,
-    "report_count": 35
+    "distinct_reported_events": 17,
+    "report_count": 36
   },
   "late_discoveries_from_previous_day": [
     "labor-import-order-reporting",
@@ -1295,7 +1307,8 @@
     "financial-supervision-merger",
     "clalit-cooling-off",
     "nutrilon-price",
-    "coalition-notice"
+    "coalition-notice",
+    "finance-outgoing-offices"
   ],
   "new_post_report_events": {
     "items": [],
@@ -14339,7 +14352,7 @@
     "initiator_source": "Signed proposal PDFs; official KNS_Person and current KNS_PersonToPosition for matched factions and IDs"
   },
   "ministerial_staff_watch": {
-    "observed_at": "2026-12-07T09:28:06.216Z",
+    "observed_at": "2026-12-07T09:31:28.257Z",
     "status": "partial_public_coverage",
     "scope": "מועמדים למנכ״לים, צוותי לשכות, מעבר ומו״מ לקראת הממשלה ה־38. לא רשימת מינויים רשמית.",
     "formation": {
@@ -14383,6 +14396,19 @@
         "sources": [
           "https://www.ynet.co.il/news/article/byj400amg7l"
         ]
+      },
+      {
+        "id": "ronen-manelis-chief-of-staff-media-scenario",
+        "person": "רונן מנליס",
+        "office": "לשכת ראש הממשלה",
+        "role": "ראש הסגל",
+        "status": "reported_as_possible_role_anonymous_source_not_final",
+        "date": "2026-12-05",
+        "sources": [
+          "https://www.mako.co.il/news-politics/2026_q4/Article-cb9030952f642a1026.htm",
+          "https://www.inn.co.il/news/712387"
+        ],
+        "note": "N12 הציג את ראש הסגל כאפשרות, לא החלטה. דיווח ynet מ־7.12 לא נקב בתפקיד."
       }
     ],
     "coalition_negotiation_team": {
@@ -14449,8 +14475,68 @@
         "הגנת הסביבה",
         "תיירות"
       ],
-      "result": "לא אותרו במקורות שנבדקו שמות מבוססים למנכ״לים חדשים במשרדים שנבדקו; גם אין אימות לצוותי לשכה מלאים. דיווחים על הקצאת תיק או על תפקיד קודם אינם מינוי."
+      "result": "נמצאו דיווחי מועמדות, הערכות עיתונאיות, רקע והכחשה בנוגע לסביבת רה״מ. בשאר המשרדים שנבדקו, ובפרט במשרדים הכלכליים, לא אותרו פרסומים קונקרטיים הנוקבים בשמות מנכ״לים חדשים או צוותי לשכה נכנסים. אין להסיק שאין גיבוש צוותים."
     },
-    "reporting_window_note": "תצפית 7.12 למחזור הדיווח 8.12; אין לכלול אותה כפעילות 6.12."
+    "reporting_window_note": "סריקה תקשורתית עד 7.12; הפרד תצפית היום למחזור 8.12, ידיעות מוקדמות, רקע ותיק, והכחשות. אל תציג תאריכי פרסום קודמים כחדשות היום.",
+    "media_first": true,
+    "background_media": [
+      {
+        "person": "רונן מנליס",
+        "role": "ראש הסגל או מנכ״ל משרד ראש הממשלה",
+        "date": "2026-10-25",
+        "source": "https://www.israelhayom.co.il/news/politics/article/21704751",
+        "status": "older_press_speculation_not_currently_confirmed"
+      },
+      {
+        "person": "נעם בר־לב",
+        "role": "ראש מטה אפשרית; בתפקיד ראש מטה בסביבת איזנקוט לפי הפרסום",
+        "date": "2026-10-25",
+        "source": "https://www.israelhayom.co.il/news/politics/article/21704751",
+        "status": "older_press_speculation",
+        "conflicting_report": {
+          "date": "2026-11-25",
+          "source": "https://www.c14.co.il/article/1808071",
+          "claim": "נטען כי סמכויותיה צומצמו וכי לא שותפה במו״מ; ישר הכחישה."
+        }
+      },
+      {
+        "person": "רועי לביא",
+        "role": "דוברו האישי של איזנקוט, לא פורסם שיבוץ ממשלתי קונקרטי",
+        "date": "2026-10-25",
+        "source": "https://www.israelhayom.co.il/news/politics/article/21704751",
+        "status": "older_team_profile_not_new_placement"
+      },
+      {
+        "person": "יהונתן זרסקי",
+        "role": "דובר ישר!, אפשרות להמשך דוברות מפלגתית",
+        "date": "2026-10-25",
+        "source": "https://www.israelhayom.co.il/news/politics/article/21704751",
+        "status": "older_team_profile_not_new_placement"
+      },
+      {
+        "person": "יעל וולף בראל",
+        "role": "מדיניות ותוכן וחברת צוות מו״מ; לא פורסם תפקיד בלשכת רה״מ",
+        "date": "2026-10-25",
+        "source": "https://www.israelhayom.co.il/news/politics/article/21704751",
+        "status": "older_team_profile_not_new_placement"
+      },
+      {
+        "person": "אמיר עדאקי",
+        "role": "קריאייטיב ודיגיטל; המשך בלשכה הועלה כאפשרות בכתבה",
+        "date": "2026-10-25",
+        "source": "https://www.israelhayom.co.il/news/politics/article/21704751",
+        "status": "older_team_profile_not_new_placement"
+      }
+    ],
+    "outgoing_staff_reports": [
+      {
+        "id": "finance-outgoing-offices",
+        "office": "משרד האוצר",
+        "date": "2026-12-06",
+        "source": "https://www.walla.co.il/news/politics/383964781",
+        "status": "press_report_departure_meetings_not_successor_names",
+        "summary": "לפי וואלה, עובדי לשכות בצלאל סמוטריץ׳ וזאב אלקין זומנו לשיחות לקראת סיום העסקתם הצפוי; לא פורסמו באותה הכתבה שמות הצוות הנכנס."
+      }
+    ]
   }
 }
