@@ -14354,7 +14354,7 @@
   "ministerial_staff_watch": {
     "observed_at": "2026-12-07T09:31:28.257Z",
     "status": "partial_public_coverage",
-    "scope": "מועמדים למנכ״לים, צוותי לשכות, מעבר ומו״מ לקראת הממשלה ה־38. לא רשימת מינויים רשמית.",
+    "scope": "תקשורת בלבד כתנאי מספיק, כלל השרים המיועדים על פי מפת התיקים, כולל מנכ״לים, לשכות, צוותים מקצועיים וסגנים בקטגוריות נפרדות.",
     "formation": {
       "date": "2026-12-06",
       "status": "formation_reported_to_president_not_sworn_in",
@@ -14473,9 +14473,18 @@
         "ביטחון",
         "משפטים",
         "הגנת הסביבה",
-        "תיירות"
+        "תיירות",
+        "ביטחון לאומי",
+        "חינוך",
+        "תרבות וספורט",
+        "עלייה וקליטה",
+        "שיתוף פעולה אזורי"
       ],
-      "result": "נמצאו דיווחי מועמדות, הערכות עיתונאיות, רקע והכחשה בנוגע לסביבת רה״מ. בשאר המשרדים שנבדקו, ובפרט במשרדים הכלכליים, לא אותרו פרסומים קונקרטיים הנוקבים בשמות מנכ״לים חדשים או צוותי לשכה נכנסים. אין להסיק שאין גיבוש צוותים."
+      "result": "נמצאו דיווחי מועמדות, הערכות עיתונאיות, רקע והכחשה בנוגע לסביבת רה״מ. בשאר המשרדים שנבדקו, ובפרט במשרדים הכלכליים, לא אותרו פרסומים קונקרטיים הנוקבים בשמות מנכ״לים חדשים או צוותי לשכה נכנסים. אין להסיק שאין גיבוש צוותים. בסריקה המשלימה לכל השרים המסתמנים נמצאו דיווח על ראש צוות מקצועי ייעודי לביטחון ודיווחים על סגני שרים. לא אותרו בהם שמות מנכ״לים או צוותי לשכה נכנסים קונקרטיים נוספים; לא כל התיקים הוכרעו.",
+      "roster_sources": [
+        "https://www.calcalist.co.il/local_news/article/b1hlrgqg7g",
+        "https://www.i24news.co.il/news/news/politics/eisenkot-government-expected-cabinet-distribution"
+      ]
     },
     "reporting_window_note": "סריקה תקשורתית עד 7.12; הפרד תצפית היום למחזור 8.12, ידיעות מוקדמות, רקע ותיק, והכחשות. אל תציג תאריכי פרסום קודמים כחדשות היום.",
     "media_first": true,
@@ -14537,6 +14546,46 @@
         "status": "press_report_departure_meetings_not_successor_names",
         "summary": "לפי וואלה, עובדי לשכות בצלאל סמוטריץ׳ וזאב אלקין זומנו לשיחות לקראת סיום העסקתם הצפוי; לא פורסמו באותה הכתבה שמות הצוות הנכנס."
       }
-    ]
+    ],
+    "minister_specific_related_staff": [
+      {
+        "id": "lieberman-shkedi-professional-draft-team",
+        "minister": "אביגדור ליברמן",
+        "person": "אליעזר שקדי",
+        "office": "ביטחון",
+        "role": "יו״ר צוות מקצועי לגיבוש חוק הגיוס",
+        "status": "press_report_planned_ad_hoc_policy_team_not_ministry_director_or_office_staff",
+        "date": "2026-11-30",
+        "sources": [
+          "https://www.maariv.co.il/news/politics/article-1393589",
+          "https://www.bhol.co.il/news/1745963"
+        ]
+      },
+      {
+        "id": "lapid-ben-barak-deputy",
+        "minister": "יאיר לפיד",
+        "person": "רם בן ברק",
+        "office": "חוץ",
+        "role": "סגן שר החוץ",
+        "status": "reported_party_announcement_political_deputy_not_ministry_director_or_office_staff",
+        "date": "2026-12-02",
+        "sources": [
+          "https://www.walla.co.il/news/politics/383964112"
+        ]
+      },
+      {
+        "id": "yonatan-shalev-youth-deputy",
+        "minister": null,
+        "person": "יונתן שלו",
+        "office": null,
+        "role": "סגן שר לענייני צעירים",
+        "status": "press_report_expected_political_deputy_portfolio_attachment_unverified",
+        "date": "2026-12-06",
+        "sources": [
+          "https://www.calcalist.co.il/local_news/article/hysskhxxmx"
+        ]
+      }
+    ],
+    "last_scope_update": "2026-12-07T09:37:43.830Z"
   }
 }
