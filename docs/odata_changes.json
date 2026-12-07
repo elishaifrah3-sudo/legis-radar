@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:15:44.685529+00:00",
+  "generated_at": "2026-12-07T03:55:26.348030+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -130,7 +130,19 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 79363,
+          "Id": 78321,
+          "ItemID": 2163108,
+          "PlenumSessionID": 2162669,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק התכנון והבנייה (תיקון מס' 136), התשפ\"ב-2021",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-06T13:11:32.417+02:00"
+        },
+        {
+          "Id": 79362,
           "ItemID": 2163108,
           "PlenumSessionID": 2166749,
           "ItemTypeID": 2,
@@ -142,7 +154,7 @@
           "LastUpdatedDate": "2026-12-06T13:11:32.417+02:00"
         },
         {
-          "Id": 99338,
+          "Id": 99337,
           "ItemID": 2214465,
           "PlenumSessionID": 2220288,
           "ItemTypeID": 2,
@@ -154,68 +166,44 @@
           "LastUpdatedDate": "2026-12-06T11:17:10.593+02:00"
         },
         {
-          "Id": 90971,
-          "ItemID": 89110,
-          "PlenumSessionID": 98199,
+          "Id": 100204,
+          "ItemID": 2214465,
+          "PlenumSessionID": 2222605,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "הצעת חוק תיקון חוק הדרכים (שילוט), התשס\"ה-2005",
+          "Name": "חוק להפסקת פעילות אונר\"א, התשפ\"ה-2024",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-06T11:17:10.593+02:00"
+        },
+        {
+          "Id": 87890,
+          "ItemID": 2203827,
+          "PlenumSessionID": 2203826,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב לשנות התקציב 2023 ו-2024), התשפ\"ג-2023",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-06T08:29:24.673+02:00"
+        },
+        {
+          "Id": 90022,
+          "ItemID": 2209033,
+          "PlenumSessionID": 2208849,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק לתיקון פקודת המשטרה (פתיחה בחקירה פלילית), התשפ\"ג-2023",
           "StatusID": 104,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-03T13:41:57.33+02:00"
-        },
-        {
-          "Id": 90976,
-          "ItemID": 103736,
-          "PlenumSessionID": 113883,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק נכי רדיפות הנאצים (תיקון - כפל קצבה), התשס\"ה-2005",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-03T13:40:35.187+02:00"
-        },
-        {
-          "Id": 90979,
-          "ItemID": 115077,
-          "PlenumSessionID": 113883,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הרופאים (הליכי בדיקת תלונות ואמצעי משמעת) (תיקוני חקיקה), התשס\"ה-2005",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-03T13:39:00.087+02:00"
-        },
-        {
-          "Id": 90975,
-          "ItemID": 126693,
-          "PlenumSessionID": 126379,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הגנת הדייר (תיקון מס' 4), התשס\"ו-2005",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-03T13:36:20.157+02:00"
-        },
-        {
-          "Id": 90986,
-          "ItemID": 124332,
-          "PlenumSessionID": 124030,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הבלו על דלק (תיקון מס' 5), התשס\"ו-2005",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-03T13:34:55.49+02:00"
+          "LastUpdatedDate": "2026-12-03T14:03:17.78+02:00"
         }
       ],
       "modified_records": [],
-      "added_count": 7,
+      "added_count": 6,
       "modified_count": 0
     },
     "bill_initiators": {
