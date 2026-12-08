@@ -1,7 +1,91 @@
 {
-  "generated_at": "2026-12-07T14:31:45.612169+00:00",
+  "generated_at": "2026-12-08T03:55:03.566895+00:00",
   "entities": {
     "bills": {
+      "2197010": {
+        "hash": "1422f771d67314ad4d984e18d63580e0f444dc3bf5dfce071c6a3cf6230c5852",
+        "record": {
+          "Id": 2197010,
+          "KnessetNum": 25,
+          "Name": "הצעת חוק רכזי ביטחון שוטף צבאיים, התשפ\"ג-2022",
+          "TypeID": 2,
+          "TypeDesc": "הצעת חוק",
+          "SubTypeID": 54,
+          "SubTypeDesc": "פרטית",
+          "PrivateNumber": 216,
+          "CommitteeID": -1,
+          "StatusID": 177,
+          "Number": null,
+          "PostponementReasonID": 2505,
+          "PostponementReasonDesc": "הסרה מסד\"י בד. מוקדם",
+          "PublicationDate": null,
+          "PublicationSeriesID": null,
+          "PublicationSeriesDesc": null,
+          "PublicationSeriesFirstCallID": null,
+          "PublicationSeriesFirstCallDesc": null,
+          "MagazineNumber": null,
+          "PageNumber": null,
+          "IsContinuationBill": null,
+          "SummaryLaw": null,
+          "LastUpdatedDate": "2026-12-07T17:53:48.957+02:00"
+        }
+      },
+      "2222437": {
+        "hash": "17430ea5e99826d8c9815abed4c5130f4a30605df0c7019dadd1b6d6714e9aef",
+        "record": {
+          "Id": 2222437,
+          "KnessetNum": 25,
+          "Name": "הצעת חוק הרשות הלאומית לתרבות ולשפה המרוקאית יהודית, התשפ\"ה-2024",
+          "TypeID": 2,
+          "TypeDesc": "הצעת חוק",
+          "SubTypeID": 54,
+          "SubTypeDesc": "פרטית",
+          "PrivateNumber": 4983,
+          "CommitteeID": -1,
+          "StatusID": 150,
+          "Number": null,
+          "PostponementReasonID": null,
+          "PostponementReasonDesc": null,
+          "PublicationDate": null,
+          "PublicationSeriesID": null,
+          "PublicationSeriesDesc": null,
+          "PublicationSeriesFirstCallID": null,
+          "PublicationSeriesFirstCallDesc": null,
+          "MagazineNumber": null,
+          "PageNumber": null,
+          "IsContinuationBill": null,
+          "SummaryLaw": null,
+          "LastUpdatedDate": "2026-12-07T17:28:52.577+02:00"
+        }
+      },
+      "2198716": {
+        "hash": "7ba8a76e5993fbe67daf27ee1c7001784514015f36d47fe183f528675387b2ad",
+        "record": {
+          "Id": 2198716,
+          "KnessetNum": 25,
+          "Name": "הצעת חוק הרשות הלאומית לתרבות ולשפה המרוקאית יהודית, התשפ\"ג-2023",
+          "TypeID": 2,
+          "TypeDesc": "הצעת חוק",
+          "SubTypeID": 54,
+          "SubTypeDesc": "פרטית",
+          "PrivateNumber": 1380,
+          "CommitteeID": -1,
+          "StatusID": 177,
+          "Number": null,
+          "PostponementReasonID": 2505,
+          "PostponementReasonDesc": "הסרה מסד\"י בד. מוקדם",
+          "PublicationDate": null,
+          "PublicationSeriesID": null,
+          "PublicationSeriesDesc": null,
+          "PublicationSeriesFirstCallID": null,
+          "PublicationSeriesFirstCallDesc": null,
+          "MagazineNumber": null,
+          "PageNumber": null,
+          "IsContinuationBill": null,
+          "SummaryLaw": null,
+          "LastUpdatedDate": "2026-12-07T17:21:58.383+02:00"
+        }
+      },
       "160282": {
         "hash": "7bc793c85357e06aea5345f368bcd00f87205a06ce21242b4fcd56948f04d276",
         "record": {
@@ -2716,90 +2800,6 @@
           "IsContinuationBill": null,
           "SummaryLaw": null,
           "LastUpdatedDate": "2026-12-07T09:00:58.26+02:00"
-        }
-      },
-      "2247641": {
-        "hash": "ff61f7414ffcf13d6a828e930259aeab73774936a13034f0947448f3d8225c0d",
-        "record": {
-          "Id": 2247641,
-          "KnessetNum": 26,
-          "Name": "הצעת חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב) (תיקון - זכאות להנחה בארנונה בגין ילד נכה נוסף), התשפ\"ז-2026",
-          "TypeID": 2,
-          "TypeDesc": "הצעת חוק",
-          "SubTypeID": 54,
-          "SubTypeDesc": "פרטית",
-          "PrivateNumber": 770,
-          "CommitteeID": null,
-          "StatusID": 104,
-          "Number": null,
-          "PostponementReasonID": null,
-          "PostponementReasonDesc": null,
-          "PublicationDate": null,
-          "PublicationSeriesID": null,
-          "PublicationSeriesDesc": null,
-          "PublicationSeriesFirstCallID": null,
-          "PublicationSeriesFirstCallDesc": null,
-          "MagazineNumber": null,
-          "PageNumber": null,
-          "IsContinuationBill": null,
-          "SummaryLaw": null,
-          "LastUpdatedDate": "2026-12-07T09:00:58.23+02:00"
-        }
-      },
-      "2247636": {
-        "hash": "cad646a7d56c1cbd70497fcb2c242372d892e0b94169df4eb93e246c6d18b352",
-        "record": {
-          "Id": 2247636,
-          "KnessetNum": 26,
-          "Name": "הצעת חוק לתיקון פקודת מס הכנסה (זיכוי בעד תרומת מזון), התשפ\"ז-2026",
-          "TypeID": 2,
-          "TypeDesc": "הצעת חוק",
-          "SubTypeID": 54,
-          "SubTypeDesc": "פרטית",
-          "PrivateNumber": 769,
-          "CommitteeID": null,
-          "StatusID": 104,
-          "Number": null,
-          "PostponementReasonID": null,
-          "PostponementReasonDesc": null,
-          "PublicationDate": null,
-          "PublicationSeriesID": null,
-          "PublicationSeriesDesc": null,
-          "PublicationSeriesFirstCallID": null,
-          "PublicationSeriesFirstCallDesc": null,
-          "MagazineNumber": null,
-          "PageNumber": null,
-          "IsContinuationBill": null,
-          "SummaryLaw": null,
-          "LastUpdatedDate": "2026-12-07T09:00:58.2+02:00"
-        }
-      },
-      "2247461": {
-        "hash": "bd66c64c675715de39ac6167ef1a5210f6e8b1ae60c250f08d5334f6b00d06de",
-        "record": {
-          "Id": 2247461,
-          "KnessetNum": 26,
-          "Name": "הצעת חוק התכנון והבנייה (תיקון - מכירה ישירה של תוצרת חקלאית), התשפ\"ז-2026",
-          "TypeID": 2,
-          "TypeDesc": "הצעת חוק",
-          "SubTypeID": 54,
-          "SubTypeDesc": "פרטית",
-          "PrivateNumber": 768,
-          "CommitteeID": null,
-          "StatusID": 104,
-          "Number": null,
-          "PostponementReasonID": null,
-          "PostponementReasonDesc": null,
-          "PublicationDate": null,
-          "PublicationSeriesID": null,
-          "PublicationSeriesDesc": null,
-          "PublicationSeriesFirstCallID": null,
-          "PublicationSeriesFirstCallDesc": null,
-          "MagazineNumber": null,
-          "PageNumber": null,
-          "IsContinuationBill": null,
-          "SummaryLaw": null,
-          "LastUpdatedDate": "2026-12-07T09:00:58.167+02:00"
         }
       }
     },
@@ -7108,6 +7108,1766 @@
       }
     },
     "committee_sessions": {
+      "2230448": {
+        "hash": "165e0019d95a9dd078d2d4ebfb9745d54fc109568508eda6b89aeeae80531224",
+        "record": {
+          "Id": 2230448,
+          "Number": 99,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2230448",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-01T13:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2230449": {
+        "hash": "e98c643b0096a24b2f577c8104b6834fb1dd68625f879ac343bb424148e84c30",
+        "record": {
+          "Id": 2230449,
+          "Number": 94,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2230449",
+          "BroadcastUrl": null,
+          "StartDate": "2025-05-20T13:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2230455": {
+        "hash": "e79d1eb2291111caa64d853817f2caabe5bc9982144e619146334d4f1e84cd16",
+        "record": {
+          "Id": 2230455,
+          "Number": 95,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2230455",
+          "BroadcastUrl": null,
+          "StartDate": "2025-05-27T13:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2230456": {
+        "hash": "f81d9daa0e8d84d8237ba9188caab04873597b40e3bbca317a470f44ff84074f",
+        "record": {
+          "Id": 2230456,
+          "Number": 96,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2230456",
+          "BroadcastUrl": null,
+          "StartDate": "2025-06-10T13:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2230458": {
+        "hash": "40186086b5c491fe202919a485ebc33174fc4f135be6195977e3e919c980e270",
+        "record": {
+          "Id": 2230458,
+          "Number": 100,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2230458",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-01T15:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2230463": {
+        "hash": "a744d4530d99c9105b6dd7e510477103d044bec5bc7e059f41badf0bc58895cd",
+        "record": {
+          "Id": 2230463,
+          "Number": 98,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2230463",
+          "BroadcastUrl": null,
+          "StartDate": "2025-06-29T10:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2230513": {
+        "hash": "94b9219cbe6ea6129826928f7b0a4b532b39b80be8985c524ce116bcad7000e3",
+        "record": {
+          "Id": 2230513,
+          "Number": 101,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2230513",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-08T08:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2231949": {
+        "hash": "f8c5b3a771a4a818be244124f9df485469358679636e431ee33a13c03bbd547f",
+        "record": {
+          "Id": 2231949,
+          "Number": 102,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2231949",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-08T08:45:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2231953": {
+        "hash": "4e4cde7183660a90ba51ecf4733481dfc4c46956e0ba3d6ee9be585450582563",
+        "record": {
+          "Id": 2231953,
+          "Number": 97,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2231953",
+          "BroadcastUrl": null,
+          "StartDate": "2025-06-10T14:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2231955": {
+        "hash": "f35d190bcc85dd36215b07a1b0b02cc1791298ce4d4329c5e37198587d5deb96",
+        "record": {
+          "Id": 2231955,
+          "Number": 105,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2231955",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-15T13:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2231957": {
+        "hash": "29276463ac172909c0df64897526d416606afd4171a46ce5e16fef47cec3c958",
+        "record": {
+          "Id": 2231957,
+          "Number": 106,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2231957",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-15T14:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2231959": {
+        "hash": "09319b98c9668800c443949c3144559c9573f1bcbe3a43076a262531a7f3b0d9",
+        "record": {
+          "Id": 2231959,
+          "Number": 108,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2231959",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-27T11:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2231961": {
+        "hash": "cb2cb58b4d52691edc502a01912e7d2fe5f5410dec7eb2f718028d3ffe9d2a0a",
+        "record": {
+          "Id": 2231961,
+          "Number": 109,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2231961",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-27T12:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2232003": {
+        "hash": "70fa58c816106d8ab875667de514b83dd3bb51b9854bf11687d0656633f501e3",
+        "record": {
+          "Id": 2232003,
+          "Number": 107,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2232003",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-15T15:15:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2232005": {
+        "hash": "3e87f8213bb4d65b6a8c731b8f90d7d08dd89ed72b1d8e57333f66c867633c5f",
+        "record": {
+          "Id": 2232005,
+          "Number": 103,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2232005",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-08T09:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2232011": {
+        "hash": "138efd5427dedd1c316ae2e45ba6956ae549eec5d8a51330837f549716870380",
+        "record": {
+          "Id": 2232011,
+          "Number": 104,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2232011",
+          "BroadcastUrl": null,
+          "StartDate": "2025-07-08T10:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2234547": {
+        "hash": "7b165849fa379a0245e47ed8764de01b881b16da8e2f1f4bc659997bde7905ad",
+        "record": {
+          "Id": 2234547,
+          "Number": 110,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2234547",
+          "BroadcastUrl": null,
+          "StartDate": "2025-08-04T09:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2234548": {
+        "hash": "68c6bee8dd39a51cbfcb1682bd020a34620fb750b6d3f0dc3847b6214d33fc2d",
+        "record": {
+          "Id": 2234548,
+          "Number": 111,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2234548",
+          "BroadcastUrl": null,
+          "StartDate": "2025-08-12T10:00:00+03:00",
+          "FinishDate": null,
+          "Note": "ישיבת מעקב אחר יישום ההקצאות של משרד החינוך, ההתיישבות, נגב וגליל בנושאים המפורטים לעיל",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2234617": {
+        "hash": "3b29612a475cd9c888f06e0fb1f2943a0d0e0a7f5c538bc3a7ae59ec6c7aa1d4",
+        "record": {
+          "Id": 2234617,
+          "Number": 112,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אילת",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2234617",
+          "BroadcastUrl": null,
+          "StartDate": "2025-09-14T11:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2234940": {
+        "hash": "7e39c9cdc04074fa4760b99899354fdb800c78614ddbeaeb18912c1ff493ebd2",
+        "record": {
+          "Id": 2234940,
+          "Number": 121,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2234940",
+          "BroadcastUrl": null,
+          "StartDate": "2025-11-02T08:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235176": {
+        "hash": "690f0cef70485bae24365e56992d3faacf567f3c5b41da36fc8b3b9de5e1adfc",
+        "record": {
+          "Id": 2235176,
+          "Number": 118,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235176",
+          "BroadcastUrl": null,
+          "StartDate": "2025-10-28T13:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235180": {
+        "hash": "ec71dee6926a0f9d1793171df77ff5abdc0d388dc91a0d87e719b084f6ed80df",
+        "record": {
+          "Id": 2235180,
+          "Number": 119,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235180",
+          "BroadcastUrl": null,
+          "StartDate": "2025-10-28T14:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235183": {
+        "hash": "8cc45a3768a79d7a504ee8511d3c0b6edac01340136dad375c93145685d96473",
+        "record": {
+          "Id": 2235183,
+          "Number": 113,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235183",
+          "BroadcastUrl": null,
+          "StartDate": "2025-10-21T13:15:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235185": {
+        "hash": "e9e8d10e05d8981a87b1c22c5887671ff2e930643d154e54b1256b2d0e722ce7",
+        "record": {
+          "Id": 2235185,
+          "Number": 114,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235185",
+          "BroadcastUrl": null,
+          "StartDate": "2025-10-21T14:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235187": {
+        "hash": "aa0359837ca5fc1cb6ad8890c775d9d07700b091989e26f32801d1064b989d86",
+        "record": {
+          "Id": 2235187,
+          "Number": 115,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235187",
+          "BroadcastUrl": null,
+          "StartDate": "2025-10-21T14:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235188": {
+        "hash": "8ac3562da09f98c8b8abab365e28c479fd2fd5c7d17f2a6fb9c507e4c586062d",
+        "record": {
+          "Id": 2235188,
+          "Number": 116,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235188",
+          "BroadcastUrl": null,
+          "StartDate": "2025-10-21T15:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235195": {
+        "hash": "a0a96904f4a43c0a0c7b331b6e6552e198738e0b59af43d3a419d2e67e03752e",
+        "record": {
+          "Id": 2235195,
+          "Number": 118,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235195",
+          "BroadcastUrl": null,
+          "StartDate": "2025-10-28T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235196": {
+        "hash": "996a695deadcf7fa1153cf901865bb4881a07b0a330b1b5947df735eb0f85ca2",
+        "record": {
+          "Id": 2235196,
+          "Number": 122,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235196",
+          "BroadcastUrl": null,
+          "StartDate": "2025-11-04T13:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235197": {
+        "hash": "1c99d5f73ab150caaf3d96de58cf648f6c18d49e7a4e2834e116ed711140384a",
+        "record": {
+          "Id": 2235197,
+          "Number": 122,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235197",
+          "BroadcastUrl": null,
+          "StartDate": "2025-11-04T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235202": {
+        "hash": "352f97fd1fbd081733deb849481d05cf8799ab8561b9b4433c5b3846eb227b8e",
+        "record": {
+          "Id": 2235202,
+          "Number": 128,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235202",
+          "BroadcastUrl": null,
+          "StartDate": "2025-12-09T14:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235203": {
+        "hash": "5e31e01bcc64406ee48d1b057fba3f580d7ca9ead0e986996daee077ac100c29",
+        "record": {
+          "Id": 2235203,
+          "Number": 125,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235203",
+          "BroadcastUrl": null,
+          "StartDate": "2025-11-18T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235224": {
+        "hash": "272457e18ed04f280dbbe71bd2492421a53c3ce27721101fe0da8597d02a98d2",
+        "record": {
+          "Id": 2235224,
+          "Number": 124,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235224",
+          "BroadcastUrl": null,
+          "StartDate": "2025-11-11T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": "הדיון יתקיים בהשתתפות מנכ\"ל חברת החשמל, מאיר שפיגלר",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235230": {
+        "hash": "2e474dc5e84dd3402489359d95d34e10121104e5570e563202fa3498a2ca983a",
+        "record": {
+          "Id": 2235230,
+          "Number": 127,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "יער אילנות, סמוך לקדימה צורן",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235230",
+          "BroadcastUrl": null,
+          "StartDate": "2025-12-07T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235780": {
+        "hash": "d119b9cb9451e4d1a176889b5282b22c638fd91782b1ac034181b0993254a420",
+        "record": {
+          "Id": 2235780,
+          "Number": 117,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235780",
+          "BroadcastUrl": null,
+          "StartDate": "2025-10-28T12:45:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2235781": {
+        "hash": "189ae3008806cc91d9e6f5116f2d04a697dcf10d72414aefbd194591947189b2",
+        "record": {
+          "Id": 2235781,
+          "Number": 125,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2235781",
+          "BroadcastUrl": null,
+          "StartDate": "2025-11-18T14:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2237004": {
+        "hash": "64f36f5e4f95f6ac5df5013972f77102e4f6df44e8c45a8a3d9dc49e89852692",
+        "record": {
+          "Id": 2237004,
+          "Number": 130,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת המדע והטכנולוגיה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2237004",
+          "BroadcastUrl": null,
+          "StartDate": "2025-12-23T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2237006": {
+        "hash": "508b74167371379a395a1b44ae6dbba61b6661eee395b0ed0a84973b1b1cdcca",
+        "record": {
+          "Id": 2237006,
+          "Number": 131,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם נגב (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2237006",
+          "BroadcastUrl": null,
+          "StartDate": "2025-12-30T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2237007": {
+        "hash": "a53c2550d2b4e10f9edf6d5c06e5f5ac41e78b2917c2720c6cc2e39dc7d30e27",
+        "record": {
+          "Id": 2237007,
+          "Number": 128,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2237007",
+          "BroadcastUrl": null,
+          "StartDate": "2025-12-09T12:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2237048": {
+        "hash": "b002ecc1d9c7d005203dc4c16480c7dc35ba7736a5f67059d9d2f50cdf1b7b73",
+        "record": {
+          "Id": 2237048,
+          "Number": 134,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2237048",
+          "BroadcastUrl": null,
+          "StartDate": "2026-01-18T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2238295": {
+        "hash": "4563b88d4507247d12906f17cb0ea8621ca3dd275f883a19a59cd55a437ab913",
+        "record": {
+          "Id": 2238295,
+          "Number": 132,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת העלייה, הקליטה והתפוצות (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2238295",
+          "BroadcastUrl": null,
+          "StartDate": "2026-01-13T11:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2238325": {
+        "hash": "1d5817113f4e872c2272bd11ca50cdabf93880f8fd4cf758b8815557cab29712",
+        "record": {
+          "Id": 2238325,
+          "Number": 132,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכלכלה (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2238325",
+          "BroadcastUrl": null,
+          "StartDate": "2026-01-06T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2238807": {
+        "hash": "a894a2bc3be4ecf45d16843c1aa345250afb5aaeff5b4faed3975ef44c041434",
+        "record": {
+          "Id": 2238807,
+          "Number": 138,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לקידום מעמד האישה ולשוויון מגדרי (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2238807",
+          "BroadcastUrl": null,
+          "StartDate": "2026-02-04T09:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2239096": {
+        "hash": "59d9ae097c239ca6f291e924e48954f307e9b37509f29ba749804927adc93c3a",
+        "record": {
+          "Id": 2239096,
+          "Number": 140,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2239096",
+          "BroadcastUrl": null,
+          "StartDate": "2026-02-15T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2239135": {
+        "hash": "9500d021a1d42addf03d21ac4921f9b7d934edacedbeed44876b60564597cff7",
+        "record": {
+          "Id": 2239135,
+          "Number": 136,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2239135",
+          "BroadcastUrl": null,
+          "StartDate": "2026-01-21T09:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2239632": {
+        "hash": "d71e857448635eae85a04f74b737ed5db6d40531910ff3e424490142c4281887",
+        "record": {
+          "Id": 2239632,
+          "Number": 137,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת העבודה והרווחה (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2239632",
+          "BroadcastUrl": null,
+          "StartDate": "2026-01-26T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2239861": {
+        "hash": "b38f4d9e33f73cdb90634637e95de04751386a0a0a248a77e481a7b853c3f6a6",
+        "record": {
+          "Id": 2239861,
+          "Number": 138,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ירושלים (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2239861",
+          "BroadcastUrl": null,
+          "StartDate": "2026-02-03T13:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2240336": {
+        "hash": "81c9e4e8fc46b5c9445b6f6ff8be2aaa11277dc2335b70be8b3c8efecfe0da0f",
+        "record": {
+          "Id": 2240336,
+          "Number": 141,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לקידום מעמד האישה ולשוויון מגדרי (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2240336",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-09T09:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241339": {
+        "hash": "9e46aab713d7373176f4768e6f9b5c385245f313a805714602329eec66f2f07d",
+        "record": {
+          "Id": 2241339,
+          "Number": 147,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לקידום מעמד האישה ולשוויון מגדרי (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241339",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-12T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241340": {
+        "hash": "26d216fabcd28fcaaada0107bc4db55612b9f874aa007b405adc76fa63a31d06",
+        "record": {
+          "Id": 2241340,
+          "Number": 142,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לקידום מעמד האישה ולשוויון מגדרי (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241340",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-09T11:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241341": {
+        "hash": "ca39f49cb57c1d2a33492a57e5bcf8ea7056d441d8299bda154c6d1abdfcaee0",
+        "record": {
+          "Id": 2241341,
+          "Number": 144,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לקידום מעמד האישה ולשוויון מגדרי (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241341",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-10T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241342": {
+        "hash": "6186c8653cec87f80ae799e62f1b8eb2da91745946586db9ffdf8b3ed6702d99",
+        "record": {
+          "Id": 2241342,
+          "Number": 145,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לקידום מעמד האישה ולשוויון מגדרי (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241342",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-10T12:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241343": {
+        "hash": "338064850ef8f9c699a771f640443903e97de0be0392f48b9b1c159545e7605c",
+        "record": {
+          "Id": 2241343,
+          "Number": 146,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לקידום מעמד האישה ולשוויון מגדרי (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241343",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-10T14:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241345": {
+        "hash": "d85415dac1a453c5f3d130081bd863c4786da29571b933e09e477f2ab845b00c",
+        "record": {
+          "Id": 2241345,
+          "Number": 143,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לקידום מעמד האישה ולשוויון מגדרי (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241345",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-09T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241484": {
+        "hash": "50597c4035f0b17d7be0fd5d024d49562868995ef83e1f94a5eb1636ec181542",
+        "record": {
+          "Id": 2241484,
+          "Number": 148,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לקידום מעמד האישה ולשוויון מגדרי (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241484",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-12T11:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241506": {
+        "hash": "80225dc863520bde50a0e8c5a47d88a8e70e394614381e9b205cb98958a673ee",
+        "record": {
+          "Id": 2241506,
+          "Number": 149,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לביקורת המדינה (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241506",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-15T09:30:00+02:00",
+          "FinishDate": null,
+          "Note": "דיון בפערים בהערכת עלויות לשיפוץ מבני תנועות הנוער",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241507": {
+        "hash": "825d2f5e7d7b076f676f37a4b2f5b71713e6afdbb2041d6a4fb89d8d5e61dabe",
+        "record": {
+          "Id": 2241507,
+          "Number": 152,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לביקורת המדינה (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241507",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-15T11:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241508": {
+        "hash": "57d2b49f7b37766150f5bade8ee36ec125a122587a326877373df6f756bdd2c0",
+        "record": {
+          "Id": 2241508,
+          "Number": 153,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לביקורת המדינה (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241508",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-15T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241509": {
+        "hash": "fd255ee2d99a69ecc22b34399da5b4ac71ce14077a3f5a8b414a79b59afd743e",
+        "record": {
+          "Id": 2241509,
+          "Number": 150,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לביקורת המדינה (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241509",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-15T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241512": {
+        "hash": "0f74300fda10ded7087de85e70970c5e2516557a7f996e01de6d0e9124db1c03",
+        "record": {
+          "Id": 2241512,
+          "Number": 155,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241512",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-16T12:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241513": {
+        "hash": "98a47c7f06c2424342587ae4f86124199f30aa352904ea4fe16417d7a171b9d8",
+        "record": {
+          "Id": 2241513,
+          "Number": 151,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לביקורת המדינה (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241513",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-15T10:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241688": {
+        "hash": "31ede87be46ed77140df1e0c31a9db5536ea02ca7ec5f8c0c88cee983ce4baff",
+        "record": {
+          "Id": 2241688,
+          "Number": 154,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241688",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-16T11:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241689": {
+        "hash": "8816a2153a50709ea2290661d7c45e3e7ae2f640adb51ba89dbc8073ef74d0f3",
+        "record": {
+          "Id": 2241689,
+          "Number": 156,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם שפרינצק (קומה 1, אגף הסיעות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241689",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-17T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241690": {
+        "hash": "7dc873f542961f38e7eb1e6c61ee9d677d6d496ed368cfe4aed5537617c894f9",
+        "record": {
+          "Id": 2241690,
+          "Number": 160,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241690",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-17T12:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241691": {
+        "hash": "a2c6a4fef767407c28d804b80da6614fc77e4df6c0ffcb1d205b3650e6694b27",
+        "record": {
+          "Id": 2241691,
+          "Number": 158,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם שפרינצק (קומה 1, אגף הסיעות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241691",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-17T11:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241692": {
+        "hash": "c0b8797fcb668ad313e6d22ef536e2582c4c9d07a1d49d89b41f1ed607ca4fd6",
+        "record": {
+          "Id": 2241692,
+          "Number": 159,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם שפרינצק (קומה 1, אגף הסיעות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241692",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-17T12:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241693": {
+        "hash": "cbbb5816a3efaa0aa231b8616696e5369edfec148913e1efe7fa3ed1c31ee694",
+        "record": {
+          "Id": 2241693,
+          "Number": 157,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם שפרינצק (קומה 1, אגף הסיעות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241693",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-17T10:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241694": {
+        "hash": "5c4b6f4bc32288cf83358d2fdd39636b2be4e6b0807d148cd087798f06450a36",
+        "record": {
+          "Id": 2241694,
+          "Number": 161,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241694",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-17T13:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241696": {
+        "hash": "f9d09102734287db0f8b23531adf361a67d55a630023afb1184a06feb6d6529a",
+        "record": {
+          "Id": 2241696,
+          "Number": 165,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241696",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-18T09:00:00+02:00",
+          "FinishDate": null,
+          "Note": "ייתכנו הצבעות",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241702": {
+        "hash": "c3c9275bc150b90958f132ccd6f39c1e68c28da850780d77619bf64fa8cfea4c",
+        "record": {
+          "Id": 2241702,
+          "Number": 163,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241702",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-17T14:10:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241822": {
+        "hash": "09a4e354f380099ac626e160924d4d130ce4c7839cf46b441f172fb499ddac37",
+        "record": {
+          "Id": 2241822,
+          "Number": 162,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241822",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-17T14:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241826": {
+        "hash": "727f3e583ea87a74a5f9443e1f6941bbc4a96e9633082ed0bbaaf99f387c3b4f",
+        "record": {
+          "Id": 2241826,
+          "Number": 164,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241826",
+          "BroadcastUrl": null,
+          "StartDate": "2026-03-17T15:50:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2241963": {
+        "hash": "df3deef0ff5f0b1dd894a7f11afe3c115c32d0cf21c46f48090dc13501836490",
+        "record": {
+          "Id": 2241963,
+          "Number": 166,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2241963",
+          "BroadcastUrl": null,
+          "StartDate": "2026-04-20T11:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2242579": {
+        "hash": "294871509d9904a1c81251a74f9806f720eacbf844567bf5b5da4dce682afb29",
+        "record": {
+          "Id": 2242579,
+          "Number": 167,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת המדע והטכנולוגיה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2242579",
+          "BroadcastUrl": null,
+          "StartDate": "2026-05-12T14:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2242581": {
+        "hash": "824a158777fc5c8cdf280d6a265e8c644ee67e4f67aefd8d8443be0b2bbda703",
+        "record": {
+          "Id": 2242581,
+          "Number": 172,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת המדע והטכנולוגיה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2242581",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-14T10:00:00+03:00",
+          "FinishDate": null,
+          "Note": "הצגת קולות קוראים",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2242582": {
+        "hash": "a871a573cdd93b6f7284a0eea19e0c7adeac574419817f15d9425de65cfb76ca",
+        "record": {
+          "Id": 2242582,
+          "Number": 169,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה למאבק בשימוש בסמים ובאלכוהול (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2242582",
+          "BroadcastUrl": null,
+          "StartDate": "2026-05-26T11:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2242667": {
+        "hash": "66dd90b1d3057ec62f4bf971d26f383beabfd18fad6a7c2ea8d99be0126e485f",
+        "record": {
+          "Id": 2242667,
+          "Number": 177,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת המדע והטכנולוגיה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2242667",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-14T12:20:00+03:00",
+          "FinishDate": null,
+          "Note": "הצגת קול קורא",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2242668": {
+        "hash": "b3221d30a379d6e6d567aaa22511ed57c0442b31838502defdcc90a8c1983416",
+        "record": {
+          "Id": 2242668,
+          "Number": 168,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה למאבק בשימוש בסמים ובאלכוהול (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2242668",
+          "BroadcastUrl": null,
+          "StartDate": "2026-05-13T08:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2242669": {
+        "hash": "1540877ee184b1c09cc47b94366821730251fc5e9f4845871da9a1ef5303d1cb",
+        "record": {
+          "Id": 2242669,
+          "Number": 176,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת המדע והטכנולוגיה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2242669",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-14T12:00:00+03:00",
+          "FinishDate": null,
+          "Note": "הצגת קול קורא",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2243132": {
+        "hash": "3a6cad97095302dba5eeeaab620c428358fa1a0243feb4551c3e7659a2cc3b24",
+        "record": {
+          "Id": 2243132,
+          "Number": 173,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת המדע והטכנולוגיה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2243132",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-14T10:30:00+03:00",
+          "FinishDate": null,
+          "Note": "הצגת קולות קוראים",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2243133": {
+        "hash": "568b8eca6fa9a85e0e40a0b6c03a4b89c428fcadead87918f9937247803401c4",
+        "record": {
+          "Id": 2243133,
+          "Number": 174,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת המדע והטכנולוגיה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2243133",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-14T11:00:00+03:00",
+          "FinishDate": null,
+          "Note": "הצגת קול קורא",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2243136": {
+        "hash": "628ceb7b82437abd3739443b92439a282300e8ed39ed21f6e9bcec62fcb870ed",
+        "record": {
+          "Id": 2243136,
+          "Number": 175,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת המדע והטכנולוגיה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2243136",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-14T11:30:00+03:00",
+          "FinishDate": null,
+          "Note": "הצגת קול קורא",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2243138": {
+        "hash": "76ae6c91c9665033072fbb27db4591e0f3a7497e4361c607f4996a0a12a84d69",
+        "record": {
+          "Id": 2243138,
+          "Number": 171,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה למאבק בשימוש בסמים ובאלכוהול (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2243138",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-09T13:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2243139": {
+        "hash": "98ccee124ccb6b6059bc9d4190a6f9afb5fbcafbb974e44b69a9f58c02a42be8",
+        "record": {
+          "Id": 2243139,
+          "Number": 178,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת המדע והטכנולוגיה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2243139",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-14T12:30:00+03:00",
+          "FinishDate": null,
+          "Note": "הצגת קול קורא",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2243810": {
+        "hash": "a1b73b2aac05aeb6ed7f09603df188462733d601c1448ea079279e8cc191f27a",
+        "record": {
+          "Id": 2243810,
+          "Number": 170,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה למאבק בשימוש בסמים ובאלכוהול (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2243810",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-09T12:50:00+03:00",
+          "FinishDate": null,
+          "Note": "הצגת קול קורא",
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2244207": {
+        "hash": "8c9e87551a5bb5547933e8e3f5fd9034418c694eda8a5a68da397e6d8f41d2e0",
+        "record": {
+          "Id": 2244207,
+          "Number": 179,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2244207",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-21T10:30:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2244208": {
+        "hash": "68ed2a8aeefca7cfb18d714f97faddb590cffdd854ea049835f335cb79bea5ae",
+        "record": {
+          "Id": 2244208,
+          "Number": 180,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2244208",
+          "BroadcastUrl": null,
+          "StartDate": "2026-06-21T13:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2245035": {
+        "hash": "15dc98fb336a767c50e1873e2d037c5fc6fba7158e65aa523b9cc0da027a5ada",
+        "record": {
+          "Id": 2245035,
+          "Number": 182,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לביקורת המדינה (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2245035",
+          "BroadcastUrl": null,
+          "StartDate": "2026-07-08T10:00:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
+      "2245036": {
+        "hash": "e0d3792b5ff1e9b098be9c3fffbd335e938949ae846518dd01c347adeb42c940",
+        "record": {
+          "Id": 2245036,
+          "Number": 182,
+          "KnessetNum": 25,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4205,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לביקורת המדינה (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2245036",
+          "BroadcastUrl": null,
+          "StartDate": "2026-07-08T10:10:00+03:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-07T17:15:00+02:00"
+        }
+      },
       "2052513": {
         "hash": "0e5aa340de41058744f10d14cd5e7a132a414eecfb05ba24f173f41a7b553351",
         "record": {
@@ -7346,1766 +9106,6 @@
           "FinishDate": "1971-01-22T12:30:00+02:00",
           "Note": "השגות לתיקון לתקנון הכנסת ולפרק הצעות לסדר היום; שונות; תיקון סעיף 24 של תקנון הכנסת",
           "LastUpdatedDate": "2026-12-07T14:32:46.457+02:00"
-        }
-      },
-      "2036964": {
-        "hash": "72cb592a8ef70a16838304a6410aede20138ab11e1653a46c2a665eaae40c494",
-        "record": {
-          "Id": 2036964,
-          "Number": 81,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036964",
-          "BroadcastUrl": null,
-          "StartDate": "1971-01-19T08:30:00+02:00",
-          "FinishDate": "1971-01-19T10:20:00+02:00",
-          "Note": "מכתבו של חבר-הכנסת ביבי בדבר מחיקת דברי חבר-הכנסת מפרוטוקול הכנסת כאשר חזר בו מדבריו; קביעת הזמן לדיון בהסתייגויות על תקציב נשיא המדינה והכנסת; קביעת הזמן לדיון בסקירות השרים על פעולות משרדיהם; קביעת הזמן לדיון על הנושא \"מצב מוסדות ההשכלה הגבוהה\" (בעקבות הצעות לסדר-היום של חברי הכנסת א. כץ ו-ר. ארזי); קביעת הזמן לדיון על הנושא: \"בעיית השידורים המסחריים בטלוויזיה\" (בעקבות הצעה לסדר-היום של חבר הכנסת א. אבנרי); שאילתה של חבר-הכנסת אנקוריון בדבר המשך הדיון בדו\"ח של ועדת אונא בעניין חברי הכנסת שהם ע",
-          "LastUpdatedDate": "2026-12-07T14:31:27.607+02:00"
-        }
-      },
-      "2248054": {
-        "hash": "fd4d6e533f8cb77011737a787fa22b335f0cb1f387c87d047fc67258bce42709",
-        "record": {
-          "Id": 2248054,
-          "Number": 12,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4288,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248054",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-07T11:25:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-07T14:30:33.95+02:00"
-        }
-      },
-      "2036963": {
-        "hash": "c8e40b0b50ce3b735953ec99aaba1d8c5d385a4c9087ecf7fbeb22ebf78afdd3",
-        "record": {
-          "Id": 2036963,
-          "Number": 80,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036963",
-          "BroadcastUrl": null,
-          "StartDate": "1971-01-12T08:30:00+02:00",
-          "FinishDate": "1971-01-12T10:15:00+02:00",
-          "Note": "השגות לתיקון התקנון - פרק הצעות לסדר-היום; קביעת הוועדה שתדון בהצעה לסדר-היום של חבר-הכנסת א. ורדיגר על: \"דאגתנו לשלומם של הישראלים שבשבי האויב\"; קביעת הוועדה שתדון בהצעה לסדר-היום של חבר-הכנסת ז. המר על: \"ימי פגרה לבילוי עממי. למניעת חילול שבת\"; קביעת הזמן לדיון בסקירת שר הסעד, מר מ, חזני. על פעולות משרדו; שונות",
-          "LastUpdatedDate": "2026-12-07T14:27:10.41+02:00"
-        }
-      },
-      "2036962": {
-        "hash": "2196f57f6d7b0bf0b98e70ff37f186771ebd582b985fcb2d45f76b8ef9728f2f",
-        "record": {
-          "Id": 2036962,
-          "Number": 79,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036962",
-          "BroadcastUrl": null,
-          "StartDate": "1971-01-07T12:00:00+02:00",
-          "FinishDate": "1971-01-07T13:15:00+02:00",
-          "Note": "דיון בהצעת תקציב הכנסת לשנת הכספים 1971-72; החלפת דעות בעניין הנוהל בדיוני תקציב הכנסת",
-          "LastUpdatedDate": "2026-12-07T14:24:00.917+02:00"
-        }
-      },
-      "2036961": {
-        "hash": "805943f9ce03574aef5c33dab1172ba7e41254a7baccc6610945a835d04b6b21",
-        "record": {
-          "Id": 2036961,
-          "Number": 78,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036961",
-          "BroadcastUrl": null,
-          "StartDate": "1971-01-05T08:30:00+02:00",
-          "FinishDate": "1971-01-05T10:00:00+02:00",
-          "Note": "השגות לתיקון תקנון הכנסת ולפרק הצעות לסדר היום; סדרי ישיבות הכנסת בשבוע הבא; שונות",
-          "LastUpdatedDate": "2026-12-07T14:16:04.36+02:00"
-        }
-      },
-      "2036960": {
-        "hash": "5ba15e620925191aeda9b6e043918aba9aa4c0a7f8d0d9e134b11b598b8ab3f5",
-        "record": {
-          "Id": 2036960,
-          "Number": 77,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036960",
-          "BroadcastUrl": null,
-          "StartDate": "1971-01-04T15:30:00+02:00",
-          "FinishDate": "1971-01-04T15:45:00+02:00",
-          "Note": "אישור סופי של הנוסח לסדרי הדיון בתקציב, בפעולות המשרדים ובמדיניותם",
-          "LastUpdatedDate": "2026-12-07T14:14:35.413+02:00"
-        }
-      },
-      "2036959": {
-        "hash": "7eb65894aef21367941827f8e4b24620ed8206e81acbed20edfe3dce37d31c35",
-        "record": {
-          "Id": 2036959,
-          "Number": 76,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036959",
-          "BroadcastUrl": null,
-          "StartDate": "1971-01-03T12:15:00+02:00",
-          "FinishDate": "1971-01-03T14:15:00+02:00",
-          "Note": "בקשת חברת הכנסת רזיאל - נאור לדון מחדש על פירוש סעיף 122; השגות לתיקון תקנון הכנסת ולתיקון פרק הצעות לסדר היום; מכתבו של חבר הכנסת המר בשאלת הקמת ועדה לטיפול בעניין יהודי ברית המועצות; מכתבו של חבר הכנסת מ. נסים בדבר מתן תשובת שר במכתב, בדיון בהצעות חוק של חברי הכנסת; סדרי הדיון בתקציב משרד הבטחון; סימן ב\\ הדיון בפעולות המשרדים ובמדיניותם; שחרור הצעת חוק התקציב לשנת 1971-72 מחובת ההנחה על שולחן הכנסת יומיים לפני הקריאה הראשונה",
-          "LastUpdatedDate": "2026-12-07T14:02:31.387+02:00"
-        }
-      },
-      "2036958": {
-        "hash": "af5b03c01836a9165e425f6c6acbfd7685e64015719b40c9611109c6648eb11f",
-        "record": {
-          "Id": 2036958,
-          "Number": 75,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036958",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-29T15:00:00+02:00",
-          "FinishDate": "1970-12-29T16:10:00+02:00",
-          "Note": "מועד ההצבעה על הצעת אי - אמון. אם תוגש בסיום הדיון המדיני שיתקיים במליאת הכנסת ביום א' בטבת, התשל\"א 29.12.70",
-          "LastUpdatedDate": "2026-12-07T13:46:37.55+02:00"
-        }
-      },
-      "2247847": {
-        "hash": "2a69a7701ceb5e0f70532b525c20da005f70979c5f94873d298f632d5b0ca259",
-        "record": {
-          "Id": 2247847,
-          "Number": 10,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247847",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-01T13:30:00+02:00",
-          "FinishDate": "2026-12-01T14:30:00+02:00",
-          "Note": "- ישיבה משותפת עם הוועדה המיוחדת לפיקוח על חיזוק הנגב והגליל",
-          "LastUpdatedDate": "2026-12-07T13:22:42.25+02:00"
-        }
-      },
-      "2248030": {
-        "hash": "e31a9fce3d5de6d3211ed00fec7e8ee9e6fbbbd71fca2766d42045c07291c928",
-        "record": {
-          "Id": 2248030,
-          "Number": 13,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248030",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-07T09:30:00+02:00",
-          "FinishDate": "2026-12-07T12:30:00+02:00",
-          "Note": null,
-          "LastUpdatedDate": "2026-12-07T13:07:13.81+02:00"
-        }
-      },
-      "2036957": {
-        "hash": "cedb5b3de7171c5257fe84be4fbb9a9c68962ae54d5e27d784962d80dd9864d7",
-        "record": {
-          "Id": 2036957,
-          "Number": 74,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036957",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-29T08:30:00+02:00",
-          "FinishDate": "1970-12-29T11:10:00+02:00",
-          "Note": "סימן ב\\ הדיון בפעולות המשרדים ובמדיניותם",
-          "LastUpdatedDate": "2026-12-07T11:59:59.29+02:00"
-        }
-      },
-      "2036956": {
-        "hash": "9b7b6e0c49ddc73d51fffc3a3adb859bbe97d8eeb137bc3546aaf5b3cb42c881",
-        "record": {
-          "Id": 2036956,
-          "Number": 73,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036956",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-28T15:30:00+02:00",
-          "FinishDate": "1970-12-28T16:00:00+02:00",
-          "Note": "מועד פתיחת ישיבת הכנסת מחר יום ג', א' בטבת, התשל\"א-19.12.70; סדרי הדיון בהודעת סיעת המרכז החפשי להביע אי אמון לממשלה; קביעת הזמן לדיון בהודעת הממשלה; שחרור חוק להארכת תוקף של תקנות שעת חירום (השטחים המוחזקים על ידי צה\"ל, שיפוט בעבירות ועזרה משפטית ), מחובת הנחה על שלחן הכנסת, לפני הקריאה השנייה והשלישית",
-          "LastUpdatedDate": "2026-12-07T11:55:10.643+02:00"
-        }
-      },
-      "2036955": {
-        "hash": "6fffcba16096b4b91b0ad10646661a1a9657c9f15e2cc4fa8031d5db33077ed1",
-        "record": {
-          "Id": 2036955,
-          "Number": 72,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036955",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-27T14:30:00+02:00",
-          "FinishDate": "1970-12-27T16:50:00+02:00",
-          "Note": "מועד פתיחת ישיבות הכנסת בימי ד' בשבוע; סדרי דיון בתקציב השנתי, בפעולת המשרדים ובמדיניותם; שונות",
-          "LastUpdatedDate": "2026-12-07T11:53:59.853+02:00"
-        }
-      },
-      "2036954": {
-        "hash": "2e6ae675b7005d10a0ba3a8cad370177fedccd31252c52bdac2f773f1485a2f8",
-        "record": {
-          "Id": 2036954,
-          "Number": 71,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036954",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-25T11:00:00+02:00",
-          "FinishDate": "1970-12-25T11:30:00+02:00",
-          "Note": "אשור הצעת יושב ראש הכנסת לכנוסה של הכנסת לישיבה מיוחדת; אשור הצעת יושב ראש הכנסת לכנוסה של הכנסת לישיבה מיוחדת",
-          "LastUpdatedDate": "2026-12-07T11:46:25.957+02:00"
-        }
-      },
-      "2036953": {
-        "hash": "11d325ed12b19ee367d7730ee14303d03c4b009be4b1865f15bf0926752412ea",
-        "record": {
-          "Id": 2036953,
-          "Number": 70,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036953",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-22T08:30:00+02:00",
-          "FinishDate": "1970-12-22T10:20:00+02:00",
-          "Note": "דחיית הדיון בחוק שכר חברי-הכנסת, התשל\"א-1970; המשך הדיון בסדרי הדיון בתקציב השנתי בפעולות המשרדים ובמדיניותם; הקצבת זמן לדיון בסקירת שר הבריאות על פעולות משרדו; קביעת הוועדה שתדון בחוק הסעד המשפטי, התשל\"א-1970",
-          "LastUpdatedDate": "2026-12-07T11:45:09.957+02:00"
-        }
-      },
-      "2036952": {
-        "hash": "518a6780d72fc83775b05b40dfe61afa0da0c27d78047bc77a429d7f4bfa117d",
-        "record": {
-          "Id": 2036952,
-          "Number": 69,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036952",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-20T16:30:00+02:00",
-          "FinishDate": "1970-12-20T17:00:00+02:00",
-          "Note": "הפסקת הישיבה",
-          "LastUpdatedDate": "2026-12-07T11:21:42.573+02:00"
-        }
-      },
-      "2036951": {
-        "hash": "91cc05be06e22c143ff52e46460449bd2a7c800c2780106f17d93e13f095d3c8",
-        "record": {
-          "Id": 2036951,
-          "Number": 68,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036951",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-16T12:00:00+02:00",
-          "FinishDate": "1970-12-16T12:30:00+02:00",
-          "Note": "סדרי הדיון בהודעת סגן ראש הממשלה. מר י. אלון בדבר גודל יהודי בריה המועצות. עם פתיחת המשפט בלנינגרד",
-          "LastUpdatedDate": "2026-12-07T11:18:08.17+02:00"
-        }
-      },
-      "2036950": {
-        "hash": "c50d2b39560f3aec4adda78de11ed6d160f6502b7dae6841a4e52e76379c1341",
-        "record": {
-          "Id": 2036950,
-          "Number": 67,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036950",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-15T08:30:00+02:00",
-          "FinishDate": "1970-12-15T10:00:00+02:00",
-          "Note": "חוק שכר חברי-הכנסת, התשל\"א-1971",
-          "LastUpdatedDate": "2026-12-07T11:17:05.043+02:00"
-        }
-      },
-      "2176072": {
-        "hash": "213199779416e34cc66bc2fdf2e96982ee6e3df88fc8d169732e9cf62db5069c",
-        "record": {
-          "Id": 2176072,
-          "Number": 30,
-          "KnessetNum": 6,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 2954,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2176072",
-          "BroadcastUrl": null,
-          "StartDate": "1967-07-25T19:15:00+03:00",
-          "FinishDate": "1967-07-25T20:30:00+03:00",
-          "Note": "פקודת הנזיקין; שונות",
-          "LastUpdatedDate": "2026-12-07T11:10:16.38+02:00"
-        }
-      },
-      "2036949": {
-        "hash": "67a91025b18f9e70e81f72e031146d6b3f34af7d9986b85082d882e1f6374f9f",
-        "record": {
-          "Id": 2036949,
-          "Number": 66,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036949",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-13T14:30:00+02:00",
-          "FinishDate": "1970-12-13T16:30:00+02:00",
-          "Note": "המשך הדיון בהצעת יו\"ר הוועדה לסדרי הדיון בתקציב השנתי, בפעולות המשרדים ובמדיניותם",
-          "LastUpdatedDate": "2026-12-07T11:09:30.653+02:00"
-        }
-      },
-      "2034392": {
-        "hash": "bd65b26d00ecae8b4c6b0166b7dc8011ced4438970986eff407bac7065700179",
-        "record": {
-          "Id": 2034392,
-          "Number": 179,
-          "KnessetNum": 6,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 373,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034392",
-          "BroadcastUrl": null,
-          "StartDate": "1968-03-11T10:45:00+02:00",
-          "FinishDate": "1968-03-11T13:30:00+02:00",
-          "Note": "הפעלת מוסדות המדינה לאיסוף ראיות נגד נאצים - הצעה לסדר היום של חבר הכנסת האוזנר; סיכומי ועדת המשנה לנוסח חדש: פקודת הנזיקין; סיכומי ועדת המשנה לנוסח חדש: פקודת סדרי הדין (התיצבות היועץ המשפטי לממשלה)",
-          "LastUpdatedDate": "2026-12-07T11:06:18.607+02:00"
-        }
-      },
-      "2248046": {
-        "hash": "cef890fc5890b1f2c6ec75dca4f34311cc577c45e20e6e8520a78b8cd0103dd8",
-        "record": {
-          "Id": 2248046,
-          "Number": 10,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4294,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת החוקה, חוק ומשפט (קומה 1, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248046",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-07T09:15:00+02:00",
-          "FinishDate": null,
-          "Note": "הכנה לקריאה שנייה ושלישית\nהנמקת הסתייגויות והצבעות",
-          "LastUpdatedDate": "2026-12-07T10:51:28.45+02:00"
-        }
-      },
-      "2036947": {
-        "hash": "c9c18d30501dc5253ae1c572b930f1fae84fe1e9538326b7c41fb087f0b626d7",
-        "record": {
-          "Id": 2036947,
-          "Number": 64,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036947",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-08T15:45:00+02:00",
-          "FinishDate": "1970-12-08T16:00:00+02:00",
-          "Note": "סדרי הדיון בהודעת סגן ראש הממשלה בדבר השבתת בתי הספר העל-יסודיים",
-          "LastUpdatedDate": "2026-12-07T10:07:59.817+02:00"
-        }
-      },
-      "2036946": {
-        "hash": "ac09f8b958df3d452415665f6186156664465093d4952f541a59ca57c50bb14b",
-        "record": {
-          "Id": 2036946,
-          "Number": 63,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036946",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-08T08:30:00+02:00",
-          "FinishDate": "1970-12-08T10:30:00+02:00",
-          "Note": "בחירת ועדת משנה אשר תדון בתקציב הכנסת לשנת הכספים 1971/72; הקצבת זמן לדיון בהודעת שר התחבורה בעניין המלצות ועדת חקירה בדבר התאונה בלוד ודרכי ביצוען; הרכב הוועדה המשותפת שתדון בהצעה לסדר-היום של חבר-הכנסת ש. לוין על: הקיצוץ בשעות הלימודים בבית הספר היסודי ובחטיבות הביניים; סדרי דיון בתקציב השנתי בפעולות המשרדים ובמדיניותם; קביעת הוועדה לדיון בהצעה לסדר-היום של חבר-הכנסת מ בגין על: הקמת קריות עם תושבים יהודים בערי ארץ-ישראל; קביעת הוועדה לדיון בהצעה לסדר-היום של חבר-הכנסת ש. י. גרוס על: בידור קלוק",
-          "LastUpdatedDate": "2026-12-07T10:06:09.857+02:00"
-        }
-      },
-      "2036945": {
-        "hash": "e2e0ab12ec5ce4e65d073a873d45660a939866def5a3f684f50a71cac84f1f1c",
-        "record": {
-          "Id": 2036945,
-          "Number": 62,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036945",
-          "BroadcastUrl": null,
-          "StartDate": "1970-12-01T08:30:00+02:00",
-          "FinishDate": "1970-12-01T10:15:00+02:00",
-          "Note": "חלוקת הצעות לסדר היום והצעות חוק פרטיות במושב השני של הכנסת השביעית, התשל\"א; סדרי דיון בתקציב השנתי בפעולות המשרדים ובמדיניותם; קביעת הוועדה שתדון בחוק שירות המדינה (משמעת) (תיקון מס' 2)",
-          "LastUpdatedDate": "2026-12-07T09:52:45.053+02:00"
-        }
-      },
-      "2036944": {
-        "hash": "f317c654eee40fce45be4bd1b91c6618bbaff99336d32c6b6a928d2c9dacc2bb",
-        "record": {
-          "Id": 2036944,
-          "Number": 61,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036944",
-          "BroadcastUrl": null,
-          "StartDate": "1970-11-30T15:30:00+02:00",
-          "FinishDate": "1970-11-30T16:00:00+02:00",
-          "Note": "קביעת הזמן לדיון בחוק לעידוד השקעות הון (תיקון מס' 2)",
-          "LastUpdatedDate": "2026-12-07T09:50:20.06+02:00"
-        }
-      },
-      "2036943": {
-        "hash": "41c86c07f4e9437da91a185580cbad50bddec5d89aec212ba1aeed4c4bd43cc9",
-        "record": {
-          "Id": 2036943,
-          "Number": 60,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036943",
-          "BroadcastUrl": null,
-          "StartDate": "1970-11-24T08:30:00+02:00",
-          "FinishDate": "1970-11-24T10:50:00+02:00",
-          "Note": "הודעה של חבר הכנסת שלא השתתף בהצבעה אף שסיעתו השתתפה בה; הצעה לקיים דיון בדבר מועד התחלת ישיבות הכנסת ביום ד' בשבוע; חלוקת הצעות לסדר היום והצעות חוק פרטיות בין הסיעות; ערעוריו של חבר הכנסת א. שוסטק על החלטת יושב ראש הכנסת והסגנים שלא הכירו בדחיפות הצעותיו לסדר היום; פרסום ב\"ארץ\" בדבר הצעה להפריד הדיון בתקציבי משרדי הממשלה מהדיון על מדיניותם",
-          "LastUpdatedDate": "2026-12-07T09:35:26.81+02:00"
-        }
-      },
-      "2036942": {
-        "hash": "6835e343a09322c582c6e78d0a339779f8be0e879101453b1bd72d165b0344d6",
-        "record": {
-          "Id": 2036942,
-          "Number": 59,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036942",
-          "BroadcastUrl": null,
-          "StartDate": "1970-11-17T08:30:00+02:00",
-          "FinishDate": "1970-11-17T10:25:00+02:00",
-          "Note": "המשך הדיון בסדרי הדיון בתקציב; תקנון הכנסת -סיום הדיון בפרק הצעות לסדר היום",
-          "LastUpdatedDate": "2026-12-07T09:33:56.683+02:00"
-        }
-      },
-      "2036941": {
-        "hash": "d8e75f9cd32ef012cb89205b8ab7c4e42b654cea393c5dee11f8b66925c91a0e",
-        "record": {
-          "Id": 2036941,
-          "Number": 58,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036941",
-          "BroadcastUrl": null,
-          "StartDate": "1970-11-10T09:00:00+02:00",
-          "FinishDate": "1970-11-10T10:00:00+02:00",
-          "Note": "אישור החלטת יו\"ר הכנסת והסגנים על סדרי עבודת הכנסת בשבוע חג החנוכה; סדרי הדיון בתקציב; קביעת זמן לדיון בהודעת ראש הממשלה על המצב המדיני והבטחוני; קביעת זמן לדיון על שביתת המורים כבתי הספר העל יסודיים בעקבות הצעות לסדר היום של חברי הכנסת כץ, אביזוהר ואבנרי; תקנון הכנסת (תיקון)",
-          "LastUpdatedDate": "2026-12-07T09:32:02.833+02:00"
-        }
-      },
-      "2036940": {
-        "hash": "0d5ce303c8ec881018c123cec1cbf4996606c9f8139434c8bd7ad1be0f73af7c",
-        "record": {
-          "Id": 2036940,
-          "Number": 57,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036940",
-          "BroadcastUrl": null,
-          "StartDate": "1970-11-03T12:00:00+02:00",
-          "FinishDate": "1970-11-03T12:35:00+02:00",
-          "Note": "חוק לתיקון פקודת הסמים (מס' 3); ערעורו של ח\"כ א. חביבי על אי הכרה בדחיפות הצעתו לסדר היום",
-          "LastUpdatedDate": "2026-12-07T09:29:47.487+02:00"
-        }
-      },
-      "2036939": {
-        "hash": "a474a986c4618a58037515886e8617b49b041394d97bb039532cdbb7fa4d37ee",
-        "record": {
-          "Id": 2036939,
-          "Number": 56,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036939",
-          "BroadcastUrl": null,
-          "StartDate": "1970-11-02T16:15:00+02:00",
-          "FinishDate": "1970-11-02T16:45:00+02:00",
-          "Note": "חוק אגדות מדינת ישראל (מלווה הפיתוח- הוצאה חמישית); חוק אגרות מדינת ישראל (הנפק שליטי להשקעה פיתוח); חוק ניירות ערך (תיקון מס' 2)",
-          "LastUpdatedDate": "2026-12-07T09:27:48.517+02:00"
-        }
-      },
-      "2248045": {
-        "hash": "c62d1e8a2d6b8e7489187899873cba875bc22d0105776cc7848d9ae202d143a2",
-        "record": {
-          "Id": 2248045,
-          "Number": 8,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4298,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הפנים והגנת הסביבה (קומה 1, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248045",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-07T09:15:00+02:00",
-          "FinishDate": null,
-          "Note": "הכנה לקריאה שנייה ושלישית\nבקשה לדיון מחדש - רביזיה",
-          "LastUpdatedDate": "2026-12-07T09:21:36.69+02:00"
-        }
-      },
-      "2248014": {
-        "hash": "8647cec1fecb03a70558c8d1793afd6cb40c840e48e155c60f9b798f8c2bf287",
-        "record": {
-          "Id": 2248014,
-          "Number": 9,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4294,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת החוקה, חוק ומשפט (קומה 1, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248014",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-06T09:15:00+02:00",
-          "FinishDate": null,
-          "Note": "הכנה לקריאה שנייה ושלישית - הנמקת הסתייגויות והצבעות ",
-          "LastUpdatedDate": "2026-12-07T09:16:24.2+02:00"
-        }
-      },
-      "2036938": {
-        "hash": "3fe3e26924abed2efb289a63af0ea31ca528b54734c3f48475030b516cb97084",
-        "record": {
-          "Id": 2036938,
-          "Number": 55,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036938",
-          "BroadcastUrl": null,
-          "StartDate": "1970-11-01T11:00:00+02:00",
-          "FinishDate": "1970-11-01T13:25:00+02:00",
-          "Note": "תקנון הכנסת - סיום הדיון בפרק הצעות לסדר היום",
-          "LastUpdatedDate": "2026-12-07T09:14:10.807+02:00"
-        }
-      },
-      "2248009": {
-        "hash": "319867afe14ae71d67d73ce4f8edf060569aec37b32781a798818afb8bb292e0",
-        "record": {
-          "Id": 2248009,
-          "Number": 7,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4298,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הפנים והגנת הסביבה (קומה 1, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248009",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-06T09:15:00+02:00",
-          "FinishDate": null,
-          "Note": "הכנה לקריאה שנייה ושלישית - הנמקת הסתייגויות והצבעות ",
-          "LastUpdatedDate": "2026-12-07T08:57:30.7+02:00"
-        }
-      },
-      "2036937": {
-        "hash": "0d8fc0105eecbaa015f0844f1352017ccc96b934b40267c8adca0efae91a9ad6",
-        "record": {
-          "Id": 2036937,
-          "Number": 54,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036937",
-          "BroadcastUrl": null,
-          "StartDate": "1970-10-11T15:00:00+02:00",
-          "FinishDate": "1970-10-11T17:15:00+02:00",
-          "Note": "תיקון לתקנות הכנסת-פרק הצעות לסדר היום",
-          "LastUpdatedDate": "2026-12-07T08:55:21.263+02:00"
-        }
-      },
-      "2036936": {
-        "hash": "af29b9dadb084fab1cc79e155f6125c25e70f8867814db7fa1c51f7677d46a03",
-        "record": {
-          "Id": 2036936,
-          "Number": 53,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036936",
-          "BroadcastUrl": null,
-          "StartDate": "1970-10-05T15:00:00+02:00",
-          "FinishDate": "1970-10-05T17:30:00+02:00",
-          "Note": "תקנון הכנסת (תיקון)",
-          "LastUpdatedDate": "2026-12-07T08:22:57.18+02:00"
-        }
-      },
-      "2248015": {
-        "hash": "4f916b0c5473d4be34616b2abea4a4877d173f1a4fba1ffc94df77cc3834414d",
-        "record": {
-          "Id": 2248015,
-          "Number": 11,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4288,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248015",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-06T10:00:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-06T14:56:31.457+02:00"
-        }
-      },
-      "2036935": {
-        "hash": "a70e572a79d7ee7a4563d9ea1a71256058f97013e677b23494e778934a1c3f1d",
-        "record": {
-          "Id": 2036935,
-          "Number": 52,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036935",
-          "BroadcastUrl": null,
-          "StartDate": "1970-09-27T11:00:00+02:00",
-          "FinishDate": null,
-          "Note": "ממלא מקום של יושב ראש הכנסת",
-          "LastUpdatedDate": "2026-12-03T14:48:06.24+02:00"
-        }
-      },
-      "2036934": {
-        "hash": "ba31c94799742caa45f25bbf91b90655a97de09576a86fc75a66197855ed2a68",
-        "record": {
-          "Id": 2036934,
-          "Number": 51,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036934",
-          "BroadcastUrl": null,
-          "StartDate": "1970-09-01T08:00:00+03:00",
-          "FinishDate": "1970-09-01T09:00:00+03:00",
-          "Note": "הודעת חבר הכנסת מ. נסים; כנוס הוועדה לחוק מבקר המדינה (תיקון מס' 5) (האומבודסמן) בפגרה; סדרי הדיון בהודעת הממשלה על צירוף שר ושינויים בחלוקת הפקידים",
-          "LastUpdatedDate": "2026-12-03T14:46:31.177+02:00"
-        }
-      },
-      "2036933": {
-        "hash": "b3af58ab8e5d21787772f9cd85ce4bb9ab285cc22442a2f172efe54419b78664",
-        "record": {
-          "Id": 2036933,
-          "Number": 50,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036933",
-          "BroadcastUrl": null,
-          "StartDate": "1970-08-24T09:30:00+03:00",
-          "FinishDate": "1970-08-24T10:30:00+03:00",
-          "Note": "שחרור שבעה החוקים של התקציב והצווים מחובת הנחה על שלחן הכנסת לפני הקריאה הראשונה השנייה ושלישית; שילוב הדיון בשבעה חוקים של התקציב והקצבת זמן לדיון",
-          "LastUpdatedDate": "2026-12-03T14:44:15.223+02:00"
-        }
-      },
-      "2036932": {
-        "hash": "47102efbce99168370e1562a924fdcf9ebf931bd6bae708613504da8f11d77d6",
-        "record": {
-          "Id": 2036932,
-          "Number": 49,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036932",
-          "BroadcastUrl": null,
-          "StartDate": "1970-08-16T12:50:00+03:00",
-          "FinishDate": "1970-08-16T15:00:00+03:00",
-          "Note": "דיון וקבלת החלטה בדבר מספר השיחות הבינעירוניות להם זכאים חברי הכנסת חינם; חוק הגנת הדייר הוראות שונות (מס' 2); סעיף 71 א' של תקנון הכנסת- נוסח חדש; ערעור ח\"כ שמואל תמיר בעניין דחיפות הצעתו לסדר היום על השבויים הישראלים שבמצרים. שנדחתה בנשיאות הכנסת",
-          "LastUpdatedDate": "2026-12-03T14:38:41.147+02:00"
-        }
-      },
-      "2036931": {
-        "hash": "4b2b40ea9da92cfbd6a2241464da59d4dc9e2372e93eac0abc074d7c44f064d3",
-        "record": {
-          "Id": 2036931,
-          "Number": 48,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036931",
-          "BroadcastUrl": null,
-          "StartDate": "1970-08-12T14:00:00+03:00",
-          "FinishDate": "1970-08-12T14:50:00+03:00",
-          "Note": "חוק שירות בטחון (תיקון מס' 6), התש\"ל-1970; כנוס ועדות בפגרה; מספר השיחות הטלפוניות הבינעירוניות שחברי הכנסת זכאים להן; סקירת ראש הממשלה על פעולות משרדה; תשלום דמי שכירות לתקופת הפגרה לחברי הכנסת ששכרו חדרים בירושלים",
-          "LastUpdatedDate": "2026-12-03T14:36:16.943+02:00"
-        }
-      },
-      "2036930": {
-        "hash": "dce6ff2f7487931d48458f12895f46fb7f6f679da54c9e97cf6601bdfe95bb51",
-        "record": {
-          "Id": 2036930,
-          "Number": 47,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036930",
-          "BroadcastUrl": null,
-          "StartDate": "1970-08-09T12:30:00+03:00",
-          "FinishDate": "1970-08-09T15:30:00+03:00",
-          "Note": "שונות; תקנון הכנסת - הצעות לסדר היום",
-          "LastUpdatedDate": "2026-12-03T14:29:59+02:00"
-        }
-      },
-      "2036929": {
-        "hash": "76f7b05e035f6ff610239e8fa6c901a437695fd8d7815f8db39b617006ebe0ca",
-        "record": {
-          "Id": 2036929,
-          "Number": 46,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036929",
-          "BroadcastUrl": null,
-          "StartDate": "1970-08-04T08:30:00+03:00",
-          "FinishDate": "1970-08-04T10:30:00+03:00",
-          "Note": "העברה לוועדה מתאימה-המצב בענף הפרדסנות-הצעה לסה\"י של חבר-הכנסת אברמוב; העברה לוועדה מתאימה-חוק התוספת לזיכיון החשמל (תיקון הזיכיון), התש\"ל-1970; העברה לוועדה מתאימה -מצוקת דיור לזוגות צעירים -הצעה לסה\"י של חה\"כ ורדיגר; רביזיה על ההחלטה בדבר הוועדה שתדון בהצעות לסדר-היום הבאות: שביתת המצילים בחופי הרחצה -הצעה לסה\"י של חבר-הכנסת האוזנר; שביתת המצילים בתל-אביב ושביתת המצילים הצפויה בחוף אשדוד-הצעה לסדר-היום של חבר-הכנסת אבנרי; תקנון הכנסת-הצעות לסדר-היום",
-          "LastUpdatedDate": "2026-12-03T14:28:44.78+02:00"
-        }
-      },
-      "2036928": {
-        "hash": "90075b934e7a119d38a191810ffa3adf548217c85017e68255b2d5e9da7c4ab7",
-        "record": {
-          "Id": 2036928,
-          "Number": 45,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036928",
-          "BroadcastUrl": null,
-          "StartDate": "1970-08-03T14:30:00+03:00",
-          "FinishDate": "1970-08-03T14:45:00+03:00",
-          "Note": "סדרי ישיבות הכנסת; הקצבת זמן לדיון בהודעת הממשלה על החלטת הממשלה בדבר יזמת השלום האמריקאית; סדרי הדיון בהצעת המרכז החפשי להביע אי אמון לממשלה",
-          "LastUpdatedDate": "2026-12-03T14:19:10.913+02:00"
-        }
-      },
-      "2036927": {
-        "hash": "48ac1b5ac9f08b0cd20ea06e8d2736a66c0cc746a5612d6539b484bfed73af8c",
-        "record": {
-          "Id": 2036927,
-          "Number": 44,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036927",
-          "BroadcastUrl": null,
-          "StartDate": "1970-08-02T12:30:00+03:00",
-          "FinishDate": "1970-08-02T14:45:00+03:00",
-          "Note": "הארכת הזמן המיועד לדיון בסיכומיה והצעותיה של ועדת הכספים לדו\"ח מס' 20 של מבקר המדינה; תקנון הכנסת - הצעות לסדר-היום",
-          "LastUpdatedDate": "2026-12-03T14:16:14.893+02:00"
-        }
-      },
-      "2036926": {
-        "hash": "8189551b39f94d9d3de998926d3eb1d06a7f33294acd977b9097f67796ca2f59",
-        "record": {
-          "Id": 2036926,
-          "Number": 43,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036926",
-          "BroadcastUrl": null,
-          "StartDate": "1970-07-28T08:30:00+03:00",
-          "FinishDate": "1970-07-28T11:10:00+03:00",
-          "Note": "תקנון הכנסת-הצעות לסדר היום",
-          "LastUpdatedDate": "2026-12-03T14:10:55.25+02:00"
-        }
-      },
-      "2036925": {
-        "hash": "5ff7e10bb3715237b4488388ccd7d93da7b96eb2ec1f380cabce1fc889b427a5",
-        "record": {
-          "Id": 2036925,
-          "Number": 42,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036925",
-          "BroadcastUrl": null,
-          "StartDate": "1970-07-27T14:15:00+03:00",
-          "FinishDate": "1970-07-27T14:40:00+03:00",
-          "Note": "העברה לוועדה מתאימה - הצעות לסדר היום; הקצבת זמן לדיון בהודעת הממשלה על צרוף שר ועל שינוי בחלוקת התפקידים בין השרים",
-          "LastUpdatedDate": "2026-12-03T14:04:50.02+02:00"
-        }
-      },
-      "2036924": {
-        "hash": "be44d2abc1159ecaa37bdb46ed2f2784afaadd492183bb63b84b486d82ec9b29",
-        "record": {
-          "Id": 2036924,
-          "Number": 41,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036924",
-          "BroadcastUrl": null,
-          "StartDate": "1970-07-21T08:00:00+03:00",
-          "FinishDate": "1970-07-21T11:15:00+03:00",
-          "Note": "העברה לוועדה מתאימה - הצעה לסדר-היום של חבר-הכנסת בן-פורת בעניין מעמדם של עובדי החינוך המשלים; הקצבת זמן לדיון בנושאים הבאים: 1. דרכי פעולתה של הטלוויזיה: 2. תמריצין להכוונת אוכלוסין לערי הפתוח: 3. התערערות ביחסי עבודה; סדרי ישיבות הכנסת; פניית יו\"ר ועדת העבודה, הגב' ש, ארבלי-אלמוזלינו בדבר הגשת החלק השני של חוק הבטוח הלאומי (תיקון מס' 3), לקריאה שניה ושלישית; פניית יושב ראש הכנסת בעניין שאילתות",
-          "LastUpdatedDate": "2026-12-03T14:03:06.993+02:00"
-        }
-      },
-      "2036923": {
-        "hash": "d43ab51235caf5bb8ae738ba70e0fe7122678d0137a5504a4db6aa79a9d2aa4d",
-        "record": {
-          "Id": 2036923,
-          "Number": 40,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036923",
-          "BroadcastUrl": null,
-          "StartDate": "1970-07-19T11:00:00+03:00",
-          "FinishDate": "1970-07-19T12:00:00+03:00",
-          "Note": "פניית יו\"ר ועדת העבודה, הגב' ש, ארבלי - אלמוזלינו בדבר הגשת החלק השני של חוק הבטוח הלאומי (תיקון מס' 3), לקריאה שניה ושלישית",
-          "LastUpdatedDate": "2026-12-03T13:46:55.87+02:00"
-        }
-      },
-      "2248011": {
-        "hash": "9f85129b9418e1b309c396b17ea5fd53b8f6545c7227a73337304b68a23e244f",
-        "record": {
-          "Id": 2248011,
-          "Number": 11,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248011",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-03T10:00:00+02:00",
-          "FinishDate": "2026-12-03T10:15:00+02:00",
-          "Note": null,
-          "LastUpdatedDate": "2026-12-03T12:38:23.883+02:00"
-        }
-      },
-      "2036922": {
-        "hash": "6ed1e07c3df57e549cc109eef7ad7c59fb61712bcc7996f7a200be139722c3f2",
-        "record": {
-          "Id": 2036922,
-          "Number": 39,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036922",
-          "BroadcastUrl": null,
-          "StartDate": "1970-07-14T15:00:00+03:00",
-          "FinishDate": "1970-07-14T16:00:00+03:00",
-          "Note": "מכתבה של יו\"ר ועדת העבודה חה\"כ ש. ארבלי-אלמוזלינו בדבר הגשת החלק השני של חוק הבטוח הלאומי (תיקון מס' 3), התש\"ל-1970, לקריאה שניה ושלישית",
-          "LastUpdatedDate": "2026-12-03T12:25:06.52+02:00"
-        }
-      },
-      "2036921": {
-        "hash": "984f8b831f0f812332d7e61e4bc7def6e63f2920c9836b48c24e9f18f61db8ee",
-        "record": {
-          "Id": 2036921,
-          "Number": 38,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036921",
-          "BroadcastUrl": null,
-          "StartDate": "1970-07-14T08:30:00+03:00",
-          "FinishDate": "1970-07-14T10:20:00+03:00",
-          "Note": "אישור ההחלטה בעניין הודעה של חבר - הכנסת שנמנע מהצבעה וסיעתו השתתפה בה; הקצבת זמן לדיון בסיכומיה והצעותיה של ועדת הכספים לדו\"ח מס' 20 של מבקר המדינה; מכתבה של יו\"ר ועדת העבודה - חברת - הכנסת ארבלי - אלמוזלינו בדבר הגשת החלק השני של חוק הבטוח הלאומי (תיקון מס' 3), התש\"ל - 1970 לקריאה שניה ושלישית; סדרי ישיבות הכנסת; פניית יושב - ראש בעניין שאילתות",
-          "LastUpdatedDate": "2026-12-03T12:17:09.68+02:00"
-        }
-      },
-      "2036920": {
-        "hash": "c574405ef93a65e4533c62f7a992039b589973461ec8c0247bc42283bedd0cb9",
-        "record": {
-          "Id": 2036920,
-          "Number": 37,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036920",
-          "BroadcastUrl": null,
-          "StartDate": "1970-07-07T08:00:00+03:00",
-          "FinishDate": "1970-07-07T09:10:00+03:00",
-          "Note": "הודעת חבר הכנסת שנמנע מהצבעה וסיעתו השתתפה בה; העברה לוועדה מתאימה - חוק ההימורים בספורט (תיקון מס' 2), התש\"ל-1970; סדרי הדיון בהודעת הממשלה בעניין שביתת האחיות",
-          "LastUpdatedDate": "2026-12-03T12:11:04.963+02:00"
-        }
-      },
-      "2036919": {
-        "hash": "ac3165ebe3b08ad9849f73b4c3d138f4c63f3284972b4c1d97f387ffafec6858",
-        "record": {
-          "Id": 2036919,
-          "Number": 36,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036919",
-          "BroadcastUrl": null,
-          "StartDate": "1970-06-29T15:00:00+03:00",
-          "FinishDate": "1970-06-29T15:35:00+03:00",
-          "Note": "העברה לוועדה מתאימה - חוק החיילים המשוחררים (החזרה לעבודה) (תיקון מס' 4), התש\"ל-1970; סדרי הדיון בהודעת הממשלה; שונות",
-          "LastUpdatedDate": "2026-12-03T12:01:02.41+02:00"
-        }
-      },
-      "2036918": {
-        "hash": "fb65c3c4c679320c7724f06648bcd4f45966b9822cf3400ed1fc7b6e9e9123eb",
-        "record": {
-          "Id": 2036918,
-          "Number": 35,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036918",
-          "BroadcastUrl": null,
-          "StartDate": "1970-06-28T15:00:00+03:00",
-          "FinishDate": "1970-06-28T15:30:00+03:00",
-          "Note": "קבלת החלטה על דבר הדיון בכנסת לגבי הודעת ראש הממשלה",
-          "LastUpdatedDate": "2026-12-03T11:18:40.073+02:00"
-        }
-      },
-      "2036917": {
-        "hash": "843010667ca6a05fcfe070a14a567197268e6a52ef0fd45b07a792b1e838fcfd",
-        "record": {
-          "Id": 2036917,
-          "Number": 34,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036917",
-          "BroadcastUrl": null,
-          "StartDate": "1970-06-23T08:30:00+03:00",
-          "FinishDate": "1970-06-23T10:00:00+03:00",
-          "Note": "פניית חבר הכנסת זלמן שובל",
-          "LastUpdatedDate": "2026-12-03T11:11:34.657+02:00"
-        }
-      },
-      "2036916": {
-        "hash": "10282b955610218e9f09e59fb17551caca579886649cc5384aafdf8ddd871243",
-        "record": {
-          "Id": 2036916,
-          "Number": 33,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036916",
-          "BroadcastUrl": null,
-          "StartDate": "1970-06-16T08:30:00+03:00",
-          "FinishDate": "1970-06-16T10:10:00+03:00",
-          "Note": "הודעה של חבר הכנסת שנמנע מהצבעה וסיעתו השתתפה בה; העברה לוועדה מתאימה- הצעות לסדר היום של חה\"כ ש. ארבלי-אלמוזלינו על: \"סכנה לבריאות הציבור והונאתו מטיב ואיכות ירודים של מוצרי מזון ושל י. תמיר על בעיית הזיהום הסביבתי וסכנותיו; מכתבו של ח\"כ זלמן שובל",
-          "LastUpdatedDate": "2026-12-03T11:10:34.517+02:00"
-        }
-      },
-      "2036915": {
-        "hash": "c5dbfb65df83f56d377dc215dfcf2df98b4d8bd20c31f5bfee3cf436542ca325",
-        "record": {
-          "Id": 2036915,
-          "Number": 32,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036915",
-          "BroadcastUrl": null,
-          "StartDate": "1970-06-01T15:00:00+03:00",
-          "FinishDate": "1970-06-01T16:00:00+03:00",
-          "Note": "הודעה של חבר הכנסת שנמנע מהצבעה וסיעתו השתתפה בה; חולקת הצעות לסדר היום והצעות חוק פרטיות בין הסיעות - לכנס הקיץ",
-          "LastUpdatedDate": "2026-12-03T11:08:43.877+02:00"
-        }
-      },
-      "2036914": {
-        "hash": "b39e2f5be5bbb5a0268c65d5be42aeee8b176050eacd0670e454fa529e5e2bde",
-        "record": {
-          "Id": 2036914,
-          "Number": 31,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036914",
-          "BroadcastUrl": null,
-          "StartDate": "1970-05-26T08:30:00+03:00",
-          "FinishDate": "1970-05-26T10:00:00+03:00",
-          "Note": "הודעה של חבר הכנסת שנמנע מהצבעה וסיעתו השתתפה בה; חלוקת הצעות לסדר היום והצעות חוק פרטיות בין הסיעות - לכנס הקיץ; סדרי ישיבות הכנסת בשבוע האחרון של כנס הקיץ; קביעת מועד פגרת הקיץ",
-          "LastUpdatedDate": "2026-12-03T11:07:49.62+02:00"
-        }
-      },
-      "2036913": {
-        "hash": "a0254df64b934a3ffadc85ca1254499b23b3c10b8138dd07fc6e250e41d019d5",
-        "record": {
-          "Id": 2036913,
-          "Number": 30,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036913",
-          "BroadcastUrl": null,
-          "StartDate": "1970-05-20T11:30:00+03:00",
-          "FinishDate": "1970-05-20T12:35:00+03:00",
-          "Note": "ערעור של חה\"כ ג. האוזנר על החלטת יושב-ראש הכנסת והסגנים על אי-הכרה בדחיפות הצעתו לסדר היום: \"המערכה לפיטוריו של מנהל רשות הנמלים\"",
-          "LastUpdatedDate": "2026-12-03T10:56:18.37+02:00"
-        }
-      },
-      "2036912": {
-        "hash": "d011c9b1f8b672d43ee482043c8437b799a84aa93d4bfe093db063e051774e9c",
-        "record": {
-          "Id": 2036912,
-          "Number": 29,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036912",
-          "BroadcastUrl": null,
-          "StartDate": "1970-05-18T15:00:00+03:00",
-          "FinishDate": "1970-05-18T15:40:00+03:00",
-          "Note": "הודעה של חבר הכנסת שנמנע מהצבעה וסיעתו השתתפה בה; העברה לוועדה מתאימה - חוק לתיקון פקודת העיריות (תיקון מס 11), התש\"ל - 1970; הקצבת זמן לדיון בהודעת הממשלה על המצב המדיני; סדרי ישיבות הכנסת; שחרור חוק החוזים (חלק כללי) מחובת הנחה של יומיים, לפני הקריאה הראשונה",
-          "LastUpdatedDate": "2026-12-03T10:53:42.33+02:00"
-        }
-      },
-      "2036911": {
-        "hash": "fe8d66a3fb0190d61b47474c31993408030882d3651bd07189db16661bab9b72",
-        "record": {
-          "Id": 2036911,
-          "Number": 28,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036911",
-          "BroadcastUrl": null,
-          "StartDate": "1970-04-14T08:30:00+03:00",
-          "FinishDate": "1970-04-14T09:40:00+03:00",
-          "Note": "אישור החלטות ועדת המשנה לשכר חברי הכנסת; בקשת מזכירי הסיעות להשתתפות בתשלומי הטלפון; הודעה אישית של חבר הכנסת מ. זר; הקצבת זמן לדיון בהחלטה בדבר אישור החכרת נכסי מדינה; סדרי ישיבות הכנסת; עבודת ועדות הכנסת בפגרה",
-          "LastUpdatedDate": "2026-12-03T10:48:37.68+02:00"
-        }
-      },
-      "2036910": {
-        "hash": "39464792ff466b2e1f86591977107a8b75b414da33ad0868443bb381c3c3ad93",
-        "record": {
-          "Id": 2036910,
-          "Number": 27,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036910",
-          "BroadcastUrl": null,
-          "StartDate": "1970-04-07T08:30:00+03:00",
-          "FinishDate": "1970-04-07T10:00:00+03:00",
-          "Note": "קביעת הועדה שתדון בהצעות לסדר-היום: \"הכוונה לקטוע את גוש הקרקעות של חריגה בכניסה הראשית לפארק הכרמל מהפארק המיועד\"-הצעת חבר הכנסת ש. כהן; דרכי הדיון בהודעת הממשלה בדבר \"אצילת סמכויות שרים והעברת שטחי פעולה ממשרד ראש הממשלה\"; דרכי הדיון בהודעת שר החוץ בשם הממשלה על: \"מדיניות ישראל לגבי משא ומתן ופגעים עם ממשלות ערביות\"; המלצת הוועדה על בחירת יושב-ראש לוועדה המיוחדת לדיון בחוק מבקר המדינה (תיקון מס' 5); סדרי עבודת הכנסת בשבוע המתחיל ביום ו' בניסן, התש\"ל-12.04.70; קביעת הוועדה שתדון בהצעות לסדר-היו",
-          "LastUpdatedDate": "2026-12-03T10:38:51.547+02:00"
-        }
-      },
-      "2248012": {
-        "hash": "23b78bb05eb04862d14d103870ce0594ceec1cc33d965a45cbb721ce15a6a294",
-        "record": {
-          "Id": 2248012,
-          "Number": 12,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248012",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-03T10:15:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-03T10:27:40.72+02:00"
-        }
-      },
-      "2036909": {
-        "hash": "04d0e535f0e2fe6a56cb31af29afb9060b1a636a4951ff656dd4f817c61eab29",
-        "record": {
-          "Id": 2036909,
-          "Number": 26,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036909",
-          "BroadcastUrl": null,
-          "StartDate": "1970-03-24T14:30:00+02:00",
-          "FinishDate": "1970-03-24T14:45:00+02:00",
-          "Note": "מתן רשות לגב' ברוקס - נשיאת עצרת האום, למסור ברכתה מעל דוכן הכנסת; שחרור חוק מלווה חסכון, התש\"ל - 1970 מחובת ההנחה של יום לפני הקריאה הראשונה והקצבת זמן לדיון",
-          "LastUpdatedDate": "2026-12-03T10:08:15.183+02:00"
-        }
-      },
-      "2247884": {
-        "hash": "8ab5cc29daf89d85ef875aa73a819cb17daa336055f58a1e605348607a4325a5",
-        "record": {
-          "Id": 2247884,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 160,
-          "TypeDesc": "חסויה",
-          "CommitteeID": 4297,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת החוץ והביטחון (קומה 2, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247884",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-07T10:00:00+02:00",
-          "FinishDate": null,
-          "Note": "ישיבה חסויה וסגורה לחברי הוועדה בלבד ומוזמנים. \n\nהישיבה תתקיים בחדר הישיבות הגדול של ועדת חוץ וביטחון. ",
-          "LastUpdatedDate": "2026-12-03T10:05:21.657+02:00"
-        }
-      },
-      "2247982": {
-        "hash": "a5c906d708df6810ef7201eac729554f3b60ad6fe89b0ccb566121d20b3daf2d",
-        "record": {
-          "Id": 2247982,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 160,
-          "TypeDesc": "חסויה",
-          "CommitteeID": 4295,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת העבודה והרווחה (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247982",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-14T11:00:00+02:00",
-          "FinishDate": "2026-12-14T12:30:00+02:00",
-          "Note": "חברי הוועדה ומוזמנים בלבד יאושרו להשתתף בדיון החסוי",
-          "LastUpdatedDate": "2026-12-03T10:01:20.633+02:00"
-        }
-      },
-      "2036908": {
-        "hash": "8fb6e154e4f617c83b83eee2eda138d52861ed021b74b7a29b93b039408dc47d",
-        "record": {
-          "Id": 2036908,
-          "Number": 25,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036908",
-          "BroadcastUrl": null,
-          "StartDate": "1970-03-17T08:30:00+02:00",
-          "FinishDate": "1970-03-17T10:00:00+02:00",
-          "Note": "רשות הודעה לנמנעים מהצבעה",
-          "LastUpdatedDate": "2026-12-03T10:00:23.807+02:00"
-        }
-      },
-      "2036907": {
-        "hash": "54b4209c0cca2bb6aa025d0ac3eaca3f8ef3f70a06e775d161cf70ab21a78a76",
-        "record": {
-          "Id": 2036907,
-          "Number": 24,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036907",
-          "BroadcastUrl": null,
-          "StartDate": "1970-03-17T20:00:00+02:00",
-          "FinishDate": "1970-03-17T22:15:00+02:00",
-          "Note": "דיון בהתנהגותו של חבר הכנסת מ. פרוש בישיבת הכנסת ביום ב' באדר ב', התש\"ל - 10.03.70",
-          "LastUpdatedDate": "2026-12-03T09:48:41.88+02:00"
-        }
-      },
-      "2247963": {
-        "hash": "993a900587b5e4ae40b9040386d48c616dee53f0d6ec1f5ec3027bab1efa985b",
-        "record": {
-          "Id": 2247963,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 160,
-          "TypeDesc": "חסויה",
-          "CommitteeID": 4289,
-          "StatusID": 193,
-          "StatusDesc": "מבוטלת",
-          "Location": "אולם ועדת החוץ והביטחון (קומה 2, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247963",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-07T09:00:00+02:00",
-          "FinishDate": null,
-          "Note": "ישיבה חסויה",
-          "LastUpdatedDate": "2026-12-03T09:20:52.463+02:00"
-        }
-      },
-      "2247978": {
-        "hash": "f9c3579c142d95e12e88ee94d1a098c9bb6a5ac5f734271940f4cd1db02faa27",
-        "record": {
-          "Id": 2247978,
-          "Number": 10,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4288,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247978",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-02T19:10:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-03T09:13:41.67+02:00"
-        }
-      },
-      "2170376": {
-        "hash": "78aa7baaffd48b45bc4fe63354a51d788848a473988646b97d23517e2793fbd7",
-        "record": {
-          "Id": 2170376,
-          "Number": 3,
-          "KnessetNum": 1,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 2262,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2170376",
-          "BroadcastUrl": null,
-          "StartDate": "1951-02-14T00:00:00+02:00",
-          "FinishDate": null,
-          "Note": "תקנון הכנסת",
-          "LastUpdatedDate": "2026-12-03T08:05:28.573+02:00"
-        }
-      },
-      "2170374": {
-        "hash": "0165985fc495c49e7ea8df5a8521c785e2435edc2a039efffd4cbcb01c24749e",
-        "record": {
-          "Id": 2170374,
-          "Number": 1,
-          "KnessetNum": 1,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 2262,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2170374",
-          "BroadcastUrl": null,
-          "StartDate": "1949-11-21T00:00:00+02:00",
-          "FinishDate": null,
-          "Note": "קריאת נאומים מן הכתב; סדר הצעות והצבעות בויכוח לאחר הרצאת שר; דיון בפרוצדורה בקשר לשאלות לסדר-היום כגון: הבעיה שנתעוררה בקשר לבני-ברק, גבעתיים ורמת גן; דיון בשאלה האם רשאית ועדה מטעם הכנסת להזמין לבירוריה מוסדות או אישים שאינם קשורים לממשלה; חלוקת הזמן לויכוח; הפסקת ישיבות מליאה מסיבה שלא נרשמו נואמים; סמכותן של ועדות חקירה פרלמנטיות.",
-          "LastUpdatedDate": "2026-12-03T07:54:31.08+02:00"
-        }
-      },
-      "2247987": {
-        "hash": "7b4bc23f489e96f0a86b101dddc23d59429ac2f9cf71aae8c7d0daaf6ffa4269",
-        "record": {
-          "Id": 2247987,
-          "Number": 8,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4294,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת החוקה, חוק ומשפט (קומה 1, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247987",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-02T15:00:00+02:00",
-          "FinishDate": null,
-          "Note": "הכנה לקריאה שניה ושלישית",
-          "LastUpdatedDate": "2026-12-02T21:17:49.123+02:00"
-        }
-      },
-      "2247410": {
-        "hash": "6319cf1f978eb84bc831c8f772b3f461a132dc1af79dd6662d17fc787798dc8e",
-        "record": {
-          "Id": 2247410,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4289,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת החוץ והביטחון (קומה 2, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247410",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-16T09:00:00+02:00",
-          "FinishDate": "2026-12-16T11:00:00+02:00",
-          "Note": null,
-          "LastUpdatedDate": "2026-12-02T20:47:11.903+02:00"
-        }
-      },
-      "2248005": {
-        "hash": "0829b2632197da68ac9b981acf34528d1c832f55f792b56d51e94c99acdc9a35",
-        "record": {
-          "Id": 2248005,
-          "Number": 9,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4288,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248005",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-02T17:00:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-02T20:25:51.86+02:00"
-        }
-      },
-      "2247856": {
-        "hash": "dafe0c383c5802f6fc4f538e4c3b9874a3a46bf678c5ffcb9d09492a3460354a",
-        "record": {
-          "Id": 2247856,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4293,
-          "StatusID": 193,
-          "StatusDesc": "מבוטלת",
-          "Location": "אולם ועדת הכלכלה (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247856",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-03T09:00:00+02:00",
-          "FinishDate": null,
-          "Note": "הישיבה תמשך עד שעה 16:00\nהישיבה תוקדש להנמקת הסתייגויות והצבעות\n",
-          "LastUpdatedDate": "2026-12-02T19:21:36.46+02:00"
-        }
-      },
-      "2247992": {
-        "hash": "3da882e623a8fc2916434601896e6838beb1f51c4ab05d7048eaf508be866231",
-        "record": {
-          "Id": 2247992,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 193,
-          "StatusDesc": "מבוטלת",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247992",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-06T10:15:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-02T18:44:45.037+02:00"
-        }
-      },
-      "2247991": {
-        "hash": "55fc9088230dbb7aeb0f1a09839713cb4c1cd4b8858767c3446e05839981dff5",
-        "record": {
-          "Id": 2247991,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 193,
-          "StatusDesc": "מבוטלת",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247991",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-06T10:00:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-02T18:44:32.723+02:00"
-        }
-      },
-      "2247954": {
-        "hash": "798be061c3f2d140cfeb7237864e17ead2b464585c2ed862ef20ad5e89f1f6bd",
-        "record": {
-          "Id": 2247954,
-          "Number": 7,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4293,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכלכלה (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247954",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-02T14:50:00+02:00",
-          "FinishDate": null,
-          "Note": "שעת הישיבה היא הערכה בלבד של מועד סיום ישיבת מליאת הכנסת.\nהישיבה תחל רבע שעה לאחר סיום המליאה.\nהישיבה תוקדש לנימוקי הסתיגויות שר התקשורת ולהצבעות",
-          "LastUpdatedDate": "2026-12-02T16:35:17.153+02:00"
-        }
-      },
-      "2247986": {
-        "hash": "51586f682500f004a85e6b8add92b39980b15d7c6d11a160bb91f88603963532",
-        "record": {
-          "Id": 2247986,
-          "Number": 6,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4298,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הפנים והגנת הסביבה (קומה 1, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247986",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-02T15:15:00+02:00",
-          "FinishDate": null,
-          "Note": "הכנה לקריאה שנייה ושלישית. ",
-          "LastUpdatedDate": "2026-12-02T15:40:31.96+02:00"
-        }
-      },
-      "2247948": {
-        "hash": "b5ead29946ea5fd875ec988925903c1de04d395800483712a46b7dd82d93722e",
-        "record": {
-          "Id": 2247948,
-          "Number": 7,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4294,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת החוקה, חוק ומשפט (קומה 1, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2247948",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-01T20:00:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-02T14:16:23.877+02:00"
-        }
-      },
-      "2035506": {
-        "hash": "7d889c0bd7100eb0165af09efc2238953c32d0f2f906f467c197e0b1bfa20be1",
-        "record": {
-          "Id": 2035506,
-          "Number": 298,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 291,
-          "StatusID": 191,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2035506",
-          "BroadcastUrl": null,
-          "StartDate": "1972-11-17T09:15:00+02:00",
-          "FinishDate": "1972-11-17T13:35:00+02:00",
-          "Note": "חוק הביטוח הלאומי",
-          "LastUpdatedDate": "2026-12-02T11:00:01.5+02:00"
-        }
-      },
-      "2035505": {
-        "hash": "4fba03482376c9ca4ead4998040f812675dcc0d4f39f8603f32cad76be0deb2a",
-        "record": {
-          "Id": 2035505,
-          "Number": 297,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 291,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2035505",
-          "BroadcastUrl": null,
-          "StartDate": "1972-11-15T08:30:00+02:00",
-          "FinishDate": "1972-11-15T11:00:00+02:00",
-          "Note": "הדרכים להקלת המחסור בכח אדם במשק - הצעה לסה\"י של ח\"כ מ. אביזוהר",
-          "LastUpdatedDate": "2026-12-02T10:57:54.78+02:00"
-        }
-      },
-      "2035504": {
-        "hash": "397d4625faa3d8179f6d71a3b92ba20a740bb1a3722680191e82e48328ef365b",
-        "record": {
-          "Id": 2035504,
-          "Number": 296,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 291,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2035504",
-          "BroadcastUrl": null,
-          "StartDate": "1972-11-13T10:00:00+02:00",
-          "FinishDate": "1972-11-13T12:00:00+02:00",
-          "Note": "פרויקט שמורת החולה",
-          "LastUpdatedDate": "2026-12-02T10:56:59.197+02:00"
-        }
-      },
-      "2035502": {
-        "hash": "0c8dace4cad1d87415cf428d3f44366ee794afa9106b5c0d5af78f693a00cc09",
-        "record": {
-          "Id": 2035502,
-          "Number": 294,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 291,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2035502",
-          "BroadcastUrl": null,
-          "StartDate": "1972-11-10T09:10:00+02:00",
-          "FinishDate": "1972-11-10T11:40:00+02:00",
-          "Note": "הסעיפים הנוגעים לדיילות אוויר בהסכם העבודה באל- על, בהקשר לחוק עבודת נשים",
-          "LastUpdatedDate": "2026-12-02T10:53:36.903+02:00"
         }
       }
     },
@@ -13816,6 +13816,126 @@
       }
     },
     "plenum_items": {
+      "83572": {
+        "hash": "607f32016e21e8dbf91d5f830424712eb2495adf0846706a389e6f49eba0bd44",
+        "record": {
+          "Id": 83572,
+          "ItemID": 2197010,
+          "PlenumSessionID": 2198207,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק רכזי ביטחון שוטף צבאיים, התשפ\"ג-2022",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-07T17:53:48.957+02:00"
+        }
+      },
+      "166004": {
+        "hash": "efdde3b32123f58f2f9e57d6ad3f30ff20874c785941187230f2452bdadee760",
+        "record": {
+          "Id": 166004,
+          "ItemID": 2197010,
+          "PlenumSessionID": 2218832,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 8,
+          "Name": "הצעת חוק רכזי ביטחון שוטף צבאיים, התשפ\"ג-2022",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-07T17:53:48.957+02:00"
+        }
+      },
+      "166261": {
+        "hash": "c13ee79aa920108a5bb0cd49de6a66e4709d45b5c6828a60261748662ee55833",
+        "record": {
+          "Id": 166261,
+          "ItemID": 2197010,
+          "PlenumSessionID": 2220290,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 13,
+          "Name": "הצעת חוק רכזי ביטחון שוטף צבאיים, התשפ\"ג-2022",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-07T17:53:48.957+02:00"
+        }
+      },
+      "100339": {
+        "hash": "86ba26adcb2c55ac9911a0c33b06fe369eff61223c63a425c86c51529a5b6691",
+        "record": {
+          "Id": 100339,
+          "ItemID": 2222437,
+          "PlenumSessionID": 2222815,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק הרשות הלאומית לתרבות ולשפה המרוקאית יהודית, התשפ\"ה-2024",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-07T17:28:52.577+02:00"
+        }
+      },
+      "168758": {
+        "hash": "7909d63f5fd3e173f331bfa308fcab58b078ff5060e0761c52884d3b97a61f1c",
+        "record": {
+          "Id": 168758,
+          "ItemID": 2222437,
+          "PlenumSessionID": 2239587,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 10,
+          "Name": "הצעת חוק הרשות הלאומית לתרבות ולשפה המרוקאית יהודית, התשפ\"ה-2024",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-07T17:28:52.577+02:00"
+        }
+      },
+      "85400": {
+        "hash": "0f154bfd74631eb97b85f467f5ff306a20844446c7cc98dc8a7b358444a1088f",
+        "record": {
+          "Id": 85400,
+          "ItemID": 2198716,
+          "PlenumSessionID": 2199232,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק הרשות הלאומית לתרבות ולשפה המרוקאית יהודית, התשפ\"ג-2023",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-07T17:21:58.38+02:00"
+        }
+      },
+      "167075": {
+        "hash": "2f2fee30a381d83bdc8001e325a4d5455f5b5a416a56bb27475faa6ef8040fe4",
+        "record": {
+          "Id": 167075,
+          "ItemID": 2198716,
+          "PlenumSessionID": 2227127,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 14,
+          "Name": "הצעת חוק הרשות הלאומית לתרבות ולשפה המרוקאית יהודית, התשפ\"ג-2023",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-07T17:21:58.38+02:00"
+        }
+      },
+      "167730": {
+        "hash": "026a0348603bc0468eb21bed0bde3885c6bc09881ee7162b41abcf44aa7989ad",
+        "record": {
+          "Id": 167730,
+          "ItemID": 2198716,
+          "PlenumSessionID": 2231921,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 10,
+          "Name": "הצעת חוק הרשות הלאומית לתרבות ולשפה המרוקאית יהודית, התשפ\"ג-2023",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-07T17:21:58.38+02:00"
+        }
+      },
       "44532": {
         "hash": "5ce663331aa346d2f59b45fdd1bd76fb9ccfddec0b84589edab6d118a48a4340",
         "record": {
@@ -14161,10 +14281,10 @@
           "LastUpdatedDate": "2026-12-07T14:04:57.98+02:00"
         }
       },
-      "85864": {
-        "hash": "3c15da5c2d9297f788bfea875d6c59b1467f4ea7a8917af5977dac6290238fff",
+      "85863": {
+        "hash": "bfa2ac1b60e6dd32f26b45a31aea4c5fde9f4cf50ded8500d785a004b95ba873",
         "record": {
-          "Id": 85864,
+          "Id": 85863,
           "ItemID": 2199480,
           "PlenumSessionID": 2199595,
           "ItemTypeID": 2,
@@ -15121,10 +15241,10 @@
           "LastUpdatedDate": "2026-12-07T12:27:49.777+02:00"
         }
       },
-      "52415": {
-        "hash": "71ff277412507479c40abc90aa8dc6b1db75f2d1b34dc1d48493155726202aac",
+      "52414": {
+        "hash": "c08e892983b46cae6be92ef832cb8289d4ef7c45a309cd7a5bc05bce2a495390",
         "record": {
-          "Id": 52415,
+          "Id": 52414,
           "ItemID": 164488,
           "PlenumSessionID": 161141,
           "ItemTypeID": 2,
@@ -15194,126 +15314,6 @@
           "StatusID": 150,
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-12-07T12:08:16.937+02:00"
-        }
-      },
-      "106925": {
-        "hash": "849e07b28041ea936ed083c1896adda8cd1766e7e3c7936a3e67de7f89ea7cbd",
-        "record": {
-          "Id": 106925,
-          "ItemID": 159752,
-          "PlenumSessionID": 437469,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הכניסה לישראל (תיקון - מתן אשרה ורשיון לישיבת קבע במקרים מסויימים), התשנ\"ו-1996",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-07T12:06:01.193+02:00"
-        }
-      },
-      "106924": {
-        "hash": "0ca71bdfa72eaee14a6d13fb21233eaf0cf4354098eb79fa0741f6215fba31c0",
-        "record": {
-          "Id": 106924,
-          "ItemID": 160107,
-          "PlenumSessionID": 239220,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק החברות הממשלתיות (תיקון - מענק בגין שירות בטחוני לפני קום המדינה), התשנ\"ו-1996",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-07T12:05:32.49+02:00"
-        }
-      },
-      "51994": {
-        "hash": "83c3ee41c5b122fd63e68cb032d33304d6d3fdb831c96923ad118cc6ce8d7520",
-        "record": {
-          "Id": 51994,
-          "ItemID": 164492,
-          "PlenumSessionID": 437572,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק ביטוח רכב מנועי (ביטוח בתנאי תחרות מבוקרת והסדרים לתקופת מעבר) (תיקון - הארכת תקופת מעבר), התשנ\"ח-1998",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-07T12:04:13.303+02:00"
-        }
-      },
-      "87945": {
-        "hash": "c3fa3b3215c0a7e3afbb6d619aff9cab749f01acef7ae7fb55f8dbd0fa1257fe",
-        "record": {
-          "Id": 87945,
-          "ItemID": 164492,
-          "PlenumSessionID": 161142,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 2,
-          "Name": "הצעת חוק ביטוח רכב מנועי (ביטוח בתנאי תחרות מבוקרת והסדרים לתקופת מעבר) (תיקון - הארכת תקופת מעבר), התשנ\"ח-1998",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-07T12:04:13.303+02:00"
-        }
-      },
-      "44134": {
-        "hash": "3046111fd020e2becd6d90c279cad716bf7debec92fcd15befb637f893aad265",
-        "record": {
-          "Id": 44134,
-          "ItemID": 160290,
-          "PlenumSessionID": 437474,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק איסור שידורי אלימות בשידורי טלויזיה (הערוץ הראשון, הרשות השניה וערוצי הכבלים), התשנ\"ז-1996",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-07T11:58:49.247+02:00"
-        }
-      },
-      "44820": {
-        "hash": "2e16a45684ea22d275a4d72b98cc48e664c601c04af529c4643b17defc4ebc78",
-        "record": {
-          "Id": 44820,
-          "ItemID": 161170,
-          "PlenumSessionID": 160973,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הביטוח הלאומי (תיקון - בטול הפגיעה בקצבאות ילדים), התשנ\"ז-1997",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-07T11:58:18.19+02:00"
-        }
-      },
-      "106923": {
-        "hash": "e8eac41336461e11ed5f9aa84534d99f85bbdd85110247ba138db01d93488f22",
-        "record": {
-          "Id": 106923,
-          "ItemID": 159874,
-          "PlenumSessionID": 437471,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק ביטוח בריאות ממלכתי (תיקון - תשלום עבור תרופות), התשנ\"ו-1996",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-07T11:55:56.98+02:00"
-        }
-      },
-      "87120": {
-        "hash": "32b29dd07268ffc48ba707869822058157f2b98d66c4524d7cd9c478fbfcf785",
-        "record": {
-          "Id": 87120,
-          "ItemID": 2198381,
-          "PlenumSessionID": 2201366,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק עידוד תרומות מזון (תיקון), התשפ\"ה–2024",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-07T11:48:11.483+02:00"
         }
       }
     },
