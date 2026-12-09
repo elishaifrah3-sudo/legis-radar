@@ -1,0 +1,793 @@
+{
+  "version": "1.0",
+  "as_of": "2026-12-09T15:09:41.467Z",
+  "roster_count": 120,
+  "profile_count": 3,
+  "language": "he",
+  "scope": "Public economic records across roles and parliamentary terms; not private views or a declaration of source exhaustion.",
+  "model": {
+    "assessment": "Editorial synthesis explicitly attributable to the evidence, not a quote",
+    "axes": "Topic, synthesis, evidentiary confidence, references and limits",
+    "open_questions": "Research gaps; no inference of absence or opinion",
+    "separate_party_context": true
+  },
+  "roster": {
+    "427": {
+      "site_id": "k26-7-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "468": {
+      "site_id": "k26-1-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "556": {
+      "site_id": "k26-1-18",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "560": {
+      "site_id": "k26-4-02",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "563": {
+      "site_id": "k26-9-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "860": {
+      "site_id": "k26-1-26",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "965": {
+      "site_id": "k26-1-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "1025": {
+      "site_id": "k26-1-25",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "1027": {
+      "site_id": "k26-1-07",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "12938": {
+      "site_id": "k26-7-07",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "12951": {
+      "site_id": "k26-1-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "12959": {
+      "site_id": "k26-1-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23511": {
+      "site_id": "k26-3-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23551": {
+      "site_id": "k26-11-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23556": {
+      "site_id": "k26-11-02",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23558": {
+      "site_id": "k26-1-22",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23560": {
+      "site_id": "k26-7-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23564": {
+      "site_id": "k26-1-19",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23591": {
+      "site_id": "k26-2-12",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23594": {
+      "site_id": "k26-3-02",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23641": {
+      "site_id": "k26-9-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "23653": {
+      "site_id": "k26-5-08",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "28513": {
+      "site_id": "k26-10-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30055": {
+      "site_id": "k26-11-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30057": {
+      "site_id": "k26-1-10",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30058": {
+      "site_id": "k26-1-12",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30069": {
+      "site_id": "k26-4-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30083": {
+      "site_id": "k26-1-02",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30084": {
+      "site_id": "k26-2-17",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30102": {
+      "site_id": "k26-3-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30106": {
+      "site_id": "k26-5-02",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30121": {
+      "site_id": "k26-7-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30300": {
+      "site_id": "k26-1-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30470": {
+      "site_id": "k26-10-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30558": {
+      "site_id": "k26-4-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30601": {
+      "site_id": "k26-10-02",
+      "profile_status": "partial_profile"
+    },
+    "30662": {
+      "site_id": "k26-2-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30672": {
+      "site_id": "k26-9-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30683": {
+      "site_id": "k26-2-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30685": {
+      "site_id": "k26-2-03",
+      "profile_status": "partial_profile"
+    },
+    "30686": {
+      "site_id": "k26-3-09",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30691": {
+      "site_id": "k26-3-12",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30693": {
+      "site_id": "k26-3-08",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30695": {
+      "site_id": "k26-6-02",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30700": {
+      "site_id": "k26-1-24",
+      "profile_status": "partial_profile"
+    },
+    "30701": {
+      "site_id": "k26-1-08",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30702": {
+      "site_id": "k26-1-20",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30704": {
+      "site_id": "k26-1-23",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30713": {
+      "site_id": "k26-6-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30719": {
+      "site_id": "k26-4-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30743": {
+      "site_id": "k26-5-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30752": {
+      "site_id": "k26-6-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30758": {
+      "site_id": "k26-6-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30765": {
+      "site_id": "k26-official-30765",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30770": {
+      "site_id": "k26-official-30770",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30786": {
+      "site_id": "k26-1-14",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30804": {
+      "site_id": "k26-10-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30807": {
+      "site_id": "k26-5-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30808": {
+      "site_id": "k26-5-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30811": {
+      "site_id": "k26-8-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30812": {
+      "site_id": "k26-11-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30818": {
+      "site_id": "k26-5-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30833": {
+      "site_id": "k26-1-13",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30835": {
+      "site_id": "k26-1-21",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30836": {
+      "site_id": "k26-2-01",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30840": {
+      "site_id": "k26-6-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30843": {
+      "site_id": "k26-6-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30846": {
+      "site_id": "k26-9-02",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30847": {
+      "site_id": "k26-8-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30849": {
+      "site_id": "k26-8-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30853": {
+      "site_id": "k26-1-17",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30857": {
+      "site_id": "k26-8-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30860": {
+      "site_id": "k26-8-02",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30867": {
+      "site_id": "k26-8-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30924": {
+      "site_id": "k26-3-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30925": {
+      "site_id": "k26-3-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30926": {
+      "site_id": "k26-3-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30927": {
+      "site_id": "k26-3-07",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30928": {
+      "site_id": "k26-3-10",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30929": {
+      "site_id": "k26-5-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30930": {
+      "site_id": "k26-5-07",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30935": {
+      "site_id": "k26-1-09",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30936": {
+      "site_id": "k26-1-11",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30938": {
+      "site_id": "k26-1-15",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30939": {
+      "site_id": "k26-1-16",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30941": {
+      "site_id": "k26-1-27",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30947": {
+      "site_id": "k26-11-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30948": {
+      "site_id": "k26-11-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30949": {
+      "site_id": "k26-4-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30950": {
+      "site_id": "k26-4-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30951": {
+      "site_id": "k26-4-07",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30953": {
+      "site_id": "k26-9-05",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30954": {
+      "site_id": "k26-9-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30955": {
+      "site_id": "k26-9-07",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30957": {
+      "site_id": "k26-2-02",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30958": {
+      "site_id": "k26-2-04",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30959": {
+      "site_id": "k26-2-07",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30960": {
+      "site_id": "k26-2-08",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30961": {
+      "site_id": "k26-2-09",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30962": {
+      "site_id": "k26-2-10",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30963": {
+      "site_id": "k26-2-11",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30964": {
+      "site_id": "k26-2-13",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30965": {
+      "site_id": "k26-2-14",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30966": {
+      "site_id": "k26-2-15",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30967": {
+      "site_id": "k26-2-16",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30968": {
+      "site_id": "k26-2-18",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30969": {
+      "site_id": "k26-2-19",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30970": {
+      "site_id": "k26-2-20",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30971": {
+      "site_id": "k26-2-21",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30974": {
+      "site_id": "k26-7-03",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30975": {
+      "site_id": "k26-7-06",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30981": {
+      "site_id": "k26-8-07",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30990": {
+      "site_id": "k26-3-11",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30991": {
+      "site_id": "k26-4-08",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30992": {
+      "site_id": "k26-4-09",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30993": {
+      "site_id": "k26-4-10",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30994": {
+      "site_id": "k26-4-11",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30995": {
+      "site_id": "k26-6-07",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30996": {
+      "site_id": "k26-6-08",
+      "profile_status": "profile_not_yet_synthesized"
+    },
+    "30997": {
+      "site_id": "k26-7-02",
+      "profile_status": "profile_not_yet_synthesized"
+    }
+  },
+  "profiles": {
+    "30601": {
+      "name": "ינון אזולאי",
+      "site_id": "k26-10-02",
+      "assessment": "בפעילות המתועדת אזולאי משתמש בכלים ממוקדים כדי לעזור לעסקים קטנים ולשחקנים חדשים להתחרות או לקבל מימון, ולא מציג קו אחיד של ביטול רגולציה. בתחום היבוא האישי הוא שילב הסתייגות מהפגיעה האפשרית בעסקים עם תמיכה בהרחבה בשתי ההצבעות שנבדקו.",
+      "axes": [
+        {
+          "topic": "תחרות בפארם",
+          "synthesis": "קידם שינוי ברף שממנו חלות חובות של קמעונאי גדול על רשתות פארם. לאחר דיון צמצם את תחולת הצעתו לענף הפארם. זה מצביע על העדפת הקלות לשחקנים קטנים יחסית, לא על הסרת החובות מהשחקנים הגדולים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "pharm-draft",
+            "pharm-law"
+          ],
+          "limits": "לא ראיה לעמדה על כלל שוק המזון, על הגבלות מדף או על מיזוגים."
+        },
+        {
+          "topic": "עסקים קטנים ואשראי",
+          "synthesis": "יזם וניהל דיון בהלוואות בערבות מדינה בתקופת מלחמה, ביקר את תנאי האשראי והדגיש את פערי הכוח בין בנקים לעסקים קטנים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "loans"
+          ],
+          "limits": "זה קו ביחס למימון עסקי במשבר; אין כאן עמדה על ריבית כללית, עלייה במיסוי בנקים או אשראי קמעונאי."
+        },
+        {
+          "topic": "יבוא אישי",
+          "synthesis": "הכיר במתח בין הפחתת מחירים ושמירת כושר התחרות של עסקים מקומיים, ובפועל הצביע בעד אישור שתי ההרחבות: 150 ו־130 דולר. הביקורת בנאום אינה שקולה להתנגדות בהצבעה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "vat-talk",
+            "vat150",
+            "vat130"
+          ],
+          "limits": "לא ידוע מהו הרף המועדף עליו כיום או איך יבקש לאזן מול עסקים מקומיים."
+        },
+        {
+          "topic": "מיסוי רווחים",
+          "synthesis": "הצביע בעד חוק מיסוי הרווחים הלא מחולקים בקריאה השלישית.",
+          "confidence": "בינונית",
+          "basis": [
+            "tax"
+          ],
+          "limits": "אין מקור ישיר כאן על מניעיו, על שינויים מסוימים בחוק או על ביטול עתידי."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "pharm-draft",
+          "date": "2025-05-12",
+          "kind": "יוזמת חקיקה ונוסח מתוקן",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press12.05.25zx.aspx",
+          "observation": "צמצם את הצעת שינוי רף קמעונאי גדול כך שתתמקד בחנויות פארם."
+        },
+        {
+          "id": "pharm-law",
+          "date": "2025-12-29",
+          "kind": "חקיקה שאושרה",
+          "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/pages/lawbill.aspx?lawitemid=2225805&t=lawsuggestionssearch",
+          "observation": "אזולאי ופסל היו יוזמי תיקון 9 לחוק קידום התחרות בענפי המזון והפארם."
+        },
+        {
+          "id": "loans",
+          "date": "2026-05-12",
+          "kind": "יוזמת דיון והתבטאות",
+          "url": "https://main.knesset.gov.il/News/PressReleases/Pages/PRESS12.05.26XCG.aspx",
+          "observation": "יזם דיון בהתנהלות קרן ההלוואות וביקר את תנאי האשראי לעסקים קטנים."
+        },
+        {
+          "id": "vat-talk",
+          "date": "2026-01-06",
+          "kind": "התבטאות בכנסת",
+          "url": "https://main.knesset.gov.il/Apps/committees/4186/news/17363",
+          "observation": "הציג את האיזון הנדרש בין הוזלות והגנה על התחרות המקומית."
+        },
+        {
+          "id": "vat150",
+          "date": "2026-02-23",
+          "kind": "הצבעה",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=45253",
+          "observation": "הצביע בעד אישור צו 150 דולר."
+        },
+        {
+          "id": "vat130",
+          "date": "2026-06-01",
+          "kind": "הצבעה",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=46013",
+          "observation": "הצביע בעד אישור צו 130 דולר."
+        },
+        {
+          "id": "tax",
+          "date": "2024-12-31",
+          "kind": "הצבעה בקריאה שלישית",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=42651",
+          "observation": "הצביע בעד חוק מיסוי הרווחים הלא מחולקים."
+        }
+      ],
+      "open_questions": [
+        "הרחבת חובת הערכת השפעות אסדרה",
+        "ארנונה עסקית",
+        "כשרות ביבוא",
+        "מדיניות רישוי עסקים מעבר לפארם"
+      ]
+    },
+    "30685": {
+      "name": "אורית פרקש הכהן",
+      "site_id": "k26-2-03",
+      "assessment": "מקורות פומביים חוזרים מצביעים על שילוב בין קידום חדשנות בהובלה ממשלתית לבין פתיחת תחרות בצורה ממוקדת. ביחס לשידורים היא נוקטת עמדה מוסדית ברורה יותר: ביטול הנוסח הקיים ובנייה מחדש של האסדרה, לא ויתור על אסדרה.",
+      "axes": [
+        {
+          "topic": "טכנולוגיה, פריון ורגולציית בינה מלאכותית",
+          "synthesis": "כשרה יזמה עבודת גיבוש מדיניות אסדרה ואתיקה. בהמשך השתמשה בכלי הכנסת כדי לדחוף את המדינה להשלים פערי AI ולפקח על היישום. הדפוס מצביע על נכונות למעורבות לאומית פעילה, לצד מסגרת אחריות וכללים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "ai-design",
+            "ai-agenda",
+            "ai-followup"
+          ],
+          "limits": "הממצאים אינם מייחסים לה את כל התחזיות או יעדי התשתית שהציגו גורמי המקצוע, או עמדה על מסלול סבסוד מסוים."
+        },
+        {
+          "topic": "יבוא אישי ויוקר מחיה",
+          "synthesis": "לא תמכה בהרחבה גורפת ל־150 דולר. הציעה לבחון טיפול ממוקד במוצרים שבהם כוח שוק ולשקול הקלות לעסקים שנפגעים. ההתבטאות וההצבעה עקביות על הצו הזה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "vat-talk",
+            "vat150"
+          ],
+          "limits": "אין מכאן עמדה על ביטול הפטור הקיים, על צו 130 דולר שלא נמצאה בו עבורה הצבעה, או על יבוא מסחרי."
+        },
+        {
+          "topic": "שידורים",
+          "synthesis": "יזמה הצעה לביטול חוק השידורים ממניעים של ממשל האסדרה ועצמאות השידורים; תמכה גם בקידום הצעת ביטול נפרדת בשלבי הדיון. הראיה היא לקידום ביטול החוק הקיים, לא להסרת רגולציה מהענף.",
+          "confidence": "גבוהה",
+          "basis": [
+            "broadcast-own",
+            "broadcast-step"
+          ],
+          "limits": "אין לייחס לה בחירה בכל רכיבי החוק החלופי, כגון שיעורי השקעה ואגרות."
+        },
+        {
+          "topic": "תיירות ותעסוקה במשבר",
+          "synthesis": "כשרת התיירות קידמה פתיחה מדורגת לתיירות נכנסת בימי הקורונה מתוך נימוק של שיקום ענף ותעסוקה.",
+          "confidence": "בינונית",
+          "basis": [
+            "tourism"
+          ],
+          "limits": "מהלך ביצועי משנת 2021; לא ראיה לתוכנית חומש או להטבת מס כיום."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ai-design",
+          "date": "2022",
+          "kind": "מהלך בתפקיד שרה",
+          "url": "https://www.gov.il/BlobFolder/news/most-news20223110/he/Regulatory%20and%20ethics%20policy%20document%20in%20the%20field%20of%20artificial%20intelligence%20in%20IsraelAI.pdf#page=13",
+          "observation": "מסמך האסדרה והאתיקה ב־AI הוכן לבקשתה ובהנחייתה."
+        },
+        {
+          "id": "ai-agenda",
+          "date": "2025",
+          "kind": "הצעה לסדר",
+          "url": "https://main.knesset.gov.il/APPS/agenda/details/2224012",
+          "observation": "יזמה דיון על פיגור ישראל בתחום הבינה המלאכותית."
+        },
+        {
+          "id": "ai-followup",
+          "date": "2026-07-09",
+          "kind": "התבטאות בכנסת",
+          "url": "https://main.knesset.gov.il/news/pressreleases/pages/press09072026c.aspx",
+          "observation": "כיו״ר ועדה קראה לוודא יישום תוכנית הבינה המלאכותית והציגה אותה כצורך אסטרטגי."
+        },
+        {
+          "id": "vat-talk",
+          "date": "2026-01-06",
+          "kind": "התבטאות בכנסת",
+          "url": "https://main.knesset.gov.il/Apps/committees/4186/news/17363",
+          "observation": "העלתה מיקוד במוצרים עם כשל שוק ואפשרות פיצוי לעסקים."
+        },
+        {
+          "id": "vat150",
+          "date": "2026-02-23",
+          "kind": "הצבעה על אישור צו",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=45253",
+          "observation": "הצביעה נגד אישור ההרחבה ל־150 דולר."
+        },
+        {
+          "id": "broadcast-own",
+          "date": "2026-11-17",
+          "kind": "יוזמת חקיקה",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16237770.pdf",
+          "observation": "פ/7/26: ביטול חוק השידורים; בדברי ההסבר נימקה מדוע נדרשת אסדרה אחרת."
+        },
+        {
+          "id": "broadcast-step",
+          "date": "2026-11-25",
+          "kind": "הצבעה על העברה לוועדה",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=46766",
+          "observation": "הצביעה בעד העברת פ/10/26 לוועדה להכנה לקריאה שנייה ושלישית."
+        },
+        {
+          "id": "tourism",
+          "date": "2021-04-14",
+          "kind": "מהלך בממשלה",
+          "url": "https://www.gov.il/he/pages/open-israel-skies",
+          "observation": "קידמה עם שר הבריאות מתווה כניסת תיירים זרים מחוסנים בקבוצות."
+        }
+      ],
+      "open_questions": [
+        "ארנונה עסקית",
+        "עובדים זרים למסחר ושירותים",
+        "תובענות ייצוגיות",
+        "רווחים לא מחולקים: מצב לאחר ההצבעה המקורית"
+      ]
+    },
+    "30700": {
+      "name": "ניר ברקת",
+      "site_id": "k26-1-24",
+      "assessment": "במדיניות המסחר שתועדה, ברקת רואה בפתיחת מסלולי יבוא ובהפחתת כפל דרישות כלים לתחרות. המהלכים שלו מבוססים על אימוץ תקינה זרה במסלולים מוגדרים, לא על הסרת כל פיקוח. הצבעתו על צו ה־130 דולר מדגישה שיבוא מסחרי והטבת מס ליבוא אישי הם בעיניו, לפי המקורות, שני כלים שונים.",
+      "axes": [
+        {
+          "topic": "יבוא מסחרי, תחרות ותקינה",
+          "synthesis": "קידם אימוץ תקינה אירופית ובהמשך מסלול מותנה לתקינה הפדרלית האמריקאית. נימק את המהלך בהגדלת ההיצע ולחץ תחרותי על מחירים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "eu",
+            "us-first",
+            "us-final"
+          ],
+          "limits": "הטענה שמחירים ירדו עקב הרפורמה היא עמדתו המוצהרת; לא הוכחה כאן סיבתיות. המסלול האמריקאי מותנה במקור המצרך ואינו ביטול התקינה."
+        },
+        {
+          "topic": "יבוא אישי",
+          "synthesis": "הצביע נגד אישור הגדלת רף הפטור ל־130 דולר, לצד פעילות עקבית לפתיחת יבוא מסחרי. זו הבחנה בין כלים, לא סתירה כשלעצמה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "vat130",
+            "us-first"
+          ],
+          "limits": "במקורות שנסרקו אין הוכחה שהוא מבקש לבטל כל פטור או מה הרף החלופי המועדף עליו."
+        },
+        {
+          "topic": "כשרות",
+          "synthesis": "הצביע בעד התיקון שביטל את הסדר גופי הכשרות הפרטיים. זו תמיכה בנוסח החוק שהועמד להצבעה לצד תמיכה במסלולי תקינה זרה בתחומים אחרים.",
+          "confidence": "בינונית",
+          "basis": [
+            "kosher"
+          ],
+          "limits": "אין מכאן התבטאות ישירה על כשרות ביבוא, תעודות מחו״ל או טעמיו האישיים להצבעה."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eu",
+          "date": "2024-08-05",
+          "kind": "קידום רפורמה בתפקיד שר",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press05082024z.aspx",
+          "observation": "הציג את אישור המסלול האירופי כרפורמת פתיחת תחרות."
+        },
+        {
+          "id": "us-first",
+          "date": "2026-02-02",
+          "kind": "התבטאות בכנסת",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press02022026i.aspx",
+          "observation": "נימק את המסלול האמריקאי בהרחבת ההיצע ובהפחתת ריכוזיות."
+        },
+        {
+          "id": "us-final",
+          "date": "2026-07",
+          "kind": "צעד חקיקתי ממשלתי",
+          "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?lawitemid=1046300&t=LawReshumot",
+          "observation": "תיקון 21 לחוק התקנים; מסלול אופציונלי להסתמכות על האסדרה הפדרלית המאומצת למוצרים שמיוצרים בארה״ב או בישראל."
+        },
+        {
+          "id": "vat130",
+          "date": "2026-06-01",
+          "kind": "הצבעה",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=46013",
+          "observation": "הצביע נגד אישור צו 130 דולר."
+        },
+        {
+          "id": "kosher",
+          "date": "2026-07-15",
+          "kind": "הצבעה בקריאה שלישית",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=46355",
+          "observation": "הצביע בעד תיקון 5 לחוק איסור הונאה בכשרות."
+        }
+      ],
+      "open_questions": [
+        "היטל היצף בענפים מסוימים",
+        "עובדים זרים",
+        "ארנונה עסקית",
+        "עמדה מפורשת על תעודות כשרות מחו״ל",
+        "העדפות במדיניות מימון ואשראי"
+      ]
+    }
+  }
+}
