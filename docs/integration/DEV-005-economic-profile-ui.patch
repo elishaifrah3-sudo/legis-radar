@@ -1,0 +1,59 @@
+--- a/dossier-research.js
++++ b/dossier-research.js
+@@ -8,8 +8,56 @@
+ function refs(root,sources){const items=arr(sources).filter(x=>typeof x==='string'||x&&typeof x.url==='string');if(!items.length)return;const row=el('div',null,'research-refs');for(const x of items){const u=typeof x==='string'?x:x.url;link(row,u,typeof x==='string'?'מקור':(x.title||'מקור')+(x.date?' · '+fmt(x.date):''))}root.append(row)}
+ function group(root,title,count,open=false){const g=el('details',null,'research-group');g.open=open;g.append(el('summary',title+(count!=null?' ('+count+')':'')));root.append(g);return g}
+ function fact(root,text,sources,sub){if(!text)return;const row=el('div',null,'research-fact');row.append(el('p',text));if(sub)row.append(el('small',sub));refs(row,sources);root.append(row)}
++let economicProfilesRequest;
++const economicEndpoint='https://raw.githubusercontent.com/elishaifrah3-sudo/legis-radar/main/docs/mk_dossiers/economic_profiles.json';
++function loadEconomicProfiles(){
++ if(!economicProfilesRequest)economicProfilesRequest=fetch(economicEndpoint,{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(12000)}).then(async response=>{
++  if(!response.ok)throw Error(response.status);
++  const data=await response.json();
++  if(data.version!=='1.0'||!data.profiles||!data.roster)throw Error('unexpected economic profile schema');
++  return data;
++ }).catch(error=>{economicProfilesRequest=null;throw error});
++ return economicProfilesRequest;
++}
++function economicSection(root,x){
++ const pane=group(root,'פרופיל כלכלי',null,true);
++ pane.classList.add('economic-profile');pane.dataset.personId=String(x.personId);
++ function show(){
++  pane.replaceChildren(el('summary','פרופיל כלכלי'),el('p','טוען את הסינתזה הכלכלית…','research-note'));
++  loadEconomicProfiles().then(data=>{
++   if(!pane.isConnected)return;
++   const id=String(x.personId),profile=data.profiles[id],roster=data.roster[id];
++   if(!profile||!roster||profile.site_id!==x.member.site_id||roster.site_id!==x.member.site_id||norm(profile.name)!==norm(x.member.name)){
++    pane.replaceChildren(el('summary','פרופיל כלכלי'),el('p','אין עדיין פרופיל כלכלי מאומת לתיק הזה. אין להסיק מכך עמדה.','research-note'));return;
++   }
++   const evidence=new Map(arr(profile.evidence).map(source=>[source.id,source]));
++   pane.replaceChildren(el('summary','פרופיל כלכלי'),el('p','סינתזה המבוססת על מידע פומבי · הכיסוי חלקי · עודכן '+fmt(data.as_of),'research-note'));
++   fact(pane,profile.assessment,[],'סיכום מחקרי, לא ציטוט או עמדה רשמית של הסיעה');
++   const topics=group(pane,'עמדות ופעולות לפי נושא',arr(profile.axes).length,true);
++   for(const axis of arr(profile.axes)){
++    const card=el('article',null,'research-fact');
++    card.append(el('h4',axis.topic),el('p',axis.synthesis),el('small',['רמת ודאות: '+axis.confidence,axis.limits].filter(Boolean).join(' | ')));
++    for(const id of arr(axis.basis)){
++     const s=evidence.get(id);
++     if(!s)continue;
++     fact(card,s.observation,[{url:s.url,title:s.kind||'מקור',date:/^\d{4}-\d{2}-\d{2}$/.test(s.date||'')?s.date:null}],s.date&&!/^\d{4}-\d{2}-\d{2}$/.test(s.date)?s.date:null);
++    }
++    topics.append(card);
++   }
++   const gaps=group(pane,'מה עדיין לא ידוע',arr(profile.open_questions).length);
++   for(const gap of arr(profile.open_questions))gaps.append(el('p',gap));
++  }).catch(()=>{
++   if(!pane.isConnected)return;
++   pane.replaceChildren(el('summary','פרופיל כלכלי'),el('p','הפרופיל לא נטען כרגע. שאר התיק נשאר זמין.','research-note'));
++   const retry=el('button','טעינה חוזרת');retry.type='button';retry.onclick=show;pane.append(retry);
++  });
++ }
++ show();
++}
++
+ function render(root,x){root.replaceChildren(el('h3','מחקר עומק - תיק מודיעין מקצועי'));const m=x.member,r=m.research||{},bg=arr(r.background),ev=arr(r.strategic_evidence),mt=arr(r.meeting_topics),gaps=arr(r.known_gaps);
+ root.append(el('p','עדכון '+fmt(x.asOf)+' | '+(x.researchStatus==='complete'?'מסומן כהושלם במאגר המחקר':'מחקר חלקי, בבדיקה מתמשכת')+' | מזהה הכנסת '+x.personId,'research-note'));
++economicSection(root,x);
+ const metrics=el('div',null,'research-metrics');for(const [value,title] of [[bg.length,'רקע'],[ev.length,'ראיות'],[mt.length,'נושאי פגישה']]){const c=el('div');c.append(el('strong',value),el('small',title));metrics.append(c)}root.append(metrics);
+ const b=group(root,'רקע מקצועי וציבורי',bg.length,true);for(const x of bg)fact(b,x.text,x.sources,x.date?fmt(x.date):null);if(!bg.length)b.append(el('p','אין רקע מאומת במאגר המחקר.'));
+ const fields={education:'השכלה',military_service:'שירות צבאי',professional_experience:'ניסיון מקצועי',career:'קריירה'};const bioRows=[];for(const [k,v] of Object.entries(m.sourced_biography_fields||{}))for(const a of arr(v))bioRows.push([fields[k]||k,a,'אסמכתה במחקר']);for(const [k,v] of Object.entries(m.secondary_biography||{}))for(const a of arr(v))bioRows.push([fields[k]||k,a,'מקור משני; טעון אימות עצמאי']);const bio=group(root,'השכלה, שירות וניסיון',bioRows.length);for(const [field,a,sub] of bioRows)fact(bio,field+': '+(a.text||''),a.sources,sub);if(!bioRows.length)bio.append(el('p','נדרש מחקר פרטני נוסף.'));
