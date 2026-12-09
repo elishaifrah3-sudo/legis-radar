@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T15:31:20.268Z",
+  "updated_at": "2026-12-09T15:36:33.079Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -26,7 +26,8 @@
     "docs/dot_intelligence.json",
     "docs/mk_dossiers/index.json",
     "docs/mk_dossiers/members-*.json",
-    "docs/mk_dossiers/economic_profiles.json"
+    "docs/mk_dossiers/economic_profiles.json",
+    "docs/mk_dossiers/historical_bill_leads_25.json"
   ],
   "tasks": [
     {
@@ -359,9 +360,16 @@
           "observed": "המשך העבודה בוצע מיד. אומתו 64 פרופילים במאגר עם 206 צירים ו־373 מקורות/פריטי ראיה. נבדקו מקורות הכנסת והממשלה לצד עיתונות, תקשורת מקצועית ומקומית, ראיונות, ארכיונים עירוניים ומקורות בערבית. מקורות כתבים והסתייגויות מוצגים בנפרד. 56 עדיין בלי סינתזה; הקובץ אינו מוצג עדיין בפרופיל החי בדגימה.",
           "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/b38c83bba497dd90e4a98b397871eac9224df295",
           "acceptance": "אין להציג כיסוי מלא כל עוד חסרות תקופות, חיפוש או משפחות מקורות רלוונטיות; ניתן לשייך מקור רק למסגרת הצרה שתומכת בו. להצליב ראיונות עם מעשים ולעדכן סתירות לא פתורות במקום ליישר אותן. המשך עבודה מיידית וסבב השלמה נפרד, לא דרך האוטומציה היומית."
+        },
+        {
+          "checked_at": "2026-12-09T15:36:33.079Z",
+          "result": "partial_multisource_and_historical_catalog",
+          "observed": "אומתו 104 סינתזות במאגר, כיסוי שאינו אחיד; בקובץ הגילוי ההיסטורי נבדקו 7491 רשומות הצעות בכנסת ה־25 ו־30688 רשומות יוזמים מסגל הכנסת ה־26. אותרו 917 הצעות כמועמדות כלכליות לפי כותרת, ב־1595 קשרים לח״כים. זהו מסלול חיפוש נוסף, לא ראיה לעמדה.",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/historical_bill_leads_25.json",
+          "acceptance": "לקרוא את הנוסח המלא ואת התאריך לפני ייחוס; לא לערב קול מחקרי עם מעשה, ולא להסיק עמדה מכותרת, מהיעדר תיעוד או מצירוף טכני להצעה."
         }
       ],
-      "updated_at": "2026-12-09T15:31:20.268Z"
+      "updated_at": "2026-12-09T15:36:33.079Z"
     }
   ]
 }
