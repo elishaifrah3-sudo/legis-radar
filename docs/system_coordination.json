@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T14:10:56.394Z",
+  "updated_at": "2026-12-09T14:14:22.904Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -55,12 +55,19 @@
       "dependencies": [
         "DATA-001"
       ],
-      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_at": "2026-12-09T14:14:22.904Z",
       "updated_by": "dot",
       "test_results": [
         {
           "result": "partial",
           "observed": "כל 21 הנושאים קיימים בסכמת התיק; כיסוי הראיות חלקי. יש להבחין בין יוזמת ח״כ לעמדה רשמית של הסיעה."
+        },
+        {
+          "checked_at": "2026-12-09T14:14:22.904Z",
+          "result": "partial",
+          "observed": "ב־2,520 זוגות ח״כ–נושא נמצאה ראיה בנושא מוגדר ב־23 זוגות, על פני 8 מתוך 21 נושאים. 2,497 סומנו בלי ראיה במדגם ולא כעמדה. הנתון מודד את הטבלה האישית, לא את מפת המפלגות.",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/index.json",
+          "acceptance": "התחילו ביבוא אישי, ארנונה, RIA, כשרות ומיסוי; בדקו נוסחים מלאים, הצבעות, התבטאויות ועמדות סיעה והפרידו בין אין מידע ללא נבדק."
         }
       ]
     },
@@ -74,12 +81,19 @@
         "DATA-001",
         "DATA-002"
       ],
-      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_at": "2026-12-09T14:14:22.904Z",
       "updated_by": "dot",
       "test_results": [
         {
           "result": "partial",
           "observed": "לכל תיק יש לפחות הצעה אחת; נדרשת בדיקת עומק של ההתאמה האישית והצגת תוכן הנתונים במסמך Word."
+        },
+        {
+          "checked_at": "2026-12-09T14:14:22.904Z",
+          "result": "partial",
+          "observed": "81 תיקים כוללים שלוש המלצות או יותר; 35 כוללים שתיים וארבעה כוללים אחת. יש לפחות בקשה אחת בכולם.",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/index.json",
+          "acceptance": "השלימו תחילה ארבעה תיקים עם הצעה אחת. כשאין בסיס מקצועי להמלצה נוספת, הציגו שאלה לבירור ולא עמדה."
         }
       ]
     },
@@ -108,12 +122,19 @@
       "dependencies": [
         "OPS-001"
       ],
-      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_at": "2026-12-09T14:14:22.904Z",
       "updated_by": "dot",
       "test_results": [
         {
           "result": "pass",
           "observed": "בבדיקה לפני פריסת המובייל האחרונה נטענו 120 תיקים, עם בדיקת ניווט ושמירה סינתטית ב־390 ו־1300 פיקסלים. אין להחיל את התוצאה אוטומטית על פריסה חדשה."
+        },
+        {
+          "checked_at": "2026-12-09T14:14:22.904Z",
+          "result": "pass",
+          "release": "dpl_HxHkrhSRrc5XUrU7PpGm6TYEz3gz",
+          "observed": "בייצור נבדקו כל 120 תגובות /api/dossier-research?id=. מזהי האדם והאתר תואמים לאינדקס, וכל תיק מחזיר הצעת פגישה. כל ארבעת נתיבי הניווט החזירו HTTP 200. לא נבדק Safari.",
+          "evidence": "https://knesset-power-map.vercel.app/api/dossier-research"
         }
       ]
     },
@@ -150,6 +171,36 @@
         {
           "result": "partial",
           "observed": "נבדקה טעינת נתוני מחקר בתיקים לפני הפריסה האחרונה; נדרש אימות נפרד של הכרטיס, המפה והמסמך באותה גרסת ייצור."
+        }
+      ]
+    },
+    {
+      "id": "DEV-003",
+      "description": "שמירת הנושא האסטרטגי שנבחר במחולל ההכנה לפגישה",
+      "owner": "chatgpt",
+      "priority": "P1",
+      "status": "open",
+      "dependencies": [
+        "DATA-003"
+      ],
+      "updated_at": "2026-12-09T14:14:22.904Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "checked_at": "2026-12-09T14:14:22.904Z",
+          "release": "dpl_HxHkrhSRrc5XUrU7PpGm6TYEz3gz",
+          "result": "confirmed_in_production_source",
+          "observed": "מחולל הייצור מכניס את הנושא הפעיל ל־items[0], ואז מחליף את שלושת הפריטים הראשונים לפי מיקום בעת טעינת המחקר. בתיק פולקמן יש שלוש המלצות שאינן יבוא אישי.",
+          "steps": [
+            "בחרו ׳ביטול הפטור ממע״מ ביבוא אישי׳ במיפוי העמדות.",
+            "פתחו את תיק רועי פולקמן ואת ׳הכנת מסמך לפגישה׳.",
+            "בדקו את נושא 1 בחלון ובמסמך."
+          ],
+          "expected": "הנושא הנבחר נשאר ראשון. בהיעדר ראיה אישית מוצגת שאלה לבירור, לא עמדה; ההמלצות האחרות משמשות להשלמה.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/meeting-brief.js",
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=30084"
+          ]
         }
       ]
     }
