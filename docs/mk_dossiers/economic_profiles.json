@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "as_of": "2026-12-09T15:38:29.198Z",
+  "as_of": "2026-12-09T15:39:08.864Z",
   "roster_count": 120,
-  "profile_count": 119,
+  "profile_count": 120,
   "language": "he",
   "scope": "Public economic records across roles and parliamentary terms; not private views or a declaration of source exhaustion.",
   "model": {
@@ -478,7 +478,7 @@
     },
     "30994": {
       "site_id": "k26-4-11",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30995": {
       "site_id": "k26-6-07",
@@ -11272,6 +11272,129 @@
         "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
       }
     },
+    "30994": {
+      "name": "האיתם זחאלקה",
+      "site_id": "k26-4-11",
+      "assessment": "זחאלקה הציג צעדים לצמצום פערים בחברה הערבית: הרחבת שטחי בנייה ושיווק מגרשים, ייצוג במוסדות תכנון, ופתיחת מסלולי השכלה ותעסוקה לצעירים. הצטרף להצעות לתקצוב תרבות לפי נתח באוכלוסייה ולפיקוח ממוקד על מחירי כרטיסי ספורט בגופים נתמכים. פעילותו המוניציפלית המתועדת הייתה בכפר קרע; נוכחות בישיבה מקומית אינה ראיה שהוא אישר את מימון הפרויקט.",
+      "axes": [
+        {
+          "topic": "דיור, שיווק קרקע וייצוג במוסדות התכנון",
+          "synthesis": "קרא להרחיב שטחי בנייה, להאיץ אישור תוכניות מתאר, לשווק מגרשים ולהפסיק הריסות בתים. חתם עם ח״כים נוספים על הצעת ייצוג הולם לחברה הערבית במוסדות התכנון, בין היתר במינויים מטעם שרים.",
+          "confidence": "high",
+          "basis": [
+            "zh1",
+            "zh2"
+          ],
+          "limits": "אין להסיק מכאן עמדה על מחיר קרקע, חוקי הפקעה, ארנונה עסקית או כלל מדיניות האכיפה."
+        },
+        {
+          "topic": "השכלה גבוהה ותעסוקת צעירים",
+          "synthesis": "הציג הרחבת אפשרויות לעבודה, השכלה ויוזמה לצעירים ערבים כעדיפות. חתם עם חברים נוספים על הצעה לאפשר ייעוץ אקדמי, תמיכה רגשית וחונכות לימודית בערבית.",
+          "confidence": "high",
+          "basis": [
+            "zh1",
+            "zh3"
+          ],
+          "limits": "החקיקה עוסקת בנגישות לסטודנטים; לא אותרה תכנית מקצועית או תקציבית לתעסוקה."
+        },
+        {
+          "topic": "תקציב תרבות ומימון שירותים",
+          "synthesis": "הצטרף להצעה הקובעת שחלק המגזר הערבי בתקציב התרבות לא יפחת מחלקו באוכלוסייה, לצד חובת דיווח. בנאום הבכורה קרא להרחבת נוכחותם של שירותי המדינה ביישובים ערביים.",
+          "confidence": "high",
+          "basis": [
+            "zh4",
+            "zh1"
+          ],
+          "limits": "הנוסחה המוצעת נוגעת לתרבות ולאמנות ולא לכל משרדי הממשלה."
+        },
+        {
+          "topic": "מחירי ספורט בגופים נתמכים",
+          "synthesis": "הצטרף לטיבי ולדראושה בהצעה להסמיך את שר התרבות והספורט לקבוע מחיר מרבי לכרטיס לפעילות ספורט מאורגנת כשהמארגן מקבל תמיכה לפי חוק יסודות התקציב.",
+          "confidence": "high",
+          "basis": [
+            "zh5"
+          ],
+          "limits": "תקרת מחיר מצומצמת לגופים נתמכים, לא פיקוח לכל אירוע פרטי או עמדה כללית על פיקוח מחירים."
+        },
+        {
+          "topic": "שידורים, הצבעה על המשך הדיון",
+          "synthesis": "תמך בהעברת הצעת ביטול חוק השידורים לוועדה להכנה לקריאה שנייה ושלישית ב־25 בנובמבר.",
+          "confidence": "medium",
+          "basis": [
+            "zh8"
+          ],
+          "limits": "הצבעת הליך בלבד, לא הצבעה על ביטול סופי או על תוכן החוק שיחליפו."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "zh1",
+          "date": "2026-11-23",
+          "kind": "נאום בכורה במליאה, דיווח מקומי בערבית המצטט את דבריו",
+          "url": "https://www.knooznet.com/?app=article.show.95216",
+          "observation": "זחאלקה קרא להפסקת הריסות, הרחבת שטחי בנייה, האצת אישור תוכניות מתאר ושיווק מגרשים; הדגיש פתיחת הזדמנויות השכלה ועבודה לצעירים והקצאת משאבים לשירותי ממשלה ביישובים ערביים."
+        },
+        {
+          "id": "zh2",
+          "date": "2026-11-23",
+          "kind": "יוזם שותף בהצעת חוק פרטית פ/243/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16333538.pdf",
+          "observation": "חתם על הצעה לעיגון ייצוג הולם לאוכלוסייה הערבית במוסדות התכנון, בין היתר במינויים מטעם שרים כל עוד לא הושג ייצוג הולם."
+        },
+        {
+          "id": "zh3",
+          "date": "2026-11-30",
+          "kind": "יוזם שותף בהצעת חוק פרטית פ/424/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16562083.pdf",
+          "observation": "חתם על הצעה לשילוב סטודנטים מהאוכלוסייה הערבית בפעילות המוסד, לרבות ייעוץ אקדמי, תמיכה רגשית וחונכות לימודית בערבית."
+        },
+        {
+          "id": "zh4",
+          "date": "2026-12-07",
+          "kind": "יוזם שותף בהצעת חוק פרטית פ/722/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16768392.pdf",
+          "observation": "חתם על הצעה לקבוע שחלק המגזר הערבי בתקציב התרבות לא יהיה נמוך משיעורו באוכלוסייה, ועל חובת דיווח לוועדה על אופן חלוקת התקציב."
+        },
+        {
+          "id": "zh5",
+          "date": "2026-11-30",
+          "kind": "אחד משלושה יוזמים, הצעת חוק פרטית פ/432/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16562037.pdf",
+          "observation": "טיבי, דראושה וזחאלקה הציעו לאפשר לשר לקבוע מחירים מרביים שונים לכרטיסים לפעילות ספורט מאורגנת שמארגנה מקבל תמיכה לפי חוק יסודות התקציב."
+        },
+        {
+          "id": "zh6",
+          "date": "2026-05-07",
+          "kind": "פעילות מוניציפלית, הודעה רשמית בערבית, לא עמדה",
+          "url": "https://www.kafar-qara.muni.il/he/articles/item/811/",
+          "observation": "עיריית כפר קרע דיווחה על השתתפות זחאלקה כסגן ראש העיר בישיבת הכנה לפרויקט אצטדיון עירוני ומרכז מסחרי שעלותו המדווחת 57 מיליון ש״ח. לא דווח על הצבעתו או עמדתו על מימון הפרויקט."
+        },
+        {
+          "id": "zh7",
+          "date": "2022-03-13",
+          "kind": "פעולה מוניציפלית, הודעה רשמית בערבית, לא עמדה כלכלית",
+          "url": "https://www.kafar-qara.muni.il/he/articles/item/208/",
+          "observation": "המועצה זיהתה את זחאלקה כיו״ר ועדת שמות הרחובות והמוסדות הציבוריים בהשקת מיזם שמות רחובות. זו ראיה לתפקיד מקומי, לא עמדה על ארנונה או תקציב."
+        },
+        {
+          "id": "zh8",
+          "date": "2026-11-25",
+          "kind": "הצבעת מליאה שמית 46766, העברה לוועדה",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=46766",
+          "observation": "תמך בהעברת הצעת ביטול חוק השידורים לוועדה להכנה לקריאות השנייה והשלישית."
+        }
+      ],
+      "open_questions": [
+        "מה המדיניות שיקדם בעניין ארנונה מסחרית ואזורי תעסוקה ברשויות ערביות, ומה היה חלקו בקביעת מימון המרכז המסחרי בכפר קרע?",
+        "מה היעדים ומקורות המימון של תוכנית תעסוקת הצעירים שהוא מעוניין לקדם?",
+        "לא אומתה עמדה אישית על יבוא, עובדים זרים, תחרות מזון, מיסוי ארצי ועלויות מימון."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30995": {
       "name": "איברהים אל טורי",
       "site_id": "k26-6-07",
@@ -11513,24 +11636,16 @@
     }
   },
   "latest_baseline_batch": {
-    "as_of": "2026-12-09T15:38:29.198Z",
+    "as_of": "2026-12-09T15:39:08.864Z",
     "new_profiles": [
-      "860",
-      "30818",
-      "30938",
-      "30953",
-      "30957",
-      "30970",
-      "30991",
-      "30992",
+      "30994",
       "30995",
-      "30996",
-      "30997"
+      "30996"
     ],
-    "previous_count": 116,
-    "count": 119,
-    "not_yet_synthesized": 1,
-    "scope": "Consolidated additional local and Arabic-language career research; references checked to original sources where available. Some members still have only narrow evidence."
+    "previous_count": 119,
+    "count": 120,
+    "not_yet_synthesized": 0,
+    "scope": "Initial synthesis now spans the full current 120-member roster. It does not assert exhaustive career or topic coverage."
   },
   "research_method": {
     "scope": "Public professional records across the public career; records, votes, bills, direct interviews, speeches, local and national press, relevant public organizational archives and statements in the original language where available.",
