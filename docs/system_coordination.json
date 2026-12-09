@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T19:01:51.020Z",
+  "updated_at": "2026-12-09T19:07:39.354Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -331,12 +331,12 @@
       "description": "הצגת סינתזת הפרופיל הכלכלי בתיק ח״כ, בנפרד מרשימת ההצבעות והראיות",
       "owner": "chatgpt",
       "priority": "P1",
-      "status": "ready_for_review",
+      "status": "completed",
       "dependencies": [
         "DEV-004"
       ],
       "updated_by": "dot",
-      "updated_at": "2026-12-09T19:01:51.020Z",
+      "updated_at": "2026-12-09T19:07:39.354Z",
       "test_results": [
         {
           "checked_at": "2026-12-09T15:10:00.724Z",
@@ -384,6 +384,17 @@
           "existing_preview": "dpl_GzsgA6YpLicYUMDn4tJ9RDNsy3V5",
           "expected": "בעל הפיתוח יישם את התיקון על גרסת המועמד האחרונה, בלי לדרוס את שינויי רציפות הנושא שכבר ממתינים בגרסת הניסיון. לאחר בדיקת כניסה רגילה, קישור עומק והחלפת תיק במובייל ובמחשב, יש לפרוס ולוודא באתר הקבוע.",
           "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/7af024cd44e6f9a560cc70d06115d41ef134064e"
+        },
+        {
+          "checked_at": "2026-12-09T19:07:39.354Z",
+          "result": "published_and_verified_on_production",
+          "observed": "הפרופיל הכלכלי מוצג בחלון תיקים באתר הפעיל עם סינתזה, עמדות לפי נושא, אסמכתאות ופערים. אומתו 120/120 התאמות PersonID/site_id/שם בין אינדקס הייצור למקור המחקר; נבדקה תצוגה בפועל באורית פרקש הכהן (390px) ואחמד טיבי (1300px), ללא גלילה אופקית. נבדקו שלושת דפי העבודה וה־API הקיימים. גרסת הייצור משמרת את כל 65 קבצי המקור של גרסת השילוב ואת חמשת ממשקי השרת. שולבו תיקוני הניווט מגרסת הניסיון, בלי שינוי בנתוני פגישות או במחולל Word. אין בכך לסגור את DEV-001–004 או DATA-BASELINE.",
+          "deployment": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY",
+          "rollback": "dpl_HxHkrhSRrc5XUrU7PpGm6TYEz3gz",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/dossiers.html#k26-2-03",
+            "https://knesset-power-map.vercel.app/dossier-research.js"
+          ]
         }
       ]
     },
