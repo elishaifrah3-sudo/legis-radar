@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "project": "מפת ההשפעה",
+  "repository": "elishaifrah3-sudo/legis-radar",
+  "production_url": "https://knesset-power-map.vercel.app",
+  "updated_at": "2026-12-09T14:10:56.394Z",
+  "protocol": {
+    "owners": {
+      "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
+      "chatgpt": "קוד, עיצוב, אינטגרציה, תשתיות ופריסה"
+    },
+    "start": "קראו את הקובץ ב־main ואת עדכוני הצד השני לפני כל סבב; ביצוע והגדרה מחדש של משימה קיימת לפי id, לא בכפילות.",
+    "write": "משכו מחדש את ה־HEAD לפני כתיבה, מזגו לפי מזהה, שימרו שדות לא מוכרים ועריכות של הצד השני והשתמשו ב־SHA / fast-forward. בקונפליקט קראו שוב ומזגו; אין לדרוס. אין לפרסם פגישות או מידע פנימי במאגר הציבורי.",
+    "verification": "אין לסמן completed ללא ראיה ישירה ובדיקת ייצור, אם התוצר אמור להופיע באתר. הפרידו בין בדיקה עצמאית, תוצאה מדווחת וטרם בדקנו.",
+    "handoff": "העבירו בעיות לפי id לבעלים, עם מסלול שחזור, גרסה, תוצאה צפויה/נצפית ורף קבלה; כשנדרשת בדיקה מצד השני העבירו ל־ready_for_review.",
+    "status_values": [
+      "open",
+      "in_progress",
+      "blocked",
+      "ready_for_review",
+      "completed",
+      "ongoing"
+    ]
+  },
+  "data_paths": [
+    "docs/dot_intelligence.json",
+    "docs/mk_dossiers/index.json",
+    "docs/mk_dossiers/members-*.json"
+  ],
+  "tasks": [
+    {
+      "id": "DATA-001",
+      "description": "השלמת תיקים מבוססי מקורות לכל 120 הח״כים, כולל רקע, השכלה ושירות פומבי, ניסיון, תפקידים, חקיקה, הצבעות והתבטאויות",
+      "owner": "dot",
+      "priority": "P1",
+      "status": "in_progress",
+      "dependencies": [],
+      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "checked_at": "2026-12-09T09:48:00Z",
+          "result": "partial",
+          "observed": "120 תיקים מחוברים; יש ראיות להשכלה אצל 84, לשירות אצל 53, ולתקשורת אצל 42; אין תיק שמסומן כממצה.",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/46febbee8a889e99ad349999b011b37a5ddc600e"
+        }
+      ]
+    },
+    {
+      "id": "DATA-002",
+      "description": "מיפוי אישי וסיעתי ב־21 נושאים: מקור, תאריך, תוקף ותחולה; אין להסיק עמדה משתיקה או מהשתייכות",
+      "owner": "dot",
+      "priority": "P1",
+      "status": "in_progress",
+      "dependencies": [
+        "DATA-001"
+      ],
+      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "result": "partial",
+          "observed": "כל 21 הנושאים קיימים בסכמת התיק; כיסוי הראיות חלקי. יש להבחין בין יוזמת ח״כ לעמדה רשמית של הסיעה."
+        }
+      ]
+    },
+    {
+      "id": "DATA-003",
+      "description": "התאמת רקע, סטטוס ובקשות אופרטיביות לכל תיק ולפגישות לפי נושא",
+      "owner": "dot",
+      "priority": "P1",
+      "status": "in_progress",
+      "dependencies": [
+        "DATA-001",
+        "DATA-002"
+      ],
+      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "result": "partial",
+          "observed": "לכל תיק יש לפחות הצעה אחת; נדרשת בדיקת עומק של ההתאמה האישית והצגת תוכן הנתונים במסמך Word."
+        }
+      ]
+    },
+    {
+      "id": "OPS-001",
+      "description": "איסוף מודיעין יומי, אימות פרסומים והטמעת ממצאים מאומתים באתר בלי לשנות פגישות שמורות",
+      "owner": "dot",
+      "priority": "P1",
+      "status": "ongoing",
+      "dependencies": [],
+      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "result": "partial",
+          "observed": "האיסוף והתחזוקה מתוזמנים; יש לאמת מדי סבב קליטת נתונים ותאריך החיתוך."
+        }
+      ]
+    },
+    {
+      "id": "QA-001",
+      "description": "בקרת ייצור עצמאית: תיקים, שלושת החלונות, סנכרון נושא, שמירה, מחולל Word ויכולת שימוש במובייל",
+      "owner": "dot",
+      "priority": "P1",
+      "status": "ongoing",
+      "dependencies": [
+        "OPS-001"
+      ],
+      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "result": "pass",
+          "observed": "בבדיקה לפני פריסת המובייל האחרונה נטענו 120 תיקים, עם בדיקת ניווט ושמירה סינתטית ב־390 ו־1300 פיקסלים. אין להחיל את התוצאה אוטומטית על פריסה חדשה."
+        }
+      ]
+    },
+    {
+      "id": "DEV-001",
+      "description": "בדיקת תאימות Safari/WebKit ואייפון אמיתי לפריסת המובייל, לרבות גרירה לצד גלילה, Bottom Sheets, ניווט צף, safe areas והוספה למסך הבית",
+      "owner": "chatgpt",
+      "priority": "P1",
+      "status": "open",
+      "dependencies": [],
+      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "result": "not_tested",
+          "observed": "בצד הפיתוח דווח על הצלחה ב־Chromium בדימוי מגע ועל כך שלא נבדק Safari באייפון פיזי. אין סימון מלא לפני בדיקה נפרדת."
+        }
+      ]
+    },
+    {
+      "id": "DEV-002",
+      "description": "אימות חיבור מחקר, עמדות והכנת פגישה בממשק ובמחולל Word, כולל מקורות, תאריכים והבחנה בין חוסר מידע לעמדה",
+      "owner": "chatgpt",
+      "priority": "P1",
+      "status": "open",
+      "dependencies": [
+        "DATA-001",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "result": "partial",
+          "observed": "נבדקה טעינת נתוני מחקר בתיקים לפני הפריסה האחרונה; נדרש אימות נפרד של הכרטיס, המפה והמסמך באותה גרסת ייצור."
+        }
+      ]
+    }
+  ]
+}
