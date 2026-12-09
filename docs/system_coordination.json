@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T15:15:09.121Z",
+  "updated_at": "2026-12-09T15:22:31.184Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -139,12 +139,17 @@
       "priority": "P1",
       "status": "ongoing",
       "dependencies": [],
-      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_at": "2026-12-09T15:22:31.184Z",
       "updated_by": "dot",
       "test_results": [
         {
           "result": "partial",
           "observed": "האיסוף והתחזוקה מתוזמנים; יש לאמת מדי סבב קליטת נתונים ותאריך החיתוך."
+        },
+        {
+          "checked_at": "2026-12-09T15:22:31.184Z",
+          "result": "daily_scope_verified",
+          "observed": "בהתאם להוראה האחרונה, ריצת 09:00 מעדכנת מידע חדש בלבד. בניית בסיס ואימות עומק מתנהלים בנפרד תחת DATA-BASELINE; אין לשלוח דוח יומי בצ׳אט."
         }
       ]
     },
@@ -315,7 +320,7 @@
         "DEV-004"
       ],
       "updated_by": "dot",
-      "updated_at": "2026-12-09T15:10:00.724Z",
+      "updated_at": "2026-12-09T15:22:31.184Z",
       "test_results": [
         {
           "checked_at": "2026-12-09T15:10:00.724Z",
@@ -323,8 +328,33 @@
           "observed": "קיים נתיב מחקר עם 120 מזהים ושלוש סינתזות ראשונות. יש לחבר לפרופיל לפי PersonID ולוודא גם התאמת site_id; אין לשנות נתוני פגישות או להציג פרופיל מדומה למי שלא נותח.",
           "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/economic_profiles.json",
           "expected": "כרטיס מציג הערכה קצרה, מסקנות נושאיות, אסמכתאות, רמת ביטחון ופערים; שומר שמות, שיוך, תאריך ומשך. הבדל חזותי בין עובדה, פרשנות, ראיה סיעתית והיעדר ראיה. טעינת נתונים יציבה ומדגם במובייל, במחשב ובייצור."
+        },
+        {
+          "checked_at": "2026-12-09T15:22:31.184Z",
+          "result": "larger_dataset_ready_for_display",
+          "observed": "29 פרופילים פומביים זמינים לטעינה. הצג אותם גם לפני סיום של כל 120, עם מצב חלקי גלוי ומזהי PersonID ו-site_id תואמים; חסרים אינם פרופיל.",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/bf12fdbab6896b6f5d530bfa0c569dcba363a33a"
         }
       ]
+    },
+    {
+      "id": "DATA-BASELINE",
+      "description": "בניית תיק ופרופיל כלכלי יסודי לכל חבר כנסת בכל שנות הפעילות הפומבית, בנפרד מעדכון עובדות יומי",
+      "owner": "dot",
+      "priority": "P1",
+      "status": "in_progress",
+      "dependencies": [],
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "checked_at": "2026-12-09T15:22:31.184Z",
+          "result": "partial_verified_in_repository",
+          "observed": "אומתו 29 סינתזות מתוך 120 במאגר, עם 95 צירים ו־170 אסמכתאות מתוארכות. 22 נוספו בסבב הבסיס. 91 טרם סונתזו, ויש פערי עומק גם בתיקים הקיימים. הצגה באתר טרם אומתה; DEV-005 פתוח.",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/bf12fdbab6896b6f5d530bfa0c569dcba363a33a",
+          "acceptance": "לכל 120 הח״כים: אילן מקורות לפי תקופות, הבחנה בין אמירה ליוזמה/הצבעה/יישום, ביקורת על ראיות סותרות, כתיבת עמדה רק בטווח הנתמך, חיווי תחומים שלא תועדו, ובדיקת הצגתו בתיק לפי מזהה. אל תסמן מיצוי כשחסרה משפחת מקורות משמעותית. ניהול קליטה יומית נפרד."
+        }
+      ],
+      "updated_at": "2026-12-09T15:22:31.184Z"
     }
   ]
 }
