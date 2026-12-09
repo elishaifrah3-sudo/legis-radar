@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T14:15:57.772Z",
+  "updated_at": "2026-12-09T14:30:56.672Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -81,7 +81,7 @@
         "DATA-001",
         "DATA-002"
       ],
-      "updated_at": "2026-12-09T14:14:22.904Z",
+      "updated_at": "2026-12-09T14:30:56.672Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -94,6 +94,12 @@
           "observed": "81 תיקים כוללים שלוש המלצות או יותר; 35 כוללים שתיים וארבעה כוללים אחת. יש לפחות בקשה אחת בכולם.",
           "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/index.json",
           "acceptance": "השלימו תחילה ארבעה תיקים עם הצעה אחת. כשאין בסיס מקצועי להמלצה נוספת, הציגו שאלה לבירור ולא עמדה."
+        },
+        {
+          "checked_at": "2026-12-09T14:30:56.672Z",
+          "result": "partial_production_verified",
+          "observed": "נוספו שמונה המלצות לנתניהו, גמליאל, בנט וגוטליב. ב־GitHub אומתו כל 12 חתימות הקבצים ומזהי 120 התיקים: 85 כוללים שלוש המלצות לפחות, 35 כוללים שתיים, ואין עוד תיק עם המלצה יחידה. בייצור נתניהו וגמליאל החזירו את שלושת הנושאים החדשים/המעודכנים; שני התיקים האחרים לא אומתו עקב מטמון או אי־התאמת גרסה (DEV-004). אינטגרציית תבנית Word והשלמת 35 התיקים פתוחות.",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/cbc48d3da66a4acf4f4987c5b4ee98e362edb00e"
         }
       ]
     },
@@ -122,7 +128,7 @@
       "dependencies": [
         "OPS-001"
       ],
-      "updated_at": "2026-12-09T14:15:57.772Z",
+      "updated_at": "2026-12-09T14:30:56.672Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -141,6 +147,12 @@
           "release": "dpl_HxHkrhSRrc5XUrU7PpGm6TYEz3gz",
           "result": "pass",
           "observed": "בדיקת Chromium עצמאית ב־390 וב־1300 פיקסלים, עם המשאבים העדכניים שנמשכו מדומיין הייצור: שלושת נתיבי העבודה הגיעו לתוכן, ללא גלילה אופקית בדפים שנבדקו. תיק רועי פולקמן הציג 21 נושאים; לא נרשמו שגיאות JavaScript. לא נבדקו גרירה ושמירה בסבב זה."
+        },
+        {
+          "checked_at": "2026-12-09T14:30:56.672Z",
+          "result": "partial",
+          "observed": "ארבעת דפי הייצור החזירו HTTP 200. בדגימת ארבעה תיקים לאחר עדכון נתונים עצמאי, שני תיקים הציגו API מעודכן, אחד החזיר גרסה ישנה ואחד HTTP 502. לא בוצעה פריסת קוד או בדיקת שמירת פגישות בסבב זה.",
+          "evidence": "https://knesset-power-map.vercel.app/api/dossier-research"
         }
       ]
     },
@@ -220,6 +232,34 @@
           "evidence": [
             "https://knesset-power-map.vercel.app/meeting-brief.js",
             "https://knesset-power-map.vercel.app/api/dossier-research?id=30084"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DEV-004",
+      "description": "טעינה עקבית של אינדקס וקובצי מחקר מאותה גרסת GitHub בזמן עדכון נתונים",
+      "owner": "chatgpt",
+      "priority": "P1",
+      "status": "open",
+      "dependencies": [],
+      "updated_at": "2026-12-09T14:30:56.672Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "checked_at": "2026-12-09T14:30:56.672Z",
+          "result": "confirmed_http",
+          "observed": "אחרי עדכון אטומי של main כל 12 קובצי הנתונים תאמו ל־SHA256 באינדקס בפנייה ישירה ל־GitHub. ה־API של Vercel החזיר לסירוגין HTTP 502 עם ״בדיקת גרסה לא תואמת״, ולפחות תגובת 200 ישנה (גוטליב, עם x-vercel-cache HIT). הגורם המדויק טרם אומת; קריאות של אינדקס ושבב דרך מטמונים נפרדים עשויות לצרוך גרסאות שונות.",
+          "steps": [
+            "בצעו עדכון נתונים אטומי ל־GitHub ללא פריסת קוד ובדקו SHA256.",
+            "בתוך חלון העדכון בדקו את /api/dossier-research?id=23511 ו־id=30860 בחזרות ובמישורי מטמון שונים.",
+            "בדקו שכרטיס מציג את ההמלצות החדשות, ושאין הודעת אי־התאמת גרסה."
+          ],
+          "expected": "לקרוא אינדקס ושבב מרוויזיה אחת בלתי משתנה או למסור תמונת מצב קודמת ועקבית עד שניתן לקדם חדשה. לא להסיר את בדיקת SHA, ולא להחזיר 502 בזמן מעבר בין שתי גרסאות תקינות.",
+          "evidence": [
+            "https://github.com/elishaifrah3-sudo/legis-radar/commit/cbc48d3da66a4acf4f4987c5b4ee98e362edb00e",
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=23511",
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=30860"
           ]
         }
       ]
