@@ -971,18 +971,18 @@
     }
   },
   "files": {
-    "members-00.json": "a93496598f5e3c92bf0b577eadc85686ba59ce0c3c99603c194c887a7eedbb51",
-    "members-01.json": "2ef99276279068325341180bb8cfe1fd4a31a82381943bd948b24fbfdca81f15",
-    "members-02.json": "d4171987d725cfa9a1e61d943c9c9b69e2aa28420865958e610dded55d468438",
-    "members-03.json": "eed06abaf1c30d593b683eff79336e2a1f588c300f29bf4584631f5a3c884270",
-    "members-04.json": "f5df6232b5aa903c941d9749ee4cf98332e77ad196cde75e138b7ee019284ea2",
-    "members-05.json": "7e950d611579ceb83d01b01e22f8bbb3754fe8585f7204f2dc2ba33fcda123a0",
-    "members-06.json": "599de5b1dd8e8c0d0e00ef5267989b5e6a347b5199bc568d474fb012ec992c37",
-    "members-07.json": "68d028cadc2a40ba9fe57e1724635e43198171602bc20304a35c6ffff92c0673",
-    "members-08.json": "7168d8b145da77a963c88e76bca67a51da99020d293b2082787426a3cf99cec4",
-    "members-09.json": "2d16d43b7f84d36d15de59748d809b78ec957fa45be080e7abd9934884553d14",
-    "members-10.json": "30e63e91e92450635b69b2f7043171082ae71a0c751806340fb4300d8f75f432",
-    "members-11.json": "50472d51580a585a720ca9b2735e77e081c32ba910e5c50332ccd414b338ec3b"
+    "members-00.json": "f41bbd8b39957f230d312b73a4207bb873cb03943fc3659627ec551c164987ff",
+    "members-01.json": "0eea6f1a4f4eff4f5b7843ec186c9d3100ce8172912295e485f76233a0271cc8",
+    "members-02.json": "8c93d3062f1bb0ce4854aedaa7044e44548712d2968e2526c22fa8b73f89f66f",
+    "members-03.json": "abd838e76b3b3ea2d97d14978ed0a8b9688a8d1555d533b9af8b729fdc0facf0",
+    "members-04.json": "0f88913b53e1f523d8912affb99ebba47c3ffd15077ac232b3a16b84a4fd4a87",
+    "members-05.json": "3f74b3f103e57d49c65d0f252146c46d61c926506b430f6eb08c5210d4a81998",
+    "members-06.json": "7856ead9fb74cc29c7d9ac26dfd81cccb60ba984838a71367a051da2cf6a9d21",
+    "members-07.json": "5e9cf8238d02855cde160c296064bcb4cfc24d3220720241f49a6c2681e6be61",
+    "members-08.json": "3abc2dfd7b3e6798f73c7ef25552ee2b8051a316c49cdbd4276bec04a7c9bb37",
+    "members-09.json": "980a226b8f45a6acc94d0255aaafcd87ea9ec21766c7c3b4f7a08e9efaf2f1ee",
+    "members-10.json": "cf9dcfbcc946e3376a9b392d6d5a7e474a6d9960228335f291613fa81c150195",
+    "members-11.json": "dc1dd98b0b2b268f2b5896459144d42057e6802e61689d8e22cd4d0d3f921657"
   },
   "depth_started_count": 120,
   "coverage_summary": {
@@ -1354,5 +1354,62 @@
     ],
     "new_topics": 8,
     "scope": "Three actionable meeting topics for four previously single-topic members. Party-program evidence remains separate from personal strategic review."
+  },
+  "economic_review": {
+    "as_of": "2026-12-09T15:06:09.897Z",
+    "roster_count": 120,
+    "strategic_map_topics": 21,
+    "strategic_map_cells": 2520,
+    "scope": "Selected official votes and individually attributed public statements, not complete research or broad positions.",
+    "members": 119,
+    "selected_votes": {
+      "42651": {
+        "for": 23,
+        "against": 29,
+        "abstain": 0
+      },
+      "45253": {
+        "for": 14,
+        "against": 26,
+        "abstain": 0
+      },
+      "46013": {
+        "for": 12,
+        "against": 23,
+        "abstain": 0
+      },
+      "46355": {
+        "for": 21,
+        "against": 16,
+        "abstain": 0
+      },
+      "46766": {
+        "for": 51,
+        "against": 32,
+        "abstain": 0
+      },
+      "46774": {
+        "for": 63,
+        "against": 49,
+        "abstain": 0
+      }
+    },
+    "new_vote_records": 164,
+    "corrected_vote_records": 195,
+    "statements": 4,
+    "strategic_pairs": 107,
+    "strategic_topics": {
+      "סיוע לעסקים קטנים": 2,
+      "רפורמה בכשרות": 37,
+      "ביטול הפטור ממע״מ ביבוא אישי": 46,
+      "קידום תחרותיות בענף המזון": 6,
+      "מענה לאתגרים בחקיקת הגנת הסביבה": 1,
+      "תוכנית חומש לענף התיירות": 4,
+      "הפחתת רגולציה עודפת": 5,
+      "הכללת ענפי המסחר והשירותים בחוק עידוד השקעות הון": 2,
+      "הבאת עובדים זרים לישראל": 3,
+      "רפורמה בחוק תובענות ייצוגיות": 1
+    },
+    "vote_direction_changes_usd_150_to_130": 0
   }
 }
