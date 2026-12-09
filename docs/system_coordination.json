@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T17:41:40.684Z",
+  "updated_at": "2026-12-09T18:12:49.936Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -336,7 +336,7 @@
         "DEV-004"
       ],
       "updated_by": "dot",
-      "updated_at": "2026-12-09T15:38:18.561Z",
+      "updated_at": "2026-12-09T18:12:49.936Z",
       "test_results": [
         {
           "checked_at": "2026-12-09T15:10:00.724Z",
@@ -365,6 +365,13 @@
             "https://knesset-power-map.vercel.app/api/dossier-research?id=30685",
             "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/economic_profiles.json"
           ]
+        },
+        {
+          "checked_at": "2026-12-09T18:12:49.936Z",
+          "result": "latest_verified_data_ready_live_integration_pending",
+          "observed": "כל הסגל זמין לפי PersonID ו-site_id בנתיב המחקר. שלושה תיקי API (30685,560,30941) ודף dossiers.html שבו HTTP 200 אך לא כללו סינתזה כלכלית. אין לסמן השלמה עד בדיקת קליטה ותצוגה במחשב ובטלפון.",
+          "input_commit": "92f7e8101e6b0cc8beecc621acdddd9d4a318c40",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/economic_profiles.json"
         }
       ]
     },
@@ -432,9 +439,15 @@
           "observed": "נסקרו 12 התיקים שהיו דלים. לחמישה נוספו שישה צירים מאומתים (יציבות רגולטורית בגז, שנת שירות, תמרוץ עובדי נוער, חיסיון חשבונאי, החזר נסיעות וסיוע קהילתי). בשבעה לא נמצא בסיס לציר עצמאי נוסף ונרשמו פערים במקום השערות. סך הכול 120 תיקים, 430 צירים, 754 ראיות ו־625 קישורים נפרדים. הסינתזות טרם אומתו בתצוגת הייצור.",
           "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/968072caf3ae2f8033e21d4be818fb90b1fa10bd",
           "next": "ביקורת עומק בנתיב עצמאי: קריאת נוסחי הצעות מהכנסת ה־25 עם מגישים מכהנים וסקירת ראיות משלימות, בלי לחפש שוב את אותו מדגם מדיה."
+        },
+        {
+          "checked_at": "2026-12-09T18:12:49.936Z",
+          "result": "historical_full_text_sample_verified",
+          "observed": "אומתו לנוסח המלא ארבע הצעות מכנסת 25: פ/6517, פ/3958, פ/2364, פ/2506. התווספו 14 קשרי ראיה לתיקים. 120 תיקים, 444 ניתוחים, 768 רשומות ו־629 קישורים; שבעה תיקים עם פחות משלושה צירים. עודכנו גבולות בין תמיכה ביבוא תחרותי לעמדת מס, ובין הפחתת אגרות להיקף מכסות. אין טענת מיצוי של הארכיון.",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/92f7e8101e6b0cc8beecc621acdddd9d4a318c40"
         }
       ],
-      "updated_at": "2026-12-09T17:41:40.684Z"
+      "updated_at": "2026-12-09T18:12:49.936Z"
     }
   ]
 }
