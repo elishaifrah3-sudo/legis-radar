@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "as_of": "2026-12-09T15:28:51.689Z",
+  "as_of": "2026-12-09T15:30:51.088Z",
   "roster_count": 120,
-  "profile_count": 52,
+  "profile_count": 64,
   "language": "he",
   "scope": "Public economic records across roles and parliamentary terms; not private views or a declaration of source exhaustion.",
   "model": {
@@ -22,7 +22,7 @@
     },
     "556": {
       "site_id": "k26-1-18",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "560": {
       "site_id": "k26-4-02",
@@ -78,7 +78,7 @@
     },
     "23560": {
       "site_id": "k26-7-05",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "23564": {
       "site_id": "k26-1-19",
@@ -102,11 +102,11 @@
     },
     "28513": {
       "site_id": "k26-10-04",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30055": {
       "site_id": "k26-11-01",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30057": {
       "site_id": "k26-1-10",
@@ -122,7 +122,7 @@
     },
     "30083": {
       "site_id": "k26-1-02",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30084": {
       "site_id": "k26-2-17",
@@ -162,7 +162,7 @@
     },
     "30672": {
       "site_id": "k26-9-03",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30683": {
       "site_id": "k26-2-06",
@@ -186,7 +186,7 @@
     },
     "30695": {
       "site_id": "k26-6-02",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30700": {
       "site_id": "k26-1-24",
@@ -226,7 +226,7 @@
     },
     "30765": {
       "site_id": "k26-official-30765",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30770": {
       "site_id": "k26-official-30770",
@@ -242,7 +242,7 @@
     },
     "30807": {
       "site_id": "k26-5-03",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30808": {
       "site_id": "k26-5-04",
@@ -250,7 +250,7 @@
     },
     "30811": {
       "site_id": "k26-8-01",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30812": {
       "site_id": "k26-11-04",
@@ -298,7 +298,7 @@
     },
     "30857": {
       "site_id": "k26-8-04",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30860": {
       "site_id": "k26-8-02",
@@ -342,7 +342,7 @@
     },
     "30936": {
       "site_id": "k26-1-11",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30938": {
       "site_id": "k26-1-15",
@@ -688,6 +688,113 @@
         "status": "partial_public_source_synthesis",
         "official_and_media_distinguished": true,
         "evidence_date_note": "Undated source entries are explicitly noted; no conclusion of exhaustive coverage."
+      }
+    },
+    "556": {
+      "name": "חיים כץ",
+      "site_id": "k26-1-18",
+      "assessment": "קידם הגנות על החיסכון הפנסיוני והקלה מדורגת למי שעלולים להיפגע משינוי גיל פרישה. בתיירות ובבתי אוכל קידם היצע והשקעות בתשתית, עם הקלות רגולטוריות מכוונות סיכון והצעה להשלמת כוח אדם נקודתית.",
+      "axes": [
+        {
+          "topic": "חיסכון פנסיוני וגיל פרישה",
+          "synthesis": "הצעתו הפרטית מוזגה לתיקון 190 לפקודת מס הכנסה. נימק ב־2013 פיצול פרק מיסוי הפנסיה בחשש מפגיעה בחיסכון, והתנגד ב־2016 להעלאת גיל פרישת נשים ללא בדיקה; ב־2017 דיבר על העלאה ככל שתיעשה בהדרגה ועם הגנות.",
+          "confidence": "גבוהה",
+          "basis": [
+            "katz-tax190",
+            "katz-pension",
+            "katz-retire16",
+            "katz-retire17"
+          ],
+          "limits": "הסתייגות היסטורית מותנית, לא עמדה נוכחית על הסדר גיל פרישה ספציפי ולא הצעה לביטול כלל המיסוי הפנסיוני."
+        },
+        {
+          "topic": "תיירות ותשתיות",
+          "synthesis": "כשר התיירות הציג הקצאה של כ־160 מיליון ש״ח לתשתיות תיירות ציבוריות ב־2026, עם מדדי ביצוע ומיקוד אזורי; זאת לצד מדיניות קודמת לעידוד היצע חדרים באמצעות מענקי השקעה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "katz-tourplan",
+            "katz-tourinfra"
+          ],
+          "limits": "הקצאה ונוהל אינם הוכחה לניצול בפועל, ולא תוכנית חומש כוללת."
+        },
+        {
+          "topic": "רישוי בתי אוכל ועבודה במלונאות",
+          "synthesis": "כשר הבריאות חתם על תקנות להקלות בדרישות בינוי ותפעול בבתי אוכל, בגישת פיקוח לפי סיכון. במלונאות פנה לוועדת המנכ״לים בבקשה נקודתית להוספת עובדים זרים באילת.",
+          "confidence": "גבוהה",
+          "basis": [
+            "katz-food",
+            "katz-hotels"
+          ],
+          "limits": "לא ביטול פיקוח בריאותי, והמכסה שביקש טרם הוכחה כמאושרת על בסיס המקור; לא מכסת מסחר ושירותים."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "katz-tax190",
+          "date": "2012-05-02",
+          "kind": "יוזמת חקיקה שאוחדה ואושרה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/Pages/PR_1811.aspx",
+          "observation": "תיקון 190 שאושר שילב הצעת ממשלה והצעה פרטית שלו והרחיב בהדרגה את הפטור על קצבה מזכה."
+        },
+        {
+          "id": "katz-pension",
+          "date": "2013-07-17",
+          "kind": "פעולה כיו״ר ועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/Pages/press170713b.aspx",
+          "observation": "קידם פיצול סעיפי מיסוי פנסיוני מחוק ההסדרים ונימק זאת בהגנה על חיסכון ארוך טווח."
+        },
+        {
+          "id": "katz-retire16",
+          "date": "2016-11-28",
+          "kind": "עמדה בוועדת הכספים",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press281116f.aspx",
+          "observation": "הביע התנגדות להעלאת גיל פרישת נשים לצד דרישה לבדוק השלכות על קרנות ותיקות."
+        },
+        {
+          "id": "katz-retire17",
+          "date": "2017-11-13",
+          "kind": "עמדה מותנית בוועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press13.11.17d.aspx",
+          "observation": "הציע שאם יועלה הגיל, המעבר ייפרס על 12 שנה לפחות עם החרגות לנשים שצפויות להיפגע."
+        },
+        {
+          "id": "katz-tourplan",
+          "date": "2024",
+          "kind": "מסמך תוכנית עבודה",
+          "url": "https://www.gov.il/BlobFolder/generalpage/tourism-plan-of-work-2023/he/work-plan-2024.pdf#page=2",
+          "observation": "בפתח התוכנית הציג הרחבת היצע חדרי אירוח ומענקי עידוד למלונות ב־2023."
+        },
+        {
+          "id": "katz-tourinfra",
+          "date": "2026-02-24",
+          "kind": "הודעת משרד ועמדת שר",
+          "url": "https://www.gov.il/he/pages/public-tourism-infrastructure",
+          "observation": "הודיע על תקציב פיתוח תשתיות תיירות ציבוריות של כ־160 מיליון ש״ח ועל מדידה ותנאי ביצוע."
+        },
+        {
+          "id": "katz-food",
+          "date": "2026-07-20",
+          "kind": "חתימה על תקנות",
+          "url": "https://www.gov.il/he/pages/20072026-01",
+          "observation": "חתם על הקלות בבינוי ובתפעול בתי אוכל, עם דגש על ניהול סיכונים והגנת בריאות."
+        },
+        {
+          "id": "katz-hotels",
+          "date": "2025-11-13",
+          "kind": "בקשת שר לוועדת מנכ״לים",
+          "url": "https://main.knesset.gov.il/APPS/committees/4208/news/17147",
+          "observation": "בעקבות פנייה ביקש תוספת של 500–1,000 עובדים זרים למלונאות באילת."
+        }
+      ],
+      "open_questions": [
+        "מימוש מענקי התשתית ואישור מכסות המלונאות בפועל",
+        "עמדה עדכנית לגבי הרחבת מסלולי השקעות הון מעבר לתיירות",
+        "תחולת הרפורמה בבתי אוכל לפי נוסח התקנות"
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
       }
     },
     "560": {
@@ -1747,6 +1854,80 @@
         "עובדים זרים"
       ]
     },
+    "23560": {
+      "name": "יוליה מלינובסקי",
+      "site_id": "k26-7-05",
+      "assessment": "במקורות הישירים תמכה בתחרות בכשרות, בהקלה נקודתית ביבוא מזון תוך גילוי לצרכן, ובשיקול דעת מקומי במסחר בשבת.",
+      "axes": [
+        {
+          "topic": "תחרות ואסדרה בכשרות",
+          "synthesis": "כיו״ר ועדה תמכה בפתיחת שוק תעודות הכשרות לגופים פרטיים כדי להגביר תחרות ולהקטין עלויות לעסקים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "malin-kosher"
+          ],
+          "limits": "אין בכך תמיכה בביטול פיקוח או הוכחה שהמתווה ההיסטורי בתוקף כיום."
+        },
+        {
+          "topic": "יבוא מזון, סימון ובחירת צרכן",
+          "synthesis": "ביקשה מהרבנות לשקול הכרה בכשרות למוצרי חלב מיובאים מסוימים שיוצרו בחלב נוכרי, תוך סימון מתאים, והציגה בחירה ותחרות כתכלית.",
+          "confidence": "גבוהה",
+          "basis": [
+            "malin-dairy"
+          ],
+          "limits": "בקשה להסדר נקודתי, לא תמיכה בהכרה גורפת בכל יבוא או אישור בפועל."
+        },
+        {
+          "topic": "מסחר בשבת וסמכות מקומית",
+          "synthesis": "ביקשה להעדיף את שיקול הדעת המקומי על פני סמכות האישור של שר הפנים בפתיחת עסקים בשבת; הופיעה בין החותמים על הסתייגות מתאימה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "malin-weekend",
+            "malin-weekend-k"
+          ],
+          "limits": "הסתייגות משותפת, לא עמדה שכל העסקים חייבים לפתוח."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "malin-kosher",
+          "date": "2021-10-27",
+          "kind": "אמירה בדיון ועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press27102021a.aspx",
+          "observation": "הביעה תמיכה במתווה תחרות בין גופי כשרות והציגה את הפחתת העלות לעסקים כתכלית."
+        },
+        {
+          "id": "malin-dairy",
+          "date": "2022-05-30",
+          "kind": "מכתב חתום",
+          "url": "https://fs.knesset.gov.il/24/Committees/24_cs_bg_626535.pdf#page=2",
+          "observation": "מכתב לרבנות המבקש לשקול סימון חלופי למוצרי יבוא מסוימים כדי לשמור על בחירה ותחרות."
+        },
+        {
+          "id": "malin-weekend",
+          "date": "2017-12-28",
+          "kind": "אמירה בדיון ועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press28.12.17b.aspx",
+          "observation": "דנה בסמכות השלטון המקומי בעניין פתיחת עסקים בשבת במסגרת הדיון בחוק המרכולים."
+        },
+        {
+          "id": "malin-weekend-k",
+          "date": "2017",
+          "kind": "הסתייגות פרלמנטרית משותפת",
+          "url": "https://fs.knesset.gov.il/20/Committees/20_cs_bg_397057.pdf#page=1",
+          "observation": "חתומה עם ח״כים נוספים על הצעת נוסח המגבילה את תפקיד השר ומותירה שיקול דעת לרשות המקומית."
+        }
+      ],
+      "open_questions": [
+        "נדרשת הצלבה עם מהלכים או הצבעות עדכניים על כשרות ופתיחת עסקים.",
+        "אין בסבב זה די בסיס אישי על שיעורי מיסוי, מכסים או הקצאת אשראי."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "23564": {
       "name": "דוד אמסלם",
       "site_id": "k26-1-19",
@@ -2064,6 +2245,196 @@
         "שיעור מע״מ ואשראי"
       ]
     },
+    "28513": {
+      "name": "יואב בן צור",
+      "site_id": "k26-10-04",
+      "assessment": "קו העבודה המתועד יוצר יותר היצע הכשרות ושילוב אוכלוסיות בתעסוקה, ובמקביל מגן על תנאי עבודה באמצעות צווי הרחבה ומכרזים. הוא הציג הגדלת היצע עובדים זרים בענפים מסוימים יחד עם איזון בין זכויות העובדים ועלויות ההעסקה.",
+      "axes": [
+        {
+          "topic": "הכשרה מקצועית ופריון",
+          "synthesis": "כשר העבודה הציב הכשרות בראש סדר העדיפות וקידם תיווך דיגיטלי בין מחפשי הכשרה לבין מסלולי לימוד; בנתיבות חנך מרכז הכוון ותעסוקה מותאם לציבור החרדי.",
+          "confidence": "גבוהה",
+          "basis": [
+            "yoav-skill",
+            "yoav-netivot",
+            "yoav-laborreport"
+          ],
+          "limits": "מהלכים לשילוב והנגשת שירות, לא הוכחה להשמה בפועל או לתמיכה בהסרת תנאים מכל תוכנית."
+        },
+        {
+          "topic": "שכר ותנאי העסקה",
+          "synthesis": "הציג צווי הרחבה שנחתמו לשיפור התנאים בענפים שונים, העלאת שכר מינימום ושיפור תנאים לעובדים סוציאליים. במכרז הסיעוד תמך בחברות חדשות לצד הכשרה ושמירה על זכויות, ובחן קידום שכר מותאם להכשרה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "yoav-strikes",
+            "yoav-saud"
+          ],
+          "limits": "הודעת המכרז אינה הסכם שכר דיפרנציאלי בתוקף; אין ראיה לעמדה על שיעור שכר מינימום עתידי."
+        },
+        {
+          "topic": "עובדים זרים ומחסור בכוח אדם",
+          "synthesis": "בתוכנית העבודה תיאר מנגנון להגדלת מספר העובדים הזרים בענפים מסוימים וליווי בהסדרת ניכויים, כדי לאזן בין עלות ממשית למעסיק לתנאים הולמים לעובד.",
+          "confidence": "בינונית",
+          "basis": [
+            "yoav-plan"
+          ],
+          "limits": "אינו אישור אישי למכסה, לענף או למסלול הבאה מסוים. לא יוחסו לו פעולות מאוחרות של המנכ״ל."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "yoav-skill",
+          "date": "2023-08-14",
+          "kind": "מהלך ממשלתי והצהרת שר",
+          "url": "https://www.btl.gov.il/About/newspapers/Pages/ArchiveFolder/2024/HudaaSkilil.aspx",
+          "observation": "הציג את אתר Skill-il ואת הפניית מקבלי דמי אבטלה והבטחת הכנסה, והגדיר הכשרות כעדיפות של המשרד."
+        },
+        {
+          "id": "yoav-netivot",
+          "date": "2025-02-06",
+          "kind": "חנוכת שירות תעסוקה",
+          "url": "https://www.gov.il/he/pages/direction-center-netivot",
+          "observation": "חנך מרכז וולונטרי להכוון, השמה והכשרות למבקשי עבודה חרדים בנתיבות."
+        },
+        {
+          "id": "yoav-laborreport",
+          "date": "2025",
+          "kind": "עמדת שר בפתיח דוח 2024",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/employment-report-2024/he/strategy_annual-employment-report24-full.pdf#page=5",
+          "observation": "תמך בהשקעה בהון אנושי ובהכשרות טכנולוגיות בשיתוף מעסיקים, עובדים וממשלה."
+        },
+        {
+          "id": "yoav-strikes",
+          "date": "2024-05-09",
+          "kind": "הודעת משרד העבודה",
+          "url": "https://www.gov.il/he/pages/strike-report-2023",
+          "observation": "פרסום על צווי הרחבה בחתימתו; השר הזכיר שכר מינימום, הגנה על משרתי מילואים ובני זוג ושיפור תנאי עובדים סוציאליים."
+        },
+        {
+          "id": "yoav-saud",
+          "date": "2024-06-17",
+          "kind": "מכרז ציבורי והצהרת שר",
+          "url": "https://www.btl.gov.il/About/newspapers/Pages/ArchiveFolder/2025/MihrazSheruteySiud.aspx",
+          "observation": "תמך בפתיחת המכרז לחברות חדשות, שיפור הכשרה וזכויות, וצוות המשרד הודיע שיפעל לשכר מותאם להכשרת המטפלות."
+        },
+        {
+          "id": "yoav-plan",
+          "date": "2025",
+          "kind": "תוכנית עבודה בראשות השר",
+          "url": "https://www.gov.il/BlobFolder/reports/sedergov020525/he/Seder_Gov_book040525.pdf#page=592",
+          "observation": "כתב על מנגנון להגדלת כניסת עובדים זרים בענפים מסוימים והסדרת הניכויים לאיזון בין תנאים לעלויות."
+        }
+      ],
+      "open_questions": [
+        "עמדה ישירה על הבאה פרטית או בילטרלית ומכסת מסחר ושירותים",
+        "יישום תנאי שכר במכרז הסיעוד",
+        "השפעת תוכניות ההכשרה על השמה ופריון"
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
+    "30055": {
+      "name": "בצלאל סמוטריץ'",
+      "site_id": "k26-11-01",
+      "assessment": "הציג הורדת יוקר מחיה באמצעות חשיפה ליבוא אישי, גם במחיר הקטנת בסיס המס על רכישות מחו״ל; במקביל קידם שילוב של שינויי מיסוי ומסגרות תקציב בתקופת מלחמה, והפעלת פיצוי ממוקד לנזקי מלחמה. אין בסיס לתווית של העלאה או הפחתה גורפת של מסים בכל התחומים.",
+      "axes": [
+        {
+          "topic": "יבוא אישי ומע״מ",
+          "synthesis": "כשר האוצר פעל להעלות את רף הפטור מ־75 ל־150 דולר מטעמי תחרות ויוקר מחיה. לאחר דחיית הצו קידם וחתם על חלופה של 130 דולר, שנדחתה גם היא.",
+          "confidence": "גבוהה",
+          "basis": [
+            "sma-vatplan",
+            "sma-vat150",
+            "sma-vat130"
+          ],
+          "limits": "עמדה וניסיון מדיניות, לא הפטור הנוהג כעת; לא ראיה לעמדה על מסלול תקינה מסחרית."
+        },
+        {
+          "topic": "תקציב ומיסוי קרקעות ועבודה",
+          "synthesis": "הציג את תקציב 2025 כתקציב מלחמה. בדיון על פרק מס הרכוש ב־2026 נימק את המס המוצע כחלק מחבילה שתכליתה הורדת מס הכנסה לעובדים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "sma-budget",
+            "sma-land"
+          ],
+          "limits": "ההסבר אינו קביעה שהצעת המס התקבלה או שהנטל הכללי פחת; היקף החרגות דורש נוסח סופי."
+        },
+        {
+          "topic": "סיוע לעסקים בזמן מלחמה",
+          "synthesis": "קידם בהוראת שר והסדרים שאושרו בוועדת הכספים זכאות אזורית בהרחבת הגדרת יישובי ספר ובהארכת מסלולי פיצוי מחזורים או שכר לעסקים בצפון ובעוטף.",
+          "confidence": "גבוהה",
+          "basis": [
+            "sma-ash",
+            "sma-comp"
+          ],
+          "limits": "זכאות מוגבלת ליישובים ולתקופות שנקבעו, לא תמיכה ברף או בפיצוי ארצי קבוע."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "sma-vatplan",
+          "date": "2025-11-26",
+          "kind": "הודעת השר",
+          "url": "https://www.gov.il/he/pages/press_26112025",
+          "observation": "הודיע על כוונתו להרחיב את הפטור ל־150 דולר וטען שהמהלך יפתח תחרות בענפים ריכוזיים."
+        },
+        {
+          "id": "sma-vat150",
+          "date": "2026-02-24",
+          "kind": "צו והחלטת מליאה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/Pages/press24022026.aspx",
+          "observation": "הכנסת דיווחה כי דחתה את צו 150 הדולר וכי השר הכריז בדיון שיפעל לחתום על צו חדש."
+        },
+        {
+          "id": "sma-vat130",
+          "date": "2026-06-01",
+          "kind": "צו והחלטת מליאה",
+          "url": "https://main.knesset.gov.il/news/pressreleases/pages/press01062026p.aspx",
+          "observation": "הכנסת דיווחה כי דחתה את צו 130 הדולר שעליו חתם שר האוצר."
+        },
+        {
+          "id": "sma-budget",
+          "date": "2025-03-25",
+          "kind": "התבטאות במליאה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press25032025.aspx",
+          "observation": "הציג את הצעת תקציב 2025 כתקציב מלחמה."
+        },
+        {
+          "id": "sma-land",
+          "date": "2026-02-17",
+          "kind": "התבטאות בוועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press17022026.aspx",
+          "observation": "הגן על הצעת מס הרכוש לקרקע כחלק ממכלול המבקש להפחית מס הכנסה לעובדים."
+        },
+        {
+          "id": "sma-ash",
+          "date": "2023-10-24",
+          "kind": "החלטת שר שאושרה בוועדה",
+          "url": "https://www.gov.il/he/pages/sa241023-3",
+          "observation": "הרחבת הגדרת יישוב ספר לעניין מס רכוש וקרן פיצויים ליישובים נוספים ובהם אשקלון ומבקיעים."
+        },
+        {
+          "id": "sma-comp",
+          "date": "2025-03-30",
+          "kind": "תקנות שאושרו בוועדה",
+          "url": "https://www.gov.il/he/pages/press_30032025",
+          "observation": "הציג את הארכת מסלולי הפיצוי לחלק מיישובי הצפון והעוטף בעקבות נזקי לחימה מצטברים."
+        }
+      ],
+      "open_questions": [
+        "עמדה עדכנית לגבי פטור מע״מ אחר מדצמבר 2026 לאחר שני הצווים שנדחו",
+        "רווחים לא מחולקים: הצבעה אישית והצעות תיקון מאוחרות",
+        "רפורמה בכשרות ותקינה מסחרית"
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30057": {
       "name": "יואב קיש",
       "site_id": "k26-1-10",
@@ -2276,6 +2647,97 @@
         "status": "partial_public_source_synthesis",
         "official_and_media_distinguished": true,
         "evidence_date_note": "Undated source entries are explicitly noted; no conclusion of exhaustive coverage."
+      }
+    },
+    "30083": {
+      "name": "אלי כהן",
+      "site_id": "k26-1-02",
+      "assessment": "הקו המתועד הוא פתיחת ענפים ריכוזיים באמצעות כניסת מתחרים והסרת חסמי מעבר, לצד כללים מבניים ופיקוח. באנרגיה הוסיף פיתוח היצע ורזרבה מקומית לצד יצוא.",
+      "axes": [
+        {
+          "topic": "תחרות בנקאית ואשראי",
+          "synthesis": "כיו״ר ועדת הרפורמות קידם את חוק שטרום, ובכלל זה הפרדת חברות כרטיסי אשראי משני הבנקים הגדולים וכלים לכניסת שחקנים ולהשוואת עלויות.",
+          "confidence": "גבוהה",
+          "basis": [
+            "eli-bank1",
+            "eli-bank2"
+          ],
+          "limits": "אינו יוזם מסקנות ועדת שטרום; לא מיוחס לו נאום המליאה של רועי פולקמן או השפעה כמותית על עלויות."
+        },
+        {
+          "topic": "חשמל וגז",
+          "synthesis": "קידם הרחבת בחירת ספק חשמל לצרכן הביתי גם ללא מונה חכם. בגז תמך במכרזים ובכניסת חברות נוספות, בהגדלת מלאי לשוק המקומי וגם באפשרות יצוא.",
+          "confidence": "גבוהה",
+          "basis": [
+            "eli-power",
+            "eli-gas"
+          ],
+          "limits": "פתיחת אספקה אינה הפרטת הולכה; אין שיעור הנחה מובטח, והיקף היצוא או מועדי המכרזים לא נגזרים מהעמדה."
+        },
+        {
+          "topic": "תקינה והפחתת חסמי יבוא",
+          "synthesis": "כשר הכלכלה הציג בתוכנית העבודה השוואת תקינה לעולם והסרת חסמים; כשר האנרגיה תמך באופן מפורש בפרק מוצרי החשמל במסלול האסדרה האירופית.",
+          "confidence": "גבוהה",
+          "basis": [
+            "eli-plan",
+            "eli-import"
+          ],
+          "limits": "ראיה ליבוא מסחרי ולתחום מוצרי החשמל, לא למע״מ על יבוא אישי או לפטור גורף מבקרת בטיחות."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eli-bank1",
+          "date": "2016-12-14",
+          "kind": "ניהול רפורמה ועמדה פומבית",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press141216-16-50.aspx",
+          "observation": "בוועדת הרפורמות קידם רכיבים משלימים להפרדה, ואמר שהכלים נועדו להפוך כניסת מתחרים לאפקטיבית."
+        },
+        {
+          "id": "eli-bank2",
+          "date": "2017-01-23",
+          "kind": "אישור סופי",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press230117k8.aspx",
+          "observation": "אישור החוק לאחר דיוני ועדה בראשות אלי כהן; את החוק הציג במליאה רועי פולקמן."
+        },
+        {
+          "id": "eli-power",
+          "date": "2024-07-25",
+          "kind": "תחילת מהלך ביצועי",
+          "url": "https://www.gov.il/he/pages/electricity-reform",
+          "observation": "השר הודיע על פתיחת האפשרות לצרכן הביתי לעבור למספק פרטי גם ללא מונה חכם."
+        },
+        {
+          "id": "eli-gas",
+          "date": "2024-05-29",
+          "kind": "התבטאות בוועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/Pages/press29052024w.aspx",
+          "observation": "הציג כניסת חברות, חיפושים נוספים, רזרבה לצריכה המקומית ויצוא כיעדים משלימים."
+        },
+        {
+          "id": "eli-plan",
+          "date": "2018",
+          "kind": "מסמך מדיניות חתום",
+          "url": "https://www.gov.il/BlobFolder/news/govplans2018/he/govplans2018.pdf#page=328",
+          "observation": "בהקדמה לתוכנית משרד הכלכלה הציג הסרת חסמי יבוא והתאמת תקינה לצד קידום יצוא והשקעות."
+        },
+        {
+          "id": "eli-import",
+          "date": "2024-06-24",
+          "kind": "התבטאות בוועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press24062024c.aspx",
+          "observation": "בירך על הפחתת נטלי יבוא מוצרי חשמל בפרק האנרגיה והציג אותה כמכשיר להגברת תחרות."
+        }
+      ],
+      "open_questions": [
+        "עמדה מתועדת על עובדים זרים במסחר",
+        "פטור ממע״מ ביבוא אישי",
+        "עדכוני הסדרי גז וחשמל לאחר הרפורמות שתועדו"
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
       }
     },
     "30084": {
@@ -2914,6 +3376,81 @@
         "מדיניות רישוי עסקים מעבר לפארם"
       ]
     },
+    "30672": {
+      "name": "יצחק פינדרוס",
+      "site_id": "k26-9-03",
+      "assessment": "ביוזמות פיננסיות פינדרוס ביקש לשמר נגישות לשירות בנקאי פיזי ובה בעת להרחיב חלופות לא-ביטוחיות תחת תנאים להגנת הציבור. יזם גם הסדרי סיוע נקודתיים לעסקים קטנים בחירום ולזכאים לביטחון תזונתי.",
+      "axes": [
+        {
+          "topic": "בנקאות ונגישות לסניפים",
+          "synthesis": "היה בין יוזמי הצעה להתנות כל החלטה בבקשה לסגירת סניף בנק קבוע באישור ועדת הרישיונות, מתוך חשש לפגיעה בלקוחות המתקשים בחלופות דיגיטליות ובייחוד בקשישים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "pind-branch"
+          ],
+          "limits": "ההודעה מאמתת קריאה ראשונה בלבד, לא אישור סופי; אינה איסור מוחלט לסגור סניפים ולא עמדה על מיזוגי בנקים."
+        },
+        {
+          "topic": "שירותים פיננסיים ותחרות",
+          "synthesis": "יזם הוראת שעה להבחין בין כתבי שירות המשווקים ללא מבטח לבין עיסוק בביטוח, כאשר ההצטרפות פתוחה, ללא חיתום למעט אכשרה וללא תמחור אישי למעט גיל. הציע לאפשר לממונה לקבוע דרישות יציבות ובטוחות.",
+          "confidence": "גבוהה",
+          "basis": [
+            "pind-service"
+          ],
+          "limits": "הצעה פרטית, לא דין. החרגה צרה ומותנית לכתבי שירות מתאימים ולא ביטול פיקוח על ביטוח."
+        },
+        {
+          "topic": "הגנות כלכליות בחירום וביטחון תזונתי",
+          "synthesis": "יזם בכנסת ה־24 הצעת פיצוי לעסקים קטנים במצבי איבה מתמשכת או חירום כלכלי. בכנסת ה־26 הצטרף ליוזמת המיזם הלאומי לביטחון תזונתי.",
+          "confidence": "גבוהה",
+          "basis": [
+            "pind-small",
+            "pind-food"
+          ],
+          "limits": "העדויות הן לחקיקה ממוקדת במצבי סיכון, לא לפיצוי ממשלתי קבוע או להורדת מס רוחבית."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "pind-branch",
+          "date": "2024-07-02",
+          "kind": "יוזמה משותפת שאושרה בקריאה ראשונה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press02072024xc.aspx",
+          "observation": "פינדרוס, אלון שוסטר ואחמד טיבי יזמו החלה רחבה של אישור ועדת הרישיונות לסגירת סניפים קבועים."
+        },
+        {
+          "id": "pind-service",
+          "date": "2026-11-30",
+          "kind": "הצעת חוק פרטית פ/338/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16561874.pdf",
+          "observation": "הציע לחמש שנים הסדר לכתבי שירות ללא מבטח בתנאי קבלה ותמחור, לצד סמכות לדרוש אמצעי יציבות."
+        },
+        {
+          "id": "pind-small",
+          "date": "2022",
+          "kind": "רישום חקיקה בוועדת הכלכלה בכנסת ה־24",
+          "url": "https://www.knesset.gov.il/committees/heb/docs/kalkala24.pdf#page=69",
+          "observation": "דוח פעילות הוועדה מציין אותו כיוזם חוק לפיצוי עסקים קטנים בשל איבה מתמשכת או מצב חירום כלכלי, תיק ועדה 273."
+        },
+        {
+          "id": "pind-food",
+          "date": "2026-11-30",
+          "kind": "הצטרפות להצעת חוק פ/315/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16562203.pdf",
+          "observation": "נמנה עם חברי הכנסת המצטרפים למיזם סיוע ברכישת מזון לזכאים באמצעות כרטיס ומפעיל ללא כוונת רווח."
+        }
+      ],
+      "open_questions": [
+        "סטטוס סופי של יוזמת סגירת סניפים לאחר הקריאה הראשונה",
+        "עמדה עצמאית מול פתיחת השוק לבנקים קטנים והגבלות על ניגוד עניינים",
+        "מכס עובדים זרים וארנונה עסקית"
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30685": {
       "name": "אורית פרקש הכהן",
       "site_id": "k26-2-03",
@@ -3299,6 +3836,98 @@
         "העמדה על עובדים זרים",
         "אסדרה חלופית לשידורים"
       ]
+    },
+    "30695": {
+      "name": "יואב סגלוביץ'",
+      "site_id": "k26-6-02",
+      "assessment": "סגלוביץ׳ מתייחס לפשיעה כלכלית כחסם לסביבה העסקית. הוא מעדיף אכיפה על מסלולי כספים ונותני שירותים בסיכון לצד טיפול רב־משרדי בסחיטה, ומכיר בכך שלעסקים יש צורך תפעולי במזומן. הדפוס אינו עמדה גורפת נגד מזומן או תחרות באשראי.",
+      "axes": [
+        {
+          "topic": "פיקוח פיננסי וכלכלה שחורה",
+          "synthesis": "חזר והציע להעניק לרשות לאיסור הלבנת הון סמכות פיקוח על נותני שירותים פיננסיים. בדיון מאוחר עמד על גידור סיכוני הלבנת הון אצל נותני שירות חוץ־בנקאיים, תוך הכרה בשימוש הלגיטימי במזומן אצל עסקים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "oversight",
+            "cash"
+          ],
+          "limits": "לא הצעה לבטל מזומן או להוציא ספקי אשראי חוץ־בנקאי מהשוק."
+        },
+        {
+          "topic": "סחיטת עסקים ורישוי שמירה",
+          "synthesis": "קישר בין סגירת עסקים לפשיעה מאורגנת, והציע לטפל בשמירה כפויה דרך הסדרת רישוי ואכיפה כלפי שירותי שמירה ללא רישיון. הוא הציג תיאום בין משרדים כתנאי להרתעה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "businesscrime",
+            "security",
+            "media"
+          ],
+          "limits": "יוזמת חקיקה ועמדה; לא טענה שהחוק עבר או שהאכיפה החדשה יושמה."
+        },
+        {
+          "topic": "ביטוח בתקופת איום על עסקים",
+          "synthesis": "בדיון על פגיעה בכיסוי ביטוחי טען ששיפוי לבדו אינו מספיק ללא הרתעה ועבודה של משרדים ורשויות.",
+          "confidence": "בינונית",
+          "basis": [
+            "insurance"
+          ],
+          "limits": "לא עמדה על גובה המענק או אחריות המבטח בכל מקרה."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "oversight",
+          "date": "2024",
+          "kind": "הצעת חוק פרטית",
+          "url": "https://main.knesset.gov.il/apps/legislation/main/bills/2221837",
+          "observation": "הציע סמכות פיקוח לרשות לאיסור הלבנת הון ביחס לנותני שירותים פיננסיים."
+        },
+        {
+          "id": "cash",
+          "date": "2026-03-11",
+          "kind": "התבטאות בוועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press11.03.26vb.aspx",
+          "observation": "הדגיש סיכון בהחרגת נותני שירותים ובמקביל את הצורך העסקי במזומן."
+        },
+        {
+          "id": "businesscrime",
+          "date": "2026-02-10",
+          "kind": "דיון בכנסת, מראה לפרוטוקול",
+          "url": "https://goinfo.co.il/knesset/protocols/knesset/12953012.html",
+          "observation": "השתתף ביוזמת דיון על סגירת עסקים בגלל פשיעה; העלה צורך בטיפול בדמי חסות."
+        },
+        {
+          "id": "security",
+          "date": "2026-07-08",
+          "kind": "הצעה ודברי יוזם במליאה, מראה לפרוטוקול",
+          "url": "https://goinfo.co.il/knesset/protocols/knesset/plenum-2244617.html",
+          "observation": "תיאר את קביעת עבירת שמירה ללא רישיון ככלי נגד סחיטה."
+        },
+        {
+          "id": "media",
+          "date": "2026",
+          "kind": "ריאיון ישיר",
+          "url": "https://www.zman.co.il/724133/",
+          "observation": "קרא להרחיב את התיאום הבין־משרדי נגד דמי חסות."
+        },
+        {
+          "id": "insurance",
+          "date": "2026-05-26",
+          "kind": "דיון בכנסת, מראה לפרוטוקול",
+          "url": "https://goinfo.co.il/knesset/protocols/knesset/13571327.html",
+          "observation": "הבחין בין שיפוי ביטוחי לבין יצירת הרתעה."
+        }
+      ],
+      "open_questions": [
+        "תחרות צרכנית",
+        "ארנונה ומסים עסקיים",
+        "רישוי כללי מחוץ לאבטחה",
+        "עובדים זרים ומכסי יבוא"
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
     },
     "30700": {
       "name": "ניר ברקת",
@@ -3833,6 +4462,80 @@
         "evidence_date_note": "Undated source entries are explicitly noted; no conclusion of exhaustive coverage."
       }
     },
+    "30765": {
+      "name": "אוריאל בוסו",
+      "site_id": "k26-official-30765",
+      "assessment": "כשר הבריאות קידם הקלה ביבוא תמרוקים בליווי פיקוח ואכיפה, תכנון להגדלת כוח האדם הרפואי והסדרת תאגידי הבריאות תוך שמירה על גמישות ניהולית.",
+      "axes": [
+        {
+          "topic": "יבוא תמרוקים, תחרות ויוקר המחיה",
+          "synthesis": "תמך בצמצום חסמי יבוא ובהגברת תחרות בתמרוקים, תוך אכיפה, פיקוח שוק ושמירה על בריאות הציבור; תיאר מהלך מקביל גם בתחום המזון.",
+          "confidence": "גבוהה",
+          "basis": [
+            "buso-import",
+            "buso-import-k"
+          ],
+          "limits": "לא הוכחה מדיניות על כל תקן, על יבוא אישי או על ירידת המחיר בפועל."
+        },
+        {
+          "topic": "כוח אדם רפואי והכשרה",
+          "synthesis": "קידם תכנון לאומי להגדלת ההכשרה הקלינית, ובכלל זה רופאים ועוזרי רופא, והתייחס למסלולים לרופאים עולים ולהתמחויות בקהילה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "buso-training"
+          ],
+          "limits": "פורסמו תכנון והמלצות, לא אימות של פתיחת כל המקומות או עמדה על עובדים זרים בענפי המסחר."
+        },
+        {
+          "topic": "תאגידי בריאות וגמישות ניהולית",
+          "synthesis": "יזם ועדה להסדרת תאגידי הבריאות והכיר בצורך של בתי חולים בגמישות תפעולית לצד פיקוח והסדרה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "buso-hosp"
+          ],
+          "limits": "הקמת ועדה אינה אימוץ כל המלצה או תמיכה בהפרטת בתי חולים."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "buso-import",
+          "date": "2024-06-17",
+          "kind": "הודעת משרד ממשלתי ואמירה",
+          "url": "https://www.gov.il/he/pages/17062024-01",
+          "observation": "בוסו קידם רפורמה ביבוא תמרוקים להפחתת חסמים וחיזוק התחרות תוך שמירה על דרישות בריאות."
+        },
+        {
+          "id": "buso-import-k",
+          "date": "2024-06-25",
+          "kind": "אמירה בדיון ועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press25062024h.aspx",
+          "observation": "בוסו קישר את הרפורמה להוזלה צפויה, לצד פיקוח שוק, אכיפה והכשרה."
+        },
+        {
+          "id": "buso-training",
+          "date": "2024-05-08",
+          "kind": "מהלך והודעת משרד",
+          "url": "https://www.gov.il/he/pages/08052024-01",
+          "observation": "משרד הבריאות הציג תכנון הרחבת הכשרה קלינית ובוסו סימן מחסור בכוח אדם רפואי כיעד לטיפול."
+        },
+        {
+          "id": "buso-hosp",
+          "date": "2024-03-11",
+          "kind": "הקמת ועדה",
+          "url": "https://www.gov.il/he/pages/11032024-01",
+          "observation": "בוסו הקים ועדה להסדרת תאגידי הבריאות, בהתייחס לגמישות ניהולית ולצורך באסדרה."
+        }
+      ],
+      "open_questions": [
+        "האם הביע עמדה נפרדת על יבוא אישי?",
+        "יש לבדוק החלטות ויישום לאחר ועדת תאגידי הבריאות ואת ביצוע יעדי ההכשרה."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30770": {
       "name": "יוסף טייב",
       "site_id": "k26-official-30770",
@@ -3918,6 +4621,96 @@
         "כללי סחר מקוון",
         "עובדים זרים"
       ]
+    },
+    "30807": {
+      "name": "גלעד קריב",
+      "site_id": "k26-5-03",
+      "assessment": "קידם ביטוח סוציאלי ממוקד לעצמאים, אכיפה צרכנית וסמכות מקומית במסחר. בחקלאות הציע מדיניות משולבת של חיזוק ייצור מקומי ומחירים נגישים; אין בסיס לתווית גורפת בעד או נגד רגולציה.",
+      "axes": [
+        {
+          "topic": "עצמאים וביטוח אבטלה",
+          "synthesis": "הציע ענף ביטוח אבטלה וקרן ייעודיים לעצמאים בהשתתפות המדינה, בעיקר למקרה של סגירה או חדילה מלאה מהפעילות.",
+          "confidence": "גבוהה",
+          "basis": [
+            "kariv-400"
+          ],
+          "limits": "זו הצעת חוק, לא זכאות בתוקף או פיצוי גורף על ירידה במחזור."
+        },
+        {
+          "topic": "חקלאות, ביטחון מזון ויוקר המחיה",
+          "synthesis": "הציע מסגרת מדיניות לאומית שתחזק חקלאות מקומית וביטחון מזון ותביא בחשבון מחירים נגישים, מחקר ויעדים סביבתיים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "kariv-271"
+          ],
+          "limits": "המסגרת אינה מוכיחה עמדה על מכס מסוים, מכסות או פתיחת כל ענף ליבוא."
+        },
+        {
+          "topic": "מסחר בימי מנוחה ושלטון מקומי",
+          "synthesis": "הציע לבטל את הדרישה להסכמת שר הפנים לחוקי עזר עירוניים לגבי פתיחת עסקים וסגירתם בימי מנוחה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "kariv-467"
+          ],
+          "limits": "זו העברת שיקול דעת לרשות המקומית, לא חובת פתיחה בשבת."
+        },
+        {
+          "topic": "הגנת הצרכן ואכיפה",
+          "synthesis": "הציע פיצוי ללא הוכחת נזק עד 1,000 ש״ח בגין הפרת חובת מענה טלפוני לפי סעיף 18ב. התנגד בעבר להגבלה רחבה של תובענות ייצוגיות נגד עסקים טעוני רישיון, אך הבחין בינה לבין הגנה ממוקדת לעסק קטן.",
+          "confidence": "גבוהה",
+          "basis": [
+            "kariv-304",
+            "kariv-class"
+          ],
+          "limits": "הצעת הפיצוי מוגבלת לתחולת הסעיף; התנגדות להצעה המסוימת אינה התנגדות לכל רפורמה בייצוגיות."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "kariv-400",
+          "date": "2026-11-30",
+          "kind": "הצעת חוק",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16562219.pdf",
+          "observation": "פ/400/26: קרן נפרדת, השתתפות המדינה ותנאים לקבלת דמי אבטלה לעצמאים, כולל הגבלת תקופות זכאות מרביות."
+        },
+        {
+          "id": "kariv-271",
+          "date": "2026-11-23",
+          "kind": "הצעת חוק",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16333509.pdf",
+          "observation": "פ/271/26: מסגרת למדיניות חקלאות, ייצור מקומי, ביטחון מזון ומחירים נגישים."
+        },
+        {
+          "id": "kariv-467",
+          "date": "2026-11-30",
+          "kind": "הצעת חוק",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16561769.pdf",
+          "observation": "פ/467/26: ביטול דרישת הסכמת שר הפנים לחוקי עזר בעניין מסחר בימי המנוחה."
+        },
+        {
+          "id": "kariv-304",
+          "date": "2026-11-30",
+          "kind": "הצעת חוק",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16561933.pdf",
+          "observation": "פ/304/26: פיצוי ללא הוכחת נזק בגין הפרת חובת מענה טלפוני."
+        },
+        {
+          "id": "kariv-class",
+          "date": "2025-01-08",
+          "kind": "אמירה במליאה",
+          "url": "https://fs.knesset.gov.il/25/Plenum/25_ptm_5445885.doc",
+          "observation": "הבחין בין הגנה אפשרית לעסקים קטנים לבין הגבלת תובענות כלפי כלל העסקים הטעונים רישיון, והתנגד להגבלה הרחבה שהוצעה."
+        }
+      ],
+      "open_questions": [
+        "מה עמדתו המפורשת לגבי מכסי מזון ויבוא אישי?",
+        "אין בסבב זה די ראיות לגבי שיעורי מס, עובדים זרים או מדיניות אשראי."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
     },
     "30808": {
       "name": "אפרת רייטן מרום",
@@ -4013,6 +4806,72 @@
         "ארנונה עסקית",
         "מדיניות אשראי לעסקים"
       ]
+    },
+    "30811": {
+      "name": "איתמר בן גביר",
+      "site_id": "k26-8-01",
+      "assessment": "הראיות מצביעות על העדפה לחיזוק יכולת האכיפה והתגמול בענפי ביטחון הפנים. לגבי עסקים, קיימת ראיה למעורבות בתיאום נגד סחיטה; אין לייחס לו לבדו את מדיניות הפיצוי.",
+      "axes": [
+        {
+          "topic": "הגנה על עסקים מסחיטה",
+          "synthesis": "דווח כי עמד בראש דיוני תיאום בתוכנית נגד דמי חסות. בנפרד, החלטת ממשלה והודעת מס רכוש מאמתות פיילוט פיצוי מוגבל לנזק ישיר לרכוש עסקי מזכה.",
+          "confidence": "בינונית",
+          "basis": [
+            "bengvir-extortion",
+            "bengvir-pilot"
+          ],
+          "limits": "המעורבות האישית נמסרה בדיווח; ההודעה הרשמית אינה מאמתת מחברוּת אישית או פיצוי על אובדן הכנסות."
+        },
+        {
+          "topic": "שכר ותמריצי גיוס במגזר הציבורי",
+          "synthesis": "בתוכנית העבודה של משרדו הציב יעד של שיפור שכר ממוקד במשטרה ובשב״ס לצורכי גיוס ושימור. הודעת משרד מאוחרת יותר מאמתת הסדר תגמול ייעודי בירושלים ומתייחסת להסכם ארצי קודם.",
+          "confidence": "גבוהה",
+          "basis": [
+            "bengvir-wp",
+            "bengvir-wages"
+          ],
+          "limits": "זהו מהלך ענפי; אין להסיק עמדה על שכר מינימום, שכר בכלל המגזר הציבורי או תקרת הוצאה."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "bengvir-extortion",
+          "date": "2026",
+          "kind": "דיווח עיתונאי מיוחס",
+          "url": "https://www.ynet.co.il/yedioth/article/yokra14873171",
+          "observation": "דווח שעמד בראש ישיבות תיאום לטיפול בתופעת דמי החסות; אין בכך ניסוח אישי של תנאי הפיצוי."
+        },
+        {
+          "id": "bengvir-pilot",
+          "date": "2026-12-01",
+          "kind": "הודעה רשמית על יישום",
+          "url": "https://www.gov.il/he/pages/sa011226-1",
+          "observation": "רשות המסים עדכנה על חלון פיילוט פיצוי לפי החלטת ממשלה 4299, ביחס לנזק ישיר לרכוש עסקי זכאי."
+        },
+        {
+          "id": "bengvir-wp",
+          "date": "2023",
+          "kind": "תוכנית עבודה ודברי השר",
+          "url": "https://www.gov.il/BlobFolder/news/spoke-plans160723/he/Gov_Docs_workplan2023.pdf#page=64",
+          "observation": "דברי השר בתוכנית העבודה מציגים שיפור שכר ממוקד לצד גיוס והרחבת יכולות במשטרה ובשב״ס."
+        },
+        {
+          "id": "bengvir-wages",
+          "date": "2025-05-26",
+          "kind": "הודעה ממשלתית",
+          "url": "https://www.gov.il/he/pages/26_05_2025_2",
+          "observation": "פורסם הסדר תגמול ייעודי לכוחות בירושלים, לצד מידע על הסכם ארצי קודם."
+        }
+      ],
+      "open_questions": [
+        "לא נמצא בסבב זה מקור מספיק לעמדה אישית על יבוא, אשראי, מסים ותמרוץ עסקים קטנים.",
+        "יש לאתר מסמך חתום או פרוטוקול לייחוס מדויק של חלקו בהחלטה 4299."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
     },
     "30812": {
       "name": "שמחה רוטמן",
@@ -4299,6 +5158,74 @@
         "status": "partial_public_source_synthesis",
         "official_and_media_distinguished": true,
         "evidence_date_note": "Undated source entries are explicitly noted; no conclusion of exhaustive coverage."
+      }
+    },
+    "30857": {
+      "name": "עמיחי אליהו",
+      "site_id": "k26-8-04",
+      "assessment": "בתיעוד הפומבי שנבדק אליהו תופס שימור מורשת גם ככלי לפיתוח תשתיות ולמשיכת תיירות, ותומך בריכוז האחריות לאתרים במשרד ייעודי. אין תשתית מספקת לגזור מכך עמדות על כלכלת המשק מחוץ לענף.",
+      "axes": [
+        {
+          "topic": "תשתית תיירותית והקצאות מורשת",
+          "synthesis": "כשר הציג תוכנית לפיתוח ונגישות של אתרי מורשת בשיתוף רשויות וגופי תיירות. בדיון בכנסת ציין שנדרש מימון נוסף להשלמת פרויקטים רחבי היקף שאינם מכוסים בבסיס התקציב.",
+          "confidence": "גבוהה",
+          "basis": [
+            "hearing",
+            "launch"
+          ],
+          "limits": "השקת תוכנית אינה הוכחה לכל השקעה או להשלמת האתרים. מדובר בתיירות מורשת, לא בתוכנית ארצית לכל סוגי התיירות."
+        },
+        {
+          "topic": "חלוקת סמכויות על אתרי עתיקות",
+          "synthesis": "תמך בהעברת יחידות העתיקות והשימור למסגרת משרדו. בהצבעה מאוחרת תמך בהמשך הליך חקיקה על סמכות רשות העתיקות ביהודה ושומרון.",
+          "confidence": "גבוהה",
+          "basis": [
+            "transfer",
+            "vote"
+          ],
+          "limits": "שינוי מוסדי והצבעת העברה לוועדה, לא אישור סופי של כל סמכות או עמדה על ביטול חסמי תכנון בכלל המשק."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "hearing",
+          "date": "2026-01-14",
+          "kind": "דברי שר בוועדה, מראה לפרוטוקול",
+          "url": "https://goinfo.co.il/knesset/protocols/knesset/11443668.html",
+          "observation": "תיאר פרויקטים, תקציב בסיס מוגבל ושיתופי פעולה עם גופי תיירות."
+        },
+        {
+          "id": "launch",
+          "date": "2026",
+          "kind": "דיווח תקשורתי על השקת תוכנית",
+          "url": "https://www.israelhayom.co.il/news/local/article/19806327",
+          "observation": "השר השיק תוכנית להנגשת אתרי מורשת ולהקמת מוקדי תיירות."
+        },
+        {
+          "id": "transfer",
+          "date": "2023",
+          "kind": "החלטת ממשלה ודברי שר",
+          "url": "https://www.gov.il/he/pages/govok",
+          "observation": "הממשלה אישרה העברת אחריות לגופים שנועדו לפיתוח אתרי מורשת."
+        },
+        {
+          "id": "vote",
+          "date": "2026",
+          "kind": "הצבעה",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/pages/vote.aspx?voteid=45929",
+          "observation": "תמך בהעברה לוועדה של הצעת תיקון בדבר סמכות רשות העתיקות."
+        }
+      ],
+      "open_questions": [
+        "ארנונה ומימון עסקים",
+        "יבוא ותקינה מחוץ לתחום עתיקות",
+        "תעסוקה ושכר",
+        "מימוש תקציבי של מיזמי תיירות"
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
       }
     },
     "30867": {
@@ -4772,6 +5699,56 @@
         "evidence_date_note": "Undated source entries are explicitly noted; no conclusion of exhaustive coverage."
       }
     },
+    "30936": {
+      "name": "יעקב ברדוגו",
+      "site_id": "k26-1-11",
+      "assessment": "תועד מסר אישי ממוקד לגבי השקעות מכספי חיסכון פנסיוני בגופים שהוא מכנה מונופולים; נאום הבכורה מתאר פערי הזדמנויות, ללא מתווה תקציבי. אין בסיס למצע כלכלי רחב.",
+      "axes": [
+        {
+          "topic": "ריכוזיות, יוקר המחיה וחיסכון פנסיוני",
+          "synthesis": "בשידור קרא למחוקקים למנוע שימוש בכספי חיסכון פנסיוני חובה להשקעה בגופים שאותם תיאר כמונופולים וקרטלים, וקישר את ההשקעות ליוקר המחיה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "bardugo-pensions"
+          ],
+          "limits": "אמירה אישית היסטורית, לא הצעת חוק, קביעת ריכוזיות משפטית או מודל השקעה מפורט."
+        },
+        {
+          "topic": "פערי הזדמנויות",
+          "synthesis": "בנאום הבכורה הציג את המרחק ממוקדי הכוח כחיסרון בנקודת הפתיחה של ילדים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "bardugo-opportunities"
+          ],
+          "limits": "הנאום מעיד על אבחון, לא על תמיכה במס, הקצבה או כלי תעסוקה מסוימים."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "bardugo-pensions",
+          "date": "2023-08-07",
+          "kind": "אמירה בשידור",
+          "url": "https://www.gly.co.il/item?id=26241",
+          "observation": "קרא בכובעו התקשורתי לפעולת מחוקקים נגד השקעת כספי פנסיה בגופים שתיאר כמונופולים."
+        },
+        {
+          "id": "bardugo-opportunities",
+          "date": "2026-11-25",
+          "kind": "נאום בכורה בכנסת",
+          "url": "https://main.knesset.gov.il/News/PressReleases/Pages/press25112026b.aspx",
+          "observation": "תיאר פער בנקודת הפתיחה של ילדים הגדלים הרחק ממוקדי השפעה; לא הציג כלי כלכלי מוגדר."
+        }
+      ],
+      "open_questions": [
+        "האם האמירה על השקעות פנסיוניות תורגמה להצעה, להצבעה או למסמך הכנסת?",
+        "לא נמצא די בסיס לעמדתו לגבי מכסים, מסים, עובדים זרים או מימון עסקים."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30958": {
       "name": "עדי אלטשולר",
       "site_id": "k26-2-04",
@@ -5232,35 +6209,29 @@
     }
   },
   "latest_baseline_batch": {
-    "as_of": "2026-12-09T15:28:51.689Z",
+    "as_of": "2026-12-09T15:30:51.088Z",
     "new_profiles": [
-      "468",
-      "560",
-      "563",
-      "965",
-      "1025",
-      "1027",
-      "12951",
-      "12959",
-      "23556",
-      "23564",
-      "30057",
-      "30058",
-      "30558",
-      "30704",
-      "30713",
-      "30758",
-      "30840",
-      "30927",
-      "30928",
-      "30929",
-      "30958",
-      "30966",
-      "30969"
+      "556",
+      "23560",
+      "28513",
+      "30055",
+      "30083",
+      "30672",
+      "30695",
+      "30765",
+      "30807",
+      "30811",
+      "30857",
+      "30936"
     ],
-    "previous_count": 29,
-    "count": 52,
-    "not_yet_synthesized": 68,
-    "scope": "Triangulated public careers, including accessible press and original interviews, municipal records and primary parliamentary sources. Partial synthesis only."
+    "previous_count": 52,
+    "count": 64,
+    "not_yet_synthesized": 56,
+    "scope": "Public career baseline: parliamentary and government records, industry press, direct interviews and contemporaneous archives; not exhaustive."
+  },
+  "research_method": {
+    "scope": "Public professional records across the public career; records, votes, bills, direct interviews, speeches, local and national press, relevant public organizational archives and statements in the original language where available.",
+    "attribution": "Direct statement, reported statement, authored initiative, vote, implementation, and inference are separate. Party attribution is not an individual position.",
+    "gaps": "A negative result is limited to the period and channels checked. Unknown portions and incomplete career coverage must remain explicit."
   }
 }
