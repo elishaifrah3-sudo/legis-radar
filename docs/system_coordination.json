@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T18:12:49.936Z",
+  "updated_at": "2026-12-09T19:01:51.020Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -331,12 +331,12 @@
       "description": "הצגת סינתזת הפרופיל הכלכלי בתיק ח״כ, בנפרד מרשימת ההצבעות והראיות",
       "owner": "chatgpt",
       "priority": "P1",
-      "status": "open",
+      "status": "ready_for_review",
       "dependencies": [
         "DEV-004"
       ],
       "updated_by": "dot",
-      "updated_at": "2026-12-09T18:12:49.936Z",
+      "updated_at": "2026-12-09T19:01:51.020Z",
       "test_results": [
         {
           "checked_at": "2026-12-09T15:10:00.724Z",
@@ -372,6 +372,18 @@
           "observed": "כל הסגל זמין לפי PersonID ו-site_id בנתיב המחקר. שלושה תיקי API (30685,560,30941) ודף dossiers.html שבו HTTP 200 אך לא כללו סינתזה כלכלית. אין לסמן השלמה עד בדיקת קליטה ותצוגה במחשב ובטלפון.",
           "input_commit": "92f7e8101e6b0cc8beecc621acdddd9d4a318c40",
           "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/economic_profiles.json"
+        },
+        {
+          "checked_at": "2026-12-09T19:01:51.020Z",
+          "result": "tested_integration_patch_ready_not_deployed",
+          "observed": "המשתמש ביקש הטמעה באתר הקיים. הוכן תיקון ממוקד ל־dossier-research.js שמציג את הסינתזה בחלון תיקים, קורא את מקור המחקר המתעדכן, מצליב PersonID/site_id/שם, ומציג מקורות ופערים בלי להזין את מחולל Word ובלי לשנות נתוני פגישות. נבדק בכרומיום 390/1365 מול נתוני ייצור שנלכדו, לרבות כשל נתונים ומזהה לא תואם. זו בדיקת מועמד, לא פריסת ייצור.",
+          "change": "docs/integration/DEV-005-economic-profile-ui.patch",
+          "baseline_blob_sha1": "d8894b5ff13b54b63f817d86e21dc733df68d01d",
+          "tested_candidate_sha1": "0abbabc504d8c63a6feaf676753838a0ef632cb1",
+          "production": "dpl_HxHkrhSRrc5XUrU7PpGm6TYEz3gz",
+          "existing_preview": "dpl_GzsgA6YpLicYUMDn4tJ9RDNsy3V5",
+          "expected": "בעל הפיתוח יישם את התיקון על גרסת המועמד האחרונה, בלי לדרוס את שינויי רציפות הנושא שכבר ממתינים בגרסת הניסיון. לאחר בדיקת כניסה רגילה, קישור עומק והחלפת תיק במובייל ובמחשב, יש לפרוס ולוודא באתר הקבוע.",
+          "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/7af024cd44e6f9a560cc70d06115d41ef134064e"
         }
       ]
     },
