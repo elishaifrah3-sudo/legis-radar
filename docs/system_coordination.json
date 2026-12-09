@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T14:14:22.904Z",
+  "updated_at": "2026-12-09T14:15:57.772Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -122,7 +122,7 @@
       "dependencies": [
         "OPS-001"
       ],
-      "updated_at": "2026-12-09T14:14:22.904Z",
+      "updated_at": "2026-12-09T14:15:57.772Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -135,6 +135,12 @@
           "release": "dpl_HxHkrhSRrc5XUrU7PpGm6TYEz3gz",
           "observed": "בייצור נבדקו כל 120 תגובות /api/dossier-research?id=. מזהי האדם והאתר תואמים לאינדקס, וכל תיק מחזיר הצעת פגישה. כל ארבעת נתיבי הניווט החזירו HTTP 200. לא נבדק Safari.",
           "evidence": "https://knesset-power-map.vercel.app/api/dossier-research"
+        },
+        {
+          "checked_at": "2026-12-09T14:15:57.772Z",
+          "release": "dpl_HxHkrhSRrc5XUrU7PpGm6TYEz3gz",
+          "result": "pass",
+          "observed": "בדיקת Chromium עצמאית ב־390 וב־1300 פיקסלים, עם המשאבים העדכניים שנמשכו מדומיין הייצור: שלושת נתיבי העבודה הגיעו לתוכן, ללא גלילה אופקית בדפים שנבדקו. תיק רועי פולקמן הציג 21 נושאים; לא נרשמו שגיאות JavaScript. לא נבדקו גרירה ושמירה בסבב זה."
         }
       ]
     },
@@ -145,12 +151,19 @@
       "priority": "P1",
       "status": "open",
       "dependencies": [],
-      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_at": "2026-12-09T14:15:57.772Z",
       "updated_by": "dot",
       "test_results": [
         {
           "result": "not_tested",
           "observed": "בצד הפיתוח דווח על הצלחה ב־Chromium בדימוי מגע ועל כך שלא נבדק Safari באייפון פיזי. אין סימון מלא לפני בדיקה נפרדת."
+        },
+        {
+          "checked_at": "2026-12-09T14:15:57.772Z",
+          "release": "dpl_HxHkrhSRrc5XUrU7PpGm6TYEz3gz",
+          "result": "partial",
+          "observed": "שרת הייצור החזיר מניפסט תקין במצב standalone ואייקון PNG. לא בוצעו התקנה או בדיקה על Safari פיזי.",
+          "evidence": "https://knesset-power-map.vercel.app/workspace.webmanifest"
         }
       ]
     },
@@ -165,12 +178,19 @@
         "DATA-002",
         "DATA-003"
       ],
-      "updated_at": "2026-12-09T14:10:56.394Z",
+      "updated_at": "2026-12-09T14:15:57.772Z",
       "updated_by": "dot",
       "test_results": [
         {
           "result": "partial",
           "observed": "נבדקה טעינת נתוני מחקר בתיקים לפני הפריסה האחרונה; נדרש אימות נפרד של הכרטיס, המפה והמסמך באותה גרסת ייצור."
+        },
+        {
+          "checked_at": "2026-12-09T14:15:57.772Z",
+          "release": "dpl_HxHkrhSRrc5XUrU7PpGm6TYEz3gz",
+          "result": "partial",
+          "observed": "בתיק פולקמן, ב־390 וב־1300 פיקסלים, הופק DOCX עם תבנית סינתטית: הבקשה לדיווח רבעוני והקישור להודעת הכנסת נמצאו ב־Word. אין בכך אימות התאמה לטמפלייט הארגוני, לכל התיקים או לנושא הפעיל (DEV-003).",
+          "evidence": "https://knesset-power-map.vercel.app/dossiers.html#k26-2-17"
         }
       ]
     },
