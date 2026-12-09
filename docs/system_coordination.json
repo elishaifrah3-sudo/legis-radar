@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T16:15:27.603Z",
+  "updated_at": "2026-12-09T16:27:10.048Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -163,7 +163,7 @@
       "dependencies": [
         "OPS-001"
       ],
-      "updated_at": "2026-12-09T15:08:01.626Z",
+      "updated_at": "2026-12-09T16:27:10.048Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -194,6 +194,21 @@
           "result": "prior_data_refresh_recovered",
           "observed": "בדיקה לפני העלאת סבב ההצבעות: ארבעת נתיבי האתר החזירו HTTP 200, ובנט וגוטליב חזרו עם שלושה נושאי פגישה בייצור. זו התאוששות העדכון הקודם, לא תיקון מנגנון המעבר בין גרסאות.",
           "evidence": "https://knesset-power-map.vercel.app/api/dossier-research?id=23511"
+        },
+        {
+          "checked_at": "2026-12-09T16:27:10.048Z",
+          "result": "strategic_vote_ingestion_verified_four_sample_members",
+          "observed": "נתוני ההצבעות נקלטו ב־API הייצור: פרקש הכהן נגד 45253; אזולאי בעד בשתי ההצבעות; שטרן נגד בשתיהן; ברקת נגד 46013. נשמרו ההבחנה בין 150 ל־130 דולר והסייג שאינן הצבעות על ביטול הפטור הקיים או ראיה לעמדה כיום. שמונה בקשות החזירו 200 עם תשובות זהות לכל אדם בין נתיב רגיל לבדיקה מבדלת מטמון. אין בכך אישור לתיקון מעבר גרסאות או לתצוגת סינתזת הפרופיל.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=30685",
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=30601",
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=23591",
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=30700"
+          ],
+          "dependencies_still_open": [
+            "DEV-004",
+            "DEV-005"
+          ]
         }
       ]
     },
