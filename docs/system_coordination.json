@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T15:36:33.079Z",
+  "updated_at": "2026-12-09T15:38:18.561Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -321,7 +321,7 @@
         "DEV-004"
       ],
       "updated_by": "dot",
-      "updated_at": "2026-12-09T15:22:31.184Z",
+      "updated_at": "2026-12-09T15:38:18.561Z",
       "test_results": [
         {
           "checked_at": "2026-12-09T15:10:00.724Z",
@@ -335,6 +335,21 @@
           "result": "larger_dataset_ready_for_display",
           "observed": "29 פרופילים פומביים זמינים לטעינה. הצג אותם גם לפני סיום של כל 120, עם מצב חלקי גלוי ומזהי PersonID ו-site_id תואמים; חסרים אינם פרופיל.",
           "evidence": "https://github.com/elishaifrah3-sudo/legis-radar/commit/bf12fdbab6896b6f5d530bfa0c569dcba363a33a"
+        },
+        {
+          "checked_at": "2026-12-09T15:38:18.561Z",
+          "result": "not_integrated_in_production",
+          "observed": "דף התיקים ונכס המחקר הגיבו HTTP 200, אך לא נמצא רכיב לטעינת הסינתזה. בשתי תשובות API בייצור (30685, 560) לא הוחזרו נתוני הפרופיל הכלכלי. הפרופילים שמורים ב־GitHub בנפרד עד שילוב בפועל.",
+          "steps": [
+            "פתחו את תיק אורית פרקש הכהן ואת תיק אחמד טיבי.",
+            "אמתו שהסינתזה ממקור economic_profiles.json מופיעה לצד הראיות עם מגבלות ייחוס.",
+            "בדקו התאמת מזהי אתר ואדם, תצוגת RTL, מסך נייד ומסך רחב."
+          ],
+          "expected": "סינתזה נראית בתיק המתאים בפועל, כיסוי חלקי מסומן, ומנגנון קריאה עקבי אינו מאפס מידע אישי או פגישות.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=30685",
+            "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/economic_profiles.json"
+          ]
         }
       ]
     },
