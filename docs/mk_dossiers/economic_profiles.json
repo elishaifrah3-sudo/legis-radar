@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "as_of": "2026-12-09T15:37:06.343Z",
+  "as_of": "2026-12-09T15:37:47.687Z",
   "roster_count": 120,
-  "profile_count": 115,
+  "profile_count": 116,
   "language": "he",
   "scope": "Public economic records across roles and parliamentary terms; not private views or a declaration of source exhaustion.",
   "model": {
@@ -482,7 +482,7 @@
     },
     "30995": {
       "site_id": "k26-6-07",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30996": {
       "site_id": "k26-6-08",
@@ -10634,7 +10634,7 @@
     "30974": {
       "name": "טליה לנקרי",
       "site_id": "k26-7-03",
-      "assessment": "העמדה הכלכלית הישירה שזוהתה ללנקרי נוגעת לרציפות משקית בחירום בתפקידה במל״ל. הסריקה הראשונית עדיין אינה מספקת למסגרת אישית רחבה על תקציב, שוק העבודה או רגולציה לעסקים.",
+      "assessment": "תועדו שתי עמדות מתוחמות: רציפות ייצור ואספקה בחירום במסגרות מלאי ותכנון, ובשלטון המקומי חיפוש חלופות מימון כדי לצמצם את העומס על התושבים. אין מספיק ראיות לקו כללי במיסוי, בתעסוקה או ברגולציה לעסקים.",
       "axes": [
         {
           "topic": "אספקה וייצור בחירום",
@@ -10644,6 +10644,15 @@
             "e0-0"
           ],
           "limits": "אמירה מקצועית בתפקיד מטה, לא עמדה סיעתית או הצעה להטיל חובה בענף מסוים."
+        },
+        {
+          "topic": "תקציב מקומי ונטל על תושבים",
+          "synthesis": "בדיון במועצת גדרה ביקשה לבחון חלופות שיאפשרו להקל על תושבים בזמן לחץ תקציבי, וביקשה לשקול מקורות מימון נוספים לפני הסתמכות על גבייה בלבד.",
+          "confidence": "בינונית",
+          "basis": [
+            "gedera-2024"
+          ],
+          "limits": "הערה בדיון מקומי, לא ראיה להצבעה נגד צו ארנונה מסוים או לעמדה על ארנונה עסקית."
         }
       ],
       "evidence": [
@@ -10653,6 +10662,13 @@
           "kind": "פרוטוקול הכנסת במראה",
           "url": "https://oknesset.org/meetings/2/1/2161062.html",
           "observation": "התייחסה לתרחישים ולריתוק משקי."
+        },
+        {
+          "id": "gedera-2024",
+          "date": "2024-11-27",
+          "kind": "פרוטוקול מועצה מקומית, מראה",
+          "url": "https://goinfo.co.il/pro/protocols/gedera/2024-11-27_other_%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C-%D7%99%D7%A9%D7%99%D7%91%D7%AA-%D7%9E%D7%95%D7%A2%D7%A6%D7%94-%D7%A9%D7%9C%D7%90-%D7%9E%D7%9F-%D7%94%D7%9E%D7%A0%D7%99%D7%99%D7%9F-%D7%9E%D7%A1-500-%D7%9E%D7%AA%D7%90%D7%A8%D7%99%D7%9A-27-11-24_17ee675e82c6.html",
+          "observation": "שאלה על חלופות לתושבים במסגרת דיון על המצב התקציבי של גדרה."
         }
       ],
       "open_questions": [
@@ -10980,6 +10996,80 @@
         "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
       }
     },
+    "30995": {
+      "name": "איברהים אל טורי",
+      "site_id": "k26-6-07",
+      "assessment": "העמדה הכלכלית־אזורית המובהקת שנמצאה היא הגנה על הזכות לקרקע ולדיור ביישובים הבדואיים בנגב והתנגדות לצווי הריסה ופינוי במספר מוקדים. זו עדיפות שהציג בעצמו בנאום הבכורה ובדיונים ביישובים, לא הסקה מחברותו ברע״ם. לא נמצאה תשתית מספקת לעמדה כלכלית ארצית או לעמדת רוקחות; המקצוע מובא כרקע בלבד.",
+      "axes": [
+        {
+          "topic": "קרקע, דיור והסדרה ביישובים הבדואיים בנגב",
+          "synthesis": "העמיד את הגנת זכות המגורים והקרקע של תושבי הכפרים הבדואיים בנגב בראש סדר היום, התנגד להריסות ופינויים באום נמילה, ואדי א־נעם וסביבת כסייפה, וקרא לשלב פעילות בכנסת ומאבק ציבורי ומשפטי.",
+          "confidence": "high",
+          "basis": [
+            "alt1",
+            "alt2",
+            "alt3"
+          ],
+          "limits": "עמדתו המפורשת עניינה מקרים ויישובים אלה. לא תועד כאן מנגנון הסדרה מפורט, מקור תקציבי לתשתיות, חלופה תכנונית או עמדה על אכיפת בנייה בכלל המדינה."
+        },
+        {
+          "topic": "חקיקת השידורים, הצבעה על המשך הדיון",
+          "synthesis": "הצביע ב־25 בנובמבר בעד העברת הצעת ביטול חוק השידורים לוועדה להכנתה לקריאה שנייה ושלישית.",
+          "confidence": "medium",
+          "basis": [
+            "alt4"
+          ],
+          "limits": "ראיה להמשך קידום ההצעה באותו שלב בלבד, לא הצבעה על ביטול סופי ולא עמדה מפורטת על מודל אסדרה."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "alt1",
+          "date": "2026-11-18",
+          "kind": "נאום בכורה במליאה, ציטוט ותיעוד בערבית",
+          "url": "https://www.panet.com/story/4313481",
+          "observation": "אל טורי התחייב להגן על הזכות לדיור ולקרקע של תושבי הנגב והדגיש את האיום בהריסת בתיהם של תושבי אום נמילה–אלזיאדנה מצפון לרהט. הפרסום נושא תאריך 18 בנובמבר ומציג תיעוד מערוץ הכנסת."
+        },
+        {
+          "id": "alt2",
+          "date": "2026-11-22",
+          "kind": "אמירה במפגש ציבורי, ציטוט בערבית",
+          "url": "https://panet.com/story/4314502",
+          "observation": "במפגש בוואדי א־נעם שיזמו נציגי הכפרים הלא מוכרים והוועד המקומי, דחה צווי הריסה ופינוי וקרא לחזק פעילות פרלמנטרית להגנה על יציבות המשפחות וזכותן למגורים ראויים."
+        },
+        {
+          "id": "alt3",
+          "date": "2026-11-28",
+          "kind": "אמירה בכינוס חירום באזור כסייפה, ציטוט בערבית",
+          "url": "https://panet.com/story/4315956",
+          "observation": "בכינוס בנושא צווי הריסה ופינוי בא־סירה ובסביבת כסייפה, קרא לאחד מאמצים ציבוריים, פוליטיים ומשפטיים נגד הפינויים ולמען הזכות לדיור."
+        },
+        {
+          "id": "alt4",
+          "date": "2026-11-25",
+          "kind": "הצבעת מליאה שמית 46766, העברה לוועדה",
+          "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=46766",
+          "observation": "אל טורי נמנה עם התומכים בהעברת הצעת ביטול חוק השידורים לוועדה להכנה לקריאות השנייה והשלישית."
+        },
+        {
+          "id": "alt5",
+          "date": null,
+          "kind": "רקע מקצועי שמסר לכנסת, פרופיל רשמי בערבית",
+          "url": "https://main.knesset.gov.il/ar/MK/APPS/mk/mk-personal-details/1141",
+          "observation": "לפי הפרופיל הרשמי שמולא מטעם חבר הכנסת, הוא תושב רהט ורוקח בעל תואר ראשון ברוקחות. אין במידע זה עמדה על תחרות בתרופות, רגולציית בתי מרקחת או בריאות."
+        }
+      ],
+      "open_questions": [
+        "מה מודל ההסדרה המועדף עליו לכפרים לא מוכרים ומהם מקורות התקציב והשירותים המוניציפליים שהוא מבקש?",
+        "לא נמצאה בחיפוש בעברית ובערבית יוזמה אישית מאומתת בנושאי רוקחות, מחירי תרופות, יבוא, ארנונה לעסקים או עובדים זרים.",
+        "אין לייחס לו את מצע רע״ם בתחומי מס, שכר, תעסוקה ותקציב בהיעדר אמירה, פעולה או הצבעה מזוהה."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30997": {
       "name": "רפאל בן שטרית",
       "site_id": "k26-7-02",
@@ -11073,20 +11163,15 @@
     }
   },
   "latest_baseline_batch": {
-    "as_of": "2026-12-09T15:37:06.343Z",
+    "as_of": "2026-12-09T15:37:47.687Z",
     "new_profiles": [
-      "860",
-      "30818",
-      "30938",
-      "30953",
-      "30957",
-      "30970",
-      "30997"
+      "30974",
+      "30995"
     ],
-    "previous_count": 108,
-    "count": 115,
-    "not_yet_synthesized": 5,
-    "scope": "Career research across public archives, policy interviews, municipal records, and formal votes and proposals. Confidence reflects the exact position, not comprehensive completeness."
+    "previous_count": 115,
+    "count": 116,
+    "not_yet_synthesized": 4,
+    "scope": "Additional narrow profiles and deepening after verification of previously unexamined local-government records."
   },
   "research_method": {
     "scope": "Public professional records across the public career; records, votes, bills, direct interviews, speeches, local and national press, relevant public organizational archives and statements in the original language where available.",
