@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "as_of": "2026-12-09T15:36:46.005Z",
+  "as_of": "2026-12-09T15:37:06.343Z",
   "roster_count": 120,
-  "profile_count": 108,
+  "profile_count": 115,
   "language": "he",
   "scope": "Public economic records across roles and parliamentary terms; not private views or a declaration of source exhaustion.",
   "model": {
@@ -34,7 +34,7 @@
     },
     "860": {
       "site_id": "k26-1-26",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "965": {
       "site_id": "k26-1-01",
@@ -258,7 +258,7 @@
     },
     "30818": {
       "site_id": "k26-5-06",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30833": {
       "site_id": "k26-1-13",
@@ -346,7 +346,7 @@
     },
     "30938": {
       "site_id": "k26-1-15",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30939": {
       "site_id": "k26-1-16",
@@ -378,7 +378,7 @@
     },
     "30953": {
       "site_id": "k26-9-05",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30954": {
       "site_id": "k26-9-06",
@@ -390,7 +390,7 @@
     },
     "30957": {
       "site_id": "k26-2-02",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30958": {
       "site_id": "k26-2-04",
@@ -442,7 +442,7 @@
     },
     "30970": {
       "site_id": "k26-2-20",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     },
     "30971": {
       "site_id": "k26-2-21",
@@ -490,7 +490,7 @@
     },
     "30997": {
       "site_id": "k26-7-02",
-      "profile_status": "profile_not_yet_synthesized"
+      "profile_status": "partial_profile"
     }
   },
   "profiles": {
@@ -1039,6 +1039,111 @@
         "status": "partial_public_source_synthesis",
         "official_and_media_distinguished": true,
         "evidence_date_note": "Undated source entries are explicitly noted; no conclusion of exhaustive coverage."
+      }
+    },
+    "860": {
+      "name": "אלי גולדשמידט",
+      "site_id": "k26-1-26",
+      "assessment": "בתפקידו ההיסטורי בוועדת הכספים תועד משלב כלי שוק והפרטה נקודתית עם הגנות לעובדים, וכן מתערב בסוגיות מס ענפיות. מהכנסת ה־26 הראיה המובהקת כרגע היא תקן נקודתי בנגישות נשים במבני ציבור. בין התקופות שינה שיוך פוליטי; אין בסיס להעתיק את דפוס שנות התשעים לעמדותיו היום.",
+      "axes": [
+        {
+          "topic": "הפרטה וזכויות עובדים",
+          "synthesis": "בפרשת צים קידם נוסחת פשרה: אפשר לקדם את שלבי ההליך, לא להשלים את המכירה לפני הסכם זכויות עובדים; הבהיר שדרישת המו״מ אינה זכות וטו לעובדים.",
+          "confidence": "high",
+          "basis": [
+            "eg-zim-1",
+            "eg-zim-2"
+          ],
+          "limits": "מעשה של יו״ר ועדת הכספים בתיק מוגדר ב־2000, לא תמיכה כללית בהפרטה. תפקידו המאוחר אצל בעלת המניות ובצים לא משמש ראיה עצמאית."
+        },
+        {
+          "topic": "מיסוי נקודתי",
+          "synthesis": "בכנסת ה־13 יזם הקלת מס נקודתית למגדלי עופות פורשים על הפיצוי, לפי דיון מליאה. בכנסת ה־14 הציע לבטל מס קנייה במוצרים שנדונו, בהקשר של יתרון מחיר לקניות בדיוטי־פרי.",
+          "confidence": "high",
+          "basis": [
+            "eg-poultry",
+            "eg-dutyfree"
+          ],
+          "limits": "ההקשרים צרים והיסטוריים. אין להסיק עמדה לגבי פטור ממע״מ ביבוא אישי, כל מסי הקנייה או מדרגות המס כיום."
+        },
+        {
+          "topic": "כלכלה כפרית ושיקום חוב",
+          "synthesis": "העלה בכנסת ה־13 הצעה לסדר בנושא פתרון משבר הקיבוצים אחרי 11 שנים. הפעילות ממחישה עיסוק ישיר במשבר החוב המגזרי.",
+          "confidence": "medium",
+          "basis": [
+            "eg-kibbutzim"
+          ],
+          "limits": "אין להסיק תמיכה גורפת במחיקת חוב או סבסוד חקלאי כיום."
+        },
+        {
+          "topic": "תכנון ובנייה ונגישות",
+          "synthesis": "יזם בכנסת ה־26 הצעה ליחס כפול בשטח ובקבועות של מדורי שירותים לנשים ביחס לגברים, במסגרת סעיף התכנון הרלוונטי.",
+          "confidence": "high",
+          "basis": [
+            "eg-restrooms"
+          ],
+          "limits": "הצעה שהונחה, לא דין מחייב. לא אומדה עלות ציות ולא הובררה כאן תחולה רטרואקטיבית."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eg-zim-1",
+          "date": "2000",
+          "kind": "media_action",
+          "url": "https://www.globes.co.il/news/article.aspx?did=443830",
+          "observation": "גלובס מתעד מו״מ בין גולדשמידט כיו״ר ועדת הכספים, הנהלת צים והעובדים, ואת הנוסחה שהוא הציע: ללא עיכוב פתיחת ההליך וללא חתימה לפני הסכמה על הזכויות."
+        },
+        {
+          "id": "eg-zim-2",
+          "date": "2000",
+          "kind": "media_direct",
+          "url": "https://www.globes.co.il/news/article.aspx?did=438179",
+          "observation": "בדיון קודם הוועדה לא אישרה את המהלך עד למיצוי המו״מ עם העובדים והגמלאים; גולדשמידט הבהיר שהמהלך נועד להבטיח מו״מ בתום לב ולא להעניק זכות וטו."
+        },
+        {
+          "id": "eg-zim-context",
+          "date": "2005",
+          "kind": "professional_role",
+          "url": "https://www.globes.co.il/news/article.aspx?did=879003",
+          "observation": "דווח על מינוי גולדשמידט לממונה על קשרי החוץ של החברה לישראל, כיל וצים; זהו רקע מקצועי ולא עמדה על הפרטה או על זכויות עובדים."
+        },
+        {
+          "id": "eg-poultry",
+          "date": "1995-10-25",
+          "kind": "plenary_archive",
+          "url": "https://archive.nyu.edu/bitstream/2451/71084/1/13th%20Knesset%20plenum%20October%2025%201995.pdf#page=27",
+          "observation": "בדברי הכנסת זוהתה הצעתו להחיל שיעור מס מינימלי בהקשר של פיצוי לפרישה בענף הלול; נשמעה תמיכת הממשלה בהעברה לוועדה."
+        },
+        {
+          "id": "eg-dutyfree",
+          "date": null,
+          "kind": "committee_protocol",
+          "url": "https://fs.knesset.gov.il/14/Committees/14_ptv_481723.PDF#page=25",
+          "observation": "בדיון על קניות בדיוטי־פרי הציע גולדשמידט שהוועדה תמליץ לאוצר לבטל את מס הקנייה במוצרים הנדונים, כדי לצמצם את הפער בין מי שקונה במסגרת נסיעה לבין מי שקונה בישראל."
+        },
+        {
+          "id": "eg-kibbutzim",
+          "date": "1995-04-12",
+          "kind": "plenary_archive",
+          "url": "https://archive.nyu.edu/bitstream/2451/71109/1/13th%20Knesset%20plenum%20April%2012%201995.pdf#page=115",
+          "observation": "דברי הכנסת ה־13: העלה הצעה לסדר על פתרון משבר הקיבוצים לאחר 11 שנים."
+        },
+        {
+          "id": "eg-restrooms",
+          "date": "2026-12-07",
+          "kind": "private_bill",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16768054.pdf",
+          "observation": "פ/670/26 הונחה לדיון מוקדם, ומציעה יחס כפול בשטח ובקבועות של מדור שירותים לנשים לעומת גברים בסעיף 158א2ב."
+        }
+      ],
+      "open_questions": [
+        "לא הובררה עמדתו העדכנית במע״מ יבוא אישי, תחרות מזון, רפורמת יבוא, עסקים קטנים ועובדים זרים.",
+        "נדרשת הצלבת הצבעות ותמלילי ועדות מכנסות 13–15 לפי תיק, לצד הצבעות ועמדות חדשות בכנסת ה־26."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
       }
     },
     "965": {
@@ -6392,6 +6497,152 @@
         "רישוי יבוא"
       ]
     },
+    "30818": {
+      "name": "גבי לסקי",
+      "site_id": "k26-5-06",
+      "assessment": "הצטברו ראיות אישיות להרחבת הזכויות החברתיות ולאכיפת שוויון בדיור ובעבודה, להגדלת היצע הדיור הציבורי ולפתרונות רגולטוריים ממוקדים, לרבות הצעות פיקוח בענף מסוים. אין להסיק מכך תמיכה בפיקוח מחירים גורף או עמדה פיסקלית אחידה.",
+      "axes": [
+        {
+          "topic": "דיור ציבורי ושוויון בדיור",
+          "synthesis": "בכנסת ה־24 תמכה בהגדלת מאגר הדיור הציבורי בבנייה וברכישה, ובהארכת אפשרות הרכישה לדיירי הדיור הציבורי. בכנסת ה־26 קידמה איסור אפליה בשירותי דיור.",
+          "confidence": "high",
+          "basis": [
+            "gl-housing-22",
+            "gl-housing-21",
+            "gl-housing-26"
+          ],
+          "limits": "התמיכה בהרחבת המאגר אינה עמדה נגד פעילות השוק הפרטי. בדיון התנגדה להסתמכות על סיוע בשכר דירה כתחליף מלא, לא לעצם מתן סיוע."
+        },
+        {
+          "topic": "זכויות חברתיות ועבודה מאורגנת",
+          "synthesis": "הציעה לעגן זכויות חברתיות לרבות דיור, חינוך, בריאות, ביטוח סוציאלי, שוויון בעבודה והתאגדות וקיום שביתות, בהתאם ליכולת הכלכלית של המדינה ולעקרונות משפט העבודה.",
+          "confidence": "high",
+          "basis": [
+            "gl-basic"
+          ],
+          "limits": "זהו נוסח הצעת חוק יסוד פרטית, לא מקור חיוב תקציבי נוכחי או תמיכה בכל שביתה."
+        },
+        {
+          "topic": "שילוב עובדים עם מוגבלות וזכאות לאבטלה",
+          "synthesis": "קידמה רצפה לשכר מינימום מותאם לעובדים עם מוגבלות והגישה הצעה ייעודית לדמי אבטלה למתמחים.",
+          "confidence": "high",
+          "basis": [
+            "gl-disability",
+            "gl-interns"
+          ],
+          "limits": "לא עמדה על שיעור שכר המינימום במשק כולו. תנאי האכשרה ופירוט קבוצת המתמחים מחייבים אימות בנוסח פ/666/26."
+        },
+        {
+          "topic": "יוקר מחיה ופיקוח מחירים",
+          "synthesis": "תמכה בהצעת פיקוח מחירים ממוקדת על חיתולים לתינוקות.",
+          "confidence": "medium",
+          "basis": [
+            "gl-diapers"
+          ],
+          "limits": "נבדקו רישום ההצעה והכותרת; לא אומת כאן מנגנון התמחור. אין להסיק תמיכה בפיקוח על סל מוצרים רחב."
+        },
+        {
+          "topic": "תחבורה ציבורית ונגישות לתעסוקה",
+          "synthesis": "בוועדה עירונית בתל אביב־יפו תיארה תחבורה ציבורית כמנוע נגישות לתעסוקה ולשוויון הזדמנויות, וקראה להביא בחשבון צורכי גיל ומגדר בתכנון; בכנסת ה־26 נרשמה בין החותמים על הצעת תחבורה ציבורית בשבת.",
+          "confidence": "high",
+          "basis": [
+            "gl-transit-muni",
+            "gl-transit-bill"
+          ],
+          "limits": "לא זוהתה עמדה לגבי תעריפים, מימון או רפורמת תפעול ארצית."
+        },
+        {
+          "topic": "רגולציית שידורים",
+          "synthesis": "נרשמה בין החותמים על הצעה לביטול חוק התקשורת (שידורים).",
+          "confidence": "medium",
+          "basis": [
+            "gl-broadcast"
+          ],
+          "limits": "זו חתימה על נוסח ביטול מסוים. אין לייחס לה על בסיסה עמדה על בעלות צולבת, מודל פיקוח או אסדרת כלל השוק."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "gl-housing-22",
+          "date": "2022-06-20",
+          "kind": "committee_protocol",
+          "url": "https://oknesset.org/meetings/2/1/2194088.html",
+          "observation": "בוועדת הכלכלה הצביעה על חסמי ערבויות לשוכרי הדיור הציבורי, ביקשה לבנות ולרכוש דירות והפנתה להצעתה להארכת חוק הרכישה הציבורית."
+        },
+        {
+          "id": "gl-housing-21",
+          "date": "2021",
+          "kind": "committee_protocol",
+          "url": "https://oknesset.org/meetings/2/1/2162192.html",
+          "observation": "בדיון על פינויים מדיור ציבורי קראה לא לפנות ללא הצעת חלופה, בהסתמך על פרשנותה להחלטת בית המשפט; אין לסווג את דבריה כאן כקביעה משפטית של פסק הדין."
+        },
+        {
+          "id": "gl-housing-26",
+          "date": null,
+          "kind": "private_bill",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16333462.pdf",
+          "observation": "פ/170/26: גבי לסקי מופיעה כיוזמת הצעה להוספת איסור אפליה בשירותי דיור."
+        },
+        {
+          "id": "gl-basic",
+          "date": "2026-11-23",
+          "kind": "private_bill",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16333511.pdf",
+          "observation": "פ/210/26: הצעת חוק־יסוד: זכויות חברתיות של גבי לסקי; מפרטת צרכים בסיסיים, הצמדת מימוש ליכולת הכלכלית והגנה על התאגדות ושביתה."
+        },
+        {
+          "id": "gl-disability",
+          "date": "2026-11-30",
+          "kind": "private_bill",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16561985.pdf",
+          "observation": "פ/303/26: לפי נוסח שנבדק בתיק, הצעתה קובעת רצפה של 80% משכר מינימום בתקנות השכר המותאם ומשנה את רכיב ההחרגה הנוגע לעבודה מוגנת."
+        },
+        {
+          "id": "gl-interns",
+          "date": "2026-12-07",
+          "kind": "private_bill",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16768111.pdf",
+          "observation": "פ/666/26 בנושא דמי אבטלה למתמחים ברשימת הצעותיה בכנסת ה־26; טרם חקיקה."
+        },
+        {
+          "id": "gl-diapers",
+          "date": "2026-12-07",
+          "kind": "private_bill",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16768527.pdf",
+          "observation": "פ/682/26 בעניין פיקוח על מחירי חיתולים לתינוקות מופיעה ברשימת פעולות החקיקה שלה; הראיה היא תמיכה בהצעה נקודתית, לא חוק מחייב."
+        },
+        {
+          "id": "gl-transit-muni",
+          "date": null,
+          "kind": "municipal_minutes",
+          "url": "https://www.tel-aviv.gov.il/Transparency/DocLib3/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%99%D7%A9%D7%99%D7%91%D7%AA%20%D7%95%D7%A2%D7%93%D7%AA%20%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94%2C%20%D7%91%D7%99%D7%A0%D7%95%D7%99%20%D7%95%D7%AA%D7%A9%D7%AA%D7%99%D7%AA%20-%20%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94%20%D7%95%D7%9E%D7%92%D7%93%D7%A8.pdf#page=7",
+          "observation": "בפרוטוקול עירוני רשמי אמרה שתחבורה ציבורית מקדמת שוויון הזדמנויות, תעסוקה, בריאות וסביבה, וקראה להתאמה לצורכי גיל ומגדר."
+        },
+        {
+          "id": "gl-transit-bill",
+          "date": null,
+          "kind": "private_bill",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16561546.pdf",
+          "observation": "פ/472/26 להפעלת תחבורה ציבורית בשבת מופיעה בתיק הצעות החוק שלה כפעולה משותפת; טרם חקיקה."
+        },
+        {
+          "id": "gl-broadcast",
+          "date": null,
+          "kind": "private_bill",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16237782.pdf",
+          "observation": "פ/9/26 לביטול חוק התקשורת (שידורים) מופיעה בתיק הצעותיה כפעולה משותפת; אין לייחס יוזמה בלעדית."
+        }
+      ],
+      "open_questions": [
+        "נדרש להשלים אימות נוסחי פ/682/26, פ/666/26, פ/472/26 ופ/9/26 בשדות היוזם, תחולה ותאריך רשמי.",
+        "אין כרגע מספיק ראיות לעמדות ביבוא אישי, מכסים, אשראי לעסקים, מיסוי ישיר או תחרות בענף המזון."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30833": {
       "name": "אלמוג כהן",
       "site_id": "k26-1-13",
@@ -8289,6 +8540,48 @@
         "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
       }
     },
+    "30938": {
+      "name": "אלישע מדן",
+      "site_id": "k26-1-15",
+      "assessment": "הראיה הכלכלית הישירה בכנסת ה־26 ממוקדת בשיקום נפגעי 7 באוקטובר, בני משפחות ומלווים. הוא שותף למהלך בין־סיעתי להרחבת זכויות, החזרי הוצאות ומיצוי זכויות; אין בסיס להכללה לעמדה פיסקלית.",
+      "axes": [
+        {
+          "topic": "שיקום ופיצוי לנפגעי 7 באוקטובר ולמשפחות",
+          "synthesis": "שותף עם שירה שפירא לנוסח המרחיב החזר הוצאות למשפחות ומלווים, לרבות נסיעה ולינה, אובדן הכנסה וטיפול בילדים בתנאים שנקבעו. לצד הפיצוי מבקש לחזק ליווי, מידע ותיאום בין הגופים.",
+          "confidence": "גבוהה",
+          "basis": [
+            "MED-530",
+            "MED-INTER26"
+          ],
+          "limits": "הצעה שהונחה לדיון מוקדם, לא זכאות מאושרת; אינה מתווה פיצוי לעסקים או לכל פגיעה אזרחית בזמן מלחמה."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "MED-530",
+          "date": "2026-11-30",
+          "kind": "שותף עם שירה שפירא, פ/530/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16561680.pdf",
+          "observation": "הצעה מפורטת הכוללת החזר אובדן הכנסה והוצאות למלווים, ליווי למיצוי זכויות ומידע, לצד רכיבי שיקום והנצחה אחרים."
+        },
+        {
+          "id": "MED-INTER26",
+          "date": "2026",
+          "kind": "ראיון ישיר עם מדן ושפירא",
+          "url": "https://www.ynet.co.il/news/article/yokra14956741",
+          "observation": "מדן מציג ייצוג של נפגעים בגוף ובנפש כמוקד בעבודתו הפרלמנטרית; הריאיון כשלעצמו אינו מפרט מתווה תקציבי."
+        }
+      ],
+      "open_questions": [
+        "נבדקה ההצעה היחידה הרשומה על שמו בכנסת 26 נכון ל־9.12.2026, לצד ראיונות כניסה לכנסת; לא נמצא מצע כלכלי אישי מפורט.",
+        "עמדות לגבי יבוא, מע״מ, ארנונה עסקית, רפורמת תחרות, עובדים זרים וסיוע לעסקים אינן מבוססות במקורות שנבדקו. אין להסיק דבר מהרקע האישי או מהשיוך הסיעתי."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30939": {
       "name": "דוד פטר",
       "site_id": "k26-1-16",
@@ -8966,6 +9259,113 @@
         "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
       }
     },
+    "30953": {
+      "name": "משה רוזנטל",
+      "site_id": "k26-9-05",
+      "assessment": "בכנסת ה־26 הצטרף לשורת הצעות בהובלת יעקב אשר: פתיחת שוק שכירות מוסדי למשקיעים קטנים, הרחבת הגנות צרכניות נקודתיות, חיסיון ייעוץ חשבונאי וסיוע מזון וקצבאות. הצטרפות רשמית אינה ייזום ראשון או עמדה רחבה מעבר לנוסחים.",
+      "axes": [
+        {
+          "topic": "דיור להשכרה ותחרות בין משקיעים",
+          "synthesis": "חתום על אפשרות לניהול אחוד של פרויקט השכרה לטווח ארוך בלי לדרוש מבעלות אחת להחזיק בכל הדירות, כדי להקל על כניסת משקיעים קטנים בלי לוותר על ניהול אחד.",
+          "confidence": "גבוהה",
+          "basis": [
+            "ROS-389"
+          ],
+          "limits": "סייג ייעודי לשכירות לטווח ארוך; לא עמדה כללית על מס רכישה, שכירות חופשית או הפרטת קרקע."
+        },
+        {
+          "topic": "הגנת צרכן, סימון ותעופה",
+          "synthesis": "הצטרף לסימון דו־לוחי של ייצור ותפוגה כשקיימת חובת סימון, ולזכויות נוסעים במקרה של שינוי מועד טיסה סמוך לשבת/חג ולהתאמות מזון ומוקד טלפוני.",
+          "confidence": "גבוהה",
+          "basis": [
+            "ROS-256",
+            "ROS-527"
+          ],
+          "limits": "אין קשר לביטול סימון מחיר, הכרה בכשרות ביבוא, או פיצוי גורף בכל ביטול טיסה."
+        },
+        {
+          "topic": "חיסיון על ייעוץ עסקי וחשבונאי",
+          "synthesis": "תמך בהצעה לחיסיון מידע שהלקוח מוסר לרואה חשבון לצורך השירות המקצועי, בכפוף לוויתור לקוח ובלי חיסיון לראיה שמתקבלת בידי רואה חשבון מבקר.",
+          "confidence": "גבוהה",
+          "basis": [
+            "ROS-95"
+          ],
+          "limits": "זו הצעה בדיני ראיות; אינה הגנה גורפת מפיקוח, ביקורת או דיווח מס."
+        },
+        {
+          "topic": "ביטחון תזונתי, קצבאות ונגישות לתרופות",
+          "synthesis": "הצטרף לעיגון מיזם ממשלתי לסיוע במזון, להשוואת זכאות אלמן לקצבת שאירים ולפתיחת אפשרות לאיסוף תרופות עודפות בתנאי בטיחות וללא עלות ישירה נוספת לקופה.",
+          "confidence": "גבוהה",
+          "basis": [
+            "ROS-315",
+            "ROS-439",
+            "ROS-445"
+          ],
+          "limits": "כלים ממוקדים; לא ראיה בעד פיקוח רוחבי על מחירי מזון, העלאת כלל הקצבאות או שינוי תקציבי שבוצע."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ROS-389",
+          "date": "2026-11-30",
+          "kind": "שותף להצעת חוק פ/389/26, בהובלת יעקב אשר",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16562138.pdf",
+          "observation": "מציעה לאפשר ניהול נכסי ההשכרה בידי גוף אחד במקום חובת בעלות אחת בכל יחידות הדיור, כדי לאפשר יותר משקיעים."
+        },
+        {
+          "id": "ROS-256",
+          "date": "2026-11-23",
+          "kind": "שותף להצעת חוק פ/256/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16333700.pdf",
+          "observation": "כאשר צו מחייב סימון תאריך ייצור ותפוגה, יסומנו גם תאריך עברי וגם תאריך לועזי."
+        },
+        {
+          "id": "ROS-527",
+          "date": "2026-11-30",
+          "kind": "שותף להצעת חוק פ/527/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16561634.pdf",
+          "observation": "מציעה בחירת השבה או כרטיס חלופי כששינוי הטיסה מביא להמראה/נחיתה בשבת, חג או בטווח של שעתיים, מענה טלפוני בשעות ההפעלה, והתאמות מזון מתוך מה שהמפעיל מספק."
+        },
+        {
+          "id": "ROS-95",
+          "date": "2026-11-18",
+          "kind": "שותף להצעת חוק פ/95/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16237958.pdf",
+          "observation": "מוסיף חיסיון רואה חשבון שניתן לוויתור; לא יחול על ראיה שנמסרה לרואה חשבון מבקר לפי חוק החברות."
+        },
+        {
+          "id": "ROS-315",
+          "date": "2026-11-30",
+          "kind": "שותף להצעת חוק פ/315/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16562203.pdf",
+          "observation": "מעגן בחקיקה את המיזם הלאומי לביטחון תזונתי ומציע פיקוח באמצעות ועדה מטעם משרד הרווחה."
+        },
+        {
+          "id": "ROS-439",
+          "date": "2026-11-30",
+          "kind": "שותף להצעת חוק פ/439/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16561595.pdf",
+          "observation": "מציע להעמיד אלמן כאלמנה לעניין זכאות לקצבת שאירים, בלי התנאים המבחינים הקיימים."
+        },
+        {
+          "id": "ROS-445",
+          "date": "2026-11-30",
+          "kind": "שותף להצעת חוק פ/445/26",
+          "url": "https://fs.knesset.gov.il/26/law/26_lst_16561725.pdf",
+          "observation": "מונעת סירוב לא מוצדק של קופה להתקשרות עם ארגון תרופות, בכפוף לבטיחות, דיווח והיעדר עלות עודפת ישירה."
+        }
+      ],
+      "open_questions": [
+        "נסקרו 10 רישומי חקיקה בכנסת ה־26, מהם שבעה פורטו. החתימות שאומתו הן בעיקר שותפות ביוזמות יעקב אשר, ולא זוהתה הובלה עצמאית בצירים האלה.",
+        "לא אותרה עמדה ישירה נוספת על עובדים זרים, מע״מ ביבוא אישי, מכסי מזון או מיסוי רווחים.",
+        "אין לתייג הצעות המעניקות זכאות למוגדרים בהן כהצבעות על תקציב ביצוע או מדיניות רחבה."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30954": {
       "name": "אליקים שטארק",
       "site_id": "k26-9-06",
@@ -9117,6 +9517,80 @@
         "מיסוי וארנונה עסקית",
         "מכסים ותחרות מזון",
         "תעסוקה"
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
+    "30957": {
+      "name": "יורם כהן",
+      "site_id": "k26-2-02",
+      "assessment": "החומר הפומבי מתעד ניסיון בניהול תקציב ארגוני ובמגזר הטכנולוגי־ביטחוני, ועמדות קונקרטיות לגבי גיוס ולימודי ליבה, חלקן בשם רשימתו. הוא אינו מספיק לפרופיל שווקים או תקציב מדינה רחב.",
+      "axes": [
+        {
+          "topic": "חלוקת נטל השירות והון אנושי",
+          "synthesis": "אמר שיש להחיל חובת שירות צבאי או אזרחי לכלל האזרחים והזכיר קידום לימודי ליבה וממלכתיות. דיבר בשם רשימתו על חריג מצומצם במונחי כלל המחזור; לפי התבטאות אחרת, השיעור ביחס לקבוצת הגיוס החרדית עשוי להיות גבוה יותר.",
+          "confidence": "high",
+          "basis": [
+            "yc-service",
+            "yc-calculation"
+          ],
+          "limits": "אין לערבב בין 3% מכלל המחזור ובין שיעור החרדים בתוך קבוצה זו, או בין פטור, דחייה וחיול. לא פירט קצבאות, סנקציות כלכליות או תחזית תעסוקה."
+        },
+        {
+          "topic": "ניהול תקציב והייטק־סייבר",
+          "synthesis": "יש רקע ציבורי בתכנון רב־שנתי ובקבלת החלטות תקציב בשב״כ, ולצדו פעילות מקצועית בחברות סייבר.",
+          "confidence": "high",
+          "basis": [
+            "yc-shabak",
+            "yc-industry",
+            "yc-safet"
+          ],
+          "limits": "אלה מעשים ותפקידים מקצועיים. אין מהם ראיה להעדפת גודל תקציב הביטחון, לפיקוח על סייבר, למענקי הייטק או להפרטת שירותים."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "yc-service",
+          "date": "2026-09-09",
+          "kind": "interview",
+          "url": "https://www.kikar.co.il/interviews/tl3d5o",
+          "observation": "בריאיון ישיר דיבר על חובת שירות צבאי או אזרחי ליהודים ולערבים, חריג ללומדים מצטיינים לפי מתווה המפלגה וקידום ממלכתיות ולימודי ליבה."
+        },
+        {
+          "id": "yc-calculation",
+          "date": "2026-08-31",
+          "kind": "media_direct",
+          "url": "https://www.israelhayom.co.il/news/politics/article/21182314",
+          "observation": "הדיווח על מתווה הגיוס והדוגמה המספרית מבהיר כי 3% מכלל המחזור ו־30% מקבוצה חרדית בגודל עשירית המחזור הם מכנים שונים; דיווחים משתמשים לסירוגין בפטור ובדחייה."
+        },
+        {
+          "id": "yc-shabak",
+          "date": null,
+          "kind": "official_biography",
+          "url": "https://shabak.gov.il/moreshet/heads/%D7%99%D7%95%D7%A8%D7%9D-%D7%9B%D7%94%D7%9F/",
+          "observation": "הביוגרפיה הרשמית: כסגן ראש השירות היה שותף בקבלת החלטות בסוגיות תקציב ותכנון רב־שנתי."
+        },
+        {
+          "id": "yc-industry",
+          "date": "2017-01",
+          "kind": "trade_media",
+          "url": "https://www.pc.co.il/news/232798/",
+          "observation": "ידיעה מקצועית על הודעת קבוצת מר בדבר הצטרפותו לדירקטוריון אתנה. מינוי מקצועי ולא אמירה על השוק."
+        },
+        {
+          "id": "yc-safet",
+          "date": "2017",
+          "kind": "trade_media",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001203990",
+          "observation": "פורסם על הצטרפותו כיועץ ל־Safe-T, חברת סייבר; זהו רקע ענפי ולא מדיניות."
+        }
+      ],
+      "open_questions": [
+        "לא אותרה ראיה אישית מספקת למיסוי, יוקר מחיה, יבוא, עסקים קטנים, ריבית, רגולציה או עלות תקציב המדינה.",
+        "יש לזהות תמלילים אישיים בכנסת ה־26 בנפרד ממצע ישר ומהודעות קואליציה."
       ],
       "source_coverage": {
         "status": "partial_public_source_synthesis",
@@ -10007,6 +10481,88 @@
         "evidence_date_note": "Undated source entries are explicitly noted; no conclusion of exhaustive coverage."
       }
     },
+    "30970": {
+      "name": "אליסף פרץ",
+      "site_id": "k26-2-20",
+      "assessment": "מעשיו הפומביים מתעדים קידום שירותים קהילתיים ממוקדי אוכלוסייה במסגרת עיריית ירושלים ופעילות עמותה; בראיון דרש להרחיב שירות לחרדים. העשייה התקציבית המקומית אינה תחליף לעמדה פיסקלית ארצית.",
+      "axes": [
+        {
+          "topic": "שירותים מקומיים וביטחון תזונתי",
+          "synthesis": "כמנהל אגף חברה ונוער הוצג כמגיש בקשות לרכישת פעילות ממינהלים קהילתיים, לרבות פרויקט הצלת מזון במינהל גינות העיר, ופעילות לנשים ולאזרחים ותיקים במזרח ירושלים.",
+          "confidence": "high",
+          "basis": [
+            "ep-food",
+            "ep-east"
+          ],
+          "limits": "סדרי יום מוכיחים בקשות והצגה; לא ביצוע, בחירתו האישית במודל פטור ממכרז או מדיניות תקציבית לכלל המדינה."
+        },
+        {
+          "topic": "רווחה ושירותי תמיכה",
+          "synthesis": "ייסד בשותפות את עמותת האחים שלנו לקידום מענים ייעודיים לאחים ואחיות שכולים; פעילות העמותה תועדה בידי קק״ל.",
+          "confidence": "high",
+          "basis": [
+            "ep-found",
+            "ep-kkl"
+          ],
+          "limits": "עשייה אזרחית והעדפה למענה ממוקד, ללא ראיה לשיעור תגמול או למתווה חקיקתי."
+        },
+        {
+          "topic": "חלוקת נטל השירות",
+          "synthesis": "אמר בראיון ynet שרוב החרדים צריכים להתגייס ושחוק הגיוס ישתנה, במסגרת קריאה להרחבת שורות המשרתים.",
+          "confidence": "high",
+          "basis": [
+            "ep-draft"
+          ],
+          "limits": "לא הציג בראיה זו מתווה סנקציות תקציביות, שיעורי שילוב בתעסוקה או פיצוי לעסקים."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ep-food",
+          "date": "2025-01-23",
+          "kind": "municipal_agenda",
+          "url": "https://jerintsvcblob.blob.core.windows.net/committees/%D7%9E%D7%A1%D7%99%D7%A8%D7%AA%20%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA%20%D7%A4%D7%98%D7%95%D7%A8%D7%95%D7%AA%20%D7%9E%D7%9E%D7%9B%D7%A8%D7%96/25/%D7%A1%D7%93%D7%A8%20%D7%99%D7%95%D7%9D%20%D7%9C%D7%99%D7%A9%D7%99%D7%91%D7%94%20%D7%9E%D7%A1%27%20170025.pdf#page=8",
+          "observation": "בסדר יום מס׳ 170025 מופיע כמגיש פריט רכש עירוני של שירות ממינהל גינות העיר בסך 89,250 ש״ח לפרויקט הצלת מזון בינואר–מרץ 2025."
+        },
+        {
+          "id": "ep-east",
+          "date": "2026-06-01",
+          "kind": "municipal_agenda",
+          "url": "https://goinfo.co.il/pro/protocols/jerusalem/2026-06-01_tenders_%D7%99%D7%A9%D7%99%D7%91%D7%AA-%D7%9E%D7%A1%D7%99%D7%A8%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%A4%D7%98%D7%95%D7%A8%D7%95%D7%AA-%D7%9E%D7%9E%D7%9B%D7%A8%D7%96-%D7%9E%D7%A1-47_107338c8d36b.html",
+          "observation": "בסדר יום ועדת העירייה מופיע כמגיש בקשה בסך 474 אלף ש״ח לסל פעילות וסדנאות לנשים ולגיל השלישי במזרח העיר, דרך מספר מינהלים קהילתיים."
+        },
+        {
+          "id": "ep-found",
+          "date": "2017",
+          "kind": "organization_first_party",
+          "url": "https://ourbrothers.co.il/%D7%A2%D7%9C%D7%99%D7%A0%D7%95/",
+          "observation": "העמותה מאשרת שהקים אותה יחד עם נוי פרי וקבוצת אחים שכולים, לתמיכה ייעודית באחים ובאחיות."
+        },
+        {
+          "id": "ep-kkl",
+          "date": "2024-09-18",
+          "kind": "partner_first_party",
+          "url": "https://www.kkl.org.il/about-us/news-archive/news-archive-2024/meot.aspx",
+          "observation": "הודעת קק״ל מתארת פעילות תמיכה של העמותה ופרץ כיו״ר."
+        },
+        {
+          "id": "ep-draft",
+          "date": "2025",
+          "kind": "interview",
+          "url": "https://www.ynet.co.il/news/article/sksjbzk7we",
+          "observation": "בריאיון ישיר אמר שרוב החרדים צריכים להתגייס, קרא להרחיב את שורות המשרתים וביקש למתן מתיחות בין אוכלוסיות."
+        }
+      ],
+      "open_questions": [
+        "נדרשים פרוטוקולי החלטה וביצוע לצד סדרי יום כדי להכריע אילו בקשות קיבלו אישור ויושמו בפועל.",
+        "טרם נמצאו ראיות אישיות מספקות לעמדות בנושא מסים, מע״מ ביבוא אישי, עסקים קטנים, עבודה זרה, תחרות או ארנונה."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
+    },
     "30971": {
       "name": "יפה טבג'ה",
       "site_id": "k26-2-21",
@@ -10423,24 +10979,114 @@
         "official_and_media_distinguished": true,
         "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
       }
+    },
+    "30997": {
+      "name": "רפאל בן שטרית",
+      "site_id": "k26-7-02",
+      "assessment": "הרקורד הפומבי מראשות עיריית בית שאן מצביע על מדיניות פיתוח פריפריה: תחבורת נוסעים ומטענים, תמריצי תיירות, חינוך, תעסוקה ודיור, וכן הגדלת בסיס הארנונה בלי תוספת יזומה באותה שנת תקציב. זו ראיה היסטורית למעשים ולהעדפות מקומיות, לא פרופיל כלכלי ארצי של ישראל ביתנו.",
+      "axes": [
+        {
+          "topic": "תחבורה, לוגיסטיקה ומסחר אזורי",
+          "synthesis": "ראה ברכבת העמק ובמסוף המטענים אמצעי למשיכת מפעלים ותיירות ולקשרי מסחר עם ירדן. עירייתו, משרד התחבורה וסופרבוס פרסמו קווי הזנה לתחנה.",
+          "confidence": "high",
+          "basis": [
+            "rb-rail-launch",
+            "rb-rail-trade"
+          ],
+          "limits": "ציוני עניין מצד יזמים בדבריו אינם הוכחה להסכמי סחר, מעבר מפעל או עמדת מכסים."
+        },
+        {
+          "topic": "תיירות ותמריצים בפריפריה",
+          "synthesis": "קרא להחלטת ממשלה שתתן עדיפות לבית שאן כיעד תיירותי ותכלול תמריצים שיביאו השקעה מקומית ומלונאות, ולא רצף מענקים קטנים ומנותקים.",
+          "confidence": "high",
+          "basis": [
+            "rb-globes"
+          ],
+          "limits": "דרישה מקומית ב־2017 ולא עמדה על מפת תמריצי תיירות ארצית או מקור מימון קבוע."
+        },
+        {
+          "topic": "תכנון, דיור ותעסוקה בפריפריה",
+          "synthesis": "הציב תעסוקה ודיור לזוגות צעירים לצד חינוך כמנועי צמיחה מקומיים. תמך בהרחבת היצע הדיור ובפינוי־בינוי בבית שאן והציג מכרז ששילב יחידות מחיר למשתכן.",
+          "confidence": "high",
+          "basis": [
+            "rb-plan",
+            "rb-globes"
+          ],
+          "limits": "אין להסיק התחייבות לתוכנית דיור ארצית, שינויי מס על נדל״ן או עמדה לגבי מודל פינוי־בינוי בכל רשות."
+        },
+        {
+          "topic": "ארנונה, תקציב עירוני ומוסר תשלומים",
+          "synthesis": "התחייב לא ליזום העלאת ארנונה נוספת מעבר להתחייבות קודמת בתוכנית ההבראה ולהצמדה האוטומטית, ותלה גידול הכנסות בבנייה, תעשייה ולוגיסטיקה. דיווח על שיפור בתשלום לספקים והקצאה למלגות.",
+          "confidence": "medium",
+          "basis": [
+            "rb-tax"
+          ],
+          "limits": "אלה דבריו ודיווח תקשורתי על תקציב מוצע; לא אומתו כספרי חשבונות. אין להסיק התנגדות כללית לארנונה עסקית."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "rb-rail-launch",
+          "date": "2016-10",
+          "kind": "municipal_announcement",
+          "url": "https://www.scooper.co.il/pr/1039437/",
+          "observation": "הודעה מטעם העירייה על שני קווי הזנה עם סופרבוס ומשרד התחבורה. בן שטרית קשר את הרכבת לצמיחה בתעסוקה ובתיירות."
+        },
+        {
+          "id": "rb-rail-trade",
+          "date": "2017",
+          "kind": "local_media_direct",
+          "url": "https://emek.mynet.co.il/local_news/article/m_250426",
+          "observation": "כראש עיר אמר שהרכבת ומסוף המטענים עוררו עניין של יזמים ותעשיינים בהעתקת פעילות ובקשרי מסחר עם גורמים בירדן, וגם גידול בתיירות פנים."
+        },
+        {
+          "id": "rb-globes",
+          "date": "2017",
+          "kind": "interview",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001209418",
+          "observation": "בריאיון הציע החלטת ממשלה ותמריצים לתיירות בבית שאן, הביע עניין במלון פרטי והציג מכרז במתחם האקליפטוס שכלל 130 יחידות מחיר למשתכן מתוך 300."
+        },
+        {
+          "id": "rb-plan",
+          "date": "2017-08-20",
+          "kind": "trade_interview",
+          "url": "https://magdilim.co.il/%D7%9C%D7%90-%D7%9E%D7%A1%D7%9B%D7%A0%D7%99%D7%9D-%D7%A0%D7%9C%D7%97%D7%9E%D7%99%D7%9D-%D7%A2%D7%9C-%D7%9E%D7%94-%D7%A9%D7%9E%D7%92%D7%99%D7%A2-%D7%9C%D7%A0%D7%95/",
+          "observation": "בריאיון מקצועי הדגיש חינוך, תעסוקה ודיור לצעירים, תעדוף ממשלתי ואת ההרחבה התכנונית וההתחדשות העירונית בעירו."
+        },
+        {
+          "id": "rb-tax",
+          "date": "2017",
+          "kind": "local_media_direct",
+          "url": "https://www.afulanet.co.il/news.asp?ContentID=2511",
+          "observation": "פרסום מקומי המצטט את ראש העיר על ארנונה 2017, תוכנית ההבראה, מנועי גידול בגבייה, מוסר תשלומים לספקים ותכנון הקצאת 550 אלף ש״ח למלגות סטודנטים."
+        }
+      ],
+      "open_questions": [
+        "יש לאמת תקציבי ביצוע וצווי ארנונה בארכיון העירייה לפני שימוש במספרים כנתונים מבוקרים.",
+        "לא אותרה ראיה מספקת לעמדתו האישית כח״כ לגבי מיסוי ארצי, יבוא, אשראי לעסקים, עובדים זרים או שכר מינימום."
+      ],
+      "source_coverage": {
+        "status": "partial_public_source_synthesis",
+        "official_and_media_distinguished": true,
+        "evidence_date_note": "An undated source is not assigned an invented date; available sources are not exhaustive."
+      }
     }
   },
   "latest_baseline_batch": {
-    "as_of": "2026-12-09T15:36:46.005Z",
+    "as_of": "2026-12-09T15:37:06.343Z",
     "new_profiles": [
-      "30470",
-      "30804",
-      "30835",
-      "30846",
-      "30949",
-      "30950",
-      "30951",
-      "30993"
+      "860",
+      "30818",
+      "30938",
+      "30953",
+      "30957",
+      "30970",
+      "30997"
     ],
-    "previous_count": 104,
-    "count": 108,
-    "not_yet_synthesized": 12,
-    "scope": "Career profiles include Hebrew and Arabic interviews, local records and original statutes. Updated previously merged finance profiles where source-stage attribution was refined."
+    "previous_count": 108,
+    "count": 115,
+    "not_yet_synthesized": 5,
+    "scope": "Career research across public archives, policy interviews, municipal records, and formal votes and proposals. Confidence reflects the exact position, not comprehensive completeness."
   },
   "research_method": {
     "scope": "Public professional records across the public career; records, votes, bills, direct interviews, speeches, local and national press, relevant public organizational archives and statements in the original language where available.",
