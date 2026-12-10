@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-09T19:21:29.428Z",
+  "updated_at": "2026-12-10T08:11:26.899Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -140,7 +140,7 @@
       "priority": "P1",
       "status": "ongoing",
       "dependencies": [],
-      "updated_at": "2026-12-09T15:22:31.184Z",
+      "updated_at": "2026-12-10T08:11:26.899Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -151,6 +151,17 @@
           "checked_at": "2026-12-09T15:22:31.184Z",
           "result": "daily_scope_verified",
           "observed": "בהתאם להוראה האחרונה, ריצת 09:00 מעדכנת מידע חדש בלבד. בניית בסיס ואימות עומק מתנהלים בנפרד תחת DATA-BASELINE; אין לשלוח דוח יומי בצ׳אט."
+        },
+        {
+          "checked_at": "2026-12-10T08:11:26.899Z",
+          "result": "verified_differential_data_only",
+          "observed": "120 מזהים מכהנים ללא שינוי, לרבות חילי טרופר בנקודת החיתוך. משה פייגלין חבר ויו״ר סיעת זהות מ-2.12 לפי רשומות 34537 ו-34538; 34027 הסתיימה. עודכן תיק הנתונים בלבד, תוך שימור רשימת הבחירות והראיות הקודמות. ישיבת הכינון נקבעה רשמית ל-17:30; אין להסיק השבעה או מינוי. ישיבה פתוחה אחת בטווח 10–23.12, 2247410 ב-16.12 09:00–11:00, ללא ישיבות חסויות.",
+          "evidence": [
+            "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=PersonID%20eq%2023556",
+            "https://fs.knesset.gov.il/26/Committees/26_cs_dec_16841803.pdf",
+            "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?$filter=Id%20eq%202247410"
+          ],
+          "deployment": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY"
         }
       ]
     },
@@ -477,6 +488,30 @@
         }
       ],
       "updated_at": "2026-12-09T19:21:29.428Z"
+    },
+    {
+      "id": "DEV-006",
+      "description": "לוח הפגישות: תיקון תאריכי ישיבות וחיבור כרטיסי חברי ועדה לפי PersonID",
+      "owner": "chatgpt",
+      "priority": "P1",
+      "status": "open",
+      "dependencies": [],
+      "updated_at": "2026-12-10T08:11:26.899Z",
+      "updated_by": "dot",
+      "test_results": [
+        {
+          "checked_at": "2026-12-10T08:11:26.899Z",
+          "result": "verified_reproduction",
+          "observed": "/meetings.html עדיין מציג ישיבה 2248093 מ-9.12 בשעה 14:00 במקום הרישום הרשמי 14:15, והיא מחוץ לחלון קדימה. API מציג רשימת ישיבות ריקה אף שהקובץ היומי כולל לוח. ב-53 מתוך 183 שורות חברות בתצוגה נכשל החיבור המדויק לפי שם; שלושה יו״רים אינם ניתנים לבחירה. לדוגמה רועי שמואל פולקמן, PersonID 30084, מול כרטיס רועי פולקמן.",
+          "expected": "לאפשר ניווט לפי מזהה קבוע בלי לשנות כרטיסים או פגישות. לקרוא לוח ציבורי מעודכן, להסיר או לסמן ארכיון, לא להציג ישיבות חסויות, ולשמור נתוני localStorage. בנפרד לסנכרן שיוך מפת התצוגה של פייגלין בלי לשכתב את רשימת הבחירות.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://knesset-power-map.vercel.app/api/dot-intelligence",
+            "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?$filter=Id%20eq%202248093",
+            "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=PersonID%20eq%2023556"
+          ]
+        }
+      ]
     }
   ]
 }
