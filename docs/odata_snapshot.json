@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-09T14:00:09.367067+00:00",
+  "generated_at": "2026-12-10T04:58:18.793555+00:00",
   "entities": {
     "bills": {
+      "2199467": {
+        "hash": "22c4083554ddf4f62da738d168ffa334b7ce0b839926ba8863c4c6c510be34b4",
+        "record": {
+          "Id": 2199467,
+          "KnessetNum": 25,
+          "Name": "הצעת חוק להענקת זכויות במקרקעין ביישוב מיעוטים למי שנבצר ממנו להשלים את שירותו הצבאי ולאלמנות צה\"ל (תיקוני חקיקה), התשפ\"ג-2023",
+          "TypeID": 2,
+          "TypeDesc": "הצעת חוק",
+          "SubTypeID": 54,
+          "SubTypeDesc": "פרטית",
+          "PrivateNumber": 2246,
+          "CommitteeID": 4190,
+          "StatusID": 108,
+          "Number": null,
+          "PostponementReasonID": null,
+          "PostponementReasonDesc": null,
+          "PublicationDate": null,
+          "PublicationSeriesID": null,
+          "PublicationSeriesDesc": null,
+          "PublicationSeriesFirstCallID": null,
+          "PublicationSeriesFirstCallDesc": null,
+          "MagazineNumber": null,
+          "PageNumber": null,
+          "IsContinuationBill": null,
+          "SummaryLaw": null,
+          "LastUpdatedDate": "2026-12-09T16:06:06.52+02:00"
+        }
+      },
+      "2199426": {
+        "hash": "c4237c3996799166145ffe85d493a6a0f63e654d26a77b4fd8e8042f1f5d1a7c",
+        "record": {
+          "Id": 2199426,
+          "KnessetNum": 25,
+          "Name": "הצעת חוק התכנון והבנייה (תיקון - הקמת ועדה מיוחדת לקידום והסדרת התכנון ביישובים הדרוזים) (הוראת שעה), התשפ\"ג-2023",
+          "TypeID": 2,
+          "TypeDesc": "הצעת חוק",
+          "SubTypeID": 54,
+          "SubTypeDesc": "פרטית",
+          "PrivateNumber": 1840,
+          "CommitteeID": -1,
+          "StatusID": 177,
+          "Number": null,
+          "PostponementReasonID": 2505,
+          "PostponementReasonDesc": "הסרה מסד\"י בד. מוקדם",
+          "PublicationDate": null,
+          "PublicationSeriesID": null,
+          "PublicationSeriesDesc": null,
+          "PublicationSeriesFirstCallID": null,
+          "PublicationSeriesFirstCallDesc": null,
+          "MagazineNumber": null,
+          "PageNumber": null,
+          "IsContinuationBill": null,
+          "SummaryLaw": null,
+          "LastUpdatedDate": "2026-12-09T16:05:37.83+02:00"
+        }
+      },
       "2199482": {
         "hash": "0cd509839ec819c5a3b43cfae1c4e7e21340819f3b9fd7aebfe6a58470c54a9f",
         "record": {
@@ -2744,62 +2800,6 @@
           "IsContinuationBill": true,
           "SummaryLaw": null,
           "LastUpdatedDate": "2026-12-08T11:54:45.967+02:00"
-        }
-      },
-      "77977": {
-        "hash": "70ba916b0b5d7f9a5ac7acd6efe8ee83a9a55f02802494bfb144938bf4659743",
-        "record": {
-          "Id": 77977,
-          "KnessetNum": 16,
-          "Name": "חוק העונשין (תיקון מס' 74), התשס\"ג-2003",
-          "TypeID": 2,
-          "TypeDesc": "הצעת חוק",
-          "SubTypeID": 54,
-          "SubTypeDesc": "פרטית",
-          "PrivateNumber": 3567,
-          "CommitteeID": 25,
-          "StatusID": 118,
-          "Number": 3169,
-          "PostponementReasonID": null,
-          "PostponementReasonDesc": null,
-          "PublicationDate": "2003-07-16T00:00:00+03:00",
-          "PublicationSeriesID": 6071,
-          "PublicationSeriesDesc": "ספר החוקים",
-          "PublicationSeriesFirstCallID": 461,
-          "PublicationSeriesFirstCallDesc": "הצעות חוק הכנסת - 3169 ,מיום 16:03:00",
-          "MagazineNumber": "1896",
-          "PageNumber": "514",
-          "IsContinuationBill": true,
-          "SummaryLaw": null,
-          "LastUpdatedDate": "2026-12-08T11:54:39.833+02:00"
-        }
-      },
-      "77986": {
-        "hash": "4d41cc492fc1768c2d5575d5aff1483772d4d749427f5cf7e59999e30ff6a568",
-        "record": {
-          "Id": 77986,
-          "KnessetNum": 16,
-          "Name": "חוק-יסוד: נשיא המדינה (תיקון מס' 6)",
-          "TypeID": 2,
-          "TypeDesc": "הצעת חוק",
-          "SubTypeID": 54,
-          "SubTypeDesc": "פרטית",
-          "PrivateNumber": 1342,
-          "CommitteeID": 25,
-          "StatusID": 118,
-          "Number": 3135,
-          "PostponementReasonID": null,
-          "PostponementReasonDesc": null,
-          "PublicationDate": "2003-08-05T00:00:00+03:00",
-          "PublicationSeriesID": 6071,
-          "PublicationSeriesDesc": "ספר החוקים",
-          "PublicationSeriesFirstCallID": 461,
-          "PublicationSeriesFirstCallDesc": "הצעות חוק הכנסת - 3135 ,מיום 11:00:00",
-          "MagazineNumber": "1898",
-          "PageNumber": "524",
-          "IsContinuationBill": true,
-          "SummaryLaw": null,
-          "LastUpdatedDate": "2026-12-08T11:53:14.56+02:00"
         }
       }
     },
@@ -9110,6 +9110,19 @@
       }
     },
     "committee_agenda": {
+      "927715": {
+        "hash": "063443c0765d1ab854ab1d394421a64804214246337a35aecf7be7101f335a71",
+        "record": {
+          "Id": 927715,
+          "ItemID": 2248096,
+          "CommitteeSessionID": 2248093,
+          "Ordinal": 1,
+          "StatusID": null,
+          "Name": "קביעת ישיבת כנסת לצורך כינון הממלשה ביום חמישי, 10 בדצמבר 2026, וקביעת סדרי הדיון בישיבה זו",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-09T18:14:54.42+02:00"
+        }
+      },
       "927718": {
         "hash": "0a25e901329487b5ba0918edd530f9ec03222a0ae717871fcf8aac148406f038",
         "record": {
@@ -10396,22 +10409,72 @@
           "ItemTypeID": 2,
           "LastUpdatedDate": "2026-12-09T12:45:17.877+02:00"
         }
-      },
-      "927682": {
-        "hash": "65934848bc913b11f1129e61fee0ed58b88815cbe96e962cb0b3226e3975119c",
-        "record": {
-          "Id": 927682,
-          "ItemID": 2245672,
-          "CommitteeSessionID": 2248015,
-          "Ordinal": 4,
-          "StatusID": 113,
-          "Name": "הצעת חוק-יסוד: השפיטה (תיקון מס׳ 4) (ביטול)",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-09T12:45:17.877+02:00"
-        }
       }
     },
     "positions": {
+      "34537": {
+        "hash": "f932eb637a0873a812146714208da7e74db4e40a7471e58840b0114115300586",
+        "record": {
+          "Id": 34537,
+          "PersonID": 23556,
+          "PositionID": 54,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-02T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": 1124,
+          "FactionName": "זהות",
+          "GovernmentNum": null,
+          "CommitteeID": null,
+          "CommitteeName": null,
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-09T17:52:38.01+02:00"
+        }
+      },
+      "34538": {
+        "hash": "803631fe0171e2597b79f1151a89310b2981e0c68e7605fc88369ea2e9b66fef",
+        "record": {
+          "Id": 34538,
+          "PersonID": 23556,
+          "PositionID": 48,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-02T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": 1124,
+          "FactionName": "זהות",
+          "GovernmentNum": null,
+          "CommitteeID": null,
+          "CommitteeName": null,
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-09T17:52:31.497+02:00"
+        }
+      },
+      "34027": {
+        "hash": "827c2c0d783ca9f00295478efe2031bbc0b6efa6e02e8184319a815412dae181",
+        "record": {
+          "Id": 34027,
+          "PersonID": 23556,
+          "PositionID": 54,
+          "KnessetNum": 26,
+          "StartDate": "2026-11-10T00:00:00+02:00",
+          "FinishDate": "2026-12-02T00:00:00+02:00",
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": 1114,
+          "FactionName": "הציונות הדתית",
+          "GovernmentNum": null,
+          "CommitteeID": null,
+          "CommitteeName": null,
+          "IsCurrent": false,
+          "LastUpdatedDate": "2026-12-09T17:52:02.663+02:00"
+        }
+      },
       "34536": {
         "hash": "50f41b0853f44225cb7b12862cb43f20db95bc322c1bc63e820f1db111e7db2b",
         "record": {
@@ -12448,69 +12511,6 @@
           "IsCurrent": true,
           "LastUpdatedDate": "2026-11-18T16:39:25.097+02:00"
         }
-      },
-      "34427": {
-        "hash": "f7a2103b355d9b3990b9e878aaa00b19d45566161dec1f2f31216865a75b715e",
-        "record": {
-          "Id": 34427,
-          "PersonID": 30701,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-11-18T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4294,
-          "CommitteeName": "הוועדה המיוחדת לדיון בהצעת חוק-יסוד: השפיטה (פ/59/26) והצעת חוק בתי המשפט (פ/102/26)",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-11-18T16:39:04.643+02:00"
-        }
-      },
-      "34425": {
-        "hash": "79e765e799b626806d1082dc2826066351ac20eb12f6c65cbd718be5fcc3d112",
-        "record": {
-          "Id": 34425,
-          "PersonID": 30947,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-11-18T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4293,
-          "CommitteeName": "הוועדה המיוחדת לדיון בהצעת חוק התקשורת (שידורים) (תיקון -ביטול החוק), התשפ\"ז-2026 (פ/10/26)",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-11-18T16:35:00.497+02:00"
-        }
-      },
-      "34424": {
-        "hash": "75bf38e8d9935cca07a3fa51e19ce9cada3915ca205ae31af821b3bfc70f8854",
-        "record": {
-          "Id": 34424,
-          "PersonID": 30804,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-11-18T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4293,
-          "CommitteeName": "הוועדה המיוחדת לדיון בהצעת חוק התקשורת (שידורים) (תיקון -ביטול החוק), התשפ\"ז-2026 (פ/10/26)",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-11-18T16:34:44.763+02:00"
-        }
       }
     },
     "plenum_sessions": {
@@ -13816,6 +13816,66 @@
       }
     },
     "plenum_items": {
+      "86839": {
+        "hash": "f779d95e6789937d11b28e248433a3ba1ba85abefe60813243694a068d4398e3",
+        "record": {
+          "Id": 86839,
+          "ItemID": 2199467,
+          "PlenumSessionID": 2200860,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק להענקת זכויות במקרקעין ביישוב מיעוטים למי שנבצר ממנו להשלים את שירותו הצבאי ולאלמנות צה\"ל (תיקוני חקיקה), התשפ\"ג-2023",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-09T16:06:06.52+02:00"
+        }
+      },
+      "166260": {
+        "hash": "1368226c72e50ffba564899c4c653d234fe8a4e3e466db633702304f562d3ade",
+        "record": {
+          "Id": 166260,
+          "ItemID": 2199467,
+          "PlenumSessionID": 2220290,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 33,
+          "Name": "הצעת חוק להענקת זכויות במקרקעין ביישוב מיעוטים למי שנבצר ממנו להשלים את שירותו הצבאי ולאלמנות צה\"ל (תיקוני חקיקה), התשפ\"ג-2023",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-09T16:06:06.52+02:00"
+        }
+      },
+      "86133": {
+        "hash": "92086a63cb64577d6d4b556fad09c3427544b496f454480c4a43969e36be0b36",
+        "record": {
+          "Id": 86133,
+          "ItemID": 2199426,
+          "PlenumSessionID": 2199943,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק התכנון והבנייה (תיקון - הקמת ועדה מיוחדת לקידום והסדרת התכנון ביישובים הדרוזים) (הוראת שעה), התשפ\"ג-2023",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-09T16:05:37.83+02:00"
+        }
+      },
+      "167189": {
+        "hash": "94114a904b8daf1b4a73c8b5a5e215f9719b9929f795901ad8dda1c11d444599",
+        "record": {
+          "Id": 167189,
+          "ItemID": 2199426,
+          "PlenumSessionID": 2227770,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 11,
+          "Name": "הצעת חוק התכנון והבנייה (תיקון - הקמת ועדה מיוחדת לקידום והסדרת התכנון ביישובים הדרוזים) (הוראת שעה), התשפ\"ג-2023",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-09T16:05:37.83+02:00"
+        }
+      },
       "85831": {
         "hash": "324ddbff566edc1ee32efb931ebafde44a52b72de8b7bd989b78b069d7874df2",
         "record": {
@@ -13936,10 +13996,10 @@
           "LastUpdatedDate": "2026-12-09T14:34:39.267+02:00"
         }
       },
-      "85249": {
-        "hash": "bcfe940cf121e0749085ed142c19e5c57a147b2c74db17d042bee2626be63cae",
+      "85250": {
+        "hash": "945e0008640c02b689fc9eae5bc04c5f88121d309dfe763ecccfad1a7ab9f6a6",
         "record": {
-          "Id": 85249,
+          "Id": 85250,
           "ItemID": 2198066,
           "PlenumSessionID": 2198828,
           "ItemTypeID": 2,
@@ -13966,10 +14026,10 @@
           "LastUpdatedDate": "2026-12-09T14:24:30.79+02:00"
         }
       },
-      "90939": {
-        "hash": "305c71c8b1c1939c52e2379d1c425013938972ec1df9d4873911ba6c704475d5",
+      "90938": {
+        "hash": "3bf02ac8412d46bc13840122882fba722f04e159a5410a297bbd6d91bf1c6540",
         "record": {
-          "Id": 90939,
+          "Id": 90938,
           "ItemID": 2212174,
           "PlenumSessionID": 2212222,
           "ItemTypeID": 2,
@@ -14026,10 +14086,10 @@
           "LastUpdatedDate": "2026-12-09T14:22:26.653+02:00"
         }
       },
-      "89705": {
-        "hash": "f3b0028b421ce15653927ca79e8d1d6e112bf9b8e4afb8b04636ca5f8dbb2c1f",
+      "89704": {
+        "hash": "75913abca1e9502fd27fe8f6b513d7b2ebe819782b1e1aecb2b11d5a041450fd",
         "record": {
-          "Id": 89705,
+          "Id": 89704,
           "ItemID": 2197714,
           "PlenumSessionID": 2208512,
           "ItemTypeID": 2,
@@ -14521,10 +14581,10 @@
           "LastUpdatedDate": "2026-12-09T13:52:05.327+02:00"
         }
       },
-      "85939": {
-        "hash": "61baa0ebd907f144acddc053a6188d1785fceecc0a46848a7c09d3b28018e9d9",
+      "85938": {
+        "hash": "37f5d789f5327093d2dbbcf068931bcb1a3dfdf58a8bf6a818bc3a16104bd82b",
         "record": {
-          "Id": 85939,
+          "Id": 85938,
           "ItemID": 2199298,
           "PlenumSessionID": 2199595,
           "ItemTypeID": 2,
@@ -15061,10 +15121,10 @@
           "LastUpdatedDate": "2026-12-09T12:15:40.52+02:00"
         }
       },
-      "81159": {
-        "hash": "0eb8d9fb3cce2140bd80599392645c94e9b677566a73e996f0a30fe6496fe690",
+      "81160": {
+        "hash": "123b5a5da3eb311d60ac7d8a52f90baa05fdc02d99e1e6494c0671dbea863f3c",
         "record": {
-          "Id": 81159,
+          "Id": 81160,
           "ItemID": 157725,
           "PlenumSessionID": 160739,
           "ItemTypeID": 2,
@@ -15076,10 +15136,10 @@
           "LastUpdatedDate": "2026-12-09T12:15:40.52+02:00"
         }
       },
-      "81161": {
-        "hash": "2aacb8e8bcb6c3e1907350a448a2fa11f44a4db958ac9367fdcb20ef73ec9ffb",
+      "81162": {
+        "hash": "6e3a6c9fb4bbdff74feaf9b160fe71f1671b115badebf3e9f39b9e823c0ac5e5",
         "record": {
-          "Id": 81161,
+          "Id": 81162,
           "ItemID": 157725,
           "PlenumSessionID": 160739,
           "ItemTypeID": 2,
@@ -15091,10 +15151,10 @@
           "LastUpdatedDate": "2026-12-09T12:15:40.52+02:00"
         }
       },
-      "81252": {
-        "hash": "adfa4f0415eb70292af06ea941c6d9e63b7914518dc05fab16fc9956e60a2b8a",
+      "81253": {
+        "hash": "9552f8f69860c6cf770c64468c9a6a00dd6fb5aaa807e48d7b64508a00926059",
         "record": {
-          "Id": 81252,
+          "Id": 81253,
           "ItemID": 157753,
           "PlenumSessionID": 160739,
           "ItemTypeID": 2,
@@ -15106,10 +15166,10 @@
           "LastUpdatedDate": "2026-12-09T12:15:40.52+02:00"
         }
       },
-      "81255": {
-        "hash": "cfbfee28dcce208abd073510e7aff046847dd99728f638b8e01f701ea66be437",
+      "81256": {
+        "hash": "9c907ba2a7e4f62873dcd29426a910dcef70e5b46151da113aa86710e7bdb0e0",
         "record": {
-          "Id": 81255,
+          "Id": 81256,
           "ItemID": 157753,
           "PlenumSessionID": 160739,
           "ItemTypeID": 2,
@@ -15121,10 +15181,10 @@
           "LastUpdatedDate": "2026-12-09T12:15:40.52+02:00"
         }
       },
-      "81257": {
-        "hash": "2d1f1f6b062137d364d3aa60fb74b8b8afc70fff314a4699c6604c5368e97e85",
+      "81258": {
+        "hash": "811dec9c43e742f4c50799b06070044466f493cc7dcd61e4ed9fd452a4f1d3d2",
         "record": {
-          "Id": 81257,
+          "Id": 81258,
           "ItemID": 157753,
           "PlenumSessionID": 160739,
           "ItemTypeID": 2,
@@ -15136,10 +15196,10 @@
           "LastUpdatedDate": "2026-12-09T12:15:40.52+02:00"
         }
       },
-      "85797": {
-        "hash": "06758fd2cc784c55d919172b642038730f7040e5063b3a1745523df37b2f4af8",
+      "85796": {
+        "hash": "fd7949ac1be08eb3fecfa3c9e9bec793e9497273b21e000f0f618facf1c96b8d",
         "record": {
-          "Id": 85797,
+          "Id": 85796,
           "ItemID": 2198672,
           "PlenumSessionID": 2199595,
           "ItemTypeID": 2,
@@ -15211,10 +15271,10 @@
           "LastUpdatedDate": "2026-12-09T11:21:10.47+02:00"
         }
       },
-      "97714": {
-        "hash": "6964953a6e678dc8a192c0ef9ba1df5a8fb40bc9632da71b04ddae7aa1734011",
+      "97715": {
+        "hash": "4c34c942ccb9d689ff293b4150bec7a9a904792ff939a3d623c2906281fa1379",
         "record": {
-          "Id": 97714,
+          "Id": 97715,
           "ItemID": 376489,
           "PlenumSessionID": 239085,
           "ItemTypeID": 4,
@@ -15241,76 +15301,16 @@
           "LastUpdatedDate": "2026-12-09T11:21:10.47+02:00"
         }
       },
-      "97718": {
-        "hash": "ee17e5fa12e7188c5e00d0880d6e4b5b4ce10f2d5ce7aa3d107d3f729736a943",
+      "97719": {
+        "hash": "b4ed45fe7f2b74e0a879e6761f72a6718fffe78b90210b453b00c2a8086d620e",
         "record": {
-          "Id": 97718,
+          "Id": 97719,
           "ItemID": 376491,
           "PlenumSessionID": 239085,
           "ItemTypeID": 4,
           "ItemTypeDesc": "הצעה לסדר היום",
           "Ordinal": 5,
           "Name": "ההסלמה בלבנון",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-09T11:21:10.47+02:00"
-        }
-      },
-      "97721": {
-        "hash": "400da71cd9b6df08e988e68e5882d4581299c9284a3b4f69827f5b53f0a7138e",
-        "record": {
-          "Id": 97721,
-          "ItemID": 376492,
-          "PlenumSessionID": 239085,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 6,
-          "Name": "הטבת שכר ניכרות לבכירים בהסתדרות",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-09T11:21:10.47+02:00"
-        }
-      },
-      "97722": {
-        "hash": "c9c9bd9d7c0fb94cada51b075c1cae72480afa9cb28f28bea0776b4dc9174f7f",
-        "record": {
-          "Id": 97722,
-          "ItemID": 376493,
-          "PlenumSessionID": 239085,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 7,
-          "Name": "החלטת המינהל על העלאת דמי החכירה בשיעור ניכר",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-09T11:21:10.47+02:00"
-        }
-      },
-      "97725": {
-        "hash": "ad573e9d3c059dbb3fc5d6795572ce85abf54a2dedc2f0b1f2ef3b20ce3c19f5",
-        "record": {
-          "Id": 97725,
-          "ItemID": 376494,
-          "PlenumSessionID": 239085,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 8,
-          "Name": "החלטת בג\"ץ להכיר בנישואים של לא יהודים בקונסוליות בארץ",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-09T11:21:10.47+02:00"
-        }
-      },
-      "97726": {
-        "hash": "16b9fc7adf46730505afb80f7adc385387d8dd1b7379d18efde188edbdbb2520",
-        "record": {
-          "Id": 97726,
-          "ItemID": 376495,
-          "PlenumSessionID": 239085,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 9,
-          "Name": "ביקורה של ונסה רדגרייב",
           "StatusID": 305,
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-12-09T11:21:10.47+02:00"
