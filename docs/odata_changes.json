@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:54:17.221124+00:00",
+  "generated_at": "2026-12-12T19:10:10.818718+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -130,43 +130,127 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 87074,
-          "ItemID": 2201006,
-          "PlenumSessionID": 2201030,
+          "Id": 87193,
+          "ItemID": 2200887,
+          "PlenumSessionID": 2201366,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "הצעת חוק המאבק בכלי הנשק הבלתי חוקיים (תיקוני חקיקה) (הוראת שעה), התשפ\"ג-2023",
+          "Name": "הצעת חוק הכשרות המשפטית והאפוטרופסות (תיקון - שלילת האפוטרופסות הטבעית עבור נאשמים ומורשעים בעבירות אלימות במשפחה), התשפ\"ג-2023",
           "StatusID": 104,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-10T17:19:50.663+02:00"
+          "LastUpdatedDate": "2026-12-10T17:18:26.073+02:00"
         },
         {
-          "Id": 90757,
-          "ItemID": 2211021,
-          "PlenumSessionID": 2211643,
+          "Id": 88135,
+          "ItemID": 2198983,
+          "PlenumSessionID": 2203485,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "הצעת חוק זיכרון טבח ה-7 באוקטובר - יד עוטף ישראל, התשפ\"ד-2023",
+          "Name": "הצעת חוק מגבלות על חזרתו של עבריין טרור לסביבת נפגע עבירה, התשפ\"ג-2023",
           "StatusID": 104,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-10T15:33:06.013+02:00"
+          "LastUpdatedDate": "2026-12-10T17:17:17.65+02:00"
         },
         {
-          "Id": 84010,
-          "ItemID": 2196011,
-          "PlenumSessionID": 2198476,
+          "Id": 91163,
+          "ItemID": 2212656,
+          "PlenumSessionID": 2212864,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "הצעת חוק נישואין וגירושין, התשפ\"ג-2022",
+          "Name": "הצעת חוק מגבלות על חזרתו של עבריין טרור לסביבת נפגע עבירה, התשפ\"ד-2024",
           "StatusID": 104,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-09T14:34:39.267+02:00"
+          "LastUpdatedDate": "2026-12-10T17:16:57.903+02:00"
         },
         {
-          "Id": 85250,
+          "Id": 85886,
+          "ItemID": 2198970,
+          "PlenumSessionID": 2199595,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק גירוש משפחות מחבלים, התשפ\"ג-2023",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-10T15:46:50.75+02:00"
+        },
+        {
+          "Id": 99268,
+          "ItemID": 2219479,
+          "PlenumSessionID": 2220288,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק הרשות הלאומית לרפואה משפטית, התשפ\"ד-2024",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-10T15:05:49.393+02:00"
+        },
+        {
+          "Id": 86323,
+          "ItemID": 2198906,
+          "PlenumSessionID": 2200451,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק העונשין (תיקון - החמרת ענישה בעבירות החזקת נשק שלא כדין), התשפ\"ג-2023",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-10T15:04:40.963+02:00"
+        },
+        {
+          "Id": 91086,
+          "ItemID": 2212657,
+          "PlenumSessionID": 2212563,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק הדחת נציג ציבור התומך במאבק מזוין נגד מדינת ישראל (תיקוני חקיקה), התשפ\"ד-2024",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-10T15:03:51.05+02:00"
+        },
+        {
+          "Id": 86442,
+          "ItemID": 2198959,
+          "PlenumSessionID": 2200451,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק הביטוח הלאומי (תיקון - שלילת קצבת ילדים ממשפחות פוליגמיות), התשפ\"ג-2023",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-10T15:02:47.127+02:00"
+        },
+        {
+          "Id": 85730,
+          "ItemID": 2198937,
+          "PlenumSessionID": 2199595,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק קביעת יום לציון הטבעת הספינה אלטלנה, התשפ\"ג-2023",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-10T14:10:00.913+02:00"
+        },
+        {
+          "Id": 86840,
+          "ItemID": 2199467,
+          "PlenumSessionID": 2200860,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק להענקת זכויות במקרקעין ביישוב מיעוטים למי שנבצר ממנו להשלים את שירותו הצבאי ולאלמנות צה\"ל (תיקוני חקיקה), התשפ\"ג-2023",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-09T16:06:06.52+02:00"
+        },
+        {
+          "Id": 85249,
           "ItemID": 2198066,
           "PlenumSessionID": 2198828,
           "ItemTypeID": 2,
@@ -178,20 +262,20 @@
           "LastUpdatedDate": "2026-12-09T14:24:30.79+02:00"
         },
         {
-          "Id": 84328,
-          "ItemID": 2197714,
-          "PlenumSessionID": 2198476,
+          "Id": 90939,
+          "ItemID": 2212174,
+          "PlenumSessionID": 2212222,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "חוק החמרת ענישה בעבירות מין על רקע לאומני (תיקוני חקיקה), התשפ\"ג-2023",
+          "Name": "הצעת חוק איסור ביזוי אנשי כוחות הביטחון ופגיעה בכבודם, התשפ\"ד-2023",
           "StatusID": 104,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-09T14:22:26.653+02:00"
+          "LastUpdatedDate": "2026-12-09T14:22:58.607+02:00"
         }
       ],
       "modified_records": [],
-      "added_count": 5,
+      "added_count": 12,
       "modified_count": 0
     },
     "bill_initiators": {
