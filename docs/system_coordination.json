@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-10T08:11:26.899Z",
+  "updated_at": "2026-12-12T07:05:53.502Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -496,7 +496,7 @@
       "priority": "P1",
       "status": "open",
       "dependencies": [],
-      "updated_at": "2026-12-10T08:11:26.899Z",
+      "updated_at": "2026-12-12T07:05:53.502Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -509,6 +509,18 @@
             "https://knesset-power-map.vercel.app/api/dot-intelligence",
             "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?$filter=Id%20eq%202248093",
             "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=PersonID%20eq%2023556"
+          ]
+        },
+        {
+          "checked_at": "2026-12-12T07:05:53.502Z",
+          "result": "verified_public_calendar_status_mismatch",
+          "session_id": 2247410,
+          "deployment": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY",
+          "observed": "ישיבה 2247410 של ועדה 4289 מוצגת בלוח הציבורי ב-16.12 בשעה 09:00 כ״פעילה״. רשומת הכנסת העדכנית מחזירה סטטוס 193, ״מבוטלת״. הסטטוס השגוי מופיע גם ב-HTML של הדף, לא רק לאחר טעינה בדפדפן.",
+          "expected": "לסמן את הישיבה ״מבוטלת״, בלי להציג אותה כישיבה פעילה ובלי לשנות את התאריך, הקישור, פגישות אישיות או מפת העמדות. לאמת את כלל הנתיבים והפונקציות לפני פריסה.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24filter=Id%20eq%202247410"
           ]
         }
       ]
