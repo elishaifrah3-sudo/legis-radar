@@ -7680,6 +7680,64 @@
     "zero_claimed": false
   },
   "coverage": {
+    "post_handoff_verified_checkpoint": {
+      "as_of": "2026-12-13T07:32:30.805Z",
+      "window": "2026-12-12",
+      "status": "PARTIAL",
+      "definition": "אימות מאוחר נפרד; נתוני דוח הבוקר, התיחום המקורי והספירה שנשמרה בעת ההפקה לא שונו. כיסוי מלא מתייחס לנתיב ולחלון המוגדרים בלבד, לא לכל גוף המפרסם.",
+      "closed_day_scoped": {
+        "complete": 21,
+        "total": 112,
+        "without_complete": 91
+      },
+      "rolling_latest": {
+        "scope": "כלל קבלות המקורות הזכאים ב־24 שעות. לא ביקורת עצמאית גמורה של כל הקבלות.",
+        "complete": 21,
+        "partial": 27,
+        "blocked": 46,
+        "unchecked": 18
+      },
+      "verified_route_samples": [
+        {
+          "source_id": "cbs",
+          "checked_at": "2026-12-13T07:30:42.476Z",
+          "status": "PARTIAL",
+          "method": "PAGE_SAMPLE",
+          "evidence_url": "https://www.cbs.gov.il/he/Pages/SubjectPressReleases.aspx",
+          "window_start": "2026-12-11T22:00:00.000Z",
+          "window_end": "2026-12-12T22:00:00.000Z",
+          "observed_records": 0,
+          "http_status": 200
+        },
+        {
+          "source_id": "media-marker",
+          "checked_at": "2026-12-13T07:31:55.848Z",
+          "status": "PARTIAL",
+          "method": "PAGE_SAMPLE",
+          "evidence_url": "https://www.themarker.com/news-sitemap-content.xml",
+          "window_start": "2026-12-11T22:00:00.000Z",
+          "window_end": "2026-12-12T22:00:00.000Z",
+          "observed_records": 7,
+          "http_status": 200
+        },
+        {
+          "source_id": "professional-small-industry",
+          "checked_at": "2026-12-13T07:32:03.917Z",
+          "status": "PARTIAL",
+          "method": "PUBLISHER_ARCHIVE",
+          "evidence_url": "https://aci.org.il/wp-json/wp/v2/workshops?after=2026-12-11T21%3A59%3A59&before=2026-12-12T22%3A00%3A00&per_page=100&orderby=date&order=asc&_fields=id%2Cdate%2Cdate_gmt%2Clink%2Ctitle&page=1",
+          "window_start": "2026-12-11T22:00:00.000Z",
+          "window_end": "2026-12-12T22:00:00.000Z",
+          "observed_records": null,
+          "http_status": null
+        }
+      ],
+      "limits": [
+        "למ״ס: מדגם של 200 פרסומים, ללא פרסום שנצפה בתאריך המבוקש במדגם; אין הוכחה לאפס במאגר כולו.",
+        "TheMarker: 7 כתובות במפת חדשות מול 6 בפיד המקביל; המדגם לא ממצה את המפרסם.",
+        "התאחדות המלאכה: ארבעה אוספים מאומתים נקודתית, אך לא נמצאה בקרת גישה חיובית לסדנאות. המקור נשאר חלקי."
+      ]
+    },
     "status": "partial",
     "overall": "partial",
     "latest_checked_at": "2026-12-13T05:08:10.143Z",
