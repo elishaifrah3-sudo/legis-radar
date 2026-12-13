@@ -7837,7 +7837,126 @@
         "למ״ס: מדגם של 200 פרסומים, ללא פרסום שנצפה בתאריך המבוקש במדגם; אין הוכחה לאפס במאגר כולו.",
         "TheMarker: 7 כתובות במפת חדשות מול 6 בפיד המקביל; המדגם לא ממצה את המפרסם.",
         "התאחדות המלאכה: ארבעה אוספים מאומתים נקודתית, אך לא נמצאה בקרת גישה חיובית לסדנאות. המקור נשאר חלקי."
-      ]
+      ],
+      "coverage_validation_round_1110": {
+        "as_of": "2026-12-13T09:10:23.207Z",
+        "report_window": {
+          "start": "2026-12-11T00:00:00+02:00",
+          "end_exclusive": "2026-12-13T00:00:00+02:00"
+        },
+        "closed_day": {
+          "date": "2026-12-12",
+          "window_start": "2026-12-11T22:00:00.000Z",
+          "window_end": "2026-12-12T22:00:00.000Z",
+          "scoped_complete": 22,
+          "total": 112,
+          "without_complete": 90,
+          "uncontested_unique": 22,
+          "source_origin": {
+            "manualAudit": 1,
+            "scheduledDot": 21
+          }
+        },
+        "rolling_latest": {
+          "scope": "קבלת הבדיקה האחרונה לכל מקור זכאי ב־24 השעות האחרונות. יציאה מהחלון אינה ראיה לשיפור בגישה או לכיסוי מלא.",
+          "checked_at": "2026-12-13T09:10:23.207Z",
+          "complete": 18,
+          "partial": 31,
+          "blocked": 42,
+          "unchecked": 21,
+          "total": 112
+        },
+        "status": "PARTIAL",
+        "semantics": "השלמת אימות עצמאית לאחר המסירה. הכיסוי המלא מתייחס לחלון, לשדה ולנתיב שנבדקו בלבד, לא לכל פרסומי הגוף. קבלות ממקור מתוזמן או ידני אינן הוכחה לאיסוף אוטומטי בשרת. נתוני דוח הבוקר, תקופת שישי ושבת והספירות המקוריות לא שונו.",
+        "qualifying_new_closed_day_receipt": {
+          "source_id": "tazkirim",
+          "category": "PUBLISHER_ARCHIVE",
+          "origin": "MANUAL_AUDIT",
+          "status": "WINDOW_COMPLETE_FOR_DISTRIBUTION_DATE_ONLY",
+          "window_start": "2026-12-11T22:00:00.000Z",
+          "window_end": "2026-12-12T22:00:00.000Z",
+          "checked_at": "2026-12-13T07:54:38Z",
+          "expected": 0,
+          "observed": 0,
+          "source": "https://tazkirim.gov.il/s/moj-searchresults",
+          "verification": "שני שדות התאריך נבחרו בממשק ובתוצאה טעונה הוצג אפס. פתיחת כתובת עם תאריכים בלבד לא משמרת את המסננים.",
+          "positive_control": {
+            "url": "https://tazkirim.gov.il/s/legislativeworkactivity/a13Wn00000FKi5tIAD",
+            "scope": "תזכיר אוויר נקי שהופץ ב־10.12.2026; בדיקת בקרה מחוץ לשבת, לא דין בתוקף."
+          }
+        },
+        "knesset_26_source_index": {
+          "bill_registry": {
+            "records": 779,
+            "canonical_projection_sha256": "f69ddb56987f89546732bfd73dd9f260bfb8281f3360c1022ccfdbb561309248",
+            "source": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24filter=KnessetNum+eq+26&%24orderby=Id+asc&%24count=true&%24top=100"
+          },
+          "document_links": {
+            "status": "VERIFIED_METADATA_ONLY",
+            "expected": 1586,
+            "observed": 1586,
+            "unique_bill_ids": 779,
+            "nonempty_pages": 16,
+            "terminal_page_empty": true,
+            "canonical_projection_sha256": "195a1b1846c75690529c0fdc6c2b2ce7a47c84f9f98dcd2362ab6e5f597bc32c",
+            "source": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_DocumentBill?%24filter=BillID+ge+2245507+and+BillID+le+2247800&%24orderby=Id+asc&%24select=Id%2CBillID%2CGroupTypeID%2CApplicationID&%24top=100&%24count=true"
+          },
+          "source_text_laying_dates": {
+            "observed": 48,
+            "outstanding": 731,
+            "meaning": "תאריכי הנחה מוכחים בגוף מסמכי המקור בלבד, לא תאריכי פרסום, לא ספירת הצעות חדשות ולא תאריכי עדכון מטא-דאטה.",
+            "example_url": "https://fs.knesset.gov.il/26/law/26_lst_16237727.pdf"
+          }
+        },
+        "historical_verifications_outside_original_activity": {
+          "third_readings": [
+            {
+              "bill_id": 2245672,
+              "docket": "פ/59/26",
+              "vote_id": 46856,
+              "occurred_at": "2026-12-09T10:50:00+02:00",
+              "metadata_updated_at": "2026-12-13T10:23:10.540+02:00",
+              "for_votes": 65,
+              "against_votes": 44,
+              "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlenumVote(46856)",
+              "final_gazette_status": "UNVERIFIED"
+            },
+            {
+              "bill_id": 2245641,
+              "docket": "פ/102/26",
+              "vote_id": 46857,
+              "occurred_at": "2026-12-09T11:22:00+02:00",
+              "metadata_updated_at": "2026-12-13T10:25:07.923+02:00",
+              "for_votes": 65,
+              "against_votes": 46,
+              "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlenumVote(46857)",
+              "final_gazette_status": "UNVERIFIED"
+            }
+          ],
+          "date_notes": "זמני העדכון ב־13.12 אינם זמני ההצבעה או הפרסום. חוברת 1215 היא חוברת ההצעות לקריאה ראשונה. החיפוש הממוקד במאגר ספר החוקים לא העלה רשומה תואמת; אין בכך הוכחה לאי-פרסום.",
+          "broadcast_repeal": {
+            "bill_id": 2245767,
+            "docket": "פ/10/26",
+            "stage_code": 114,
+            "status": "AWAITING_SECOND_AND_THIRD_READINGS",
+            "exact_next_slot": null,
+            "draft_date": "2026-12-07",
+            "source": "https://fs.knesset.gov.il/26/law/26_ls2_16771129.pdf#page=2",
+            "original_law_publication_source": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_IsraelLaw(2245315)",
+            "meaning": "סעיף 2 בנוסח לדיון קובע תחילה ממועד פרסום חוק השידורים המקורי, 28.7.2026, אם ההצעה תתקבל בנוסח הזה. לא אומת אישור סופי ואין שינוי נוכחי בחובות."
+          },
+          "member_succession": {
+            "effective_date": "2026-12-10",
+            "person_out": "חילי טרופר",
+            "person_in": "ניר חג׳בי",
+            "type": "ORDINARY_RESIGNATION_NOT_NORWEGIAN",
+            "source": "https://fs.knesset.gov.il/26/Plenum/26_tor_16873202.doc",
+            "additional_source_for_section_40_letter": "https://www.walla.co.il/news/politics/383965182",
+            "official_gazette_date": null
+          }
+        },
+        "new_sunday_material_is_separate": true
+      }
     },
     "status": "partial",
     "overall": "partial",
@@ -11879,6 +11998,38 @@
       "summary": "שלמה טייטלבאום ניתח תרחיש גירעון של לפחות 6.6% לפי הנחותיו. הנתון אינו תחזית רשמית, יעד מאושר או מס חדש.",
       "business_impact": "לעקוב אחר נוסח תקציב וחוק הסדרים אם יוגשו.",
       "publisher_byline": "שלמה טייטלבאום",
+      "supporting_url": null,
+      "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED"
+    },
+    {
+      "source_id": "media-ynet",
+      "url": "https://www.ynet.co.il/economy/article/bkuobailqe",
+      "source_day_jerusalem": "2026-12-13",
+      "published_at": "2026-12-13T07:13:13.037094Z",
+      "updated_at": "2026-12-13T08:41:46.115848Z",
+      "event_at": null,
+      "kind": "ATTRIBUTED_INDUSTRIAL_ACTION_ENDED",
+      "display_heading": "רשות המסים: דווח על סיום העיצומים ופתיחת מעברי הגבול היבשתיים",
+      "publisher_headline": "אחרי שעות: מעברי הגבול נפתחו והסתיימו עיצומי עובדי רשות המסים",
+      "summary": "לפי הגרסה המעודכנת של כתבת ynet, יו״ר ההסתדרות הורה לעובדים לשוב לעבודה ומעברי הגבול היבשתיים נפתחו. שעת הפתיחה עצמה לא אומתה. הודעה מוקדמת של רשות המסים עסקה רק באפשרות של שיבושים בקבלת קהל ביחידות הפתוחות בימי ראשון; היא אינה מאמתת את הפתיחה.",
+      "business_impact": "יבואנים, משלחים ומי שממתינים לקבלת קהל צריכים לבדוק את הפעילות מול המעבר או היחידה הרלוונטיים. אין הוכחה שכל העיכובים נפתרו.",
+      "publisher_byline": "גד ליאור ואיריס ליפשיץ-קליגר",
+      "supporting_url": "https://www.gov.il/he/departments/alerts/note101226",
+      "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED"
+    },
+    {
+      "source_id": "media-ynet",
+      "url": "https://www.ynet.co.il/economy/article/sj7fj11ieqg",
+      "source_day_jerusalem": "2026-12-13",
+      "published_at": "2026-12-13T04:07:51.988188Z",
+      "updated_at": null,
+      "event_at": null,
+      "kind": "ATTRIBUTED_MINISTRY_DG_CANDIDATE",
+      "display_heading": "משרד התחבורה: דווח שקרן טרנר מעוניינת במינוי אורי אפלבום למנכ״ל",
+      "publisher_headline": null,
+      "summary": "סיון חילאי דיווחה שקרן טרנר מתכוונת לבחור בעו״ד אורי אפלבום למנכ״ל משרד התחבורה במקום משה בן זקן. לא אומתו אישור הממשלה או מועד כניסה לתפקיד; שינויים נוספים בגופי התחבורה הופיעו כהערכות.",
+      "business_impact": "איתות להיערכות מול הנהלת משרד התחבורה, לא שינוי רשמי בסמכויות או הנחיה לענף.",
+      "publisher_byline": "סיון חילאי",
       "supporting_url": null,
       "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED"
     }
