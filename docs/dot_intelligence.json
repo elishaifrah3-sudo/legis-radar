@@ -7681,6 +7681,107 @@
   },
   "coverage": {
     "post_handoff_verified_checkpoint": {
+      "coverage_validation_round_0930": {
+        "as_of": "2026-12-13T07:36:58.047Z",
+        "closed_day": "2026-12-12",
+        "scope": "בדיקת נתיבי מקור ואיכות, לא פרסומים חדשים ולא שינוי בספירת דוח הבוקר",
+        "historical_scoped_receipts_replayed": 21,
+        "closed_day_recorded": {
+          "complete": 21,
+          "total": 112
+        },
+        "rolling_current": {
+          "complete": 19,
+          "partial": 29,
+          "blocked": 46,
+          "unchecked": 18
+        },
+        "knesset_26_bill_registry_snapshot": {
+          "state": "COMPLETE_FOR_REGISTRY_METADATA_SNAPSHOT_ONLY",
+          "observed": 779,
+          "expected": 779,
+          "bill_ids": {
+            "min": 2245507,
+            "max": 2247800
+          },
+          "verification": {
+            "scans": [
+              "offset: 100×7+79 and independent empty tail",
+              "keyset: 100×7+79 and independent empty tail"
+            ],
+            "stable_total_before_and_after": 779,
+            "canonical_full_rows_sha256": "f69ddb56987f89546732bfd73dd9f260bfb8281f3360c1022ccfdbb561309248",
+            "source": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24filter=KnessetNum+eq+26&%24orderby=Id+asc&%24count=true&%24top=100",
+            "root_independent_boundary_controls": [
+              {
+                "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24filter=KnessetNum+eq+26&%24count=true&%24top=1&%24orderby=Id+asc&%24select=Id%2CPrivateNumber%2CKnessetNum%2CPublicationDate%2CStatusID",
+                "checked_at": "2026-12-13T07:34:56.783Z",
+                "expected_records": 779,
+                "sha256": "46a56131023c01040030a72ab7565555046a36b0531606cb18cfd36036ecb467"
+              },
+              {
+                "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24filter=KnessetNum+eq+26&%24count=true&%24top=1&%24orderby=Id+desc&%24select=Id%2CPrivateNumber%2CKnessetNum%2CPublicationDate%2CStatusID",
+                "checked_at": "2026-12-13T07:34:56.298Z",
+                "expected_records": 779,
+                "sha256": "fb6056b0a844c4c75534585a8e6b94f2c569cbe525f2103daba8afd95b0702e9"
+              },
+              {
+                "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24filter=KnessetNum+eq+26+and+Id+gt+2247800&%24count=true&%24top=1&%24orderby=Id+asc&%24select=Id%2CPrivateNumber%2CKnessetNum%2CPublicationDate%2CStatusID",
+                "checked_at": "2026-12-13T07:34:56.150Z",
+                "expected_records": 0,
+                "sha256": "7c8c20eb9078d12de72dcbf6729834d50c81847d574825ffe65908277e17a9bb"
+              }
+            ]
+          },
+          "stage_counts": [
+            {
+              "code": 104,
+              "count": 766
+            },
+            {
+              "code": 106,
+              "count": 5
+            },
+            {
+              "code": 114,
+              "count": 1
+            },
+            {
+              "code": 118,
+              "count": 2
+            },
+            {
+              "code": 130,
+              "count": 1
+            },
+            {
+              "code": 177,
+              "count": 4
+            }
+          ],
+          "null_publication_date_count": 779,
+          "notes": "הספירה היא רשומות OData ומזהים, לא אימות מלא של מסמכים, פרסום ברשומות או מועד הנחה. LastUpdatedDate הוא זמן עדכון רשומה בלבד."
+        },
+        "operational_holds": {
+          "knesset_current_empty_feeds": [
+            {
+              "entity": "KNS_Query",
+              "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_Query?%24filter=KnessetNum+eq+26&%24count=true&%24orderby=Id+asc&%24top=1",
+              "checkedAt": "2026-12-13T07:36:09.444Z",
+              "note": "אפס בכל הכנסת ה־26 גם בלי חיתוך זמן, לעומת נתוני ביקורת בכנסת ה־25; אין להסיק היעדר פעילות בכנסת."
+            },
+            {
+              "entity": "KNS_Agenda",
+              "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_Agenda?%24filter=KnessetNum+eq+26&%24count=true&%24orderby=Id+asc&%24top=1",
+              "checkedAt": "2026-12-13T07:36:09.445Z",
+              "note": "אפס בכל הכנסת ה־26 גם בלי חיתוך זמן, לעומת נתוני ביקורת בכנסת ה־25; אין להסיק היעדר פעילות בכנסת."
+            }
+          ],
+          "vote_index": "אינדקס ההצבעות החזיר אפס אפילו לישיבת המליאה 2248120 ב־10.12, אף שהפרוטוקול הרשמי מתעד הצבעת אמון. לכן אינדקס ההצבעות אינו ראיה להיעדר הצבעות.",
+          "vote_transcript_reference": "https://fs.knesset.gov.il/26/Plenum/26_tor_16879169.doc",
+          "date_semantics": "ספירת סוף יום נשמרה כהיסטוריית קבלות נתיב; בדיקת האיכות העדכנית מעבירה שאילתות והצעות לסדר למצב חלקי, בלי למחוק קבלות."
+        }
+      },
       "as_of": "2026-12-13T07:32:30.805Z",
       "window": "2026-12-12",
       "status": "PARTIAL",
