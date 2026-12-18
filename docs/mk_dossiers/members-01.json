@@ -9336,57 +9336,68 @@
       "map_faction_as_of": "2026-12-05",
       "current_roles": [
         [
+          34552,
+          57,
+          26,
+          "2026-12-10",
+          null,
+          null,
+          "משרד האוצר",
+          true
+        ]
+      ],
+      "past_roles": [
+        [
           33999,
           54,
           26,
           "2026-11-10",
-          null,
+          "2026-12-16",
           null,
           "ביחד בראשות נפתלי בנט",
-          true
+          false
         ],
         [
           34183,
           61,
           26,
           "2026-11-10",
+          "2026-12-16",
           null,
           null,
-          null,
-          true
+          false
         ],
         [
           34327,
           66,
           26,
           "2026-11-11",
-          null,
+          "2026-12-10",
           4290,
           "הוועדה הזמנית לענייני כספים",
-          true
+          false
         ],
         [
           34372,
           41,
           26,
           "2026-11-16",
-          null,
+          "2026-12-10",
           4290,
           "הוועדה הזמנית לענייני כספים",
-          true
+          false
         ],
         [
           34384,
           66,
           26,
           "2026-11-17",
-          null,
+          "2026-12-16",
           4291,
           "הוועדה המשותפת לוועדה הזמנית לענייני כספים ולוועדה הזמנית לענייני חוץ וביטחון, לתקציב הביטחון",
-          true
+          false
         ]
       ],
-      "past_roles": [],
       "bill_initiation": [
         [
           2245708,
@@ -9401,7 +9412,10 @@
         },
         "roles": {
           "status": "checked",
-          "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30925"
+          "source": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30925+and+KnessetNum+eq+26&%24count=true&%24orderby=Id+asc",
+          "checked_at": "2026-12-18T07:51:07.321Z",
+          "scope": "Knesset 26, 6 exact official role records, membership ended",
+          "count": 6
         },
         "bills": {
           "status": "checked",
@@ -9555,6 +9569,17 @@
                 "url": "https://en.globes.co.il/news/article.aspx?did=1001343168",
                 "title": "גלובס, ריאיון עם לירן אבישר בן חורין",
                 "date": "2020-09-17"
+              }
+            ]
+          },
+          {
+            "text": "מכהנת בתפקיד שר האוצר מ־10.12.2026 לפי רשומה 34552. כהונת הכנסת והחברות בסיעה הסתיימו ב־16.12.2026; כהונות הוועדה הקודמות הסתיימו בתאריכים הרשומים במרשם.",
+            "sources": [
+              {
+                "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30925+and+KnessetNum+eq+26&%24count=true&%24orderby=Id+asc",
+                "title": "רישום התפקידים הרשמי של הכנסת",
+                "date": "2026-12-16",
+                "type": "official"
               }
             ]
           }

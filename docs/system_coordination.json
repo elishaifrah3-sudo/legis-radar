@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-17T07:45:28.762Z",
+  "updated_at": "2026-12-18T07:51:07.321Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -37,7 +37,7 @@
       "priority": "P1",
       "status": "in_progress",
       "dependencies": [],
-      "updated_at": "2026-12-17T07:45:28.762Z",
+      "updated_at": "2026-12-18T07:51:07.321Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -57,6 +57,46 @@
             "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/mk_dossiers/index.json",
             "https://knesset-power-map.vercel.app/api/dossier-research?id=31001",
             "https://knesset-power-map.vercel.app/api/dot-intelligence"
+          ]
+        },
+        {
+          "checked_at": "2026-12-18T07:51:07.321Z",
+          "result": "verified_current_roster_dossier_index_mismatch",
+          "deployment": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY",
+          "official_source_verified_at": "2026-12-18T07:31:46.633Z",
+          "observed": "120 מזהים מכהנים רשמיים לעומת 120 תיקים באינדקס: התאמה של 109 בלבד. ממשק התפקידים החי מחזיר תפקידי 31001 ו־30776, אך קריאת תיק לשניהם מחזירה 404; תיק 30990 עדיין נטען ממסירת 9.12. אין לראות ברשימת התיקים צילום מצב כהונה.",
+          "missing_person_ids": [
+            "30671",
+            "30722",
+            "30776",
+            "30854",
+            "31000",
+            "31001",
+            "31002",
+            "31003",
+            "31004",
+            "31005",
+            "31006"
+          ],
+          "noncurrent_index_person_ids": [
+            "23594",
+            "30106",
+            "30121",
+            "30683",
+            "30807",
+            "30808",
+            "30846",
+            "30924",
+            "30925",
+            "30926",
+            "30958"
+          ],
+          "expected": "הקצה מזהי כרטיס נפרדים לחדשים, שמור תיקים היסטוריים ללא שינוי זהות או פגישות, ומזג אינדקס ושברים באטומיות לאחר אימות גשר מזהים. קריאה חוזרת נפרדת לכל 120 הפעילים.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/roster-roles",
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=31001",
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=30776",
+            "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26+and+IsCurrent+eq+true+and+%28PositionID+eq+43+or+PositionID+eq+61%29&%24count=true&%24orderby=Id+asc"
           ]
         }
       ]
@@ -153,7 +193,7 @@
       "priority": "P1",
       "status": "ongoing",
       "dependencies": [],
-      "updated_at": "2026-12-10T08:11:26.899Z",
+      "updated_at": "2026-12-18T07:51:07.321Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -175,6 +215,17 @@
             "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?$filter=Id%20eq%202247410"
           ],
           "deployment": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY"
+        },
+        {
+          "checked_at": "2026-12-18T07:51:07.321Z",
+          "result": "differential_public_roles_prepared_with_verified_source",
+          "deployment": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY",
+          "observed": "30990 חברת הכנסת וסגנית שרה במשרד האוצר, חברה לשעבר בוועדה; 30925 שר האוצר לפי רשומה 34552, כהונת הכנסת והסיעה הסתיימה 16.12. תוקנו תפקידי שני התיקים בקבצים יחד עם חתימותיהם; קריאה חיה אחרי הפרסום עוד נדרשת. שיוך מפלגתי היסטורי וסיווג המפה נשמרו.",
+          "evidence": [
+            "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30990+and+KnessetNum+eq+26&%24count=true&%24orderby=Id+asc",
+            "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30925+and+KnessetNum+eq+26&%24count=true&%24orderby=Id+asc",
+            "https://knesset-power-map.vercel.app/api/roster-roles"
+          ]
         }
       ]
     },
@@ -509,7 +560,7 @@
       "priority": "P1",
       "status": "open",
       "dependencies": [],
-      "updated_at": "2026-12-12T07:05:53.502Z",
+      "updated_at": "2026-12-18T07:51:07.321Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -534,6 +585,18 @@
           "evidence": [
             "https://knesset-power-map.vercel.app/meetings.html",
             "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24filter=Id%20eq%202247410"
+          ]
+        },
+        {
+          "checked_at": "2026-12-18T07:51:07.321Z",
+          "result": "verified_projection_gap_current_handoff",
+          "deployment": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY",
+          "observed": "ממשק מסירת המודיעין מחזיר 18.12, 21 תקשורת ו־20 ממשלה, ללא מערכי הצעות, התקדמות, ועדות, ישיבות ומינויים. דף הפגישות כולל 2247410 ההיסטורי ולא 2248337. אין להסיק שאין אירועים במקור; נדרש מיזוג נתיב API לפי סכמת המסירה.",
+          "expected": "לצרוך את המסירה הקיימת לפי שדות ומזהים ולא להתייחס למערך ריק כתמונה מלאה; לאמת לוח עדכני מול רשומות הכנסת, לשמר כל נתוני פגישות.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/dot-intelligence",
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/dot_intelligence.json"
           ]
         }
       ]

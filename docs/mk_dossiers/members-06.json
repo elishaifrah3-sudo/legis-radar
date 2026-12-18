@@ -6766,17 +6766,28 @@
           true
         ],
         [
+          34611,
+          285080,
+          26,
+          "2026-12-10",
+          null,
+          null,
+          "משרד האוצר",
+          true
+        ]
+      ],
+      "past_roles": [
+        [
           34435,
           66,
           26,
           "2026-11-18",
-          null,
+          "2026-12-09",
           4294,
           "הוועדה המיוחדת לדיון בהצעת חוק-יסוד: השפיטה (פ/59/26) והצעת חוק בתי המשפט (פ/102/26)",
-          true
+          false
         ]
       ],
-      "past_roles": [],
       "bill_initiation": [
         [
           2245889,
@@ -6821,7 +6832,10 @@
         },
         "roles": {
           "status": "checked",
-          "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30990"
+          "source": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30990+and+KnessetNum+eq+26&%24count=true&%24orderby=Id+asc",
+          "checked_at": "2026-12-18T07:51:07.321Z",
+          "scope": "Knesset 26, 4 exact official role records",
+          "count": 4
         },
         "bills": {
           "status": "checked",
@@ -6880,7 +6894,7 @@
             ]
           },
           {
-            "text": "בכנסת ה־26 חברת הוועדה המיוחדת לדיון בהצעות חוק השפיטה ובתי המשפט.",
+            "text": "כיהנה בכנסת ה־26 כחברת הוועדה המיוחדת לדיון בהצעות חוק השפיטה ובתי המשפט עד 9.12.2026.",
             "sources": [
               {
                 "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=KnessetNum%20eq%2026%20and%20PersonID%20eq%2030990"
@@ -6928,7 +6942,7 @@
             ]
           },
           {
-            "text": "בכנסת ה־26: חברת ועדה בהוועדה המיוחדת לדיון בהצעת חוק-יסוד: השפיטה (פ/59/26) והצעת חוק בתי המשפט (פ/102/26) מאז 2026-11-18.",
+            "text": "כיהנה בוועדה המיוחדת לדיון בהצעות החוק בנושא השפיטה ובתי המשפט מ־18.11 עד 9.12.2026.",
             "sources": [
               {
                 "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30990",
@@ -6954,6 +6968,17 @@
                 "url": "https://fs.knesset.gov.il/26/law/26_lst_16562185.pdf",
                 "title": "נוסח רשמי של הצעת חוק",
                 "date": "2026-11-30"
+              }
+            ]
+          },
+          {
+            "text": "מ־10.12.2026 מכהנת כסגנית שרה במשרד האוצר, ובמקביל עדיין חברת הכנסת. כהונתה בוועדה המיוחדת לשפיטה הסתיימה ב־9.12.2026.",
+            "sources": [
+              {
+                "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30990+and+KnessetNum+eq+26&%24count=true&%24orderby=Id+asc",
+                "title": "רישום התפקידים הרשמי של הכנסת",
+                "date": "2026-12-17",
+                "type": "official"
               }
             ]
           }
