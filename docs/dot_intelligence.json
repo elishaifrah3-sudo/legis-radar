@@ -4,226 +4,375 @@
   "time_zone": "Asia/Jerusalem",
   "knesset": 26,
   "collection": {
-    "report_date": "2026-12-17",
+    "report_date": "2026-12-18",
     "original_activity": {
-      "start": "2026-12-16T00:00:00+02:00",
-      "end_exclusive": "2026-12-17T00:00:00+02:00"
+      "start": "2026-12-17T00:00:00+02:00",
+      "end_exclusive": "2026-12-18T00:00:00+02:00"
     },
-    "phase": "THURSDAY_HANDOFF_PARTIAL_RECOVERED",
-    "completed_at": "2026-12-17T05:13:54.886Z",
-    "prior_handoff_blob": "d0495de2ae63261f33b1b76bc3d614439af3b937",
-    "prior_report_date": "2026-12-16",
+    "phase": "FRIDAY_FINAL_PARTIAL_PUBLIC_HANDOFF",
+    "prepared_at": "2026-12-18T03:04:37.081Z",
+    "prior_handoff_blob": "92afdbc0d9ca1cb941438d14a9d8b96a7a75d1c5",
+    "prior_report_date": "2026-12-17",
     "window_preserved": true,
     "forward_committee_calendar": {
-      "start": "2026-12-17",
-      "end_inclusive": "2026-12-30",
+      "start": "2026-12-18",
+      "end_inclusive": "2026-12-31",
       "status": "CURRENT_14_DAY_CALENDAR_NOT_VERIFIED"
-    }
+    },
+    "finalized_at": "2026-12-18T05:10:40.324Z",
+    "stage_prepared": true,
+    "stage_reconstruction": "PUBLIC_STAGE_FALLBACK_PLUS_PRIOR_HISTORY"
   },
   "baseline": {
     "prior_handoff_activity": {
-      "start": "2026-12-15T00:00:00+02:00",
-      "end_exclusive": "2026-12-16T00:00:00+02:00"
+      "start": "2026-12-16T00:00:00+02:00",
+      "end_exclusive": "2026-12-17T00:00:00+02:00"
     },
-    "comparison": "לא אומת צילום מאגרים מקיף וחדש; נשמר בסיס היסטורי נפרד בלבד."
+    "comparison": "לא אומת צילום מאגרים מקיף וחדש; יש לשמר היסטוריית הגרסה הקודמת ללא הצגתה כתמונה עדכנית."
   },
   "media": {
     "status": "PARTIAL",
     "records": [
       {
-        "source_id": "media-walla",
-        "url": "https://www.walla.co.il/news/breaking-news/383966279",
-        "source_day_jerusalem": "2026-12-16",
+        "source_id": "media-n12",
+        "url": "https://www.mako.co.il/news-politics/2026_q4/Article-4ad49d8fa9082a1034.htm",
+        "source_day_jerusalem": "2026-12-17",
         "published_at": null,
         "updated_at": null,
         "event_at": null,
-        "display_heading": "דיווח: שני חברי כנסת הצהירו אמונים",
-        "summary": "וואלה דיווח שניסן זאבי ונאור שירי הצהירו אמונים. תיאור השידור הרשמי מאשר שיבוץ בלבד; לא נקבע מועד משפטי לתחילת כהונה.",
+        "display_heading": "ביטול חוק השידורים: דיווח על אישור בקריאה שלישית",
+        "summary": "58 בעד ו־42 נגד בקריאה השלישית לפי פרסום הכנסת והעותק המשני; V4 סטטוס 118 מאמת רשמית קבלה בקריאה שלישית. מזהה ההצבעה, פרסום ברשומות ותחולה טרם אומתו.",
         "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
         "publisher_byline": null,
-        "displayed_timestamp": "2026-12-16T11:40:00+02:00",
+        "displayed_timestamp": null,
+        "parallel_sources": [
+          {
+            "url": "https://www.ynet.co.il/news/article/sj8f9cxbme"
+          },
+          {
+            "url": "https://www.knesset.tv/main-articles/61384/96818/"
+          },
+          {
+            "url": "https://goinfo.co.il/knesset/protocols/knesset/plenum-2248053.html"
+          },
+          {
+            "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24filter=Id%20eq%202245767"
+          },
+          {
+            "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Status?%24filter=Id%20eq%20118"
+          }
+        ]
+      },
+      {
+        "source_id": "media-calcalist",
+        "url": "https://www.calcalist.co.il/local_news/article/bjgjplew7g",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "ניתוח השפעת הקפאת מדרגות המס",
+        "summary": "ניתוח תרחיש הקפאה, לא החלטת מס חדשה; דוגמה היפותטית לעובד יחיד ושכר 16,000 ש״ח.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "שקד גרין ערבה",
+        "displayed_timestamp": "2026-12-17 10:00",
         "parallel_sources": []
       },
       {
         "source_id": "media-calcalist",
-        "url": "https://www.calcalist.co.il/calcalistech/article/s1enilkzml",
-        "source_day_jerusalem": "2026-12-16",
+        "url": "https://www.calcalist.co.il/real-estate/article/r1n7juxw7x",
+        "source_day_jerusalem": "2026-12-17",
         "published_at": null,
         "updated_at": null,
         "event_at": null,
-        "display_heading": "מחקר רשות החדשנות על מעבר יזמים",
-        "summary": "במדגם, 27.7% מהמייסדים הישראלים בקבוצת החברות שנוסדו ב־2024 עברו לחו״ל, לעומת 17.5% מקבוצת 2022. לא שיעור הגירה ארצי או טענה סיבתית.",
+        "display_heading": "הצעה להמרת שטחי משרדים במתחם האלף",
+        "summary": "דיון מקדמי בהמרת כ־30% משטחי המשרדים שטרם נבנו לכ־2,500 יחידות דיור; לא אישור תכנוני.",
         "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
-        "publisher_byline": "סופי שולמן",
-        "displayed_timestamp": "2026-12-16T06:00:00+02:00",
-        "parallel_sources": [
-          {
-            "url": "https://innovationisrael.org.il/press_release/relocation-of-entrepreneurs-and-company-activities-abroad-report/"
-          }
-        ]
-      },
-      {
-        "source_id": "media-globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001567700",
-        "source_day_jerusalem": "2026-12-16",
-        "published_at": null,
-        "updated_at": null,
-        "event_at": null,
-        "display_heading": "אבן קיסר ושלוש בנות הגישו בקשות Chapter 11",
-        "summary": "ארבע הגשות ב־16.12 אומתו במרשם דלאוור, 26-11992 עד 26-11995. לא אומתו צו מימון, מכירה או פירוק.",
-        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
-        "publisher_byline": "שירי חביב ולדהורן",
-        "displayed_timestamp": "2026-12-16T09:58:00+02:00",
-        "parallel_sources": [
-          {
-            "url": "https://media.deb.uscourts.gov/moveit/Ch11Cases.html"
-          },
-          {
-            "url": "https://www.sec.gov/Archives/edgar/data/1504379/000117891326005736/zk2636649.htm"
-          }
-        ]
+        "publisher_byline": "אמיתי גזית",
+        "displayed_timestamp": "2026-12-17 06:05",
+        "parallel_sources": []
       },
       {
         "source_id": "media-calcalist",
-        "url": "https://www.calcalist.co.il/calcalistech/article/rj00j6bg117g",
-        "source_day_jerusalem": "2026-12-16",
+        "url": "https://www.calcalist.co.il/local_news/article/s1fwvv11wqg",
+        "source_day_jerusalem": "2026-12-17",
         "published_at": null,
         "updated_at": null,
         "event_at": null,
-        "display_heading": "סיטרה רכשה את ITsMine",
-        "summary": "החברה אישרה שהרכישה הושלמה. כ־10 מיליון דולר הוא אומדן תקשורתי, לא מחיר שפורסם בידי הרוכשת.",
+        "display_heading": "דיווח על דיון עבודה ראשון בתקציב 2027",
+        "summary": "לפי כלכליסט דיון מקצועי צפוי ב־20.12 והערכות צמיחה, הכנסות וגירעון. לא זימון רשמי או החלטה.",
         "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
-        "publisher_byline": "מאיר אורבך",
-        "displayed_timestamp": "2026-12-16T15:18:00+02:00",
-        "parallel_sources": [
-          {
-            "url": "https://www.ctera.com/news/ctera-acquires-itsmine/"
-          }
-        ]
+        "publisher_byline": "אדריאן פילוט",
+        "displayed_timestamp": "2026-12-17 16:00",
+        "parallel_sources": []
       },
       {
         "source_id": "media-calcalist",
-        "url": "https://www.calcalist.co.il/local_news/article/sywtbexwqx",
-        "source_day_jerusalem": "2026-12-16",
+        "url": "https://www.calcalist.co.il/local_news/article/sjkj11dw117e",
+        "source_day_jerusalem": "2026-12-17",
         "published_at": null,
         "updated_at": null,
         "event_at": null,
-        "display_heading": "דיווח על מגעים בין אלקטרה צריכה לסופר ספיר",
-        "summary": "דווח על מגעים לפי שווי כ־700 מיליון ש״ח לפני הכסף. לא אומתו הסכם, עסקה או אישור תחרות.",
+        "display_heading": "דיווח על חיפוש מנכ״ל למשרד האוצר",
+        "summary": "יעל אנדורן ואודי ניסן דחו פניות, לפי הדיווח; המשרד מסר ששם יוכרז בהמשך. לא מינוי.",
         "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
-        "publisher_byline": "נורית קדוש",
-        "displayed_timestamp": "2026-12-16T13:35:00+02:00",
-        "parallel_sources": [
-          {
-            "url": "https://www.bizportal.co.il/capitalmarket/news/article/20053162"
-          }
-        ]
+        "publisher_byline": "שלמה טייטלבאום",
+        "displayed_timestamp": "2026-12-17 15:38",
+        "parallel_sources": []
+      },
+      {
+        "source_id": "media-ynet",
+        "url": "https://www.ynet.co.il/economy/article/sydayzgzxe",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "קרפור ישראל: דיווח על ההנפקה וההשקעה",
+        "summary": "לפי הכתבה ההנפקה אינה מתקדמת, השקעה ראשונית של ספיר 100 מיליון ש״ח ללא זכות הצבעה כפופה לרשות התחרות. לא סגירה או אישור.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "נווית זומר",
+        "displayed_timestamp": null,
+        "parallel_sources": []
+      },
+      {
+        "source_id": "media-n12",
+        "url": "https://www.mako.co.il/finances-consumer/Article-d17b51d06ce72a1033.htm",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "מבצעי קמעונאות בדצמבר",
+        "summary": "השוואת מבצעים; נתוני מחסני חשמל לגבי חנויות אאוטלט שלהם בלבד, לא כלל השוק.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "אפרת נומברג יונגר",
+        "displayed_timestamp": "2026-12-17 06:30",
+        "parallel_sources": []
+      },
+      {
+        "source_id": "media-ynet",
+        "url": "https://www.ynet.co.il/economy/article/yokra14992738",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "מגעים בנושא מכס עם ארצות הברית",
+        "summary": "דיווח על מגעים ויעד 12.5% ל־10%, לא שינוי שיעור מוסכם או דין בתוקף. הדף מציין פרסום ראשון; זמן עדכון לא הופיע.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "גד ליאור",
+        "displayed_timestamp": "2026-12-17 00:00",
+        "parallel_sources": []
       },
       {
         "source_id": "media-bizportal",
-        "url": "https://www.bizportal.co.il/general/news/article/20053166",
-        "source_day_jerusalem": "2026-12-16",
+        "url": "https://www.bizportal.co.il/israel_economy/news/article/20053200",
+        "source_day_jerusalem": "2026-12-17",
         "published_at": null,
         "updated_at": null,
         "event_at": null,
-        "display_heading": "פעילות כרטיסי אשראי בערים שפונו",
-        "summary": "תקציר רשמי מאמת שברבעון השלישי מדד הרכישות בשלומי גבוה ב־21% מבסיס 2022. יתר נתוני הערים אינם כאן כנתונים רשמיים.",
+        "display_heading": "פניות רשות המסים בענייני נכסים דיגיטליים",
+        "summary": "לפי ביזפורטל 318 פניות בתחום נכסים דיגיטליים ו־251 הכנסות פיננסיות מחו״ל; הספירות לא אומתו במסמך הרשות ואין שינוי כלל דיווח.",
         "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
-        "publisher_byline": "מנדי הניג",
-        "displayed_timestamp": "2026-12-16T17:20:00+02:00",
-        "parallel_sources": [
-          {
-            "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx"
-          }
-        ]
-      },
-      {
-        "source_id": "media-bizportal",
-        "url": "https://www.bizportal.co.il/globalmarkets/news/article/20053193",
-        "source_day_jerusalem": "2026-12-16",
-        "published_at": null,
-        "updated_at": null,
-        "event_at": null,
-        "display_heading": "תוכנית תיקון לעליאקספרס באיחוד",
-        "summary": "נציבות האיחוד קבעה יעד יישום עד 4.9.2027 וביקורת נפרדת. קנס 550 מיליון אירו מיולי, לא מההודעה הנוכחית.",
-        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
-        "publisher_byline": "אדיר בן עמי",
-        "displayed_timestamp": "2026-12-16T22:11:00+02:00",
-        "parallel_sources": [
-          {
-            "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act"
-          }
-        ]
-      },
-      {
-        "source_id": "media-globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001567776",
-        "source_day_jerusalem": "2026-12-16",
-        "published_at": null,
-        "updated_at": null,
-        "event_at": null,
-        "display_heading": "ארנונה 2027: שיעור אוטומטי ואישורים חריגים מדווחים",
-        "summary": "כללי משרד הפנים מציגים עדכון ארצי של 3.05%. לא אותרו אישורים חתומים ברמת הרשויות המוזכרות בדיווח; אין להסיק חיוב פרטני.",
-        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
-        "publisher_byline": "מאיה לוין",
-        "displayed_timestamp": "2026-12-16T19:00:00+02:00",
-        "parallel_sources": [
-          {
-            "url": "https://www.gov.il/BlobFolder/generalpage/tax-2027/he/home_main_local-government_tax_2027_tax-9-9-26.pdf#page=2"
-          }
-        ]
-      },
-      {
-        "source_id": "media-globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001567736",
-        "source_day_jerusalem": "2026-12-16",
-        "published_at": null,
-        "updated_at": null,
-        "event_at": null,
-        "display_heading": "סייארה: סבב של מיליארד דולר",
-        "summary": "החברה אישרה סבב חדש לפי שווי 20 מיליארד דולר. שני מיליארד דולר בכותרת מתייחסים לגיוסים מצטברים.",
-        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
-        "publisher_byline": "מיטל וייזברג",
-        "displayed_timestamp": "2026-12-16T13:38:00+02:00",
-        "parallel_sources": [
-          {
-            "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
-          }
-        ]
+        "publisher_byline": "בן פלמון",
+        "displayed_timestamp": "2026-12-17 00:00",
+        "parallel_sources": []
       },
       {
         "source_id": "media-calcalist",
-        "url": "https://www.calcalist.co.il/market/article/mul9f9n7c",
-        "source_day_jerusalem": "2026-12-16",
+        "url": "https://www.calcalist.co.il/market/article/h1irii1111me",
+        "source_day_jerusalem": "2026-12-17",
         "published_at": null,
         "updated_at": null,
         "event_at": null,
-        "display_heading": "אפל ומיקרון מרחיבות את השותפות",
-        "summary": "שתי החברות פרסמו על התחייבויות כספיות של כ־8.5 מיליארד דולר לרכישות ממפעל מיקרון בווירג׳יניה; לא תשלום שכבר בוצע.",
-        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
-        "publisher_byline": "מיקי גרינפלד",
-        "displayed_timestamp": "2026-12-16T16:38:00+02:00",
-        "parallel_sources": [
-          {
-            "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-          }
-        ]
-      },
-      {
-        "source_id": "media-calcalist",
-        "url": "https://www.calcalist.co.il/calcalistech/article/h12kxpgzxe",
-        "source_day_jerusalem": "2026-12-16",
-        "published_at": null,
-        "updated_at": null,
-        "event_at": null,
-        "display_heading": "פשרה מוצעת בין FTC לגוגל בנושא פרטיות ילדים",
-        "summary": "המסמכים מראים הצעת הסדר של מיליארד דולר; לא אומתו אישור שיפוטי, תשלום או יישום.",
+        "display_heading": "דוחות מיקרון",
+        "summary": "הכתבה עוסקת בדוחות מיקרון; העסקה עם אפל היא רקע מהיום הקודם. כתבה מאוחרת אחרי גבול דגימת הארכיון 21:51.",
         "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
         "publisher_byline": null,
-        "displayed_timestamp": "2026-12-16T21:28:00+02:00",
+        "displayed_timestamp": "2026-12-17 23:34",
+        "parallel_sources": []
+      },
+      {
+        "source_id": "media-n12",
+        "url": "https://www.mako.co.il/news-money/2026_q4/Article-ea7e1d8498482a1034.htm",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "השוואת מחירי זארה בישראל וביוון",
+        "summary": "דיווח צרכני; שעת גוף הכתבה 17:13 והאינדקס 15:13, אזור זמן לא אומת.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "הילי קרן",
+        "displayed_timestamp": "2026-12-17 17:13",
+        "parallel_sources": []
+      },
+      {
+        "source_id": "media-n12",
+        "url": "https://www.mako.co.il/news-money/2026_q4/Article-62da55e968382a1034.htm",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "דיווח גלובס על חריגות ארנונה",
+        "summary": "פורסם מחדש ב־N12 מטעם גלובס, אינו מקור בלתי תלוי; אישורי שרים חתומים לא אומתו.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "מאיה לוין",
+        "displayed_timestamp": "2026-12-17 12:23",
+        "parallel_sources": [],
+        "syndicated_from": "Globes"
+      },
+      {
+        "source_id": "media-ice",
+        "url": "https://www.ice.co.il/realestate/news/article/1141808",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "בקשה להפחתת מס רכישה למשקיעים",
+        "summary": "לפי אייס חן שרייבר פנה להפחתת מס רכישה מ־8% ל־5%. המכתב לא אומת, אין החלטה או תחולה.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "איציק יצחקי",
+        "displayed_timestamp": "2026-12-17 14:27",
+        "parallel_sources": []
+      },
+      {
+        "source_id": null,
+        "url": "https://www.davar1.co.il/713409/",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "צו מוצע להארכת דמי הביטוח הלאומי",
+        "summary": "הגוף מתאר טיוטה, לא צו מחייב. זמן העדכון 19:46 אינו מועד פרסום ראשון.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "יובל לקח",
+        "displayed_timestamp": null,
+        "parallel_sources": [],
+        "displayed_update": "2026-12-17 19:46"
+      },
+      {
+        "source_id": null,
+        "url": "https://www.davar1.co.il/713201/",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "דיווח על ביטול חוק השידורים",
+        "summary": "דיווח 58–42; עדכון 06:53, לא מזהה הצבעה או תחולה.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "אור גואטה",
+        "displayed_timestamp": null,
+        "parallel_sources": [],
+        "displayed_update": "2026-12-17 06:53"
+      },
+      {
+        "source_id": "media-ice",
+        "url": "https://www.ice.co.il/research/news/article/1141866",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T22:53:00+02:00",
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "דירוג הזמנת מוצרי חלבון בוולט",
+        "summary": "תל אביב ראשונה בהזמנות לנפש בין ערי הפלטפורמה שנבדקו. מדידה ל־10,000 תושבים בערים מעל 100 אלף, ינואר–ספטמבר 2026 מול 2025; לא מדד גורף לשוק הקמעונאות.",
+        "evidence_class": "PUBLIC_PUBLISHER_AND_PRIMARY_SOURCE",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 22:53",
         "parallel_sources": [
           {
-            "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf"
+            "url": "https://press.wolt.com/en-WW/278503-from-hot-honey-to-pimple-patches-the-viral-trends-wolt-customers-actually-ordered-in-2026/"
+          }
+        ]
+      },
+      {
+        "source_id": "media-bizportal",
+        "url": "https://www.bizportal.co.il/career/news/article/20053261",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T22:34:00+02:00",
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "מחקר על שינוי שיטות גיוס בארה״ב",
+        "summary": "נייר עבודה מוקדם בדצמבר מתאר שימוש מוגבר בהמלצות, מגייסים וראיונות במשרות כניסה עם מעט איתותי כישורים הניתנים לאימות. לא ממצא על ישראל או מחקר חדש ב־17.12.",
+        "evidence_class": "PUBLIC_PUBLISHER_AND_PRIMARY_SOURCE",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 22:34",
+        "parallel_sources": [
+          {
+            "url": "https://whitneyzhang.com/research/"
+          }
+        ]
+      },
+      {
+        "source_id": "media-globes",
+        "url": "https://en.globes.co.il/news/article.aspx?did=1001567848&h=3",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": "2026-12-17T23:00:00+02:00",
+        "event_at": null,
+        "display_heading": "פאלו אלטו הסכימה לרכוש את Clutch Security",
+        "summary": "במהדורת השווקים, עדכון 17:57; 23:00 עדכון מעטפת. הסכם מחייב, סגירה צפויה ברבעון הפיסקלי השלישי 2027 בכפוף לתנאים; 500 מיליון דולר דיווח תקשורתי בלבד.",
+        "evidence_class": "PUBLIC_PUBLISHER_AND_PRIMARY_SOURCE",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 17:57 (עדכון פריט)",
+        "parallel_sources": [
+          {
+            "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise"
+          }
+        ]
+      },
+      {
+        "source_id": "media-inn7",
+        "url": "https://www.israelnationalnews.com/news/438916",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T15:00:00+02:00",
+        "updated_at": null,
+        "event_at": "2026-12-16",
+        "display_heading": "סלקברייט רכשה את Vetric",
+        "summary": "דיווח 17.12 על עסקה שהושלמה 16.12. לפי 6-K התמורה 60 מיליון דולר במזומן, 39 מיליון בסגירה ו־21 מיליון לאחר שנה בכפוף לתנאים; לא עסקה חדשה ב־17.12.",
+        "evidence_class": "PUBLIC_PUBLISHER_AND_PRIMARY_SOURCE",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 15:00",
+        "parallel_sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1854587/000121390026129935/ea0315710-6k_cellebrite.htm"
+          },
+          {
+            "url": "https://investors.cellebrite.com/news-releases/news-release-details/cellebrite-acquires-leading-web-intelligence-firm-vetric"
+          }
+        ]
+      },
+      {
+        "source_id": "media-calcalist",
+        "url": "https://www.calcalist.co.il/market/article/bjh8ffzw7l",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T18:19:00+02:00",
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "ICL חתמה חוזי אשלג ללקוחות בסין",
+        "summary": "785 אלף טון ב־2027 במחיר 355 דולר לטון CIFFO, אופציה הדדית לעוד 330 אלף טון. שווי חוזי מחושב בסיסי כ־278.675 מיליון דולר ועד 395.825 מיליון במימוש מלא בלבד; לא הכנסה מוכרת.",
+        "evidence_class": "PUBLIC_PUBLISHER_AND_PRIMARY_SOURCE",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 18:19",
+        "parallel_sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326005756/zk2636655.htm"
+          },
+          {
+            "url": "https://en.globes.co.il/en/article-icl-takes-on-shipping-risks-in-chinese-potash-deal-1001567935"
+          }
+        ]
+      },
+      {
+        "source_id": "media-calcalist",
+        "url": "https://www.calcalist.co.il/calcalistech/article/s14sol11wqg",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T16:00:00+02:00",
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "טרנסמיט סקיוריטי הכריזה על רכישת RainGuard AI",
+        "summary": "החברה הכריזה על רכישה והקמת מעבדת מחקר Transmit Agentic Labs בהובלת שני מייסדי RainGuard. הערכה לעשרות מיליוני דולרים בתקשורת בלבד; סכום ומועד סגירה נפרד לא פורסמו רשמית.",
+        "evidence_class": "PUBLIC_PUBLISHER_AND_PRIMARY_SOURCE",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 16:00",
+        "parallel_sources": [
+          {
+            "url": "https://transmitsecurity.com/blog/you-cant-defend-against-agents-you-dont-understand"
           }
         ]
       }
@@ -231,155 +380,440 @@
   },
   "government_regulation": [
     {
-      "source_id": null,
-      "url": "https://www.gov.il/he/pages/spoke-joint-budget161226",
-      "source_day_jerusalem": "2026-12-16",
+      "source_id": "economy",
+      "url": "https://www.gov.il/he/pages/cbam",
+      "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
       "event_at": null,
-      "display_heading": "ביטול קיצוצים מתוכננים בתקומה ובתנופה",
-      "summary": "בהודעה משותפת נמסר על ביטול קיצוצים של 299 מיליון ש״ח, 158 מיליון בתקומה ו־141 מיליון בתנופה. שימור תקציב קיים, לא מענק חדש או העברה שבוצעה.",
-      "kind": "ANNOUNCED_BUDGET_DECISION",
-      "evidence_class": "OFFICIAL_PUBLIC_SOURCE",
-      "publisher_key": "pmo"
+      "display_heading": "הכרה במיסוי הפחמן בישראל במנגנון CBAM",
+      "summary": "הודעה מ־17.12; תקנה EU 2026/2498 נספח II עמ׳50 כוללת Israel Carbon tax, מבוסס דלק, תוך ניכוי פטורים ופיצויים. לא פטור גורף, סכום או תעריף חדש. התקנה אומצה 5.11, חלה מ־1.1.26.",
+      "kind": "OFFICIAL_ANNOUNCEMENT",
+      "evidence_class": "OFFICIAL_INDEXED_AND_PRIMARY_LEGAL_TEXT",
+      "parallel_sources": [
+        {
+          "url": "https://publications.europa.eu/resource/cellar/f29af7fa-e188-11f1-aefc-01aa75ed71a1.0006.01/DOC_1#page=50"
+        }
+      ]
     },
     {
       "source_id": "finance",
-      "url": "https://www.gov.il/he/pages/press_16122026",
-      "source_day_jerusalem": "2026-12-16",
+      "url": "https://www.gov.il/he/pages/press_17122026",
+      "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
       "event_at": null,
-      "display_heading": "סקירת האוצר על עסקאות הדיור באוקטובר",
-      "summary": "6,727 עסקאות לרבות מסובסדות, 8% מעל ספטמבר. נתון 41% הטבות מימון מוגבל לעסקאות קבלנים בשוק החופשי עם מסירה שנה לפחות בחמישה אזורים.",
-      "kind": "OFFICIAL_STATISTICAL_RELEASE",
-      "evidence_class": "OFFICIAL_PUBLIC_SOURCE"
+      "display_heading": "הצעה להארכת שיעורי דמי הביטוח הלאומי המופחתים",
+      "summary": "טיוטה עד 31.12.27, שיעורי 2026 בחלק השכר המופחת 4.51% מעסיק, 1.04% עובד, 4.47% עצמאי; 7,703 ש״ח הוא סף 2026 בלבד. נדרשים היוועצות ואישור ועדה, אין הארכה סופית.",
+      "kind": "DRAFT_CONSULTATION",
+      "evidence_class": "OFFICIAL_PUBLIC_SOURCE_INDEXED"
     },
     {
-      "source_id": "economy",
-      "url": "https://www.gov.il/he/pages/news-141226-2",
-      "source_day_jerusalem": "2026-12-16",
+      "source_id": null,
+      "url": "https://www.gov.il/he/pages/75703",
+      "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
       "event_at": null,
-      "display_heading": "מסלול הצהרה ליבוא אישי של ציוד שקילה",
-      "summary": "בהודעה ובדף מידע שעודכן ב־16.12 מתוארת הגשה דרך מסלול עם רשימת אריזה והצהרת יבואן לציוד אישי או ביתי, לא לכל ציוד מסחרי.",
-      "kind": "OFFICIAL_GUIDANCE",
-      "evidence_class": "OFFICIAL_PUBLIC_SOURCE"
+      "display_heading": "עדכון פרמטר אלפא למספקי חשמל",
+      "summary": "הודעת החלטה 75703 מ־17.12, תחולה 1.4.27 עם MCP. בשימוע הוצע 30% ל־25%; שיעור סופי לא אומת. החלטה 75703 מפנה ל־75702 על מתודולוגיית MCP ופיקוח Ex-Ante; גוף החלטה 75702 לא נפתח, אין אימות פרטי השיטה.",
+      "kind": "OFFICIAL_DECISION_NOTICE",
+      "evidence_class": "OFFICIAL_INDEXED_WITH_ORIGINAL_HEARING",
+      "parallel_sources": [
+        {
+          "url": "https://www.gov.il/BlobFolder/rfp/shim_alfa/he/Files_Shimuah_shim_alfa_10_2026_malle.pdf#page=3"
+        }
+      ]
     },
     {
-      "source_id": "procurement",
-      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000626392",
-      "source_day_jerusalem": "2026-12-16",
+      "source_id": null,
+      "url": "https://www.gov.il/he/pages/reform-easing-the-standards-for-establishing-hotels",
+      "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
       "event_at": null,
-      "display_heading": "רכש מחשבים לרשות האוכלוסין, 09/2026",
-      "summary": "מכרז 4000626392 פורסם ב־16.12, הגשות 5.1.2027 ב־12:00 עד 13.1 ב־12:00. אין מידע על זכייה או מפרט.",
-      "kind": "OPEN_TENDER",
-      "evidence_class": "OFFICIAL_PUBLIC_SOURCE"
+      "display_heading": "הקלות מוצעות בתכנון מלונות",
+      "summary": "מתוכננת החלפת חוברת 2012, ביטול מקסימום חדר, מינימום אחיד לפי יחידה, הקלות בחדר אוכל במלון עירוני ובבריכה/ספורט. לא נמצא נוסח מחייב או מועד תחולה.",
+      "kind": "POLICY_ANNOUNCEMENT",
+      "evidence_class": "OFFICIAL_PUBLIC_SOURCE_INDEXED"
     },
     {
-      "source_id": "procurement",
-      "url": "https://mr.gov.il/ilgstorefront/he/p/4000626311",
-      "source_day_jerusalem": "2026-12-16",
+      "source_id": null,
+      "url": "https://www.gov.il/he/pages/pretech-tech-careers-periphery",
+      "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
       "event_at": null,
-      "display_heading": "850/2026: מערכות אבטחה למשרד הרווחה",
-      "summary": "פרסום 4000626311 מ־16.12, הגשה 8.2.2027 ב־12:00 עד 22.2 ב־12:00. אין מידע על תנאי הסף או זכייה.",
-      "kind": "OPEN_TENDER",
-      "evidence_class": "OFFICIAL_PUBLIC_SOURCE"
+      "display_heading": "מיזם Pretech מתוכנן כתוכנית לאומית",
+      "summary": "משרד העבודה הודיע על החלטה להמשיך את Pretech כתוכנית לאומית; אין מועד הפעלה או תקציב חדש מאומת. כ־10 מיליון ש״ח הושקעו בפיילוט של שלוש שנים, מעל 3,000 נחשפו, 36 קבוצות למידה; לא מספר השמות.",
+      "kind": "PROGRAM_ANNOUNCEMENT",
+      "evidence_class": "OFFICIAL_ORIGINAL"
+    },
+    {
+      "source_id": null,
+      "url": "https://www.gov.il/he/collectors/news/?officeId=4fa63b79-3d73-4a66-b3f5-ff385dd31cc7",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": null,
+      "display_heading": "הרחבת המיזם לביטחון תזונתי",
+      "summary": "הודעה 17.12: יעד 50 אלף משפחות ותוספת 91 מיליון ש״ח; פיילוט לקשישים. לא הוכחת הוצאה או הגעה לכל המשפחות.",
+      "kind": "PROGRAM_ANNOUNCEMENT",
+      "evidence_class": "OFFICIAL_PUBLIC_SOURCE_INDEXED"
+    },
+    {
+      "source_id": null,
+      "url": "https://mr.gov.il/ilgstorefront/he/p/4000626461",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": null,
+      "display_heading": "מכרז 15/2026 ייעוץ מקרקעין",
+      "summary": "פרסום 17.12; פתיחה 10.1.27 08:00, סיום 18.1.27 12:00. אין זכייה או היקף חוזה.",
+      "kind": "PROCUREMENT_NOTICE",
+      "evidence_class": "OFFICIAL_ORIGINAL_REGISTRY"
+    },
+    {
+      "source_id": null,
+      "url": "https://mr.gov.il/ilgstorefront/he/p/4000626435",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": null,
+      "display_heading": "מכרז לינות במרכז, בירושלים ובדרום",
+      "summary": "משרד החינוך; פתיחה 22.12 12:30 סיום 23.12 12:30; פרסום בלבד.",
+      "kind": "PROCUREMENT_NOTICE",
+      "evidence_class": "OFFICIAL_ORIGINAL_REGISTRY"
+    },
+    {
+      "source_id": null,
+      "url": "https://mr.gov.il/ilgstorefront/he/p/4000626436",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": null,
+      "display_heading": "מכרז שירותי תחזוקת מתח נמוך",
+      "summary": "מרכז ירושלמי לבריאות הנפש, 28-26; 27.12 11:00 עד 3.1.27 11:00; אין מפרט או זכייה מאומתים.",
+      "kind": "PROCUREMENT_NOTICE",
+      "evidence_class": "OFFICIAL_ORIGINAL_REGISTRY"
+    },
+    {
+      "source_id": null,
+      "url": "https://mr.gov.il/ilgstorefront/en/p/4000626466",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": null,
+      "display_heading": "מכרז לפ״מ לניהול רכש מדיה פרוגרמטית בחו״ל",
+      "summary": "20/26; 11.1.27 12:00 עד 18.2.27 16:00; אין זכייה או היקף מאומתים.",
+      "kind": "PROCUREMENT_NOTICE",
+      "evidence_class": "OFFICIAL_ORIGINAL_REGISTRY"
+    },
+    {
+      "source_id": null,
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000626465",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": null,
+      "display_heading": "מכרז איכילוב לאספקת חיתולי טטרה",
+      "summary": "פרסום 17.12, הליך 265792, חלון הגשה 4–7.1.27. אין זכייה או תנאים מאומתים.",
+      "kind": "PROCUREMENT_NOTICE",
+      "evidence_class": "OFFICIAL_REGISTRY_METADATA"
+    },
+    {
+      "source_id": "energy",
+      "url": "https://www.gov.il/BlobFolder/reports/lpg-171226/he/lpg-171226.pdf#page=1",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": null,
+      "display_heading": "פטור זמני ומותנה מסעיף בתקן גפ״מ",
+      "summary": "החלטה חתומה תד_2026_574 מ־17.12, סעיף 2.2.10.4 בתקן 1134 חלק 1; 18–20.12 כולל או הוראה מוקדמת. לגפ״מ כללי שאינו לתחבורה, עד 30% אולפינים במקום 20%, בכפוף לתנאי אספקה, מגבלות בטיחות ודיווח כמות/ממוצע/מקסימום. לא פטור גורף.",
+      "kind": "SIGNED_TEMPORARY_EXEMPTION",
+      "evidence_class": "OFFICIAL_ORIGINAL",
+      "parallel_sources": []
+    },
+    {
+      "source_id": "competition",
+      "url": "https://www.gov.il/BlobFolder/legalinfo/case-whatsapp-34926-12-26/he/cases_%D7%94%D7%97%D7%9C%D7%98%D7%AA%20%D7%91%D7%99%D7%AA%20%D7%9E%D7%A9%D7%A4%D7%98%20%D7%AA%27%27%D7%9B%2034926-12-26.pdf#page=3",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": "2026-12-16",
+      "display_heading": "צו זמני בעניין סוכני AI בוואטסאפ",
+      "summary": "החלטת בית הדין לתחרות מ־16.12, מאונדקסת ב־17.12. נאסרה הגבלה נוספת על סוכני AI בישראל עד החלטה אחרת, לרבות ניתוק, הפרעה, החמרת תנאים או העלאת תעריפים. לא ניתן מלוא הסעד המבוקש. תגובות עד 21.12 14:00, דיון 24.12 10:00. לא הכרעה במחלוקת או הוכחת השבת שירות.",
+      "kind": "COURT_INTERIM_ORDER",
+      "evidence_class": "OFFICIAL_ORIGINAL",
+      "parallel_sources": [],
+      "publication_note": "מועד אינדוקס 17.12; מועד פרסום מדויק לא אומת"
     },
     {
       "source_id": "health",
-      "url": "https://www.gov.il/he/pages/cfb-16122026",
-      "source_day_jerusalem": "2026-12-16",
+      "url": "https://www.gov.il/he/pages/17122026-02",
+      "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
       "event_at": null,
-      "display_heading": "קול קורא בתחום יזמות ברפואה מותאמת אישית",
-      "summary": "אינדקס משרד הבריאות מציג פרסום ב־16.12 ומועד הגשה 3.3.2027; תנאי סף ושעת סגירה לא אומתו.",
-      "kind": "CALL_OPEN_INDEX_VERIFIED",
-      "evidence_class": "OFFICIAL_PUBLIC_SOURCE"
+      "display_heading": "אזהרת בטיחות למשקה ענבים GOLD",
+      "summary": "משרד הבריאות מזהיר שלא לצרוך שקית 200 מ״ל GOLDEN TROPI ברקוד 7290011463311, כל האצוות והתאריכים; זוהה שמן מכונות בבדיקה. זהות היצרן בפועל אינה ידועה; אין הוכחה להסרה מהמדפים.",
+      "kind": "OFFICIAL_PRODUCT_SAFETY_ALERT",
+      "evidence_class": "OFFICIAL_ORIGINAL",
+      "parallel_sources": []
     },
     {
-      "source_id": null,
-      "url": "https://www.gov.il/he/pages/dg-desk-90",
-      "source_day_jerusalem": "2026-12-16",
+      "source_id": "planning",
+      "url": "https://www.gov.il/he/pages/9864ha",
+      "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
       "event_at": null,
-      "display_heading": "עדכון מפ״י לרישיונות, תצ״ר והתייעצויות",
-      "summary": "רישיונות מדידה פגים 31.12; תעריף חידוש קיים עד 31.1 אינו הארכת רישיון. השהיית ניקוד טכני בתצ״ר מוגדרת בלבד.",
-      "kind": "OFFICIAL_NOTICE",
-      "evidence_class": "OFFICIAL_PUBLIC_SOURCE",
-      "publisher_key": "regulatory-mapping"
+      "display_heading": "הפקדת תוכנית דרך 437 חיזמא–מישור אדומים",
+      "summary": "הפקדת תוכנית מפורטת 986/4, לא אישור לביצוע, מכרז, התחלת עבודות או פתיחה; מועד התנגדויות מדויק לא אומת.",
+      "kind": "PLANNING_DEPOSIT",
+      "evidence_class": "OFFICIAL_ORIGINAL",
+      "parallel_sources": []
     },
     {
-      "source_id": null,
-      "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en",
-      "source_day_jerusalem": "2026-12-16",
+      "source_id": "taxes",
+      "url": "https://www.gov.il/he/pages/pa171226-1",
+      "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
       "event_at": null,
-      "display_heading": "האיחוד והודו חתמו על הסכם סחר",
-      "summary": "חתימה ב־16.12, לא תחולה או שינוי בשיעור מכס כיום. אין שינוי ישיר במעמד מקור ישראלי.",
-      "kind": "SIGNED_NOT_IN_FORCE",
-      "evidence_class": "OFFICIAL_PUBLIC_SOURCE",
-      "publisher_key": "international-eu"
+      "display_heading": "גיוס לתפקידי גבייה ברשות המסים",
+      "summary": "ארבעה מכרזי גיוס פומביים ל־18 משרות בכירות בגביית מס הכנסה; אין שינוי בסמכויות האכיפה או במדיניות.",
+      "kind": "RECRUITMENT_NOTICE",
+      "evidence_class": "OFFICIAL_ORIGINAL",
+      "parallel_sources": []
     },
     {
-      "source_id": null,
-      "url": "https://www.gov.il/he/pages/news-16-12-26-1",
-      "source_day_jerusalem": "2026-12-16",
+      "source_id": "procurement",
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000626463",
+      "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
       "event_at": null,
-      "display_heading": "טקס הכניסה לתפקיד של סגן שר הפנים יעקב אשר",
-      "summary": "משרד הפנים אישר שהטקס התקיים ב־16.12; אישור הממשלה למינוי פורסם ב־14.12. התאריך המשפטי המדויק לתחילת הכהונה לא נקבע מן הטקס.",
-      "kind": "OFFICIAL_HANDOVER_CEREMONY",
-      "evidence_class": "OFFICIAL_PUBLIC_SOURCE"
+      "display_heading": "מכרז בדיקות וייעוץ להכשרת מאמנים",
+      "summary": "פורסם 17.12, חלון הגשה 10–18.1.27; אין זכייה או פרטי מפרט מאומתים.",
+      "kind": "PUBLIC_TENDER",
+      "evidence_class": "OFFICIAL_ORIGINAL",
+      "parallel_sources": []
+    },
+    {
+      "source_id": "procurement",
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000624295",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": "2026-11-15",
+      "updated_at": "2026-12-17",
+      "event_at": null,
+      "display_heading": "עדכון מכרז ייעוץ סביבתי לרשות ההשקעות",
+      "summary": "פורסם 15.11, עודכן 17.12, הגשה 23.12 00:00 עד 11.1.27 12:00; לא אותרו פרטי השינוי לעומת הגרסה הקודמת.",
+      "kind": "TENDER_UPDATE",
+      "evidence_class": "OFFICIAL_ORIGINAL",
+      "parallel_sources": []
+    },
+    {
+      "source_id": "procurement",
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000625241",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": "2026-11-30",
+      "updated_at": "2026-12-17",
+      "event_at": null,
+      "display_heading": "עדכון מכרז שירותי הובלה וסבלות לרשות האוכלוסין",
+      "summary": "הליך 26/2026 פורסם 30.11, עודכן 17.12, הגשה עד 22.12 10:00. השינוי המדויק אינו ידוע, לא מכרז חדש.",
+      "kind": "TENDER_UPDATE",
+      "evidence_class": "OFFICIAL_ORIGINAL",
+      "parallel_sources": []
+    },
+    {
+      "source_id": "piba",
+      "url": "https://www.gov.il/he/collectors/news/?officeId=95b283ad-fc02-40e6-ac6f-8986acac6b86",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": null,
+      "display_heading": "פגישה בנושא שיתוף פעולה בעובדים זרים",
+      "summary": "אינדקס הרשות מ־17.12 מתייחס לפגישת מנכ״ל עם שגרירים זרים לקידום שיתוף פעולה; גוף ההודעה לא נפתח. אין ראיה למדינה, הסכם, היתר או מכסה חדשים.",
+      "kind": "OFFICIAL_INDEX_ONLY",
+      "evidence_class": "OFFICIAL_PUBLISHER_INDEX_ONLY",
+      "parallel_sources": []
     }
   ],
   "research": {
-    "verified_public_procedural_and_research_context": [
-      "למ״ס 413 תקציר פורסם; קובץ מלא לא אומת.",
-      "המלצות האוצר על פטור מע״מ אילת אינן שינוי בתוקף."
-    ],
-    "not_registered_as_complete_sources": true,
     "official_abstracts": [
       {
-        "release": "411/2026",
-        "source_day_jerusalem": "2026-12-16",
+        "release": "414/2026",
+        "source_day_jerusalem": "2026-12-17",
         "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
-        "evidence_class": "OFFICIAL_PUBLISHER_ABSTRACT_ONLY",
-        "summary": "אומדן שני: תמ״ג רבעון 3 מול רבעון 2, מנוכה עונתיות במחירי שוק, עלה ב־7.4% בקצב שנתי וב־1.8% בחישוב רבעוני. באומדן הראשון 8.0% ו־1.9%; ללא התאמות לייצור בחו״ל 3.4% שנתי באומדן השני. הטבלאות וגוף ההודעה לא אומתו."
+        "summary": "התחלות וגמר בנייה אוקטובר 2025–ספטמבר 2026; מופיע ברשימת הפרסומים, גוף הנתונים לא אומת.",
+        "evidence_class": "OFFICIAL_PUBLISHER_INDEX_ONLY"
       },
       {
-        "release": "413/2026",
-        "source_day_jerusalem": "2026-12-16",
+        "release": "415/2026",
+        "source_day_jerusalem": "2026-12-17",
         "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
-        "evidence_class": "OFFICIAL_PUBLISHER_ABSTRACT_ONLY",
-        "summary": "מדד רכישות בכרטיסי אשראי בשלומי ברבעון 3 2026 עלה ב־21% מול שנת בסיס 2022. אין להחיל על כלל הערים או על פדיון מע״מ. גוף ההודעה והטבלאות לא אומתו."
+        "summary": "36,298 אנשי סגל אקדמי באוניברסיטאות ובמכללות, לעומת 35,807, עלייה 1.4%. גוף מלא לא אומת.",
+        "evidence_class": "OFFICIAL_PUBLISHER_ABSTRACT_ONLY"
       }
-    ]
+    ],
+    "international_trade": [
+      {
+        "ref": "FR 2026-25714",
+        "url": "https://public-inspection.federalregister.gov/2026-25714.pdf#page=4",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "המשך צו סובסידיות אמריקאי על מסמרי פלדה מסוימים מווייטנאם מ־3.12; פרסום 17.12, לא שיעור חדש. לא שינוי בתנאי היבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "FR 2026-25716",
+        "url": "https://public-inspection.federalregister.gov/2026-25716.pdf",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "סקירה סופית של צינורות קו מרותכים מקוריאה, 2.35% ליונדאי וחמש חברות, SeAH 0%, 4.38% שארית קיימת; פיקדונות מ־17.12 בהתאם לתחולה. לא שינוי בתנאי היבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "FR 2026-25726",
+        "url": "https://public-inspection.federalregister.gov/2026-25726.pdf#page=5",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "סקירת סובסידיות מקדמית לציוד גישה נייד מסין, 31.03/33.77%; פיקדונות חדשים רק עם תוצאה סופית. לא שינוי בתנאי היבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "FR 2026-25727",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/FR-2026-12-17.pdf#page=54",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "פיקדונות מקדמיים לצינורות נירוסטה מרותכים מהודו 8.06%, 4.09%, 63.10%, 6.91% לפי חברה, מ־17.12; לא סופי. לא שינוי בתנאי היבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "FR 2026-25728",
+        "url": "https://public-inspection.federalregister.gov/2026-25728.pdf#page=4",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "פיקדון מקדמי 6.42% לצינורות נירוסטה מרותכים מסוימים מטורקיה מ־17.12. לא צו סופי. לא שינוי בתנאי היבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "FR 2026-25715",
+        "url": "https://public-inspection.federalregister.gov/2026-25715.pdf",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "דחיית תוצאה סופית על מוצרי פח מטורקיה ל־25.3.27, הארכת תקופת צעדים זמניים עד שישה חודשים, לא תעריף חדש. לא שינוי בתנאי היבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "EU 2026/2756",
+        "url": "https://publications.europa.eu/resource/cellar/65e6053f-f9bb-11f1-b38b-01aa75ed71a1.0006.01/DOC_1#page=47",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "חידוש היטלי היצף על נירוסטה שטוחה מגולגלת בחום (ex7219/7220), אינדונזיה 17.3%, סין 9.2–19%, טאיוואן 4.1–7.5%, משלוחים מכוסים מטורקיה 17.3% גם אם הוצהר מוצא טורקי. בתוקף 18.12. נדרשת בדיקת סיווג וחשבונית. לא שינוי בתנאי היבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "EU 2026/2750",
+        "url": "https://publications.europa.eu/resource/cellar/899ce56c-f9ba-11f1-b38b-01aa75ed71a1.0006.01/DOC_1",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "גוף תקנה רשמי: היטל היצף סופי על תילי ריתוך סיליקו-מנגן מסין TARIC 7229200010, 75.2% Yunhe, 93.1% חברות משתפות נוספות, 102.4% Juli והיתר. חשבונית תואמת לתעריף פרטני; פיקדונות זמניים נגבים והעודף משתחרר. תחולה 18.12, לא שינוי ביבוא לישראל או על מוצא ישראלי.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null,
+        "parallel_sources": [
+          {
+            "url": "https://policy.trade.ec.europa.eu/news/commission-acts-against-imports-silico-manganese-welding-wire-china-2026-12-17_en"
+          }
+        ]
+      },
+      {
+        "ref": "FR 2026-25666",
+        "url": "https://public-inspection.federalregister.gov/2026-25666.pdf#page=2",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "בקשת שינוי תעודת סחר פירות של Northwest Fruit Exporters, לא אישור ולא שינוי מכס/מכסה. לא שינוי בתנאי היבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "WTO DS646",
+        "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "הוקם פאנל לבקשת ברזיל על היטלים אמריקאיים נוספים; ישראל שמרה זכויות צד שלישי. שלב דיוני בלבד, לא פסק דין או ביטול מכס.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "UK Notice 2026/36",
+        "url": "https://www.gov.uk/government/publications/trade-remedies-notice-safeguard-investigation-on-imports-of-polyethylene-terephthalate/trade-remedies-notice-202636-rejection-of-the-tras-recommendation-to-apply-a-provisional-safeguard-measure-on-imports-of-polyethylene-terephthalat",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "נדחתה המלצת אמצעי הגנה זמני ביבוא PET לבריטניה, צמיגות 74 מ״ל לגרם ומעלה, קודים 39076100/39076900. מכסת יבוא והיטל חריגה 65% לא נכנסו לתוקף. חקירה נמשכת; לא שינוי ביבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "UK Notice 2026/38",
+        "url": "https://www.gov.uk/government/publications/trade-remedies-notices-countervailing-duty-on-biodiesel-from-canada-and-usa/trade-remedies-notice-202638-countervailing-duty-on-imports-of-biodiesel-products-originating-from-the-united-states-of-america-including-biodiesel",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "הוראת הארכה ל־30.1.2031 של היטל סובסידיות קיים על ביו־דיזל ממקור ארה״ב ומשלוחים מכוסים מקנדה, גם אם מוצא מוצהר קנדי. שיעורים 176.747–198.338 ליש״ט לטון נטו, לפי תחולה וחריגים. בתוקף 18.12; לא ישראלי־מקורי או יבוא לישראל.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "EU Australia FTA proposal",
+        "url": "https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "הנציבות הגישה הצעות לחתימה ואשרור הסכם סחר ויין, נדרשים אישורי המועצה והפרלמנט וההליך האוסטרלי. הקשר תחרותי, לא העדפת מכס בתוקף.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null
+      },
+      {
+        "ref": "UK Israel trade guidance",
+        "url": "https://www.gov.uk/guidance/summary-of-the-uk-israel-trade-and-partnership-agreement#updates",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "עדכון 17.12 הוא שינוי שם יחידה מנהלית בלבד, לא שינוי הסכם, מכס או כללי מקור.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null,
+        "classification": "TECHNICAL_UPDATE_NOT_NEW_MEASURE"
+      }
+    ],
+    "not_registered_as_complete_sources": true
   },
   "tuesday_documents": {
     "status": "NOT_TUESDAY_NO_DUPLICATION"
   },
   "legislation": {
-    "status": "ORIGINAL_DOCUMENTS_FOUND_BUT_NO_VERIFIED_FULL_NEW_SNAPSHOT",
+    "status": "PARTIAL_NO_FULL_NEW_SNAPSHOT",
     "new_bills": [],
     "changes": [
       {
         "term": 26,
         "bill_id": 2245767,
         "docket": "פ/10/26",
-        "url": "https://fs.knesset.gov.il/26/law/26_ls2_16771129.pdf",
-        "status": "SUBMITTED_WITH_RESERVATIONS_2026_12_07",
-        "source_day_jerusalem": "2026-12-07",
-        "historical_only": true
+        "printed_number": "כ/1213",
+        "status": "THIRD_READING_ACCEPTED_OFFICIAL_TYPED",
+        "source_day_jerusalem": "2026-12-17",
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24filter=Id%20eq%202245767",
+        "summary": "סטטוס 118 במאגר KNS_Bill ובמילון KNS_Status: התקבלה בקריאה שלישית. ישיבה 2248053, פריטי מליאה 169942 (סטטוס 114) ו־169943 (117). לפי פרסום הכנסת ותמליל משני 58 בעד ו־42 נגד בקריאה השלישית; הצבעות סעיפים שונות. מאגר הצבעת הישיבה ותוצאותיה החזיר אפס רשומות, פער מקור ולא אפס הצבעות. רשומות ותחולה טרם אומתו.",
+        "parallel_sources": [
+          {
+            "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Status?%24filter=Id%20eq%20118"
+          },
+          {
+            "url": "https://main.knesset.gov.il/pages/default.aspx?k=Israeli+government+cabinet+December+2026&top="
+          },
+          {
+            "url": "https://goinfo.co.il/knesset/protocols/knesset/plenum-2248053.html"
+          },
+          {
+            "url": "https://fs.knesset.gov.il/26/law/26_ls2_16771129.pdf"
+          }
+        ],
+        "status_id": 118,
+        "last_updated_at": "2026-12-17T08:08:12.133+02:00",
+        "vote_id": null,
+        "publication_date": null,
+        "gazette_number": null
       }
     ],
     "zero_claimed": false
@@ -388,42 +822,51 @@
     "status": "PARTIAL",
     "observed": [],
     "forward_calendar": [],
-    "reported_outcomes": []
-  },
-  "parliamentary_questions": {
-    "status": "NOT_VERIFIED_FOR_WINDOW",
-    "verified_new_records": [],
-    "zero_claimed": false
-  },
-  "motions_for_agenda": {
-    "status": "NOT_VERIFIED_FOR_WINDOW",
-    "verified_new_records": [],
-    "zero_claimed": false
-  },
-  "agenda_motions": {
-    "status": "NOT_VERIFIED_FOR_WINDOW",
-    "verified_new_records": [],
-    "zero_claimed": false
-  },
-  "caucuses": {
-    "status": "NOT_VERIFIED_FOR_WINDOW",
-    "verified_new_records": [],
-    "zero_claimed": false
-  },
-  "plenum": {
-    "status": "NOT_VERIFIED_FOR_WINDOW",
-    "verified_new_records": [],
-    "zero_claimed": false
-  },
-  "dossier_delta": {
-    "status": "NOT_VERIFIED_FOR_WINDOW",
-    "verified_new_records": [],
-    "zero_claimed": false
+    "reported_outcomes": [
+      {
+        "committee_id": 4296,
+        "status": "ACTIVE_PERMANENT_NO_ROLE_ROWS_RETURNED",
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$count=true&$filter=CommitteeID%20eq%204296%20and%20KnessetNum%20eq%2026",
+        "summary": "ועדת הכלכלה רשומה כפעילה קבועה; לא הוחזרו שורות חברים/יו״ר, לא הוכחה שלא מונה יו״ר."
+      }
+    ]
   },
   "ministerial_staff_watch": {
     "excludes_pmo": true,
     "status": "PARTIAL_NOT_ALL_PORTFOLIOS_VERIFIED",
     "reported": [
+      {
+        "name": "חיים יפרח",
+        "ministry": "משרד הפנים",
+        "role": "ממלא מקום מנכ״ל",
+        "status": "GOV_PORTAL_INDEXED_ANNOUNCEMENT_APPOINTED_NOT_EFFECTIVE_DATE_VERIFIED",
+        "url": "https://www.gov.il/",
+        "date": "2026-12-17",
+        "parallel_sources": [
+          {
+            "url": "https://www.israelhayom.co.il/israelnow/article/22087188"
+          }
+        ],
+        "summary": "מחליף את ישראל אוזן עד למינוי מנכ״ל קבוע; הודעת פורטל רשמית, אין כתב מינוי או מועד כניסה."
+      },
+      {
+        "name": "יעל אנדורן",
+        "ministry": "משרד האוצר",
+        "role": "מנכ״ל",
+        "status": "MEDIA_REPORTED_DECLINED_APPROACH",
+        "url": "https://www.calcalist.co.il/local_news/article/sjkj11dw117e",
+        "date": "2026-12-17"
+      },
+      {
+        "name": "אודי ניסן",
+        "ministry": "משרד האוצר",
+        "role": "מנכ״ל",
+        "status": "MEDIA_REPORTED_DECLINED_APPROACH",
+        "url": "https://www.calcalist.co.il/local_news/article/sjkj11dw117e",
+        "date": "2026-12-17"
+      }
+    ],
+    "background_separate": [
       {
         "name": "אורית קוטב",
         "ministry": "משרד העבודה",
@@ -441,22 +884,20 @@
         "date": "2026-12-16"
       }
     ],
-    "background_separate": [],
-    "coverage_note": "לא בוצע איסוף חוזר רוחבי ואין להסיק היעדר מינויים משאר המשרדים."
+    "coverage_note": "יתר התיקים לא אומתו באופן ממצה; לא הסקה שאין מינוי."
   },
-  "verified_public_context_not_coverage": {},
   "coverage": {
     "method": "CENTRAL_GRIS_READBACK_AND_SCOPED_PUBLIC_EVIDENCE",
     "status": "PARTIAL_NOT_COMPLETE",
-    "overall": "אין הוכחת כיסוי יום מלא. פריטים מאומתים אינם שווי ערך לכיסוי.",
+    "overall": "אין הוכחת כיסוי יום מלא; 0 קבלות שמורות אינן אפס פעילות.",
     "absence_is_not_zero": true,
     "fully_complete_across_all_categories": false,
     "num_eligible_registered": 112,
     "closed_day": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "timeZone": "Asia/Jerusalem",
-      "windowStart": "2026-12-15T22:00:00.000Z",
-      "windowEnd": "2026-12-16T22:00:00.000Z",
+      "windowStart": "2026-12-16T22:00:00.000Z",
+      "windowEnd": "2026-12-17T22:00:00.000Z",
       "total": 112,
       "complete": 0,
       "withoutCompleteReceipt": 112,
@@ -477,123 +918,1404 @@
       "semantics": "Distinct eligible registered sources, including owner-evidence-only international identities when opted in; complete requires one scope-matching receipt encompassing the entire previous Asia/Jerusalem calendar day. Origins may overlap; no stitching of narrower windows or inference of server-native collection. Separate unique evidence groups use canonical URL, identical receipt window and method; disputed counts remain visible and are excluded only from uncontestedUnique."
     },
     "rolling_24h": {
-      "checkedAt": "2026-12-17T03:00:04.075Z",
-      "complete": 20,
-      "partial": 55,
-      "blocked": 4,
-      "unchecked": 33
+      "checked_at": "2026-12-18T05:10:38.508Z",
+      "complete": 4,
+      "partial": 25,
+      "blocked": 1,
+      "unchecked": 82,
+      "scope": "ROLLING_24H_NOT_CLOSED_DAY"
     },
     "declared_publisher_collections_not_persisted": [
       {
-        "source_id": "media-geektime",
-        "date": "2026-12-16",
-        "expected": 9,
-        "observed": 9,
-        "scope": "WordPress posts",
-        "bodies_checked": false
+        "source": "GovInfo FR",
+        "date": "2026-12-17",
+        "status": "KEYED_ISSUE_MATCH",
+        "expected_or_compared": 113,
+        "observed": 113,
+        "note": "התאמת מזהים בתוכן עניינים ובגיליון, 164 מופעי תוכן עניינים, לא גופי כל המסמכים או יום ירושלים."
       },
       {
-        "source_id": "professional-builders",
-        "date": "2026-12-16",
-        "observed": 2,
-        "scope": "four declared listings",
-        "bodies_checked": false
+        "source": "EU OJ L",
+        "date": "2026-12-17",
+        "status": "BOUNDED_PUBLISHER_LIST",
+        "expected": 39,
+        "observed": 39,
+        "note": "רשימת L יומית בלבד, סדרת C חסומה 19."
       },
       {
-        "source_id": "professional-small-industry",
-        "date": "2026-12-16",
-        "scope": "four empty declared lists; workshops uncovered",
-        "status": "PARTIAL"
+        "source": "Calcalist",
+        "date": "2026-12-17",
+        "status": "PARTIAL",
+        "observed": 74,
+        "note": "מקטע גלוי 06:00–21:51, כתבה נפרדת 23:34 מוכיחה פער."
       },
       {
-        "source_id": "media-marker",
-        "date": "2026-12-16",
-        "observed": 46,
-        "scope": "overlapping RSS/content sitemap, no exhaustion proof",
-        "status": "PARTIAL"
+        "source": "Bizportal",
+        "date": "2026-12-17",
+        "status": "PARTIAL",
+        "observed": 117,
+        "note": "הפניות ייחודיות בתצוגה, לא כתבות קנוניות או תאריך פרסום בכל אחת."
       }
     ],
     "gaps": [
-      "הצעות חדשות ותאריכי הנחה מלאים, שדולות, שאילתות, הצעות לסדר, הצבעות, ועדות ולוח 14 יום: ללא מיצוי מוכח",
-      "סיקור תקשורתי ורשתות ציבוריות לא מוצה",
-      "מינויים רשמיים לא אומתו לכל המשרדים"
+      "אין מיצוי הצעות חדשות, שאילתות, הצעות לסדר, שדולות, ועדות ומליאה לכל היום.",
+      "קבצי רשומות 12607/12608 אותרו במפתח אך גוף לא נפתח.",
+      "לוח קדימה לא מוצה; תקשורת ורשתות פומביות חלקיות.",
+      "אין קבלות חלון יום מלא שמורות ל־17.12, והאיסוף לא נקשר למחזור חדש."
     ],
-    "post_handoff_verified_checkpoint": {
-      "checked_at": "2026-12-17T09:43:36.824Z",
-      "source_detail_checked_at": "2026-12-17T09:43:24.594Z",
-      "status": "PARTIAL_EXACT_WINDOW_RECEIPTS_NOT_ALL_SOURCES",
-      "date": "2026-12-16",
-      "window_start": "2026-12-15T22:00:00.000Z",
-      "window_end_exclusive": "2026-12-16T22:00:00.000Z",
-      "exact_complete_receipts": 7,
-      "eligible_registered_sources": 112,
-      "complete_by_origin": {
-        "manualAudit": 0,
-        "scheduledDot": 7
-      },
-      "uncontested_unique_receipts": 7,
-      "updated_at_field_filters_are_not_activity_or_filing_dates": true,
-      "absence_is_not_zero": true,
-      "source_details_matching_window_in_latest_view": 5,
-      "aggregate_receipts_without_same_window_detail_in_latest_view": 2,
+    "rolling_public_latest_readback": {
+      "checked_at": "2026-12-18T05:10:38.508Z",
+      "complete": 4,
+      "partial": 25,
+      "blocked": 1,
+      "unchecked": 82,
+      "scope": "ROLLING_24H_NOT_CLOSED_DAY",
       "sources": [
         {
+          "source_id": "media-bizportal",
+          "label": "Bizportal",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-role-business-employment",
+          "label": "Business and Employment Division",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "fatf",
+          "label": "FATF — מדינות בסיכון ומעקב מוגבר",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
           "source_id": "media-geektime",
-          "checked_at": "2026-12-17T05:12:40.000Z",
-          "method": "PUBLISHER_ARCHIVE",
-          "origin": "SCHEDULED_DOT",
-          "evidence_url": "https://www.geektime.co.il/wp-json/wp/v2/posts?after=2026-12-15T23%3A59%3A59&before=2026-12-17T00%3A00%3A00&per_page=100&orderby=date&order=asc&_fields=id%2Cdate%2Cdate_gmt%2Clink%2Ctitle&page=1",
+          "label": "Geektime — טכנולוגיה והייטק",
+          "status": "complete",
+          "checked_at": "2026-12-17T13:10:11.669Z",
           "window_start": "2026-12-15T22:00:00.000Z",
           "window_end": "2026-12-16T22:00:00.000Z",
+          "method": "PUBLISHER_ARCHIVE",
           "expected_records": 9,
-          "observed_records": 9
+          "observed_records": 9,
+          "evidence_url": "https://www.geektime.co.il/wp-json/wp/v2/posts?after=2026-12-15T23%3A59%3A59&before=2026-12-17T00%3A00%3A00&per_page=100&orderby=date&order=asc&_fields=id%2Cdate%2Cdate_gmt%2Clink%2Ctitle&page=1"
+        },
+        {
+          "source_id": "gov-action-items",
+          "label": "Government action items 2023",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-decisions-dynamic",
+          "label": "Government decisions dynamic collector",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-bills",
+          "label": "KNS_Bill",
+          "status": "partial",
+          "checked_at": "2026-12-17T16:02:00.000Z",
+          "window_start": "2026-12-16T22:00:00.000Z",
+          "window_end": "2026-12-17T16:02:00.000Z",
+          "method": "OFFICIAL_DATASET",
+          "expected_records": null,
+          "observed_records": 2,
+          "evidence_url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?$count=true&$orderby=Id&$top=100&$skip=0&$filter=KnessetNum%20eq%2026%20and%20LastUpdatedDate%20ge%202026-12-16T22:00:00Z%20and%20LastUpdatedDate%20lt%202026-12-17T22:00:00Z"
+        },
+        {
+          "source_id": "knesset-committee-agenda",
+          "label": "KNS_CmtSessionItem",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-bill-documents",
+          "label": "KNS_DocumentBill",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-committee-documents",
+          "label": "KNS_DocumentCommitteeSession",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-people",
+          "label": "KNS_Person",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-committee-sessions",
+          "label": "KNS_Person/KNS_CommitteeSession",
+          "status": "partial",
+          "checked_at": "2026-12-17T12:08:00.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 6,
+          "evidence_url": "https://main.knesset.gov.il/APPS/committees/lobby/sessions?KNS=26&SearchType=1"
+        },
+        {
+          "source_id": "knesset-roles",
+          "label": "KNS_PersonToPosition",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-plenum-items",
+          "label": "KNS_PlmSessionItem",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-positions",
+          "label": "KNS_Position",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-role-economy-dg",
+          "label": "Ministry of Economy DG",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-role-finance",
+          "label": "Ministry of Finance",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-n12",
+          "label": "N12",
+          "status": "partial",
+          "checked_at": "2026-12-17T11:01:19.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 4,
+          "evidence_url": "https://www.mako.co.il/news-money"
+        },
+        {
+          "source_id": "media-port2port",
+          "label": "PORT2PORT — תובלה, שילוח ונמלים",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-passportnews",
+          "label": "PassportNews",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-role-population-dg",
+          "label": "Population Authority DG",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-techtime",
+          "label": "Techtime — אלקטרוניקה והייטק",
+          "status": "blocked",
+          "checked_at": "2026-12-17T13:09:56.189Z",
+          "window_start": "2026-12-15T22:00:00.000Z",
+          "window_end": "2026-12-16T22:00:00.000Z",
+          "method": "PUBLISHER_FEED",
+          "expected_records": null,
+          "observed_records": 0,
+          "evidence_url": "https://techtime.co.il/2026/12/16/feed/"
+        },
+        {
+          "source_id": "media-marker",
+          "label": "TheMarker",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-ice",
+          "label": "ice",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-mynet",
+          "label": "mynet — רשת חדשות מקומיות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-ynet",
+          "label": "ynet",
+          "status": "partial",
+          "checked_at": "2026-12-17T12:08:00.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 12,
+          "evidence_url": "https://www.ynet.co.il/economy"
+        },
+        {
+          "source_id": "wages",
+          "label": "אגף שכר והסכמי עבודה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "professional-chamber",
+          "label": "איגוד לשכות המסחר",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "tazkirim",
+          "label": "אתר החקיקה הממשלתי — תזכירים והערות ציבור",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "parties",
+          "label": "אתרי מפלגות, מצעים ותכניות כלכליות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "boi",
+          "label": "בנק ישראל — נתונים, מחקר ופיקוח",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-globes",
+          "label": "גלובס",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-haaretz",
+          "label": "הארץ",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media",
+          "label": "הודעות לעיתונות, תקשורת ורשתות מקבלי החלטות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-policies",
+          "label": "החלטות ומדיניות ממשלה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "government-decisions",
+          "label": "החלטות ממשלה וסדרי יום",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "accountant-general",
+          "label": "החשב הכללי",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset",
+          "label": "הכנסת",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-odata-bills",
+          "label": "הכנסת — הצעות חוק והליכי חקיקה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-odata-committees",
+          "label": "הכנסת — ועדות, ישיבות ופרוטוקולים",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-odata-plenum",
+          "label": "הכנסת — ישיבות המליאה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-odata-sessions",
+          "label": "הכנסת — ישיבות ועדה ולוחות דיונים",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-odata-people",
+          "label": "הכנסת — מאגר חברי הכנסת ובעלי תפקידים",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-data",
+          "label": "הכנסת — מאגרי מידע, סדרי יום, פרוטוקולים והצבעות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "cbs",
+          "label": "הלשכה המרכזית לסטטיסטיקה",
+          "status": "partial",
+          "checked_at": "2026-12-17T12:08:00.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 2,
+          "evidence_url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx"
+        },
+        {
+          "source_id": "national-economic-council",
+          "label": "המועצה הלאומית לכלכלה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "environment",
+          "label": "המשרד להגנת הסביבה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-roll-call",
+          "label": "הצבעות אישיות במליאה",
+          "status": "partial",
+          "checked_at": "2026-12-17T16:02:30.000Z",
+          "window_start": "2026-12-16T22:00:00.000Z",
+          "window_end": "2026-12-17T16:02:30.000Z",
+          "method": "OFFICIAL_DATASET",
+          "expected_records": null,
+          "observed_records": 0,
+          "evidence_url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlenumVote?$count=true&$orderby=Id&$top=100&$skip=0&$filter=VoteDateTime%20ge%202026-12-16T22:00:00Z%20and%20VoteDateTime%20lt%202026-12-17T22:00:00Z"
+        },
+        {
+          "source_id": "knesset-agenda-motions",
+          "label": "הצעות לסדר היום",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "consumer",
+          "label": "הרשות להגנת הצרכן ולסחר הוגן",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "professional-small-industry",
+          "label": "התאחדות המלאכה והתעשייה בישראל",
+          "status": "partial",
+          "checked_at": "2026-12-17T13:10:18.935Z",
+          "window_start": "2026-12-15T22:00:00.000Z",
+          "window_end": "2026-12-16T22:00:00.000Z",
+          "method": "PUBLISHER_ARCHIVE",
+          "expected_records": null,
+          "observed_records": 0,
+          "evidence_url": "https://aci.org.il/wp-json/wp/v2/news?after=2026-12-15T21%3A59%3A59&before=2026-12-16T22%3A00%3A00&per_page=100&orderby=date&order=asc&_fields=id%2Cdate%2Cdate_gmt%2Clink%2Ctitle&page=1"
         },
         {
           "source_id": "professional-builders",
-          "checked_at": "2026-12-17T05:12:40.000Z",
-          "method": "PUBLISHER_ARCHIVE",
-          "origin": "SCHEDULED_DOT",
-          "evidence_url": "https://www.acb.org.il/wp-json/wp/v2/new?after=2026-12-15T23%3A59%3A59&before=2026-12-17T00%3A00%3A00&per_page=100&orderby=date&order=asc&_fields=id%2Cdate%2Cdate_gmt%2Clink%2Ctitle&page=1",
+          "label": "התאחדות הקבלנים בוני הארץ",
+          "status": "complete",
+          "checked_at": "2026-12-17T13:10:04.699Z",
           "window_start": "2026-12-15T22:00:00.000Z",
           "window_end": "2026-12-16T22:00:00.000Z",
+          "method": "PUBLISHER_ARCHIVE",
           "expected_records": 2,
-          "observed_records": 2
+          "observed_records": 2,
+          "evidence_url": "https://www.acb.org.il/wp-json/wp/v2/new?after=2026-12-15T23%3A59%3A59&before=2026-12-17T00%3A00%3A00&per_page=100&orderby=date&order=asc&_fields=id%2Cdate%2Cdate_gmt%2Clink%2Ctitle&page=1"
+        },
+        {
+          "source_id": "professional-industry",
+          "label": "התאחדות התעשיינים בישראל",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-walla",
+          "label": "וואלה",
+          "status": "partial",
+          "checked_at": "2026-12-17T12:08:00.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 7,
+          "evidence_url": "https://finance.walla.co.il/category/3"
+        },
+        {
+          "source_id": "knesset-committees",
+          "label": "ועדות הכנסת",
+          "status": "partial",
+          "checked_at": "2026-12-17T16:03:00.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 6,
+          "evidence_url": "https://main.knesset.gov.il/APPS/committees/lobby/sessions?SearchType=1"
+        },
+        {
+          "source_id": "media-13",
+          "label": "חדשות 13",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-x",
+          "label": "חשבון הכנסת ב־X",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-bill-initiators",
+          "label": "יוזמי הצעות חוק בכנסת",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "government-legal-advice",
+          "label": "ייעוץ וחקיקה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-israelhayom",
+          "label": "ישראל היום",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-kan",
+          "label": "כאן חדשות",
+          "status": "partial",
+          "checked_at": "2026-12-17T16:14:50.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 35,
+          "evidence_url": "https://www.kan.org.il/umbraco/surface/WhatsHappeningSurface/GetNews"
+        },
+        {
+          "source_id": "knesset-vote-index",
+          "label": "כותרות הצבעה במליאת הכנסת",
+          "status": "partial",
+          "checked_at": "2026-12-17T12:08:00.000Z",
+          "window_start": "2026-12-16T22:00:00.000Z",
+          "window_end": "2026-12-17T12:08:00.000Z",
+          "method": "OFFICIAL_DATASET",
+          "expected_records": 0,
+          "observed_records": 0,
+          "evidence_url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlenumVote?$count=true&$orderby=Id&$top=100&$skip=0&$filter=VoteDateTime%20ge%202026-12-16T22:00:00Z%20and%20VoteDateTime%20lt%202026-12-17T22:00:00Z"
+        },
+        {
+          "source_id": "media-calcalist",
+          "label": "כלכליסט",
+          "status": "partial",
+          "checked_at": "2026-12-17T11:01:19.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 6,
+          "evidence_url": "https://www.calcalist.co.il/local_news"
+        },
+        {
+          "source_id": "knesset-enacted-laws",
+          "label": "מאגר החוקים של הכנסת",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-legislation",
+          "label": "מאגר החקיקה הלאומי",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "national-legislation",
+          "label": "מאגר החקיקה הלאומי ורשומות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "maya",
+          "label": "מאיה — דיווחי חברות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "state-comptroller",
+          "label": "מבקר המדינה ונציב תלונות הציבור",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-directory",
+          "label": "מדריך משרדי הממשלה ויחידות הסמך",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "procurement",
+          "label": "מינהל הרכש הממשלתי — מכרזים והתקשרויות",
+          "status": "partial",
+          "checked_at": "2026-12-17T11:01:19.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 13,
+          "evidence_url": "https://www.gov.il/he/collectors/publications?OfficeId=104cb0f4-d65a-4692-b590-94af928c19c0&Type=be652b8e-bb3c-4a5b-bb5d-78a37edbff82&limit=10&skip=0"
+        },
+        {
+          "source_id": "planning",
+          "label": "מינהל התכנון",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "foreign-trade",
+          "label": "מינהל סחר חוץ",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "standards",
+          "label": "מינהל תקינה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "research",
+          "label": "מכוני מחקר כלכליים ומדיניות ציבורית",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-instagram",
+          "label": "ממשלת ישראל ב־Instagram",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-maariv",
+          "label": "מעריב",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "budget",
+          "label": "מפתח התקציב ומאגרי תקציב המדינה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
         },
         {
           "source_id": "finance",
+          "label": "משרד האוצר",
+          "status": "complete",
           "checked_at": "2026-12-17T05:12:40.000Z",
-          "method": "OFFICIAL_DATASET",
-          "origin": "SCHEDULED_DOT",
-          "evidence_url": "https://www.gov.il/he/collectors/news?officeId=f41159c1-7867-41c3-bc0a-cbfe0da1bb1a&FromDate=2026-12-16&ToDate=2026-12-17",
           "window_start": "2026-12-15T22:00:00.000Z",
           "window_end": "2026-12-16T22:00:00.000Z",
+          "method": "OFFICIAL_DATASET",
           "expected_records": 3,
-          "observed_records": 3
+          "observed_records": 3,
+          "evidence_url": "https://www.gov.il/he/collectors/news?officeId=f41159c1-7867-41c3-bc0a-cbfe0da1bb1a&FromDate=2026-12-16&ToDate=2026-12-17"
+        },
+        {
+          "source_id": "finance-facebook",
+          "label": "משרד האוצר ב־Facebook",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "energy",
+          "label": "משרד האנרגיה והתשתיות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "health",
+          "label": "משרד הבריאות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "agriculture",
+          "label": "משרד החקלאות וביטחון המזון",
+          "status": "partial",
+          "checked_at": "2026-12-17T06:12:50.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 2,
+          "evidence_url": "https://www.gov.il/he/collectors/news?officeId=920e5116-ca8b-4bb5-b54c-6a518d3d94b9&targetAudience=e853bef9-e23d-4698-a0f6-f7e0f5e9418b"
+        },
+        {
+          "source_id": "economy-facebook",
+          "label": "משרד הכלכלה ב־Facebook",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
         },
         {
           "source_id": "economy",
-          "checked_at": "2026-12-17T05:12:40.000Z",
-          "method": "OFFICIAL_DATASET",
-          "origin": "SCHEDULED_DOT",
-          "evidence_url": "https://www.gov.il/he/collectors/news?officeId=ba3bf87e-6a99-4e24-ae89-2815a450881e&FromDate=2026-12-16&ToDate=2026-12-17",
-          "window_start": "2026-12-15T22:00:00.000Z",
-          "window_end": "2026-12-16T22:00:00.000Z",
-          "expected_records": 1,
-          "observed_records": 1
+          "label": "משרד הכלכלה והתעשייה",
+          "status": "partial",
+          "checked_at": "2026-12-17T12:08:00.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 5,
+          "evidence_url": "https://www.gov.il/he/Departments/ministry_of_economy?ID=61"
+        },
+        {
+          "source_id": "justice",
+          "label": "משרד המשפטים",
+          "status": "partial",
+          "checked_at": "2026-12-17T06:12:50.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 2,
+          "evidence_url": "https://www.gov.il/he/collectors/news/?officeId=9a6c04df-2d47-4764-9139-37f085b5965c"
+        },
+        {
+          "source_id": "labor",
+          "label": "משרד העבודה",
+          "status": "partial",
+          "checked_at": "2026-12-17T16:14:30.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 10,
+          "evidence_url": "https://www.gov.il/he/departments/labor?trigger=sugg"
+        },
+        {
+          "source_id": "interior",
+          "label": "משרד הפנים",
+          "status": "partial",
+          "checked_at": "2026-12-17T06:12:50.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 2,
+          "evidence_url": "https://www.gov.il/he/collectors/news/?officeId=bbdbfb50-7ef3-4e3b-9718-f40f011283c6"
+        },
+        {
+          "source_id": "transport",
+          "label": "משרד התחבורה",
+          "status": "partial",
+          "checked_at": "2026-12-17T06:12:50.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 2,
+          "evidence_url": "https://www.gov.il/he/collectors/news/?SubTargetAudienceId=&SubTopicId=&TargetAudienceId=&TopicId=&UnitId=&officeId=48eaee91-0c97-4ef3-b364-50ae52e3b56f"
+        },
+        {
+          "source_id": "tourism",
+          "label": "משרד התיירות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "communications",
+          "label": "משרד התקשורת",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "government-offices",
+          "label": "משרדי ממשלה ורשויות — נהלים, חוזרים וקולות קוראים",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "appointments",
+          "label": "נציבות שירות המדינה — מינויים וכהונות",
+          "status": "partial",
+          "checked_at": "2026-12-17T16:14:10.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 2,
+          "evidence_url": "https://www.gov.il/he/departments/civil_service_commission/govil-landing-page?Link=42434"
+        },
+        {
+          "source_id": "chamber-official-staff-directory-2026-09",
+          "label": "ספר עובדי לשכת המסחר",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-facebook",
+          "label": "עמוד הכנסת ב־Facebook",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "media-c14",
+          "label": "ערוץ 14",
+          "status": "partial",
+          "checked_at": "2026-12-17T11:01:19.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 8,
+          "evidence_url": "https://www.c14.co.il/"
+        },
+        {
+          "source_id": "media-inn7",
+          "label": "ערוץ 7",
+          "status": "partial",
+          "checked_at": "2026-12-17T11:01:19.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 3,
+          "evidence_url": "https://www.inn.co.il/?redirua=0"
+        },
+        {
+          "source_id": "knesset-youtube",
+          "label": "ערוץ הכנסת ב־YouTube",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-youtube",
+          "label": "ערוץ ממשלת ישראל ב־YouTube",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "gov-publications",
+          "label": "פרסומים ממשלתיים",
+          "status": "partial",
+          "checked_at": "2026-12-17T06:12:50.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 1,
+          "evidence_url": "https://www.gov.il/he/collectors/publications"
+        },
+        {
+          "source_id": "pm-facebook",
+          "label": "ראש הממשלה ב־Facebook",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "pm-x",
+          "label": "ראש הממשלה ב־X",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "official-publications",
+          "label": "רשומות ופרסומים רשמיים",
+          "status": "partial",
+          "checked_at": "2026-12-17T16:14:20.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 2,
+          "evidence_url": "https://www.gov.il/he/collectors/publications?OfficeId=e744bba9-d17e-429f-abc3-50f7a8a55667"
+        },
+        {
+          "source_id": "piba",
+          "label": "רשות האוכלוסין וההגירה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "regulation",
+          "label": "רשות האסדרה",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "innovation",
+          "label": "רשות החדשנות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
         },
         {
           "source_id": "taxes",
+          "label": "רשות המסים — נהלים, נתונים ועדכונים",
+          "status": "complete",
           "checked_at": "2026-12-17T05:12:40.000Z",
-          "method": "OFFICIAL_DATASET",
-          "origin": "SCHEDULED_DOT",
-          "evidence_url": "https://www.gov.il/he/collectors/news?officeId=c0d8ba69-e309-4fe5-801f-855971774a90&FromDate=2026-12-16&ToDate=2026-12-17",
           "window_start": "2026-12-15T22:00:00.000Z",
           "window_end": "2026-12-16T22:00:00.000Z",
+          "method": "OFFICIAL_DATASET",
           "expected_records": 4,
-          "observed_records": 4
+          "observed_records": 4,
+          "evidence_url": "https://www.gov.il/he/collectors/news?officeId=c0d8ba69-e309-4fe5-801f-855971774a90&FromDate=2026-12-16&ToDate=2026-12-17"
+        },
+        {
+          "source_id": "competition",
+          "label": "רשות התחרות",
+          "status": "partial",
+          "checked_at": "2026-12-17T16:14:40.000Z",
+          "window_start": null,
+          "window_end": null,
+          "method": "PAGE_SAMPLE",
+          "expected_records": null,
+          "observed_records": 2,
+          "evidence_url": "https://www.gov.il/he/departments/competition?item=24649"
+        },
+        {
+          "source_id": "land",
+          "label": "רשות מקרקעי ישראל",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "securities",
+          "label": "רשות ניירות ערך",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "panama-canal-authority",
+          "label": "רשות תעלת פנמה — מידע תפעולי ומערכת הזמנות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "party-registry",
+          "label": "רשם המפלגות — מאגר המפלגות הרשומות",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
+        },
+        {
+          "source_id": "knesset-queries",
+          "label": "שאילתות הכנסת",
+          "status": "unchecked",
+          "checked_at": null,
+          "window_start": null,
+          "window_end": null,
+          "method": null,
+          "expected_records": null,
+          "observed_records": null,
+          "evidence_url": null
         }
-      ],
-      "scope_note": "אימות מצטבר של שבע קבלות לחלון הסגור. תצוגת הקבלה האחרונה לכל מקור הציגה חמש לאותו חלון בלבד. הספירות מתייחסות לאוספים ולמסננים של כל קבלה, לא לכל פרסומי הגוף או לתוכן המלא; אין שינוי בחיתוך או בספירת הבוקר."
+      ]
     },
     "historical_verified_checkpoints": [
       {
@@ -790,1294 +2512,286 @@
         "eligible_registered_sources": 112,
         "sources": [],
         "absence_is_not_zero": true
+      },
+      {
+        "checked_at": "2026-12-17T09:43:36.824Z",
+        "source_detail_checked_at": "2026-12-17T09:43:24.594Z",
+        "status": "PARTIAL_EXACT_WINDOW_RECEIPTS_NOT_ALL_SOURCES",
+        "date": "2026-12-16",
+        "window_start": "2026-12-15T22:00:00.000Z",
+        "window_end_exclusive": "2026-12-16T22:00:00.000Z",
+        "exact_complete_receipts": 7,
+        "eligible_registered_sources": 112,
+        "complete_by_origin": {
+          "manualAudit": 0,
+          "scheduledDot": 7
+        },
+        "uncontested_unique_receipts": 7,
+        "updated_at_field_filters_are_not_activity_or_filing_dates": true,
+        "absence_is_not_zero": true,
+        "source_details_matching_window_in_latest_view": 5,
+        "aggregate_receipts_without_same_window_detail_in_latest_view": 2,
+        "sources": [
+          {
+            "source_id": "media-geektime",
+            "checked_at": "2026-12-17T05:12:40.000Z",
+            "method": "PUBLISHER_ARCHIVE",
+            "origin": "SCHEDULED_DOT",
+            "evidence_url": "https://www.geektime.co.il/wp-json/wp/v2/posts?after=2026-12-15T23%3A59%3A59&before=2026-12-17T00%3A00%3A00&per_page=100&orderby=date&order=asc&_fields=id%2Cdate%2Cdate_gmt%2Clink%2Ctitle&page=1",
+            "window_start": "2026-12-15T22:00:00.000Z",
+            "window_end": "2026-12-16T22:00:00.000Z",
+            "expected_records": 9,
+            "observed_records": 9
+          },
+          {
+            "source_id": "professional-builders",
+            "checked_at": "2026-12-17T05:12:40.000Z",
+            "method": "PUBLISHER_ARCHIVE",
+            "origin": "SCHEDULED_DOT",
+            "evidence_url": "https://www.acb.org.il/wp-json/wp/v2/new?after=2026-12-15T23%3A59%3A59&before=2026-12-17T00%3A00%3A00&per_page=100&orderby=date&order=asc&_fields=id%2Cdate%2Cdate_gmt%2Clink%2Ctitle&page=1",
+            "window_start": "2026-12-15T22:00:00.000Z",
+            "window_end": "2026-12-16T22:00:00.000Z",
+            "expected_records": 2,
+            "observed_records": 2
+          },
+          {
+            "source_id": "finance",
+            "checked_at": "2026-12-17T05:12:40.000Z",
+            "method": "OFFICIAL_DATASET",
+            "origin": "SCHEDULED_DOT",
+            "evidence_url": "https://www.gov.il/he/collectors/news?officeId=f41159c1-7867-41c3-bc0a-cbfe0da1bb1a&FromDate=2026-12-16&ToDate=2026-12-17",
+            "window_start": "2026-12-15T22:00:00.000Z",
+            "window_end": "2026-12-16T22:00:00.000Z",
+            "expected_records": 3,
+            "observed_records": 3
+          },
+          {
+            "source_id": "economy",
+            "checked_at": "2026-12-17T05:12:40.000Z",
+            "method": "OFFICIAL_DATASET",
+            "origin": "SCHEDULED_DOT",
+            "evidence_url": "https://www.gov.il/he/collectors/news?officeId=ba3bf87e-6a99-4e24-ae89-2815a450881e&FromDate=2026-12-16&ToDate=2026-12-17",
+            "window_start": "2026-12-15T22:00:00.000Z",
+            "window_end": "2026-12-16T22:00:00.000Z",
+            "expected_records": 1,
+            "observed_records": 1
+          },
+          {
+            "source_id": "taxes",
+            "checked_at": "2026-12-17T05:12:40.000Z",
+            "method": "OFFICIAL_DATASET",
+            "origin": "SCHEDULED_DOT",
+            "evidence_url": "https://www.gov.il/he/collectors/news?officeId=c0d8ba69-e309-4fe5-801f-855971774a90&FromDate=2026-12-16&ToDate=2026-12-17",
+            "window_start": "2026-12-15T22:00:00.000Z",
+            "window_end": "2026-12-16T22:00:00.000Z",
+            "expected_records": 4,
+            "observed_records": 4
+          }
+        ],
+        "scope_note": "אימות מצטבר של שבע קבלות לחלון הסגור. תצוגת הקבלה האחרונה לכל מקור הציגה חמש לאותו חלון בלבד. הספירות מתייחסות לאוספים ולמסננים של כל קבלה, לא לכל פרסומי הגוף או לתוכן המלא; אין שינוי בחיתוך או בספירת הבוקר."
       }
     ],
-    "rolling_public_latest_readback": {
-      "checked_at": "2026-12-17T05:13:25.653Z",
-      "scope": "ROLLING_24H_NOT_CLOSED_DAY",
-      "complete": 20,
-      "partial": 48,
-      "blocked": 4,
-      "unchecked": 40,
-      "sources": [
-        {
-          "source_id": "media-bizportal",
-          "label": "Bizportal",
-          "status": "partial",
-          "checked_at": "2026-12-16T18:19:24.941Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 6
-        },
-        {
-          "source_id": "gov-role-business-employment",
-          "label": "Business and Employment Division",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "fatf",
-          "label": "FATF — מדינות בסיכון ומעקב מוגבר",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "media-geektime",
-          "label": "Geektime — טכנולוגיה והייטק",
-          "status": "complete",
-          "checked_at": "2026-12-16T07:11:37.681Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "PUBLISHER_ARCHIVE",
-          "expected_records": 10,
-          "observed_records": 10
-        },
-        {
-          "source_id": "gov-action-items",
-          "label": "Government action items 2023",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "gov-decisions-dynamic",
-          "label": "Government decisions dynamic collector",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "knesset-bills",
-          "label": "KNS_Bill",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:31:56.300Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 210,
-          "observed_records": 210
-        },
-        {
-          "source_id": "knesset-committee-agenda",
-          "label": "KNS_CmtSessionItem",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:55:16.725Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 7,
-          "observed_records": 7
-        },
-        {
-          "source_id": "knesset-bill-documents",
-          "label": "KNS_DocumentBill",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:31:56.300Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 418,
-          "observed_records": 418
-        },
-        {
-          "source_id": "knesset-committee-documents",
-          "label": "KNS_DocumentCommitteeSession",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:31:56.300Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 4,
-          "observed_records": 4
-        },
-        {
-          "source_id": "knesset-people",
-          "label": "KNS_Person",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:35:03.893Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 1,
-          "observed_records": 1
-        },
-        {
-          "source_id": "knesset-committee-sessions",
-          "label": "KNS_Person/KNS_CommitteeSession",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:55:16.725Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 7,
-          "observed_records": 7
-        },
-        {
-          "source_id": "knesset-roles",
-          "label": "KNS_PersonToPosition",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:35:03.893Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 30,
-          "observed_records": 30
-        },
-        {
-          "source_id": "knesset-plenum-items",
-          "label": "KNS_PlmSessionItem",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:35:03.893Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 367,
-          "observed_records": 367
-        },
-        {
-          "source_id": "knesset-positions",
-          "label": "KNS_Position",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:35:03.893Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 0,
-          "observed_records": 0
-        },
-        {
-          "source_id": "gov-role-economy-dg",
-          "label": "Ministry of Economy DG",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "gov-role-finance",
-          "label": "Ministry of Finance",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "media-n12",
-          "label": "N12",
-          "status": "partial",
-          "checked_at": "2026-12-16T06:20:50.921Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 133
-        },
-        {
-          "source_id": "media-port2port",
-          "label": "PORT2PORT — תובלה, שילוח ונמלים",
-          "status": "partial",
-          "checked_at": "2026-12-17T02:12:13.658Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 8
-        },
-        {
-          "source_id": "media-passportnews",
-          "label": "PassportNews",
-          "status": "partial",
-          "checked_at": "2026-12-17T02:12:13.658Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 13
-        },
-        {
-          "source_id": "gov-role-population-dg",
-          "label": "Population Authority DG",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "media-techtime",
-          "label": "Techtime — אלקטרוניקה והייטק",
-          "status": "blocked",
-          "checked_at": "2026-12-16T12:50:13.591Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "PUBLISHER_FEED",
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "media-marker",
-          "label": "TheMarker",
-          "status": "partial",
-          "checked_at": "2026-12-16T12:50:19.092Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "PUBLISHER_FEED",
-          "expected_records": null,
-          "observed_records": 47
-        },
-        {
-          "source_id": "media-ice",
-          "label": "ice",
-          "status": "partial",
-          "checked_at": "2026-12-16T18:19:24.941Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 4
-        },
-        {
-          "source_id": "media-mynet",
-          "label": "mynet — רשת חדשות מקומיות",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "media-ynet",
-          "label": "ynet",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "wages",
-          "label": "אגף שכר והסכמי עבודה",
-          "status": "partial",
-          "checked_at": "2026-12-16T18:19:24.941Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "professional-chamber",
-          "label": "איגוד לשכות המסחר",
-          "status": "partial",
-          "checked_at": "2026-12-16T18:19:24.941Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "tazkirim",
-          "label": "אתר החקיקה הממשלתי — תזכירים והערות ציבור",
-          "status": "partial",
-          "checked_at": "2026-12-16T18:19:24.941Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "parties",
-          "label": "אתרי מפלגות, מצעים ותכניות כלכליות",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "boi",
-          "label": "בנק ישראל — נתונים, מחקר ופיקוח",
-          "status": "partial",
-          "checked_at": "2026-12-17T01:15:33.685Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PUBLISHER_ARCHIVE",
-          "expected_records": null,
-          "observed_records": 13
-        },
-        {
-          "source_id": "media-globes",
-          "label": "גלובס",
-          "status": "partial",
-          "checked_at": "2026-12-16T06:20:54.932Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 15
-        },
-        {
-          "source_id": "media-haaretz",
-          "label": "הארץ",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "media",
-          "label": "הודעות לעיתונות, תקשורת ורשתות מקבלי החלטות",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "gov-policies",
-          "label": "החלטות ומדיניות ממשלה",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "government-decisions",
-          "label": "החלטות ממשלה וסדרי יום",
-          "status": "partial",
-          "checked_at": "2026-12-17T01:15:33.685Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "accountant-general",
-          "label": "החשב הכללי",
-          "status": "partial",
-          "checked_at": "2026-12-17T01:15:33.685Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 3
-        },
-        {
-          "source_id": "knesset",
-          "label": "הכנסת",
-          "status": "partial",
-          "checked_at": "2026-12-16T08:54:34.567Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 0
-        },
-        {
-          "source_id": "knesset-odata-bills",
-          "label": "הכנסת — הצעות חוק והליכי חקיקה",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:51:28.934Z",
-          "window_start": "2026-12-15T22:00:00.000Z",
-          "window_end": "2026-12-16T08:45:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 2,
-          "observed_records": 2
-        },
-        {
-          "source_id": "knesset-odata-committees",
-          "label": "הכנסת — ועדות, ישיבות ופרוטוקולים",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:51:28.934Z",
-          "window_start": "2026-12-15T22:00:00.000Z",
-          "window_end": "2026-12-16T08:45:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 2,
-          "observed_records": 2
-        },
-        {
-          "source_id": "knesset-odata-plenum",
-          "label": "הכנסת — ישיבות המליאה",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:31:56.300Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 1,
-          "observed_records": 1
-        },
-        {
-          "source_id": "knesset-odata-sessions",
-          "label": "הכנסת — ישיבות ועדה ולוחות דיונים",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:44:46.748Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 4,
-          "observed_records": 4
-        },
-        {
-          "source_id": "knesset-odata-people",
-          "label": "הכנסת — מאגר חברי הכנסת ובעלי תפקידים",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:44:46.748Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 30,
-          "observed_records": 30
-        },
-        {
-          "source_id": "knesset-data",
-          "label": "הכנסת — מאגרי מידע, סדרי יום, פרוטוקולים והצבעות",
-          "status": "partial",
-          "checked_at": "2026-12-16T08:55:07.877Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 2,
-          "observed_records": 2
-        },
-        {
-          "source_id": "cbs",
-          "label": "הלשכה המרכזית לסטטיסטיקה",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "national-economic-council",
-          "label": "המועצה הלאומית לכלכלה",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:01:51.952Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "environment",
-          "label": "המשרד להגנת הסביבה",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:01:51.952Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 4
-        },
-        {
-          "source_id": "knesset-roll-call",
-          "label": "הצבעות אישיות במליאה",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:43:25.975Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 4962,
-          "observed_records": 4962
-        },
-        {
-          "source_id": "knesset-agenda-motions",
-          "label": "הצעות לסדר היום",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:31:56.300Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 0,
-          "observed_records": 0
-        },
-        {
-          "source_id": "consumer",
-          "label": "הרשות להגנת הצרכן ולסחר הוגן",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:01:51.952Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 3
-        },
-        {
-          "source_id": "professional-small-industry",
-          "label": "התאחדות המלאכה והתעשייה בישראל",
-          "status": "partial",
-          "checked_at": "2026-12-16T12:50:34.542Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "PUBLISHER_ARCHIVE",
-          "expected_records": null,
-          "observed_records": 0
-        },
-        {
-          "source_id": "professional-builders",
-          "label": "התאחדות הקבלנים בוני הארץ",
-          "status": "complete",
-          "checked_at": "2026-12-16T07:11:46.355Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "PUBLISHER_ARCHIVE",
-          "expected_records": 1,
-          "observed_records": 1
-        },
-        {
-          "source_id": "professional-industry",
-          "label": "התאחדות התעשיינים בישראל",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:01:51.952Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 10
-        },
-        {
-          "source_id": "media-walla",
-          "label": "וואלה",
-          "status": "partial",
-          "checked_at": "2026-12-16T06:20:54.932Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 30
-        },
-        {
-          "source_id": "knesset-committees",
-          "label": "ועדות הכנסת",
-          "status": "partial",
-          "checked_at": "2026-12-16T08:54:34.567Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "media-13",
-          "label": "חדשות 13",
-          "status": "partial",
-          "checked_at": "2026-12-17T02:12:13.658Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 12
-        },
-        {
-          "source_id": "knesset-x",
-          "label": "חשבון הכנסת ב־X",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "knesset-bill-initiators",
-          "label": "יוזמי הצעות חוק בכנסת",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:31:56.300Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 15,
-          "observed_records": 15
-        },
-        {
-          "source_id": "government-legal-advice",
-          "label": "ייעוץ וחקיקה",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:54:36.379Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "media-israelhayom",
-          "label": "ישראל היום",
-          "status": "partial",
-          "checked_at": "2026-12-17T02:12:13.658Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 20
-        },
-        {
-          "source_id": "media-kan",
-          "label": "כאן חדשות",
-          "status": "partial",
-          "checked_at": "2026-12-16T06:20:39.038Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 97
-        },
-        {
-          "source_id": "knesset-vote-index",
-          "label": "כותרות הצבעה במליאת הכנסת",
-          "status": "complete",
-          "checked_at": "2026-12-16T12:52:03.342Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 51,
-          "observed_records": 51
-        },
-        {
-          "source_id": "media-calcalist",
-          "label": "כלכליסט",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "knesset-enacted-laws",
-          "label": "מאגר החוקים של הכנסת",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:35:03.893Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 0,
-          "observed_records": 0
-        },
-        {
-          "source_id": "knesset-legislation",
-          "label": "מאגר החקיקה הלאומי",
-          "status": "partial",
-          "checked_at": "2026-12-16T08:54:34.567Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "national-legislation",
-          "label": "מאגר החקיקה הלאומי ורשומות",
-          "status": "partial",
-          "checked_at": "2026-12-17T01:15:33.685Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "maya",
-          "label": "מאיה — דיווחי חברות",
-          "status": "blocked",
-          "checked_at": "2026-12-16T12:50:08.630Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "TRANSPORT",
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "state-comptroller",
-          "label": "מבקר המדינה ונציב תלונות הציבור",
-          "status": "partial",
-          "checked_at": "2026-12-17T01:15:33.685Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 12
-        },
-        {
-          "source_id": "gov-directory",
-          "label": "מדריך משרדי הממשלה ויחידות הסמך",
-          "status": "partial",
-          "checked_at": "2026-12-17T02:12:13.658Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 30
-        },
-        {
-          "source_id": "procurement",
-          "label": "מינהל הרכש הממשלתי — מכרזים והתקשרויות",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "planning",
-          "label": "מינהל התכנון",
-          "status": "partial",
-          "checked_at": "2026-12-16T19:22:18.359Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "foreign-trade",
-          "label": "מינהל סחר חוץ",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:01:51.952Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "standards",
-          "label": "מינהל תקינה",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:54:36.379Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 0
-        },
-        {
-          "source_id": "research",
-          "label": "מכוני מחקר כלכליים ומדיניות ציבורית",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "gov-instagram",
-          "label": "ממשלת ישראל ב־Instagram",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "media-maariv",
-          "label": "מעריב",
-          "status": "blocked",
-          "checked_at": "2026-12-16T13:21:02.525Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "TRANSPORT",
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "budget",
-          "label": "מפתח התקציב ומאגרי תקציב המדינה",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "finance",
-          "label": "משרד האוצר",
-          "status": "partial",
-          "checked_at": "2026-12-16T12:50:24.395Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 1,
-          "observed_records": 1
-        },
-        {
-          "source_id": "finance-facebook",
-          "label": "משרד האוצר ב־Facebook",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "energy",
-          "label": "משרד האנרגיה והתשתיות",
-          "status": "blocked",
-          "checked_at": "2026-12-17T00:54:36.379Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 0
-        },
-        {
-          "source_id": "health",
-          "label": "משרד הבריאות",
-          "status": "partial",
-          "checked_at": "2026-12-16T19:22:18.359Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "agriculture",
-          "label": "משרד החקלאות וביטחון המזון",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "economy-facebook",
-          "label": "משרד הכלכלה ב־Facebook",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "economy",
-          "label": "משרד הכלכלה והתעשייה",
-          "status": "partial",
-          "checked_at": "2026-12-16T08:17:15.982Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": null,
-          "observed_records": 0
-        },
-        {
-          "source_id": "justice",
-          "label": "משרד המשפטים",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "labor",
-          "label": "משרד העבודה",
-          "status": "partial",
-          "checked_at": "2026-12-16T13:21:02.525Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "interior",
-          "label": "משרד הפנים",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "transport",
-          "label": "משרד התחבורה",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "tourism",
-          "label": "משרד התיירות",
-          "status": "partial",
-          "checked_at": "2026-12-16T19:22:18.359Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "communications",
-          "label": "משרד התקשורת",
-          "status": "partial",
-          "checked_at": "2026-12-16T13:21:02.525Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "government-offices",
-          "label": "משרדי ממשלה ורשויות — נהלים, חוזרים וקולות קוראים",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "appointments",
-          "label": "נציבות שירות המדינה — מינויים וכהונות",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "chamber-official-staff-directory-2026-09",
-          "label": "ספר עובדי לשכת המסחר",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "knesset-facebook",
-          "label": "עמוד הכנסת ב־Facebook",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "media-c14",
-          "label": "ערוץ 14",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "media-inn7",
-          "label": "ערוץ 7",
-          "status": "partial",
-          "checked_at": "2026-12-16T06:20:39.038Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 10
-        },
-        {
-          "source_id": "knesset-youtube",
-          "label": "ערוץ הכנסת ב־YouTube",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "gov-youtube",
-          "label": "ערוץ ממשלת ישראל ב־YouTube",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "gov-publications",
-          "label": "פרסומים ממשלתיים",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "pm-facebook",
-          "label": "ראש הממשלה ב־Facebook",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "pm-x",
-          "label": "ראש הממשלה ב־X",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "official-publications",
-          "label": "רשומות ופרסומים רשמיים",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "piba",
-          "label": "רשות האוכלוסין וההגירה",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:54:36.379Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "regulation",
-          "label": "רשות האסדרה",
-          "status": "partial",
-          "checked_at": "2026-12-17T00:54:36.379Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "innovation",
-          "label": "רשות החדשנות",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "taxes",
-          "label": "רשות המסים — נהלים, נתונים ועדכונים",
-          "status": "partial",
-          "checked_at": "2026-12-16T08:17:30.471Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 2,
-          "observed_records": 2
-        },
-        {
-          "source_id": "competition",
-          "label": "רשות התחרות",
-          "status": "partial",
-          "checked_at": "2026-12-16T13:21:02.525Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "land",
-          "label": "רשות מקרקעי ישראל",
-          "status": "partial",
-          "checked_at": "2026-12-16T19:22:18.359Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 2
-        },
-        {
-          "source_id": "securities",
-          "label": "רשות ניירות ערך",
-          "status": "partial",
-          "checked_at": "2026-12-16T19:22:18.359Z",
-          "window_start": null,
-          "window_end": null,
-          "method": "PAGE_SAMPLE",
-          "expected_records": null,
-          "observed_records": 1
-        },
-        {
-          "source_id": "panama-canal-authority",
-          "label": "רשות תעלת פנמה — מידע תפעולי ומערכת הזמנות",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "party-registry",
-          "label": "רשם המפלגות — מאגר המפלגות הרשומות",
-          "status": "unchecked",
-          "checked_at": null,
-          "window_start": null,
-          "window_end": null,
-          "method": null,
-          "expected_records": null,
-          "observed_records": null
-        },
-        {
-          "source_id": "knesset-queries",
-          "label": "שאילתות הכנסת",
-          "status": "complete",
-          "checked_at": "2026-12-16T08:31:56.300Z",
-          "window_start": "2026-12-14T22:00:00.000Z",
-          "window_end": "2026-12-15T22:00:00.000Z",
-          "method": "OFFICIAL_DATASET",
-          "expected_records": 0,
-          "observed_records": 0
-        }
-      ]
+    "post_handoff_verified_checkpoint": {
+      "checked_at": "2026-12-18T05:10:40.324Z",
+      "source_detail_checked_at": "2026-12-18T05:10:38.508Z",
+      "status": "PARTIAL_EXACT_WINDOW_RECEIPTS_NOT_ALL_SOURCES",
+      "date": "2026-12-17",
+      "window_start": "2026-12-16T22:00:00.000Z",
+      "window_end_exclusive": "2026-12-17T22:00:00.000Z",
+      "exact_complete_receipts": 0,
+      "eligible_registered_sources": 112,
+      "complete_by_origin": {
+        "manualAudit": 0,
+        "scheduledDot": 0
+      },
+      "uncontested_unique_receipts": 0,
+      "updated_at_field_filters_are_not_activity_or_filing_dates": true,
+      "absence_is_not_zero": true,
+      "source_details_matching_window_in_latest_view": 0,
+      "aggregate_receipts_without_same_window_detail_in_latest_view": 0,
+      "sources": [],
+      "scope_note": "לא נמצאו קבלות שמורות המכסות את חלון היום כולו. אימותי תוכן ציבוריים אינם קבלת כיסוי. אין ייחוס להרצה אוטומטית."
     }
   },
-  "new_post_report_events": [
-    {
-      "event_id": "knesset:26:bill:2245767:third-reading-reported:2026-12-17",
-      "activity_day": "2026-12-17",
-      "status": "MEDIA_ATTRIBUTED_PENDING_OFFICIAL_ROLL_CALL_AND_GAZETTE",
-      "url": "https://www.mako.co.il/news-politics/2026_q4/Article-4ad49d8fa9082a1034.htm",
-      "parallel_sources": [
-        {
-          "url": "https://www.ynet.co.il/news/article/sj8f9cxbme"
-        },
-        {
-          "url": "https://www.news1.co.il/Archive/001-D-527919-00.html"
-        }
-      ],
-      "summary": "דיווחים בלילה 17.12 מציינים אישור בקריאה שנייה ושלישית, 58 בעד מול 42 נגד; מקור משני נוסף חולק על סיווג ה־42. ללא תוצאה רשמית, תחולה, הצבעה אישית או ייחוס ליוזמות אחרות. לא נספר בפעילות 16.12."
-    }
-  ],
+  "new_post_report_events": [],
   "late_discoveries_from_previous_day": [
     {
-      "event_id": "piba:publication:dovrot1612-26",
-      "activity_day": "2026-12-16",
+      "term": 26,
+      "docket": "פ/48/26",
+      "printed_number": "כ/1214",
+      "status": "THIRD_READING_ACCEPTED_GAZETTE_INDEX_HISTORICAL_CONTEXT",
       "source_day_jerusalem": "2026-12-16",
-      "event_at": null,
-      "published_at": null,
-      "url": "https://www.gov.il/he/pages/dovrot1612-26",
-      "status": "OFFICIAL_PUBLIC_NOTICE_INDEXED_TEXT",
-      "kind": "EMPLOYER_GUIDANCE_PUBLICATION",
-      "display_heading": "רשות האוכלוסין פרסמה עדכון על הדרכה בנושא פיקדונות לעובדים זרים",
-      "summary": "לפי ההודעה הרשמית, הרשות קיימה הדרכת המשך למעסיקים במסחר, בשירותים ובמסעדנות על הפקדת פיקדונות לעובדים זרים. יום הפרסום אומת, לא מועד ההדרכה המדויק. אין בהודעה שינוי בחובה, במכסה או במועד הגשה.",
-      "evidence_scope": "PUBLIC_INDEXED_TEXT_NOT_FULL_DOCUMENT"
+      "url": "https://www.gov.il/he/Departments/DynamicCollectors/gazette-official?FolderType=1&limit=10&skip=0",
+      "summary": "ביטול חוק היועמ״ש, בנפרד מביטול חוק השידורים. V4 סטטוס118, הצבעה 46914 קריאה שלישית ב־15.12, רשומות 3582 עמ׳6 מ־16.12 לפי אינדקס משרד המשפטים; שדות פרסום V4 ריקים וגוף הרשומות לא אומת. תגלית מאוחרת, לא הצבעה חדשה ב־17.12.",
+      "bill_id": 2245597,
+      "committee_id": 4298,
+      "status_id": 118,
+      "event_at": "2026-12-15T04:50:00+02:00",
+      "last_updated_at": "2026-12-17T15:49:59+02:00",
+      "vote_id": 46914,
+      "gazette_number": 3582,
+      "gazette_page": 6,
+      "publication_date": "2026-12-16",
+      "parallel_sources": [
+        {
+          "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24filter=Id%20eq%202245597"
+        },
+        {
+          "url": "https://fs.knesset.gov.il/26/law/26_ls2_16774719.pdf#page=2"
+        }
+      ],
+      "late_discovery": true
     }
   ],
   "historical_delta": {
     "status": "NO_NEW_COMPREHENSIVE_SNAPSHOT",
     "baseline_activity": {
-      "start": "2026-12-15T00:00:00+02:00",
-      "end_exclusive": "2026-12-16T00:00:00+02:00"
+      "start": "2026-12-16T00:00:00+02:00",
+      "end_exclusive": "2026-12-17T00:00:00+02:00"
     },
     "prior_handoff": {
-      "blob": "d0495de2ae63261f33b1b76bc3d614439af3b937",
-      "report_date": "2026-12-16"
+      "blob": "92afdbc0d9ca1cb941438d14a9d8b96a7a75d1c5",
+      "report_date": "2026-12-17"
     },
     "absence_is_not_zero": true
+  },
+  "parliamentary_questions": {
+    "status": "OFFICIAL_ENDPOINT_EMPTY_NO_ACTIVITY_ABSENCE_PROOF",
+    "verified_new_records": [],
+    "zero_claimed": false
+  },
+  "motions_for_agenda": {
+    "status": "OFFICIAL_ENDPOINT_EMPTY_NO_ACTIVITY_ABSENCE_PROOF",
+    "verified_new_records": [],
+    "zero_claimed": false
+  },
+  "agenda_motions": {
+    "status": "OFFICIAL_ENDPOINT_EMPTY_NO_ACTIVITY_ABSENCE_PROOF",
+    "verified_new_records": [],
+    "zero_claimed": false
+  },
+  "caucuses": {
+    "status": "NOT_VERIFIED_FOR_WINDOW",
+    "verified_new_records": [],
+    "zero_claimed": false
+  },
+  "plenum": {
+    "status": "PARTIAL_OFFICIAL_TYPED_SESSION_AND_SECONDARY_TRANSCRIPT",
+    "verified_new_records": [
+      {
+        "session_id": 2248053,
+        "source_day_jerusalem": "2026-12-17",
+        "source_type": "SECONDARY_PROTOCOL_MIRROR",
+        "url": "https://goinfo.co.il/knesset/protocols/knesset/plenum-2248053.html",
+        "summary": "ישיבת K26 מספר 17, מזהה רשמי 2248053; מקור משני מתעד 58–42 בקריאה שלישית. מאגר הישיבה מציג 16.12 11:00 עד 17.12 01:30, שעת סיום בפועל לא אומתה. הצהרות אמונים נאור שירי, ניסן זאבי, ולדימיר בליאק נכללו בפריטי מליאה רשמיים 2248199,2248264,2248265 (שורות 169937–169939). תמליל משני מתעד ביצוע; מקור גוף פרוטוקול 17084344 לא נפתח.",
+        "official_session_id": 2248053,
+        "official_session_number": 17,
+        "official_document_id": 17084344,
+        "session_item_ids": [
+          169942,
+          169943
+        ],
+        "official_vote_rows": 0,
+        "official_vote_rows_note": "פער במאגר, לא היעדר הצבעה",
+        "parallel_sources": [
+          {
+            "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlenumSession?%24filter=Id%20eq%202248053"
+          },
+          {
+            "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlmSessionItem?%24filter=PlenumSessionID%20eq%202248053"
+          }
+        ]
+      }
+    ],
+    "zero_claimed": false
+  },
+  "dossier_delta": {
+    "status": "PARTIAL_OFFICIAL_PUBLIC_EVIDENCE_NOT_SITE_READBACK",
+    "verified_new_records": [],
+    "zero_claimed": false
+  },
+  "verified_public_context_not_coverage": {
+    "earlier_public_material": [
+      {
+        "source_day_jerusalem": null,
+        "url": "https://www.gov.il/BlobFolder/policy/decindustry161226/he/industry161226.pdf#page=4",
+        "summary": "החלטת תעשייה מ־8.12; הנתיב נושא 16.12 אך תאריך פרסום לא אומת. הבאה פרטית לקבוצה ד׳ עד 31.3.27; הקצאה בילטרלית בלבד להיתרים חדשים/ביטול בשל אי מימוש בכפוף לבדיקת הרשות. לא חידוש היתרים קיימים, לא ענפי המסחר והשירותים."
+      },
+      {
+        "source_day_jerusalem": "2026-12-14",
+        "url": "https://www.gov.il/he/pages/waste-sector-regulating-recommendations-report",
+        "summary": "המלצות משק פסולת, עודכן 15.12; הצעה להסדרה, לא דין או תעריף בתוקף."
+      },
+      {
+        "source_day_jerusalem": "2026-12-16",
+        "url": "https://www.gov.il/he/pages/molsa-news-16122026",
+        "summary": "הכרזת השרה על בחירת אורית קוטב וגיל ריבוש, לא מינוי ממשלה או כניסה לתפקיד."
+      },
+      {
+        "source_day_jerusalem": "2026-12-13",
+        "bill_id": 2245641,
+        "docket": "פ/102/26",
+        "printed_number": "כ/1215",
+        "status_id": 118,
+        "display_heading": "ביטול תיקון 105 לחוק בתי המשפט",
+        "url": "https://www.gov.il/he/Departments/DynamicCollectors/gazette-official?FolderType=1&limit=10&skip=0",
+        "summary": "רשומות 3581 עמ׳4 לפי אינדקס ממשלתי; מסמך הכנסת 17014904 מקושר אך הגוף לא נפתח.  לא אירוע חדש ב־17.12 ולא הוכחת תחולה.",
+        "parallel_sources": [
+          {
+            "url": "https://fs.knesset.gov.il/26/law/26_lsr_17014904.pdf"
+          }
+        ]
+      },
+      {
+        "source_day_jerusalem": "2026-12-13",
+        "bill_id": 2245672,
+        "docket": "פ/59/26",
+        "printed_number": "כ/1215",
+        "status_id": 118,
+        "display_heading": "ביטול תיקון 4 לחוק יסוד השפיטה",
+        "url": "https://www.gov.il/he/Departments/DynamicCollectors/gazette-official?FolderType=1&limit=10&skip=0",
+        "summary": "רשומות 3580 עמ׳2 לפי אינדקס ממשלתי; מסמך הכנסת 17014982 מקושר אך הגוף לא נפתח. שדה V4 מציין 3581 בניגוד למפתח הרשומות; שומרים סתירה, אין הכרעת גוף המסמך. לא אירוע חדש ב־17.12 ולא הוכחת תחולה.",
+        "parallel_sources": [
+          {
+            "url": "https://fs.knesset.gov.il/26/law/26_lsr_17014982.pdf"
+          }
+        ]
+      },
+      {
+        "person_id": 30672,
+        "position_id": 41,
+        "position_row_id": 34598,
+        "committee_id": 4290,
+        "role": "יו״ר ועדת הכספים הזמנית",
+        "start_date": "2026-12-15",
+        "current": true,
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$count=true&$filter=KnessetNum%20eq%2026%20and%20PositionID%20eq%2041%20and%20(PersonID%20eq%2030672%20or%20CommitteeID%20eq%204293)",
+        "summary": "כהונה רשמית במאגר הכנסת; תאריך מערכת, לא שעת בחירה; לא אירוע חדש ב־17.12 ולא אימות אתר."
+      },
+      {
+        "person_id": 30691,
+        "position_id": 41,
+        "position_row_id": 34601,
+        "committee_id": 4289,
+        "role": "יו״ר ועדת חוץ וביטחון הזמנית",
+        "start_date": "2026-12-15",
+        "current": true,
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$count=true&$filter=PersonID%20eq%2030691%20and%20KnessetNum%20eq%2026",
+        "summary": "כהונה רשמית במאגר הכנסת; תאריך מערכת, לא שעת בחירה; לא אירוע חדש ב־17.12 ולא אימות אתר."
+      },
+      {
+        "person_id": 30102,
+        "position_id": 41,
+        "position_row_id": 34477,
+        "committee_id": 4293,
+        "role": "יו״ר הוועדה המיוחדת לביטול חוק השידורים",
+        "start_date": "2026-11-23",
+        "finish_date": "2026-12-10",
+        "current": false,
+        "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$count=true&$filter=KnessetNum%20eq%2026%20and%20PositionID%20eq%2041%20and%20(PersonID%20eq%2030672%20or%20CommitteeID%20eq%204293)",
+        "summary": "כהונה רשמית במאגר הכנסת; תאריך מערכת, לא שעת בחירה; לא אירוע חדש ב־17.12 ולא אימות אתר."
+      }
+    ]
   },
   "historical_state": {
     "encoding": "rows=[numeric record id, status ID or null, semantic SHA256 prefix (96 bits)]",
