@@ -17,11 +17,23 @@
     "forward_committee_calendar": {
       "start": "2026-12-18",
       "end_inclusive": "2026-12-31",
-      "status": "CURRENT_14_DAY_CALENDAR_NOT_VERIFIED"
+      "status": "OFFICIAL_V3_V4_TYPED_SCHEDULE_SNAPSHOT_PARTIAL",
+      "verified_at": "2026-12-18T08:47:38.476612+00:00",
+      "scope_note": "6 רשומות רשומות בטווח 18–31.12 לפי חיתוך שני חלונות מאגר רשמיים; אין הסקה של היעדר דיונים במאגר חלקי, תכניות/נושאי דיון ומועדים עשויים להשתנות."
     },
     "finalized_at": "2026-12-18T05:10:40.324Z",
     "stage_prepared": true,
-    "stage_reconstruction": "PUBLIC_STAGE_FALLBACK_PLUS_PRIOR_HISTORY"
+    "stage_reconstruction": "PUBLIC_STAGE_FALLBACK_PLUS_PRIOR_HISTORY",
+    "supplement": {
+      "prepared_at": "2026-12-18T09:13:55.946Z",
+      "activity_day": "2026-12-17",
+      "phase": "11:00 verified addendum",
+      "original_window_preserved": true,
+      "added_media": 10,
+      "added_government_regulation": 1,
+      "added_international_trade": 3,
+      "coverage_complete": false
+    }
   },
   "baseline": {
     "prior_handoff_activity": {
@@ -375,6 +387,163 @@
             "url": "https://transmitsecurity.com/blog/you-cant-defend-against-agents-you-dont-understand"
           }
         ]
+      },
+      {
+        "source_id": "professional-builders",
+        "url": "https://www.acb.org.il/new/real_estate2026/",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T10:09:12+02:00",
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "בכירי ההתאחדות בכנס עיר הנדל״ן באילת",
+        "summary": "נשיא התאחדות הקבלנים רוני בריק טען בכנס כי 1,600 חברות בנייה קרסו בשנתיים האחרונות וקרא להקמת קבינט דיור ותשתיות מחדש. טענה ענפית מיוחסת, לא נתון ממשלתי או החלטה.",
+        "evidence_class": "PUBLIC_PROFESSIONAL_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 10:09",
+        "parallel_sources": [],
+        "late_discovery": true
+      },
+      {
+        "source_id": "professional-builders",
+        "url": "https://www.acb.org.il/events/metro_event/",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T13:04:17+02:00",
+        "updated_at": null,
+        "event_at": "2027-02-21T09:00:00+02:00",
+        "display_heading": "כנס היערכות המשק לפרויקט המטרו",
+        "summary": "נת״ע, התאחדות הקבלנים והתאחדות התעשיינים מזמינות קבלני משנה וחברות תעשייה לכנס מתוכנן ב־21.2.27 09:00–14:00, מקום טרם פורסם; היערכות לביקושים בפרויקט, לא מכרז או זכייה.",
+        "evidence_class": "PUBLIC_PROFESSIONAL_ORIGINAL_INVITATION",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 13:04",
+        "parallel_sources": [],
+        "event_status": "PLANNED",
+        "late_discovery": true
+      },
+      {
+        "source_id": "professional-builders",
+        "url": "https://www.acb.org.il/events/tavniot/",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T12:58:01+02:00",
+        "updated_at": null,
+        "event_at": "2026-12-29T12:00:00+02:00",
+        "display_heading": "מפגש מקצועי לימודי בנושא תבניות מתועשות",
+        "summary": "מפגש מתוכנן לקבלנים ג׳1 וג׳2 ב־29.12 12:00–15:30 בפארק תעשיות מבוא כרמל; לא חובה או שינוי רגולטורי.",
+        "evidence_class": "PUBLIC_PROFESSIONAL_ORIGINAL_INVITATION",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 12:58",
+        "parallel_sources": [],
+        "event_status": "PLANNED",
+        "late_discovery": true
+      },
+      {
+        "source_id": "media-port2port",
+        "url": "https://www.port2port.co.il/article/שרשרת-אספקה/אל-על-משנה-כיוון-״חטיבת-המטענים-הפכה-לתשתית-לאומית-נרכוש-עוד-מטוסים״/",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T13:50:00+02:00",
+        "updated_at": null,
+        "event_at": "2026-11-26",
+        "display_heading": "אל על: כוונה לרכוש מטוסי מטען נוספים",
+        "summary": "לפי ראיון עם רועי כהן, ראש חטיבת המטענים של אל על, החברה מתכוונת לרכוש מטוסי מטען נוספים; מנכ״לית עמית לוגיסטיקה ליאת הדר שרביט קוראת להקמת ועדה לתכנון פעילות מטען וצ׳רטר ברמון וחיפה. כוונה ועמדה, לא הזמנת מטוסים או החלטת משרד.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 13:50",
+        "parallel_sources": [],
+        "late_discovery": true
+      },
+      {
+        "source_id": "media-port2port",
+        "url": "https://www.port2port.co.il/article/הובלה-ימית/נמלים/נמל-אשדוד/בר-דוד-״הפרטת-רכבת-ישראל-או-נמל-אשדוד-לא-יקרה-שלא-ינסו-אותנו״/",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T12:10:00+02:00",
+        "updated_at": null,
+        "event_at": "2026-12-16",
+        "display_heading": "יו״ר ההסתדרות מתנגד להפרטת רכבת ישראל ונמל אשדוד",
+        "summary": "ארנון בר־דוד הביע התנגדות בסמינר ב־16.12, לפי דיווח מ־17.12. אין כאן החלטת ממשלה על הפרטה.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 12:10",
+        "parallel_sources": [],
+        "late_discovery": true
+      },
+      {
+        "source_id": "media-port2port",
+        "url": "https://www.port2port.co.il/article/הובלה-ימית/נמלים/נמל-אשדוד/עמיחי-ברם-מונה-לסמנכ״ל-תפעול-בחברת-נמל-אשדוד/",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T10:37:00+02:00",
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "דיווח על מינוי עמיחי ברם לסמנכ״ל תפעול בנמל אשדוד",
+        "summary": "לפי פורט2פורט עמיחי ברם מונה לסמנכ״ל תפעול בנמל אשדוד. הודעת הנמל הרשמית ומועד תחולה לא אומתו.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 10:37",
+        "parallel_sources": [],
+        "late_discovery": true
+      },
+      {
+        "source_id": "media-n12",
+        "url": "https://www.mako.co.il/news-money/2026_q4/Article-5042175734482a1034.htm",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": null,
+        "updated_at": null,
+        "event_at": "2026-12-18",
+        "display_heading": "דיווח על קמפיין פורום העסקים",
+        "summary": "N12 מדווח על קמפיין מתוכנן ל־18.12 של פורום העסקים נגד הסתה ואלימות כלפי אזרחים ערבים. לא אומתה השקה בפועל או עמדת כל אחד מחברי הפורום. אותו מזהה כתבה מציג בשתי כתובות שעות 16:43 ו־14:43; שעה מדויקת לא הוכרעה.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "ליאור באקאלו",
+        "displayed_timestamp": "2026-12-17 16:43 / 14:43",
+        "parallel_sources": [],
+        "event_status": "PLANNED",
+        "late_discovery": true
+      },
+      {
+        "source_id": "media-n12",
+        "url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T07:00:00+02:00",
+        "updated_at": "2026-12-17T09:34:00+02:00",
+        "event_at": null,
+        "display_heading": "מדד יד2 המבוסס על מחירי מודעות",
+        "summary": "לפי N12 ויד2, בנובמבר ירדו המחירים המבוקשים המתואמים בכל קבוצות גודל הדירות ב־10 מתוך 20 ערים גדולות לעומת אשתקד. זהו מדד מודעות, לא מדד עסקאות רשמי. יום השבוע בגוף הכתבה אינו תואם את תאריך הפרסום שמופיע בראש.",
+        "evidence_class": "PUBLIC_PUBLISHER_ATTRIBUTED",
+        "publisher_byline": "ליאור באקאלו",
+        "displayed_timestamp": "2026-12-17 07:00",
+        "parallel_sources": [],
+        "late_discovery": true
+      },
+      {
+        "source_id": "media-passportnews",
+        "url": "https://passportnews.co.il/article/213707",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T12:32:00+02:00",
+        "updated_at": null,
+        "event_at": null,
+        "display_heading": "רפורמה מוצעת בתכנון בתי מלון",
+        "summary": "לפי פספורטניוז, משרד התיירות הודיע על הקלות מתוכננות בסיווג, גדלי חדרים, בריכות וחדרי אוכל. מקור ממשלתי מאונדקס מאשש את ההודעה, אך חוברת סופית או מועד תחולה טרם אומתו.",
+        "evidence_class": "PUBLIC_PUBLISHER_WITH_OFFICIAL_INDEX",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 12:32",
+        "parallel_sources": [
+          {
+            "url": "https://www.gov.il/he/pages/reform-easing-the-standards-for-establishing-hotels"
+          }
+        ],
+        "late_discovery": true
+      },
+      {
+        "source_id": "media-passportnews",
+        "url": "https://passportnews.co.il/article/213706",
+        "source_day_jerusalem": "2026-12-17",
+        "published_at": "2026-12-17T12:19:00+02:00",
+        "updated_at": "2026-12-17T12:21:00+02:00",
+        "event_at": null,
+        "display_heading": "שילוב שירותי Gett בעוזר AI של Meta",
+        "summary": "לפי פספורטניוז ובייחוס ל־Gett, שילוב Muse ו־Meta AI מאפשר הזמנת נסיעות ומשלוחים מתוך העוזר. לא אומתה בנפרד זמינות המוצר או השלמת עסקה; מדובר בדיווח עסקי ולא בשינוי רגולטורי.",
+        "evidence_class": "PUBLIC_MEDIA_ATTRIBUTED",
+        "publisher_byline": null,
+        "displayed_timestamp": "2026-12-17 12:19",
+        "parallel_sources": [],
+        "late_discovery": true
       }
     ]
   },
@@ -387,14 +556,18 @@
       "updated_at": null,
       "event_at": null,
       "display_heading": "הכרה במיסוי הפחמן בישראל במנגנון CBAM",
-      "summary": "הודעה מ־17.12; תקנה EU 2026/2498 נספח II עמ׳50 כוללת Israel Carbon tax, מבוסס דלק, תוך ניכוי פטורים ופיצויים. לא פטור גורף, סכום או תעריף חדש. התקנה אומצה 5.11, חלה מ־1.1.26.",
+      "summary": "הודעה מ־17.12; תקנה EU 2026/2498 נספח II עמ׳50 כוללת Israel Carbon tax, מבוסס דלק, תוך ניכוי פטורים ופיצויים. לא פטור גורף, סכום או תעריף חדש. התקנה אומצה 5.11, חלה מ־1.1.26. ההכרה כבר פורסמה בנובמבר; זו הבהרה מ־17.12. סעיף 9(3) מחריג קיזוז סבסוד להפחתת פליטות בתנאים מצטברים מוגדרים; יש לבחון כל מענק לגופו. תקנה 2026/2498 פורסמה 16.11 ונכנסה לתוקף 19.11.",
       "kind": "OFFICIAL_ANNOUNCEMENT",
       "evidence_class": "OFFICIAL_INDEXED_AND_PRIMARY_LEGAL_TEXT",
       "parallel_sources": [
         {
           "url": "https://publications.europa.eu/resource/cellar/f29af7fa-e188-11f1-aefc-01aa75ed71a1.0006.01/DOC_1#page=50"
+        },
+        {
+          "url": "https://publications.europa.eu/resource/cellar/f29af7fa-e188-11f1-aefc-01aa75ed71a1.0006.01/DOC_1#page=14"
         }
-      ]
+      ],
+      "late_verification": true
     },
     {
       "source_id": "finance",
@@ -632,12 +805,35 @@
       "source_day_jerusalem": "2026-12-17",
       "published_at": null,
       "updated_at": null,
-      "event_at": null,
+      "event_at": "2026-12-16",
       "display_heading": "פגישה בנושא שיתוף פעולה בעובדים זרים",
-      "summary": "אינדקס הרשות מ־17.12 מתייחס לפגישת מנכ״ל עם שגרירים זרים לקידום שיתוף פעולה; גוף ההודעה לא נפתח. אין ראיה למדינה, הסכם, היתר או מכסה חדשים.",
+      "summary": "אינדקס הרשות מ־17.12 והודעה רשמית של הרשות מאשרים כי המנכ״ל בועז יוסף נפגש ב־16.12 בנפרד עם שגרירי הודו, סרי לנקה וסין לבחינת הרחבת שיתוף הפעולה בגיוס עובדים זרים. אין מכסה חדשה, הסכם חתום, שינוי זכאות או מועד הגשה מאומת.",
       "kind": "OFFICIAL_INDEX_ONLY",
-      "evidence_class": "OFFICIAL_PUBLISHER_INDEX_ONLY",
-      "parallel_sources": []
+      "evidence_class": "OFFICIAL_INDEX_AND_PUBLIC_PUBLISHER_ANNOUNCEMENT",
+      "parallel_sources": [
+        {
+          "url": "https://t.me/pibaIsrael/1189"
+        }
+      ],
+      "late_verification": true
+    },
+    {
+      "source_id": "boi",
+      "url": "https://www.boi.org.il/101249?culture=he",
+      "source_day_jerusalem": "2026-12-17",
+      "published_at": null,
+      "updated_at": null,
+      "event_at": null,
+      "display_heading": "הארכת מועד מכרז בנק ישראל 69/26 למכירת כלי רכב",
+      "summary": "בהודעה המעודכנת מ־17.12 הוזז המועד האחרון מ־21.12 בשעה 12:00 ל־23.12 בשעה 12:00. ההשוואה למסמך המקורי מאמתת שינוי מועד, לא מכרז חדש או זכייה.",
+      "kind": "PROCUREMENT_DEADLINE_EXTENSION",
+      "evidence_class": "OFFICIAL_ORIGINAL",
+      "parallel_sources": [
+        {
+          "url": "https://www.boi.org.il/media/px2d0krf/מכרז-6926-למכירת-כלי-רכב.pdf#page=3"
+        }
+      ],
+      "late_discovery": true
     }
   ],
   "research": {
@@ -775,6 +971,38 @@
         "evidence_class": "OFFICIAL_ORIGINAL",
         "event_at": null,
         "classification": "TECHNICAL_UPDATE_NOT_NEW_MEASURE"
+      },
+      {
+        "ref": "EU OJ C/2026/6595",
+        "url": "https://publications.europa.eu/resource/cellar/19e2caab-f9bb-11f1-b38b-01aa75ed71a1.0006.03/DOC_1",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "הרחבת חקירת אמצעי הגנה באיחוד האירופי לאיזוציאנאטים/פוליאיזוציאנאטים אליפטיים מסוימים CN ex29291000, ex38249992/93, ex39095090, ex39119019; הבהרת סיווגי IPDA אינה הכללה חדשה. הערות על ההכללה בתוך 7 ימים מהפרסום, הגשות כלליות ובקשות שימוע בתוך 21 ימים. אין היטל מוטל או החרגה לפי מוצא ישראלי שאומתה.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": null,
+        "late_discovery": true
+      },
+      {
+        "ref": "FR 2026-25628",
+        "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/17/2026-25628.txt",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "FDA פרסם והחיל צו סופי לסיווג מכשיר לניתוח דימות שיניים Class II (21 CFR 872.1770) עם בקרות מיוחדות, לרבות ולידציה, תוכנה, שימושיות ותווית; 510(k) נדרש. החלטת ה־De Novo הבסיסית חלה ממאי 2024. רלוונטי ליצואנים ישראלים בתחום המכשור הרפואי, לא פטור גורף.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": "2026-12-17",
+        "late_discovery": true
+      },
+      {
+        "ref": "EU Regulation 2026/2846",
+        "url": "https://publications.europa.eu/resource/cellar/7d279d0d-fa03-11f1-b38b-01aa75ed71a1.0006.03/DOC_1",
+        "source_day_jerusalem": "2026-12-17",
+        "summary": "חבילת הסנקציות ה־22 של האיחוד האירופי נגד רוסיה אומצה ב־17.12. תקנה זו משנה רשימות מוסדות פיננסיים וגופים מסוימים ונכנסת לתוקף ב־18.12, עם הסדרי מעבר מוגדרים. ההשלכה על עסקים ישראליים מותנית בזיקה משפטית לאיחוד, בזהות הצדדים ובסוג הפעילות; אין איסור גורף על עסקאות ישראליות עם רוסיה.",
+        "evidence_class": "OFFICIAL_ORIGINAL",
+        "event_at": "2026-12-17",
+        "late_discovery": true,
+        "parallel_sources": [
+          {
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+          }
+        ]
       }
     ],
     "not_registered_as_complete_sources": true
@@ -794,7 +1022,7 @@
         "status": "THIRD_READING_ACCEPTED_OFFICIAL_TYPED",
         "source_day_jerusalem": "2026-12-17",
         "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24filter=Id%20eq%202245767",
-        "summary": "סטטוס 118 במאגר KNS_Bill ובמילון KNS_Status: התקבלה בקריאה שלישית. ישיבה 2248053, פריטי מליאה 169942 (סטטוס 114) ו־169943 (117). לפי פרסום הכנסת ותמליל משני 58 בעד ו־42 נגד בקריאה השלישית; הצבעות סעיפים שונות. מאגר הצבעת הישיבה ותוצאותיה החזיר אפס רשומות, פער מקור ולא אפס הצבעות. רשומות ותחולה טרם אומתו.",
+        "summary": "סטטוס 118 במאגר KNS_Bill ובמילון KNS_Status: התקבלה בקריאה שלישית. ישיבה 2248053, פריטי מליאה 169942 (סטטוס 114) ו־169943 (117). לפי פרסום הכנסת ותמליל משני 58 בעד ו־42 נגד בקריאה השלישית; הצבעות סעיפים שונות. מאגר הצבעת הישיבה ותוצאותיה החזיר אפס רשומות, פער מקור ולא אפס הצבעות. רשומות ותחולה טרם אומתו. המקור העצמאי V3 מאשר את סטטוס 118 ואת מועד העדכון, ודף הבית הרשמי של הכנסת מ־17.12 מציין 58–42. קישור קבוע לפרסום ופרוטוקול מקורי לא נפתחו; הצבעה שמית ומועד תחולה לא אומתו.",
         "parallel_sources": [
           {
             "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Status?%24filter=Id%20eq%20118"
@@ -807,13 +1035,20 @@
           },
           {
             "url": "https://fs.knesset.gov.il/26/law/26_ls2_16771129.pdf"
+          },
+          {
+            "url": "https://m.knesset.gov.il/"
+          },
+          {
+            "url": "https://fs.knesset.gov.il/26/Plenum/26_ptm_17084344.doc"
           }
         ],
         "status_id": 118,
         "last_updated_at": "2026-12-17T08:08:12.133+02:00",
         "vote_id": null,
         "publication_date": null,
-        "gazette_number": null
+        "gazette_number": null,
+        "late_verification": true
       }
     ],
     "zero_claimed": false
@@ -821,7 +1056,80 @@
   "committee_activity": {
     "status": "PARTIAL",
     "observed": [],
-    "forward_calendar": [],
+    "forward_calendar": [
+      {
+        "session_id": 2248332,
+        "committee_id": 4289,
+        "scheduled_start": "2026-12-21T11:00:00+02:00",
+        "scheduled_end": "2026-12-21T13:30:00+02:00",
+        "source_status_id": 192,
+        "source_status": "פעילה",
+        "status": "SCHEDULED_SOURCE_ONLY",
+        "url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248332",
+        "source_url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24filter=KnessetNum+eq+26+and+StartDate+ge+2026-12-18T22%3A00%3A00Z+and+StartDate+lt+2027-01-01T22%3A00%3A00Z&%24count=true&%24orderby=Id+asc",
+        "scope_note": "רשומת לוח מתוכננת במאגר הכנסת, לא הוכחת קיום בפועל."
+      },
+      {
+        "session_id": 2248337,
+        "committee_id": 4290,
+        "scheduled_start": "2026-12-20T10:00:00+02:00",
+        "scheduled_end": null,
+        "source_status_id": 192,
+        "source_status": "פעילה",
+        "status": "SCHEDULED_SOURCE_ONLY",
+        "url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248337",
+        "source_url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24filter=KnessetNum+eq+26+and+StartDate+ge+2026-12-18T22%3A00%3A00Z+and+StartDate+lt+2027-01-01T22%3A00%3A00Z&%24count=true&%24orderby=Id+asc",
+        "scope_note": "רשומת לוח מתוכננת במאגר הכנסת, לא הוכחת קיום בפועל."
+      },
+      {
+        "session_id": 2248338,
+        "committee_id": 4290,
+        "scheduled_start": "2026-12-21T10:00:00+02:00",
+        "scheduled_end": null,
+        "source_status_id": 192,
+        "source_status": "פעילה",
+        "status": "SCHEDULED_SOURCE_ONLY",
+        "url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248338",
+        "source_url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24filter=KnessetNum+eq+26+and+StartDate+ge+2026-12-18T22%3A00%3A00Z+and+StartDate+lt+2027-01-01T22%3A00%3A00Z&%24count=true&%24orderby=Id+asc",
+        "scope_note": "רשומת לוח מתוכננת במאגר הכנסת, לא הוכחת קיום בפועל."
+      },
+      {
+        "session_id": 2248339,
+        "committee_id": 4290,
+        "scheduled_start": "2026-12-22T10:00:00+02:00",
+        "scheduled_end": null,
+        "source_status_id": 192,
+        "source_status": "פעילה",
+        "status": "SCHEDULED_SOURCE_ONLY",
+        "url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248339",
+        "source_url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24filter=KnessetNum+eq+26+and+StartDate+ge+2026-12-18T22%3A00%3A00Z+and+StartDate+lt+2027-01-01T22%3A00%3A00Z&%24count=true&%24orderby=Id+asc",
+        "scope_note": "רשומת לוח מתוכננת במאגר הכנסת, לא הוכחת קיום בפועל."
+      },
+      {
+        "session_id": 2248340,
+        "committee_id": 4290,
+        "scheduled_start": "2026-12-23T09:00:00+02:00",
+        "scheduled_end": null,
+        "source_status_id": 192,
+        "source_status": "פעילה",
+        "status": "SCHEDULED_SOURCE_ONLY",
+        "url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248340",
+        "source_url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24filter=KnessetNum+eq+26+and+StartDate+ge+2026-12-18T22%3A00%3A00Z+and+StartDate+lt+2027-01-01T22%3A00%3A00Z&%24count=true&%24orderby=Id+asc",
+        "scope_note": "רשומת לוח מתוכננת במאגר הכנסת, לא הוכחת קיום בפועל."
+      },
+      {
+        "session_id": 2248346,
+        "committee_id": 4290,
+        "scheduled_start": "2026-12-24T10:00:00+02:00",
+        "scheduled_end": null,
+        "source_status_id": 192,
+        "source_status": "פעילה",
+        "status": "SCHEDULED_SOURCE_ONLY",
+        "url": "https://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248346",
+        "source_url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24filter=KnessetNum+eq+26+and+StartDate+ge+2026-12-18T22%3A00%3A00Z+and+StartDate+lt+2027-01-01T22%3A00%3A00Z&%24count=true&%24orderby=Id+asc",
+        "scope_note": "רשומת לוח מתוכננת במאגר הכנסת, לא הוכחת קיום בפועל."
+      }
+    ],
     "reported_outcomes": [
       {
         "committee_id": 4296,
@@ -845,9 +1153,16 @@
         "parallel_sources": [
           {
             "url": "https://www.israelhayom.co.il/israelnow/article/22087188"
+          },
+          {
+            "url": "https://www.gov.il/BlobFolder/policy/dec-updating210425/he/files_update090425.pdf#page=4"
+          },
+          {
+            "url": "https://www.gov.il/he/pages/atudot-news-13-12-26"
           }
         ],
-        "summary": "מחליף את ישראל אוזן עד למינוי מנכ״ל קבוע; הודעת פורטל רשמית, אין כתב מינוי או מועד כניסה."
+        "summary": "מחליף את ישראל אוזן עד למינוי מנכ״ל קבוע; הודעת פורטל רשמית, אין כתב מינוי או מועד כניסה. לפי ההודעה, מינוי מ״מ בידי ראש הממשלה ושר הפנים בהמלצת יעקב אשר; תפקידיו הקודמים כממונה מחוז ירושלים ומ״מ ראש רשות האוכלוסין מתועדים בפרוטוקול ממשלתי מ־9.4.2025. המינוי הקבוע ותחילת כהונה מדויקת טרם אומתו.",
+        "late_verification": true
       },
       {
         "name": "יעל אנדורן",
@@ -935,12 +1250,12 @@
         "note": "התאמת מזהים בתוכן עניינים ובגיליון, 164 מופעי תוכן עניינים, לא גופי כל המסמכים או יום ירושלים."
       },
       {
-        "source": "EU OJ L",
+        "source": "EU OJ L+C",
         "date": "2026-12-17",
         "status": "BOUNDED_PUBLISHER_LIST",
-        "expected": 39,
-        "observed": 39,
-        "note": "רשימת L יומית בלבד, סדרת C חסומה 19."
+        "expected": 58,
+        "observed": 58,
+        "note": "39 L ו־19 C לפי אינדקס Cellar רשמי בדיקת count-before/terminal page/count-after; מטא־דאטה בלבד, לא גופי כל המסמכים או יום ירושלים, ללא קבלת כיסוי שמורה."
       },
       {
         "source": "Calcalist",
@@ -955,6 +1270,22 @@
         "status": "PARTIAL",
         "observed": 117,
         "note": "הפניות ייחודיות בתצוגה, לא כתבות קנוניות או תאריך פרסום בכל אחת."
+      },
+      {
+        "source": "התאחדות הקבלנים — ארבעה אוספי WordPress מוצהרים",
+        "date": "2026-12-17",
+        "status": "DECLARED_COLLECTIONS_LIST_COMPLETE_NOT_WHOLE_PUBLISHER",
+        "expected": 3,
+        "observed": 3,
+        "note": "new 1, flashnews 0, event 0, events 2, לכל אוסף ספירה ועימוד מוצו; שלושת המקורות המקוריים נפתחו. לא קבלת כיסוי כוללת או סריקת Worker, לא כל פעילות הגוף."
+      },
+      {
+        "source": "GOV.UK Search API — ארבעה גופי סחר ומכס",
+        "date": "2026-12-17",
+        "status": "BOUNDED_INDEX_METADATA_NOT_BODY_COVERAGE",
+        "expected": 111,
+        "observed": 111,
+        "note": "חלון UTC סגור, מטא־דאטה עדכונים בלבד של HMRC/DBT/DBIST/TRA; לא פרסומי יום ירושלים או כלל גופי המסמכים."
       }
     ],
     "gaps": [
@@ -2589,11 +2920,53 @@
           }
         ],
         "scope_note": "אימות מצטבר של שבע קבלות לחלון הסגור. תצוגת הקבלה האחרונה לכל מקור הציגה חמש לאותו חלון בלבד. הספירות מתייחסות לאוספים ולמסננים של כל קבלה, לא לכל פרסומי הגוף או לתוכן המלא; אין שינוי בחיתוך או בספירת הבוקר."
+      },
+      {
+        "checked_at": "2026-12-18T05:10:40.324Z",
+        "source_detail_checked_at": "2026-12-18T05:10:38.508Z",
+        "status": "PARTIAL_EXACT_WINDOW_RECEIPTS_NOT_ALL_SOURCES",
+        "date": "2026-12-17",
+        "window_start": "2026-12-16T22:00:00.000Z",
+        "window_end_exclusive": "2026-12-17T22:00:00.000Z",
+        "exact_complete_receipts": 0,
+        "eligible_registered_sources": 112,
+        "complete_by_origin": {
+          "manualAudit": 0,
+          "scheduledDot": 0
+        },
+        "uncontested_unique_receipts": 0,
+        "updated_at_field_filters_are_not_activity_or_filing_dates": true,
+        "absence_is_not_zero": true,
+        "source_details_matching_window_in_latest_view": 0,
+        "aggregate_receipts_without_same_window_detail_in_latest_view": 0,
+        "sources": [],
+        "scope_note": "לא נמצאו קבלות שמורות המכסות את חלון היום כולו. אימותי תוכן ציבוריים אינם קבלת כיסוי. אין ייחוס להרצה אוטומטית."
+      },
+      {
+        "checked_at": "2026-12-18T08:56:50.047Z",
+        "source_detail_checked_at": "2026-12-18T08:57:27.190Z",
+        "status": "PARTIAL_EXACT_WINDOW_RECEIPTS_NOT_ALL_SOURCES",
+        "date": "2026-12-17",
+        "window_start": "2026-12-16T22:00:00.000Z",
+        "window_end_exclusive": "2026-12-17T22:00:00.000Z",
+        "exact_complete_receipts": 0,
+        "eligible_registered_sources": 112,
+        "complete_by_origin": {
+          "manualAudit": 0,
+          "scheduledDot": 0
+        },
+        "uncontested_unique_receipts": 0,
+        "updated_at_field_filters_are_not_activity_or_filing_dates": true,
+        "absence_is_not_zero": true,
+        "source_details_matching_window_in_latest_view": 0,
+        "aggregate_receipts_without_same_window_detail_in_latest_view": 0,
+        "sources": [],
+        "scope_note": "קריאה חוזרת נוספת לאותו חלון, ללא גידול בקבלות המלאות. אימות ארכיונים, רשומות תקשורת ומטא־דאטה ממוקד אינו הוכחת כיסוי כלל המקורות. אין לייחס סריקה מתוזמנת או כיסוי על סמך היעדר נתונים."
       }
     ],
     "post_handoff_verified_checkpoint": {
-      "checked_at": "2026-12-18T05:10:40.324Z",
-      "source_detail_checked_at": "2026-12-18T05:10:38.508Z",
+      "checked_at": "2026-12-18T09:11:52.818Z",
+      "source_detail_checked_at": "2026-12-18T09:12:23.711Z",
       "status": "PARTIAL_EXACT_WINDOW_RECEIPTS_NOT_ALL_SOURCES",
       "date": "2026-12-17",
       "window_start": "2026-12-16T22:00:00.000Z",
@@ -2610,7 +2983,7 @@
       "source_details_matching_window_in_latest_view": 0,
       "aggregate_receipts_without_same_window_detail_in_latest_view": 0,
       "sources": [],
-      "scope_note": "לא נמצאו קבלות שמורות המכסות את חלון היום כולו. אימותי תוכן ציבוריים אינם קבלת כיסוי. אין ייחוס להרצה אוטומטית."
+      "scope_note": "קריאה חוזרת לאותו חלון. לא התקבלה קבלה מלאה חדשה. כיסוי אוספים מוצהרים אינו כיסוי מלא של מפרסם; קבלה קודמת שלא הוכיחה את כל ארבעת האוספים לא נספרת כעת."
     }
   },
   "new_post_report_events": [],
