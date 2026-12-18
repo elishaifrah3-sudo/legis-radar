@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:24:38.862819+00:00",
+  "generated_at": "2026-12-18T23:15:42.227396+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -130,31 +130,7 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 96682,
-          "ItemID": 2217506,
-          "PlenumSessionID": 2217968,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק בתי קברות צבאיים (תיקון מס' 5) (תיקון), התשפ\"ו–2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-17T17:16:43.8+02:00"
-        },
-        {
-          "Id": 57113,
-          "ItemID": 578427,
-          "PlenumSessionID": 2006752,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הפיקוח על שירותים פיננסיים (תיקוני חקיקה), התשע\"ו-2016",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-17T16:31:30.087+02:00"
-        },
-        {
-          "Id": 56552,
+          "Id": 56553,
           "ItemID": 2003536,
           "PlenumSessionID": 2003368,
           "ItemTypeID": 2,
@@ -166,19 +142,19 @@
           "LastUpdatedDate": "2026-12-17T16:31:09.68+02:00"
         },
         {
-          "Id": 87980,
-          "ItemID": 2202048,
-          "PlenumSessionID": 2203483,
+          "Id": 89628,
+          "ItemID": 2208047,
+          "PlenumSessionID": 2208510,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "הצעת חוק המאבק בטרור (תיקון - קנסות בגין הנפת דגל של ארגון טרור) (הוראת שעה), התשפ\"ג-2023",
+          "Name": "הצעת חוק הכשרות המשפטית והאפוטרופסות (תיקון - סמכויות האפוטרופוס), התשפ\"ג-2023",
           "StatusID": 104,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-17T16:09:58.2+02:00"
+          "LastUpdatedDate": "2026-12-17T15:37:24.257+02:00"
         },
         {
-          "Id": 63776,
+          "Id": 63775,
           "ItemID": 2080751,
           "PlenumSessionID": 2080790,
           "ItemTypeID": 2,
@@ -188,6 +164,30 @@
           "StatusID": 141,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-17T15:23:48.797+02:00"
+        },
+        {
+          "Id": 61135,
+          "ItemID": 2020412,
+          "PlenumSessionID": 2065553,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק לתיקון פקודת המכס (מס' 28), התשע\"ח-2018",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-17T15:18:03.473+02:00"
+        },
+        {
+          "Id": 56635,
+          "ItemID": 566817,
+          "PlenumSessionID": 578758,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק יום העלייה, התשע\"ו-2016",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-17T11:29:03.797+02:00"
         }
       ],
       "modified_records": [],
