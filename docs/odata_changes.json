@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:46:50.509781+00:00",
+  "generated_at": "2026-12-19T15:17:05.742790+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -130,7 +130,7 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 96682,
+          "Id": 96683,
           "ItemID": 2217506,
           "PlenumSessionID": 2217968,
           "ItemTypeID": 2,
@@ -142,7 +142,7 @@
           "LastUpdatedDate": "2026-12-17T17:16:43.8+02:00"
         },
         {
-          "Id": 57113,
+          "Id": 57114,
           "ItemID": 578427,
           "PlenumSessionID": 2006752,
           "ItemTypeID": 2,
@@ -154,7 +154,31 @@
           "LastUpdatedDate": "2026-12-17T16:31:30.087+02:00"
         },
         {
-          "Id": 87980,
+          "Id": 59091,
+          "ItemID": 578427,
+          "PlenumSessionID": 578042,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הפיקוח על שירותים פיננסיים (תיקוני חקיקה), התשע\"ו-2016",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-17T16:31:30.087+02:00"
+        },
+        {
+          "Id": 56553,
+          "ItemID": 2003536,
+          "PlenumSessionID": 2003368,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הירושה (תיקון מס' 17), התשע\"ח-2018",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-17T16:31:09.68+02:00"
+        },
+        {
+          "Id": 87981,
           "ItemID": 2202048,
           "PlenumSessionID": 2203483,
           "ItemTypeID": 2,
@@ -166,7 +190,7 @@
           "LastUpdatedDate": "2026-12-17T16:09:58.2+02:00"
         },
         {
-          "Id": 72890,
+          "Id": 72891,
           "ItemID": 2144079,
           "PlenumSessionID": 2144613,
           "ItemTypeID": 2,
@@ -178,7 +202,7 @@
           "LastUpdatedDate": "2026-12-17T15:43:47.103+02:00"
         },
         {
-          "Id": 90487,
+          "Id": 90486,
           "ItemID": 2210981,
           "PlenumSessionID": 2211039,
           "ItemTypeID": 2,
@@ -190,7 +214,7 @@
           "LastUpdatedDate": "2026-12-17T15:42:10.573+02:00"
         },
         {
-          "Id": 89628,
+          "Id": 89629,
           "ItemID": 2208047,
           "PlenumSessionID": 2208510,
           "ItemTypeID": 2,
@@ -202,7 +226,7 @@
           "LastUpdatedDate": "2026-12-17T15:37:24.257+02:00"
         },
         {
-          "Id": 63778,
+          "Id": 63779,
           "ItemID": 2080902,
           "PlenumSessionID": 2080893,
           "ItemTypeID": 2,
@@ -214,7 +238,7 @@
           "LastUpdatedDate": "2026-12-17T15:23:52.723+02:00"
         },
         {
-          "Id": 63771,
+          "Id": 63772,
           "ItemID": 2080650,
           "PlenumSessionID": 2080593,
           "ItemTypeID": 2,
@@ -226,7 +250,7 @@
           "LastUpdatedDate": "2026-12-17T15:23:42.973+02:00"
         },
         {
-          "Id": 74238,
+          "Id": 74239,
           "ItemID": 2080650,
           "PlenumSessionID": 2080595,
           "ItemTypeID": 2,
@@ -238,7 +262,7 @@
           "LastUpdatedDate": "2026-12-17T15:23:42.973+02:00"
         },
         {
-          "Id": 59423,
+          "Id": 59424,
           "ItemID": 2020412,
           "PlenumSessionID": 2020034,
           "ItemTypeID": 2,
@@ -250,7 +274,7 @@
           "LastUpdatedDate": "2026-12-17T15:18:03.473+02:00"
         },
         {
-          "Id": 56600,
+          "Id": 56601,
           "ItemID": 566817,
           "PlenumSessionID": 2003751,
           "ItemTypeID": 2,
@@ -263,7 +287,7 @@
         }
       ],
       "modified_records": [],
-      "added_count": 11,
+      "added_count": 13,
       "modified_count": 0
     },
     "bill_initiators": {
