@@ -1,6 +1,12 @@
 name: עדכון מכ״ם חקיקה
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/collect_parliament.py'
+      - 'scripts/update_feed.py'
+      - '.github/workflows/update.yml'
   schedule:
     - cron: "0 * * * *"
   workflow_dispatch: {}
