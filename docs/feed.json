@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:58:29.808591+00:00",
+  "generated_at": "2026-12-20T18:10:48.521363+00:00",
   "leg_status": {
     "knesset": "ok",
     "gov": "stale_fallback",
@@ -8,9 +8,29 @@
   "counts": {
     "knesset": 25,
     "gov": 0,
-    "news": 135
+    "news": 138
   },
   "knesset_bills": [
+    {
+      "id": "kns-2223092",
+      "title": "הצעת חוק-יסוד: הכנסת (תיקון - הזכות להיבחר) ",
+      "stage": "פרטית",
+      "tier": 1,
+      "source_type": "knesset",
+      "outlet": "אתר הכנסת (OData רשמי)",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2223092",
+      "updated": "2026-12-20T18:13:30.167"
+    },
+    {
+      "id": "kns-2236919",
+      "title": "הצעת חוק-יסוד: הכנסת (תיקון - הזכות להיבחר)",
+      "stage": "פרטית",
+      "tier": 1,
+      "source_type": "knesset",
+      "outlet": "אתר הכנסת (OData רשמי)",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2236919",
+      "updated": "2026-12-20T18:01:25.37"
+    },
     {
       "id": "kns-2233299",
       "title": "חוק לתיקון פקודת סדר הדין הפלילי (מעצר וחיפוש) (מס' 18), התשפ\"ה-2025",
@@ -240,26 +260,6 @@
       "outlet": "אתר הכנסת (OData רשמי)",
       "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2063556",
       "updated": "2026-12-20T09:01:45.223"
-    },
-    {
-      "id": "kns-2071772",
-      "title": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 51 והוראת שעה), התשע\"ח-2018",
-      "stage": "פרטית",
-      "tier": 1,
-      "source_type": "knesset",
-      "outlet": "אתר הכנסת (OData רשמי)",
-      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2071772",
-      "updated": "2026-12-20T09:00:24.53"
-    },
-    {
-      "id": "kns-2076852",
-      "title": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 35), התשע\"ט-2019",
-      "stage": "פרטית",
-      "tier": 1,
-      "source_type": "knesset",
-      "outlet": "אתר הכנסת (OData רשמי)",
-      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2076852",
-      "updated": "2026-12-20T08:59:25.2"
     }
   ],
   "gov_announcements": [],
@@ -273,16 +273,6 @@
       "outlet": "פואנטה",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nVENQWDE0Tk5vZGdXQUNyTV9GMVdUd3BzckVHTlUyRnRZaGY4aHdCOW9qX1kxZVRlUG52a3dla0ZTTG8yak4yalVBdFRJSkdCUkpva1FfemFMb1lyTVFZdUxjOU5VVkRmZXZEVFB3?oc=5",
       "updated": "Sat, 17 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-e6a3d70f8922e02e",
-      "title": "הפצת מדיניות ותוכן מרכזי של הצעת החוק בנושא בטיחות מזון (מתוקן) - Vietnam.vn",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTnR4NlF4WEsxU0Y1LWdPa0U5S1MxaEpnWkx0UmFvRlJ6MTRpRmYxenhiazVrQ0RFaGNpSC1iX0ZqM3RVZHd5djZHeXJERUNOTjZQcU5FTW1WNWprUW82V0I3YVR1TE0zdnpwTG9WWHRUX0VKeTZybjlQWWRHSFoxWmFzNmtkamVsMF9OQzRSTUJzMENvSTg4aUM5cjRNYUUtRGdVbG5LblZELWxMLVVJOA?oc=5",
-      "updated": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
       "id": "news-01be12cfc8e50112",
@@ -345,6 +335,16 @@
       "updated": "Fri, 17 Jul 2026 07:00:00 GMT"
     },
     {
+      "id": "news-60c0d6e3d56ea500",
+      "title": "עסקים יחויבו להקליט שיחות עם לקוחות: ועדת הכלכלה אישרה את החוק - ביזפורטל",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kNFFtaXZwMl9TUTEzOUlGVVlWaGIwYm9UR2paQlEtbmRBcUt4VE91VWdXcjE5dmYyMW9lbWVPQ2Vxel8tTDFHenhXM00yWF9IU1dteGF5RzRHd1JNSEVGN2xSSldUbkox?oc=5",
+      "updated": "Sun, 19 Jul 2026 07:00:00 GMT"
+    },
+    {
       "id": "news-894f6e25656deac8",
       "title": "הצעה בארה״ב: הקונגרס יבחן מראש כל רישיון ליצוא שבבי AI מתקדמים לסין - ביזפורטל",
       "stage": "סיקור תקשורתי",
@@ -375,6 +375,16 @@
       "updated": "Sat, 12 Dec 2026 12:38:59 GMT"
     },
     {
+      "id": "news-566b61b2d93444ae",
+      "title": "היקף המסחר מגוחך, אבל המדינה הקטנה הזו מתכננת לאסור ייבוא מההתנחלויות - YNET",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "YNET",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6czJqZnBuUGhfdW54d242TVc2RFdWa1Jxd3BuSDAwWWRLSjZLV1ZOTTdRaXdKZDJhcFRnVmFkRTVRUV9CQXVZSHlvd1NlX0VyUmp0MzZfdVpJQQ?oc=5",
+      "updated": "Sat, 31 Oct 2026 07:00:00 GMT"
+    },
+    {
       "id": "news-2265ba7f1694cffd",
       "title": "הסנאט האמריקאי אישר הצעת חוק האוסר על ייבוא ​​כלי רכב סיניים עד שנת 2042. - Vietnam.vn",
       "stage": "סיקור תקשורתי",
@@ -395,14 +405,14 @@
       "updated": "Fri, 18 Sep 2026 07:00:00 GMT"
     },
     {
-      "id": "news-98ef5ccae1b70c4c",
-      "title": "ממשלת נורבגיה מקדמת: סחר עם ההתנחלויות - עבירה פלילית - YNET",
+      "id": "news-a48af7cf120b8694",
+      "title": "סגן ראש הממשלה לה טיין צ'או מבהיר 5 קבוצות של סוגיות בחוק עסקאות נגזרות סחורות. - Vietnam.vn",
       "stage": "סיקור תקשורתי",
-      "tier": 2,
+      "tier": 3,
       "source_type": "news",
-      "outlet": "YNET",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80Vm90NkFwZFFrUHpYTnBmd2tVX2xCRVJaMEkxSEFWUHE5aEdmNHBORWo0bFlvVnkwM0w2Nm5jTlFWTzFodEYyX3VDcDYzR0ZzTDNJNXU3dTYyQQ?oc=5",
-      "updated": "Fri, 19 Jun 2026 07:00:00 GMT"
+      "outlet": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVkc4TGROMVlObFFObUxoVjVDZ01ocW1oRnVNWi1RWUx3SDB3alFzRlRkZ19DNlUwcG1yVXEzckFILW5xbzRQeVB6SDlDZkh4bDdEWmEtaERDNGtSbzBqV2t5SGdVdEtvbXJkc0czUXBFaWd3aVFKc29QWlJXYTlSbnhOdHBRT0FDSkQwY1JnMkdyQlBxTzNGMHN2bl9ld242RmdOLW5wdGdySk9jRFY2dA?oc=5",
+      "updated": "Fri, 20 Nov 2026 08:00:00 GMT"
     },
     {
       "id": "news-43e64d9ab7069f9e",
@@ -415,24 +425,14 @@
       "updated": "Thu, 29 Jan 2026 08:00:00 GMT"
     },
     {
-      "id": "news-263375f25f50085d",
-      "title": "האוצר בעד צמצום רגולציה, עד שזה מגיע לחוקים שהוא בעצמו מקדם - מדיניות כלכלית - TheMarker - TheMarker",
+      "id": "news-63a70cc0245928b0",
+      "title": "החל מינואר: הדמוקרטים מתכננים גל חקיקה נגד ענקיות ה-AI ודאטה סנטרס - TheMarker",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
       "outlet": "TheMarker",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSk94c29aYUhSY3NGdFpIMFp4ajczZk9zaWVacTJNTkhEVkJmYWJ3NlRNakpiX3FsMU1JSzdrMUJUTWxZcEMzUTlkS0pLQlJfUXlVUWM5Ti1acUxJckt3czJ5clVyd2w1a0RPblhpZDNUX3hKVmpRRi1CQUpEaHY3ZTIzdE81T0dId19RWnprVi1feU8wbUg3Yk5ndUdUdC10NGtMcTJnMUlONUdfM2R0TkM5cw?oc=5",
-      "updated": "Mon, 09 Feb 2026 08:00:00 GMT"
-    },
-    {
-      "id": "news-b034ffb9a32c2304",
-      "title": "הדרישה לבלום את תקנות קרעי: \"רגולציה שנתפרה למידותיו של ערוץ 14\" - mako",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "mako",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1VGQWRIdmQwWVJOYXRPcDFFNEV4b3BBcnpJaVBGZ2FnUkdNQWw2SXFnR29YRWRUZDdOaE1UelhPTGV6dlpqTHN2NmFONlNpcVlSeFdDSmc2Y2tEQ0RCWGdOaUdVOXhZaU81azZ2Z2R5M0pROTN1MUdpRTdFTU9jVDVaZW5ENk0?oc=5",
-      "updated": "Thu, 02 Jul 2026 07:00:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3U1UksxZzFoS0k0cXB6TklBZWNsWlF5MllaTzhEVnI3MkxIVzYzaEs0aXMzYWdhcUZXcVZmTG1jU0RtUWV2T01kYXp2V3JuOE5QXzd6Z2R5bFl2eXA5T2hOWHRsR1RhSHBBLVppc3BVYUIwcU50U05KNlVMVEduWElmWHROamFjRjVnRVBOYWg5MWJUSHlTWTNiQ09KTGMwal9kWTJXWQ?oc=5",
+      "updated": "Fri, 06 Nov 2026 08:00:00 GMT"
     },
     {
       "id": "news-50ec0aa59ee06064",
@@ -445,26 +445,6 @@
       "updated": "Tue, 29 Sep 2026 07:00:00 GMT"
     },
     {
-      "id": "news-b1d9bf42056d4779",
-      "title": "הרפורמה ברגולציה - רק בהליך חקיקה ראוי - המכון הישראלי לדמוקרטיה",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "המכון הישראלי לדמוקרטיה",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QNjRuMVpQWlRNRS1hNVlaSW5WeS1iOGdBYk1BemZTcC1iMzY3Q3NRUTRER1V5UXFKT3hLeVJObkdfY1hjZ00zczJtbFRmNDBTMWdyRk5zaHZyTE5KeVJGbg?oc=5",
-      "updated": "Thu, 05 Aug 2021 07:00:00 GMT"
-    },
-    {
-      "id": "news-63a70cc0245928b0",
-      "title": "החל מינואר: הדמוקרטים מתכננים גל חקיקה נגד ענקיות ה-AI ודאטה סנטרס - TheMarker",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "TheMarker",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3U1UksxZzFoS0k0cXB6TklBZWNsWlF5MllaTzhEVnI3MkxIVzYzaEs0aXMzYWdhcUZXcVZmTG1jU0RtUWV2T01kYXp2V3JuOE5QXzd6Z2R5bFl2eXA5T2hOWHRsR1RhSHBBLVppc3BVYUIwcU50U05KNlVMVEduWElmWHROamFjRjVnRVBOYWg5MWJUSHlTWTNiQ09KTGMwal9kWTJXWQ?oc=5",
-      "updated": "Fri, 06 Nov 2026 08:00:00 GMT"
-    },
-    {
       "id": "news-29ada81663764c06",
       "title": "טראמפ במרכז הסערה: חוק הקריפטו נפל - והשוק נותר ללא רגולציה - C14",
       "stage": "סיקור תקשורתי",
@@ -473,6 +453,26 @@
       "outlet": "C14",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIdXNPYUxSdjZ5Y0V5WTFrNFNkZTRWdkJoU1ZwSS1VcGtDWVNJRTBOUkhSaU5WWDg0NVNXdjFYc2t6U2ZHUGgzYXRfZUNqdw?oc=5",
       "updated": "Tue, 15 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-b034ffb9a32c2304",
+      "title": "הדרישה לבלום את תקנות קרעי: \"רגולציה שנתפרה למידותיו של ערוץ 14\" - mako",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "mako",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1VGQWRIdmQwWVJOYXRPcDFFNEV4b3BBcnpJaVBGZ2FnUkdNQWw2SXFnR29YRWRUZDdOaE1UelhPTGV6dlpqTHN2NmFONlNpcVlSeFdDSmc2Y2tEQ0RCWGdOaUdVOXhZaU81azZ2Z2R5M0pROTN1MUdpRTdFTU9jVDVaZW5ENk0?oc=5",
+      "updated": "Thu, 02 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "news-b1d9bf42056d4779",
+      "title": "הרפורמה ברגולציה - רק בהליך חקיקה ראוי - המכון הישראלי לדמוקרטיה",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "המכון הישראלי לדמוקרטיה",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QNjRuMVpQWlRNRS1hNVlaSW5WeS1iOGdBYk1BemZTcC1iMzY3Q3NRUTRER1V5UXFKT3hLeVJObkdfY1hjZ00zczJtbFRmNDBTMWdyRk5zaHZyTE5KeVJGbg?oc=5",
+      "updated": "Thu, 05 Aug 2021 07:00:00 GMT"
     },
     {
       "id": "news-46fa10d6f5375e6f",
@@ -495,6 +495,26 @@
       "updated": "Sun, 17 Dec 2023 08:00:00 GMT"
     },
     {
+      "id": "news-263375f25f50085d",
+      "title": "האוצר בעד צמצום רגולציה, עד שזה מגיע לחוקים שהוא בעצמו מקדם - מדיניות כלכלית - TheMarker - TheMarker",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSk94c29aYUhSY3NGdFpIMFp4ajczZk9zaWVacTJNTkhEVkJmYWJ3NlRNakpiX3FsMU1JSzdrMUJUTWxZcEMzUTlkS0pLQlJfUXlVUWM5Ti1acUxJckt3czJ5clVyd2w1a0RPblhpZDNUX3hKVmpRRi1CQUpEaHY3ZTIzdE81T0dId19RWnprVi1feU8wbUg3Yk5ndUdUdC10NGtMcTJnMUlONUdfM2R0TkM5cw?oc=5",
+      "updated": "Mon, 09 Feb 2026 08:00:00 GMT"
+    },
+    {
+      "id": "news-936c4662e5daffd6",
+      "title": "ועדת הכספים אישרה להעביר מאות מיליוני שקלים לנכי צה\"ל, למשטרה, לשב\"ס ולכיבוי האש - זמן ישראל",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "זמן ישראל",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94NlJoMXlNQ2ktTjgwY1JsM3hfMTlGUktUTm1IWFlpOWtHeVhiNTBZMU9oWkUwcnBsNnE3Y29LYjVPTl9xUHU0Wm1RWQ?oc=5",
+      "updated": "Sun, 20 Dec 2026 14:30:02 GMT"
+    },
+    {
       "id": "news-59df62395b5c95be",
       "title": "ועדת הכספים של הכנסת אישרה אתמול תוספת תקציבית של 9 מיליון שקלים למשרד העלייה והקליטה לטובת תשלומי סל קליטה לעולים חדשים - GOV.IL",
       "stage": "סיקור תקשורתי",
@@ -503,16 +523,6 @@
       "outlet": "GOV.IL",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GMVBCS0REcVR1cVk2STlWNVZiNjNUa1ZaY1REQUNhRlRGUlBaZmRwQnhodXRvbUt0WnJoY3ZJeFlFaTQydlR3ZkhCdld5RkIzaDdmMGVQckNGSWFtYnZNM0FXbXBseXZKNWJTRzdlWlNDdw?oc=5",
       "updated": "Thu, 17 Dec 2026 08:01:37 GMT"
-    },
-    {
-      "id": "news-e1ac0c4ed145f52d",
-      "title": "הכספים ליהדות התורה, חוקה לדמוקרטים: זו חלוקת ועדות הכנסת המסתמנת - ומה תקבל האופוזיציה? - i24NEWS",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "i24NEWS",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDhzSWp6MFFCUTFlVTV5cmwyN3JrU0h1ODlfbTVfbmxuZlV1QXBINUpjeWFSbTdRVXhEQVFoTk0wVHdpcnFhSmdycTlQRkc3MkQtd3BMa2xjck1zbDdvTmNGdjR0NlkxcHVxa2dnT3BYdU42RG1VYmNOek5hX0FybXcyb2ljUFB4eEdDejZySzFHZVNY?oc=5",
-      "updated": "Sun, 20 Dec 2026 10:05:55 GMT"
     },
     {
       "id": "news-930c89a833b44f9a",
@@ -525,14 +535,14 @@
       "updated": "Thu, 17 Dec 2026 09:22:16 GMT"
     },
     {
-      "id": "news-d9810f0103ea9f14",
-      "title": "30 ועדות - עשרות מיליוני שקלים: כך גדי איזנקוט מרצה את המאוכזבים - YNET",
+      "id": "news-e1ac0c4ed145f52d",
+      "title": "הכספים ליהדות התורה, חוקה לדמוקרטים: זו חלוקת ועדות הכנסת המסתמנת - ומה תקבל האופוזיציה? - i24NEWS",
       "stage": "סיקור תקשורתי",
-      "tier": 2,
+      "tier": 3,
       "source_type": "news",
-      "outlet": "YNET",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPRFZZa2JtNV9oNGNkNkVzYk5HaExEQ3B0YkdqQTBURExob2R1Q1NtT2g5Ymk3YVdQNlVXUVA2T2hYNmxhREhfbnBQcmNacDlDVEFOdnBEYUdVa2NaVGdvd1RR?oc=5",
-      "updated": "Sat, 19 Dec 2026 22:00:00 GMT"
+      "outlet": "i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDhzSWp6MFFCUTFlVTV5cmwyN3JrU0h1ODlfbTVfbmxuZlV1QXBINUpjeWFSbTdRVXhEQVFoTk0wVHdpcnFhSmdycTlQRkc3MkQtd3BMa2xjck1zbDdvTmNGdjR0NlkxcHVxa2dnT3BYdU42RG1VYmNOek5hX0FybXcyb2ljUFB4eEdDejZySzFHZVNY?oc=5",
+      "updated": "Sun, 20 Dec 2026 10:05:55 GMT"
     },
     {
       "id": "news-f8583f3041f4dbc6",
@@ -545,24 +555,34 @@
       "updated": "Tue, 15 Dec 2026 14:35:36 GMT"
     },
     {
-      "id": "news-fbc571c50f23a673",
-      "title": "שלוש ועדות למפלגות הערביות: חלוקת הכוח בכנסת מתגבשת - מקור ראשון",
+      "id": "news-6f34dc217b216a22",
+      "title": "ח\"כ יצחק פינדרוס נבחר לעמוד בראשות ועדת הכספים של הכנסת - חדשות - TheMarker - TheMarker",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR1ZuQjdna3dhc1dVVXJtN0VQdnNaUUtSSlc0X3NzcmRlME03NERQWm1pTkJ6d2tYZ044VEVlNkQ1VElkTDR3eDE2dXdEcHN6cVZuaWxiNmRxdS15eV9ucGZXZU1VdklNaF96QTZKNjhIbElpUDBvb2U5NGdZdkxMTG1JLUxmZ0t2ckVIRnVidnRmems?oc=5",
+      "updated": "Tue, 15 Dec 2026 11:47:00 GMT"
+    },
+    {
+      "id": "news-d9810f0103ea9f14",
+      "title": "30 ועדות - עשרות מיליוני שקלים: כך גדי איזנקוט מרצה את המאוכזבים - YNET",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "YNET",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPRFZZa2JtNV9oNGNkNkVzYk5HaExEQ3B0YkdqQTBURExob2R1Q1NtT2g5Ymk3YVdQNlVXUVA2T2hYNmxhREhfbnBQcmNacDlDVEFOdnBEYUdVa2NaVGdvd1RR?oc=5",
+      "updated": "Sat, 19 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "id": "news-ea89b5669c81f2e6",
+      "title": "לראשונה אי פעם: אחמד טיבי יכהן כיו\"ר ועדה בכנסת ישראל - מקור ראשון",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
       "outlet": "מקור ראשון",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNbUlkZ2E3TmFOMW5SYVR1Ym1VWUtia3B3dndaQzVrZ0JvZEhWWUFqb09QLTRkc3VGelFvZks0R053ZnJrTGhkVWRiRzF6ZXFUZkN5SVZOaktwSjB5VTl2RTQxdUFXX09temc?oc=5",
-      "updated": "Sun, 20 Dec 2026 07:32:19 GMT"
-    },
-    {
-      "id": "news-60f336da7552bfa7",
-      "title": "איפה הוועדה שאמורה היתה לעשות סדר בשוק? - כלכליסט",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "כלכליסט",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SSnhVSzdaT3k3bGlGNmwzX3BDZElBMUNKc2w4UlpvTjZsSk1oOG1TOHh2RGRTYlB1YXFELWE4dDVjTC1EMU9uVUZkeUpYNk5Sd01aTkpOLXMyVmdkVjhyaTlhbw?oc=5",
-      "updated": "Sun, 20 Dec 2026 04:40:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfbGJyYzNlaDFDUGZHbWR1Y0JvMzFkT1FlMlVxcXRlcG1iSmc0U3dmd29Qc29qd3dDc3ZITzVYVG50VXJ5TklndW5LcHN2TWhGRVlTX05vaVUzdXduSW5ycEYyTkt6NXIxNEE?oc=5",
+      "updated": "Sun, 20 Dec 2026 14:53:45 GMT"
     },
     {
       "id": "news-503abf5b689330d1",
@@ -573,6 +593,16 @@
       "outlet": "היום",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ibUVqYkNiSUJPWXRob1lXRU5lem5fQlBqNkk1X090cUJMWm5DbEdwa3lOVk9PQkdjQ1JZd19WeTZ1QWhyZmNrRE1rVXNIT0EwZ3hhNnNKTXlJS3JCeHdMTWNIdXBlTzdtRl9SYw?oc=5",
       "updated": "Sun, 20 Dec 2026 08:50:26 GMT"
+    },
+    {
+      "id": "news-3385aeca1c5c712e",
+      "title": "אחמד טיבי צפוי לכהן כיו\"ר ועדת הבריאות ומנסור עבאס כיו\"ר ועדת הכלכלה - אמס",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "אמס",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Vdm15RzZhblRuOXRVZ3diQ2xRWXpuc1daLVFGWExnMjk5d01BTjdKb3BTZ2FZaFlka0EyclVHbjJIRXA2clRZVGU2U2ZUZw?oc=5",
+      "updated": "Sun, 20 Dec 2026 15:38:33 GMT"
     },
     {
       "id": "news-eb444333d77f2706",
@@ -592,37 +622,37 @@
       "source_type": "news",
       "outlet": "וואלה",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zRzJsTDdGWTNEUlUzdWcydmtrSWQ2cnRkOURkaVJSMjlJcXdDZTJWMTQtSFZLME5vN0JwOUdXeUZDaHRmRlZOX08yRnhCVHlOcnR5VjRrZERLaUU?oc=5",
-      "updated": "Sun, 20 Dec 2026 09:43:52 GMT"
+      "updated": "Sun, 20 Dec 2026 14:16:14 GMT"
     },
     {
-      "id": "news-9f63afde23e9619d",
-      "title": "האופוזיציה קיבלה 5 ועדות בכנסת; החלוקה המלאה וטענות הליכוד: \"רומסים אותנו\" - YNET",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "YNET",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1raFFJRDZMTU1HR242UjN2SEUwUXAxOVFlcTBYVHppTnVmZndJYjFiT09rUmtBWXVTWGptdF9Ba3B5NVllZjBCeGp3NFVmS3dEUE92OVZJQi1oQ2M?oc=5",
-      "updated": "Sun, 20 Dec 2026 09:47:20 GMT"
-    },
-    {
-      "id": "news-1fbd45012d2be090",
-      "title": "חלוקת ועדות הכנסת חושפת את מעמדן של רע\"מ והמשותפת - C14",
+      "id": "news-e1f67dcaf7e484ac",
+      "title": "רע״ם תקבל את אחת הוועדות החזקות בכנסת: בימין תוקפים בחריפות - הידברות",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
-      "outlet": "C14",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ea3lNRHRNaXJjQUw0ay1KS2tZZHN5ZUlNT20xUWhXMkIwYlZtNmZBdURFb2syZzY3TGxieXNkazZIQkMwQTZVWFNRQmNEQQ?oc=5",
-      "updated": "Sun, 20 Dec 2026 09:11:04 GMT"
+      "outlet": "הידברות",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YlFDRVAyOW8zS0pFOHRwTEg5SEVwU2I1V0NGR2J1VWFOUGpHaEF2UFpacU5YcGU3Ym82OEpNN0czYU5ydlJzSWhqbzVfWHFSRzRv?oc=5",
+      "updated": "Sun, 20 Dec 2026 15:57:00 GMT"
     },
     {
-      "id": "news-0c54a1ce25cd34e4",
-      "title": "שתי ועדות נגרעו מיהדות התורה: המשותפת מרוויחה - אמס",
+      "id": "news-9cc34dd3641df515",
+      "title": "בלגן במחנה איזנקוט: המפלגות זועמות על הפרת הסכם קואליציוני - אחמד טיבי ראש ועדה - כיכר השבת",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
-      "outlet": "אמס",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oTFYyczNFMFRGMjBheC00QmdidVVVV0lGQmR2UEdRN1hNZmJrSmNxSWFzM2lZczYyUUFiNXp5YW8zUUFJRC1YYTVYcVB6Zw?oc=5",
-      "updated": "Sun, 20 Dec 2026 09:11:33 GMT"
+      "outlet": "כיכר השבת",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jT2xiYnF4NW13NEh6RzdpT05weGxjMS1wS3pCUWJRUmxfMndLNkgtMUJBN2ZDZmpIUmFmWmNHU1g3TjZ5WE1KbHdmdWRhNGdGNEN3QTVTWjQxOVAyUU80ZUg0RlBQSDBMVXBWUW93OE9rbnM?oc=5",
+      "updated": "Sun, 20 Dec 2026 16:10:37 GMT"
+    },
+    {
+      "id": "news-fbc571c50f23a673",
+      "title": "שלוש ועדות למפלגות הערביות: חלוקת הכוח בכנסת מתגבשת - מקור ראשון",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "מקור ראשון",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNbUlkZ2E3TmFOMW5SYVR1Ym1VWUtia3B3dndaQzVrZ0JvZEhWWUFqb09QLTRkc3VGelFvZks0R053ZnJrTGhkVWRiRzF6ZXFUZkN5SVZOaktwSjB5VTl2RTQxdUFXX09temc?oc=5",
+      "updated": "Sun, 20 Dec 2026 07:32:19 GMT"
     },
     {
       "id": "news-6a19978c88d19533",
@@ -645,16 +675,6 @@
       "updated": "Mon, 14 Dec 2026 10:54:14 GMT"
     },
     {
-      "id": "news-16b65d37fa966915",
-      "title": "ועדת המפלגה של קומונה של לוק ין ביססה את ההחלטה באמצעות 117 תוכניות. - Vietnam.vn",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUg3WDA1Wi0zMzBHS05UTjFLZXA2S2hrTnEzTkl2a2pEUXRFazhMZXZfRDlzM0xtLU9zcmNPZ1haM2wwU0txNFVTTTFic2xXZE0tTnlSc0FjS21mTlRzU29uWTNmTEZZb000RlVUdEFkNWlDeGNmTnp1R09nZUhOdnFUSHRsaWJCV25TNg?oc=5",
-      "updated": "Sun, 20 Dec 2026 06:18:46 GMT"
-    },
-    {
       "id": "news-e1da42347267c874",
       "title": "מנכ\"ל משרד הרווחה: נקדם את תקנות חוק המוגבלויות עם כינוס ועדת הרווחה - שווים",
       "stage": "סיקור תקשורתי",
@@ -663,6 +683,16 @@
       "outlet": "שווים",
       "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQcXdoQ3ZwekhqbXJSUkhaazlVRDh6eDFUaGt2QUtmc3JCQXo0aUV0bEt1bHRvSWtrX3hvYzJuVWRCalpTUVBLMDIxOFg3YjE0Y0JWV2h0OHpKVzVFUG9wcWVVdTllaEZsdmpMSmFiUDlpMFRQNUpHcHduMDlwaHdqbUhmZ05jVUJxUXNLT3hzSVJhSkpmSlI2cW5NRkE0RktPMUREYUxRZnRQdkhnWUZEdjVrYzdiTGRSeWd3QXdXZVY0NXZPYnRST2d6V21KZVJnZi1ydVhBanVCbGlYOHVZeFYxel8zRlpvcHJRc0VDMkRjMVhLaG5pX1JLOUFncHp2MExLT25IbEhNdDJlMGhPbWdrcWF0WXk2UzZ4Vkw2bWxCZTBTT1I3WWVxR2owT0tsQWZlaldDWFR6X19sb1FkVFpxMkQ5YzZEakMw?oc=5",
       "updated": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "news-16b65d37fa966915",
+      "title": "ועדת המפלגה של קומונה של לוק ין ביססה את ההחלטה באמצעות 117 תוכניות. - Vietnam.vn",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUg3WDA1Wi0zMzBHS05UTjFLZXA2S2hrTnEzTkl2a2pEUXRFazhMZXZfRDlzM0xtLU9zcmNPZ1haM2wwU0txNFVTTTFic2xXZE0tTnlSc0FjS21mTlRzU29uWTNmTEZZb000RlVUdEFkNWlDeGNmTnp1R09nZUhOdnFUSHRsaWJCV25TNg?oc=5",
+      "updated": "Sun, 20 Dec 2026 06:18:46 GMT"
     },
     {
       "id": "news-d03697694702fb1a",
@@ -765,14 +795,14 @@
       "updated": "Sun, 22 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "news-4fcf313b5cdc3e5f",
-      "title": "לקראת ביטול חוק השידורים של קרעי: הוועדה המיוחדת יוצאת לדרך - גלובס",
+      "id": "news-ec5ba0c5be3dae37",
+      "title": "מאשררת את מעמדה כ\"בירת קפה הרובוסטה של ​​העולם\" בפסטיבל הקפה ה-10 בון מה ת'וט. - Vietnam.vn",
       "stage": "סיקור תקשורתי",
-      "tier": 2,
+      "tier": 3,
       "source_type": "news",
-      "outlet": "גלובס",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rM2FVN0RBZlVJR0Ewb2ZMWjhlU1VBTzduYmFZZy0tZlJPLWxOcHNDSVNyakMzcWZCUHcxcW0wXzEtaG9hZ1dvMjlhMzBWbWlab05zX1pUWV8yZVBTZXZGY2VFY090NHMt?oc=5",
-      "updated": "Mon, 23 Nov 2026 08:00:00 GMT"
+      "outlet": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObnpqMjgwdlNRcWdoSVpyQURGQzViTTVxSGxnaWJjQ3NoakNNSGtDSmRkM3N0R3dFMHB4bGFoZGhMckxkN0dwRUxwUkU4dGUzLWlBTDIzbk50YTVVMFJrU2FnU1lLcm5URGttQjRzbHVUdjgzeFpQcEdzdERKMS1YanZTdnA2azdYUGQyX3NHc2p0RUltUDYxMHpEdG9kemN2eWgxNWNpUDZmYl92bUgwSmFzb0R5NEtoZ1E?oc=5",
+      "updated": "Tue, 15 Dec 2026 13:45:13 GMT"
     },
     {
       "id": "news-72460758ad45b242",
@@ -875,26 +905,6 @@
       "updated": "Wed, 09 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "news-3202a3b7a92ae89c",
-      "title": "כמעט שלוש שנים להיעלמות היימנוט: טיטי איינאו דורשת להעביר את החקירה לשב\"כ - ערוץ 7",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "ערוץ 7",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uWDBtN21MOHpiSldTWndtR0F6WE42VG9LZnM1alF6M09xUnVDZHFGODZWLTZEeHp1WGRRMHM4cE1aRXdrRnk1cQ?oc=5",
-      "updated": "Mon, 14 Dec 2026 19:00:00 GMT"
-    },
-    {
-      "id": "news-1aae82061829f6a8",
-      "title": "כל חברי הכנסת הוזמנו: שדולה חדשה להגנה על בני הישיבות - אמס",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "אמס",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZaUlPRWRUSW1ZZDZteTdHMmpnU25LTDhrZVNMd0NwOV9mQVRKSFBNLU9PalczNzN3RHg1WHRZeUpsR0VucHdlaGRJbEhxQQ?oc=5",
-      "updated": "Wed, 11 Nov 2026 08:00:00 GMT"
-    },
-    {
       "id": "news-804e93bd4d5021c2",
       "title": "החרדים ששירתו בצה\"ל מקבלים שדולה בכנסת - מקור ראשון",
       "stage": "סיקור תקשורתי",
@@ -915,6 +925,36 @@
       "updated": "Wed, 15 Jul 2026 07:00:00 GMT"
     },
     {
+      "id": "news-1aae82061829f6a8",
+      "title": "כל חברי הכנסת הוזמנו: שדולה חדשה להגנה על בני הישיבות - אמס",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "אמס",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZaUlPRWRUSW1ZZDZteTdHMmpnU25LTDhrZVNMd0NwOV9mQVRKSFBNLU9PalczNzN3RHg1WHRZeUpsR0VucHdlaGRJbEhxQQ?oc=5",
+      "updated": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "news-3202a3b7a92ae89c",
+      "title": "כמעט שלוש שנים להיעלמות היימנוט: טיטי איינאו דורשת להעביר את החקירה לשב\"כ - ערוץ 7",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "ערוץ 7",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uWDBtN21MOHpiSldTWndtR0F6WE42VG9LZnM1alF6M09xUnVDZHFGODZWLTZEeHp1WGRRMHM4cE1aRXdrRnk1cQ?oc=5",
+      "updated": "Mon, 14 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "id": "news-9350c3d96112711c",
+      "title": "השדולה למען המשרת החרדי בכנסת: \"הגיע הזמן לעסוק גם ביום שאחרי\" - מעריב",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iTnFDNVFHNXZ2Szl5Y0RPRXhIajBvQ1dELVhBOFc3MC1PNXVYN3d2c2pNeUFDZURuZHJTNjl0N1liUlNwYWxjd0hveXhSQVd1R0RLWEwySzMzZUItU0RMQkRZMHY?oc=5",
+      "updated": "Wed, 15 Jul 2026 07:00:00 GMT"
+    },
+    {
       "id": "news-4a6ed60f9516e909",
       "title": "לראשונה: יוזמה בכנסת להקמת \"השדולה למען לומדי התורה\" - JDN",
       "stage": "סיקור תקשורתי",
@@ -923,16 +963,6 @@
       "outlet": "JDN",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zM1Zyek8wLWlJYU9uejVzWGwyU3F3X0tBRTZLT2tDLWNmOFE2dEI5MmpoLXprekRDSjJLMDVUalNVOXdfc083a1Uwdw?oc=5",
       "updated": "Wed, 11 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "news-4b3a9c519d86c871",
-      "title": "קול חדש בכנסת: כשקול האישה החרדית והדתית נכנס אל סדר היום הציבורי - בחדרי חרדים",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "בחדרי חרדים",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jcU5weV9kX1Jsbk91V0taR3JLTE5WdUJnTFQxenZlbnI0T2RvZXhybVZpNkJ6OVBMalNEdzg2RDZiOXRMUll2ZnZVdw?oc=5",
-      "updated": "Sun, 25 Oct 2026 07:00:00 GMT"
     },
     {
       "id": "news-838138e059ba4cff",
@@ -1165,14 +1195,14 @@
       "updated": "Thu, 07 Aug 2025 07:00:00 GMT"
     },
     {
-      "id": "news-0c03cca759e81d96",
-      "title": "כדי לאפשר לעסקים קטנים ובינוניים ליהנות מהמדיניות החדשה בהקדם האפשרי. - Vietnam.vn",
+      "id": "news-5b3da2387ae28e8f",
+      "title": "החלטה 57-NQ/TW: ניהול סיכונים דיגיטליים כדי לאפשר לעסקים קטנים ובינוניים להשתלב בביטחון בשוק הגלובלי. - Vietnam.vn",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
       "outlet": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0pQRGJiVXptaHhWdEZuQ290RFRIZV9ZM2ZDT1lzamhWUmVkVG4tTWpQOVZyRm8yREJTXy10N0NUc0tXT3Bnc1dIbHNEdEhBR1N2Q0dqa1MtUFhfMjlWdzJPZkxGUVRtd2JPYXphZVBVXzJwcHVSWndGUk9GUDMwU1pLY2dfYVNZ?oc=5",
-      "updated": "Sun, 20 Dec 2026 05:30:58 GMT"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2xId3pDSW4wQWlJQVo4YmViRTlOdnBXZzVCQWRNdjVRM1N0ZGV2bFpwckkwcWVaX3ZqOTlvdEhKeXY4NGRkTjRQVGk3MUZyTXJQTW1xS3VfN2x1b1RQQzhiRXQ2LW16MWYtVGxWSmVDSXFpMm1VY0dmZWJGWUN0QnlObC1YbEVSY1pGUkY2dkJzTXhF?oc=5",
+      "updated": "Sun, 20 Dec 2026 09:52:32 GMT"
     },
     {
       "id": "news-a54f99877f099d1b",
@@ -1235,14 +1265,14 @@
       "updated": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "news-5b3da2387ae28e8f",
-      "title": "החלטה 57-NQ/TW: ניהול סיכונים דיגיטליים כדי לאפשר לעסקים קטנים ובינוניים להשתלב בביטחון בשוק הגלובלי. - Vietnam.vn",
+      "id": "news-d4f4f8b4a74c7a43",
+      "title": "מכרזים במיליארדי שקלים: הפלטפורמה שמבקשת לפתוח את השוק לעסקים קטנים - מעריב",
       "stage": "סיקור תקשורתי",
-      "tier": 3,
+      "tier": 2,
       "source_type": "news",
-      "outlet": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2xId3pDSW4wQWlJQVo4YmViRTlOdnBXZzVCQWRNdjVRM1N0ZGV2bFpwckkwcWVaX3ZqOTlvdEhKeXY4NGRkTjRQVGk3MUZyTXJQTW1xS3VfN2x1b1RQQzhiRXQ2LW16MWYtVGxWSmVDSXFpMm1VY0dmZWJGWUN0QnlObC1YbEVSY1pGUkY2dkJzTXhF?oc=5",
-      "updated": "Sun, 20 Dec 2026 09:52:32 GMT"
+      "outlet": "מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tVzM5Nk5XZlNfWVREb09Ra2NKaVA2aWNXQy1RcFNXUFZRMXRrU01Ldms0Vmg5ak41OXphak9NanVraldwOWFQbFdxRE4xS0VWOUdVTEZVNEJsb1E5UkJJRHk0emZPQQ?oc=5",
+      "updated": "Sun, 13 Dec 2026 11:18:14 GMT"
     },
     {
       "id": "news-09de4b843234a4e4",
@@ -1535,46 +1565,6 @@
       "updated": "Sun, 02 Aug 2026 07:00:00 GMT"
     },
     {
-      "id": "news-88e9602c6c3bb6fd",
-      "title": "החוק שמאיים על עתיד הישראלים בליגת המכללות - YNET",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "YNET",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMbWxzWVN4dWFoM3pBSEpyYS1PdlB6X3puMW8tTVBHMHowTE5BTm1BdzFwUnk2UnpyTjVCczc4NGlmTFAwLWhNeUN5d3ZxYWVhajkzTV80bFhjV1RP?oc=5",
-      "updated": "Sun, 20 Dec 2026 09:00:00 GMT"
-    },
-    {
-      "id": "news-63a479562109fb1d",
-      "title": "קצרצרים על חקיקה: חוק העריקים, שינוי שם המדינה ומיפוי מוכנות העורף - שקוף",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "שקוף",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBrV2x3YVlPamZEOWx6dUZMaGhDSmV5U3NVVlljQlJySi1XNFpMRmxYRzNidWNLOHc0ZlcxTGV0Zw?oc=5",
-      "updated": "Tue, 15 Dec 2026 19:51:19 GMT"
-    },
-    {
-      "id": "news-e6243332546a1d86",
-      "title": "אחרי שחטפה ביקורת: ח\"כ מהדמוקרטים משכה את הצעת החוק הפרובוקטיבית - היום",
-      "stage": "סיקור תקשורתי",
-      "tier": 3,
-      "source_type": "news",
-      "outlet": "היום",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuMF9mQVhieGxJY2M5OGp0d2x3NUcwOHVYeVZUNnczdDdLbU1XQ0lLREhPcVVFNmlyN1Y3Z055UklNeWdZbmNVWmJTTjBXUTNPem9JTTBYVGdTS0dOcHVkZU9pZ2JicDk1VVFMTA?oc=5",
-      "updated": "Wed, 16 Dec 2026 12:05:34 GMT"
-    },
-    {
-      "id": "news-f7d015486d06ef82",
-      "title": "לאחר הפרסום ב\"מעריב\": ח\"כ גבי לסקי מושכת את הצעת חוק שעוררה סערת ענק - מעריב",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "מעריב",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tdGtJTU9fc09FVUVha3pqclJEdFpZVmVMZ3hUc0t6dkhTSDBFOHJyT09zTG95dDdrTHhOemwxVE1aTGtOMFdyekQyaTNNR21UT2dKUXhWb05PYzlyZGNlLUJEcVA?oc=5",
-      "updated": "Wed, 16 Dec 2026 10:21:22 GMT"
-    },
-    {
       "id": "news-f410bb35d7966de7",
       "title": "הממשלה הוציאה לדרך את תהליך חקיקת חוק הגיוס - המחדש",
       "stage": "סיקור תקשורתי",
@@ -1583,6 +1573,26 @@
       "outlet": "המחדש",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1TeDBJQnVXM3FabE5xeFEzVFlVNWdxZEpaa0ZmVUFQVjRUek5ubXphU2xRZXpXQ3N4WGo3N0IyYWJIWGs?oc=5",
       "updated": "Sun, 20 Dec 2026 09:45:00 GMT"
+    },
+    {
+      "id": "news-02dd9761b56675f2",
+      "title": "חרם עד 2042: הקונגרס העביר הצעת חוק האוסרת כניסת רכבים מסין לארה\"ב - כלכליסט",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52LTBNTndXQ1EwMkJjRkFKRF9CLVY5Tl9TUDY3bmdudTVrdDI4WkFya1BKZWVNWHNHemhlVWRsc3BiZ1VYMTAtbWtwQmlDNTBUSFBCOHEyRFd3ajFqRXNfaVlWUUNoR2QtSnhaSTZ3?oc=5",
+      "updated": "Thu, 17 Dec 2026 16:43:00 GMT"
+    },
+    {
+      "id": "news-4f55fdd96010a9b8",
+      "title": "הסעיף החריג שהייעוץ המשפטי אישר: עקרונות מתווה הפטור מגיוס אושרו - מעריב",
+      "stage": "סיקור תקשורתי",
+      "tier": 2,
+      "source_type": "news",
+      "outlet": "מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wQW0tNDhjUmJvWFZ1clBsNHg3R0VRMG5jOHZGMEwxZFN4cUhESTRUYTZkVjlOWmR3Y0M2Z2lDcVhoRDZBT3o3QkVjZ0ROZ19tNkM1YjF3eDUyajd1am5selZyYmU?oc=5",
+      "updated": "Sun, 20 Dec 2026 10:08:14 GMT"
     },
     {
       "id": "news-cc8e253f8467a9e4",
@@ -1595,24 +1605,44 @@
       "updated": "Sat, 19 Dec 2026 14:23:00 GMT"
     },
     {
-      "id": "news-efd55456cffbd5f2",
-      "title": "הממשלה אישרה פה אחד את עקרונות מתווה הגיוס והקמת ועדה לגיבוש - C14",
+      "id": "news-6e1e2b023852cb86",
+      "title": "תקרה של 2,035 שקל לליווי תביעת סיעוד: הצעת חוק מגבילה את שכר הטרחה - ביזפורטל",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
-      "outlet": "C14",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50NHB1bUhLMWRUakV2T2JsdkNPZVNvVnZmdVIzOGsyVTYtUC1UUms2Y2hqSHowVFRTd2xDNTdBVGJqdkFtOHVtRVJvYVQzQQ?oc=5",
-      "updated": "Sun, 20 Dec 2026 09:49:48 GMT"
+      "outlet": "ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rTVdOUG1MMWgtWDNybERucHJTSVVpSXdaSExoc1N5U0dyaE9razJUSDVpR2pJalM4ZFFRTTExNWN3dmstbEloeU9VUDVxSUdaMnlBSWhnYVNDQjIzRHQzY25fZkpSN1FacXJ3?oc=5",
+      "updated": "Thu, 17 Dec 2026 16:04:00 GMT"
     },
     {
-      "id": "news-23359a50a769bf69",
-      "title": "טראמפ הטיל וטו על פרסום מסמכים נוספים בפרשת אפשטיין, דקות לפני הדדליין - הארץ",
+      "id": "news-67d1a4b9d065b67b",
+      "title": "הקונגרס האמריקני אישר את הצעת החוק להגנה על מתרגלי פאלון גונג ועל קורבנות קצירת איברים בכפייה – ההצעה תועבר לחתימת טראמפ - אפוק",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "אפוק",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03MjV4X1FkSnhMZC05dnQtVkFCdzZSWVdJTjdEZnh0Y0s4YzFhSEpQMkFFeUxibk9zakNORVNqSXpWWFd5NDZMVQ?oc=5",
+      "updated": "Thu, 17 Dec 2026 09:36:58 GMT"
+    },
+    {
+      "id": "news-482035f9db8e8a7d",
+      "title": "לובי 99 לשרות התחבורה והאוצר: חוקקו בהקדם הקמת רשויות מטרופוליניות - אתר החדשות דבר",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "אתר החדשות דבר",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOcmdua2hyOEgyRmVUeDNLVW1UNVBlMzlXSjB1VXZMUzNuVE1IX1hvZnp1ck1hS2pib0tkTzVETkI1Zy0wUTVn?oc=5",
+      "updated": "Thu, 17 Dec 2026 13:19:00 GMT"
+    },
+    {
+      "id": "news-88e9602c6c3bb6fd",
+      "title": "החוק שמאיים על עתיד הישראלים בליגת המכללות - YNET",
       "stage": "סיקור תקשורתי",
       "tier": 2,
       "source_type": "news",
-      "outlet": "הארץ",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYU10bXlCdGgtQUVCY0FQWUlNaERuU2tuNk5hR3RXX1FDODRFUFcxdWZUeUEyalVaNXVUSjBuX0drdFE3VkdYN3U4Ykd2RUpQWWJfTkZCYkZLeDFqSHFYcHRwbWYtWFV4U0tmbVMzaUk5eXYwcDZhcElJXzBldFVIaDcyYUNKZUZiNEdWLUxUNXBjczE5VDZBRnp5Q3R1UTJXcDFTZDNIRklndzV5aG1GN0ZR?oc=5",
-      "updated": "Thu, 17 Dec 2026 06:42:00 GMT"
+      "outlet": "YNET",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMbWxzWVN4dWFoM3pBSEpyYS1PdlB6X3puMW8tTVBHMHowTE5BTm1BdzFwUnk2UnpyTjVCczc4NGlmTFAwLWhNeUN5d3ZxYWVhajkzTV80bFhjV1RP?oc=5",
+      "updated": "Sun, 20 Dec 2026 09:00:00 GMT"
     }
   ]
 }

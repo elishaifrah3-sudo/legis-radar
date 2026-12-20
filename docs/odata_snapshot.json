@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:58:29.938651+00:00",
+  "generated_at": "2026-12-20T18:10:48.637291+00:00",
   "entities": {
     "bills": {
       "2245507": {
@@ -38652,6 +38652,66 @@
       }
     },
     "plenum_items": {
+      "100367": {
+        "hash": "ad418e9603c79c0f24031947c9e2c9655a15ee5316f62fe241eb9890c61bb4fa",
+        "record": {
+          "Id": 100367,
+          "ItemID": 2223092,
+          "PlenumSessionID": 2223108,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק-יסוד: הכנסת (תיקון - הזכות להיבחר) ",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T18:13:30.163+02:00"
+        }
+      },
+      "167192": {
+        "hash": "ceb5a599b0a843e871c6c2399521cc7bb76b66fa3086944f3bf1bbd14541d509",
+        "record": {
+          "Id": 167192,
+          "ItemID": 2223092,
+          "PlenumSessionID": 2226074,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 14,
+          "Name": "הצעת חוק-יסוד: הכנסת (תיקון - הזכות להיבחר) ",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T18:13:30.163+02:00"
+        }
+      },
+      "105451": {
+        "hash": "0f96d623b8b9dd2dcfacc39ab916aceadf22d61716e1463ec9f3adebabf1fbf6",
+        "record": {
+          "Id": 105451,
+          "ItemID": 2236919,
+          "PlenumSessionID": 2236676,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק-יסוד: הכנסת (תיקון - הזכות להיבחר)",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T18:01:25.367+02:00"
+        }
+      },
+      "168833": {
+        "hash": "f6231909650aa2e2b34ebb7e10f0b4c5ed7273b5d947f2f601a355d45dbac4ce",
+        "record": {
+          "Id": 168833,
+          "ItemID": 2236919,
+          "PlenumSessionID": 2238583,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 13,
+          "Name": "הצעת חוק-יסוד: הכנסת (תיקון - הזכות להיבחר)",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T18:01:25.367+02:00"
+        }
+      },
       "104736": {
         "hash": "570a775e041ed57185a49964d6165a5915d44d9ee1cd2e82f677ce644064d5b5",
         "record": {
@@ -38862,10 +38922,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "80053": {
-        "hash": "3c776f67283448dea80d36bb32c8bc3c02edbc6d77a3b4ca19fd340e2a810b50",
+      "80054": {
+        "hash": "ba7713b9d6b3d1c4d363bd1a8116e94cace38c33dbc8095994f3c3105e97d6b0",
         "record": {
-          "Id": 80053,
+          "Id": 80054,
           "ItemID": 155376,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -38877,10 +38937,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "80056": {
-        "hash": "da866b4882ccd5dc30921b1f7618c505109be6aee329b47551b3971b051ebad8",
+      "80055": {
+        "hash": "a06e0ebef09deb7b8425e0151e4fc71b4c05472ea8c88a59b18273eb7bf286bc",
         "record": {
-          "Id": 80056,
+          "Id": 80055,
           "ItemID": 155376,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -39042,10 +39102,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "81287": {
-        "hash": "4d550aa6f7755f2de12806e997e15709129d646eba9a2072a1abce0d8e4521d3",
+      "81288": {
+        "hash": "f1e7383ee3cd4b9f0e36bcd471b7a66716cf06684228054c010b8f82a4d0da96",
         "record": {
-          "Id": 81287,
+          "Id": 81288,
           "ItemID": 157765,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -39057,10 +39117,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "82963": {
-        "hash": "76fa244ff9a7ebe456e019c2ae312c849c1bd63f64c1e55c826858daa27e6e56",
+      "82964": {
+        "hash": "5ea7f7cad5df1c4812fd6be9042f1fd77588fbfe2f9d821878c70633600a74b6",
         "record": {
-          "Id": 82963,
+          "Id": 82964,
           "ItemID": 159515,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -39072,10 +39132,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "83020": {
-        "hash": "f6a0c26fe85ab543e0e720dc285323cb93c24c5424ff2d9f9151fe855fa21031",
+      "83021": {
+        "hash": "3fe7151b6d8756166fd47dea02913e51dc1e39f9fe4ff37ca01079c218206e9f",
         "record": {
-          "Id": 83020,
+          "Id": 83021,
           "ItemID": 159521,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -39087,10 +39147,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "84238": {
-        "hash": "c7db26bda627e10a00bac5de69d523a19a97864f7710ac397ed2e5091d9ac6c6",
+      "84239": {
+        "hash": "d5c3de7aec56b93ca05c6c8c00b5a4d93a6092d35606060ffda5feb8884aaa09",
         "record": {
-          "Id": 84238,
+          "Id": 84239,
           "ItemID": 159949,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -39132,10 +39192,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "85408": {
-        "hash": "d359c7567cb88f2ae5c0bf31fb188954d23ba243372d28960ae0747d022df7d2",
+      "85409": {
+        "hash": "52e7cb46c0c4cf3a781434d90b28c5605a35eb016b29365c044debfad7cd1d24",
         "record": {
-          "Id": 85408,
+          "Id": 85409,
           "ItemID": 162340,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -39177,10 +39237,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "89229": {
-        "hash": "797b9d9d514f236ad81aba7d46c87582e76cc6a38842415419849fc8c3e40963",
+      "89230": {
+        "hash": "d02708c3a8dfb1186fc7dc64019c5941550d00f27452f7dc14dce94deea4825f",
         "record": {
-          "Id": 89229,
+          "Id": 89230,
           "ItemID": 165643,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -39552,10 +39612,10 @@
           "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
         }
       },
-      "73978": {
-        "hash": "c10d97879bfbfb8f20b01cd8029c37f2fff133ff1e2f90fcfa5893149539774d",
+      "73979": {
+        "hash": "57e61189fd9618288a834b6b505f056d2732876ad03b13da4d2ba61c71fd4cf8",
         "record": {
-          "Id": 73978,
+          "Id": 73979,
           "ItemID": 325305,
           "PlenumSessionID": 325099,
           "ItemTypeID": 2,
@@ -39657,10 +39717,10 @@
           "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
         }
       },
-      "70525": {
-        "hash": "436a0756559bc11b8cc9dbbad6bad6ecfc687476948ff406b92e2ec3b3ba7b0c",
+      "70526": {
+        "hash": "199c71a93baf633ab645027656fc13f1510144588182bc834ec7d01132b98f84",
         "record": {
-          "Id": 70525,
+          "Id": 70526,
           "ItemID": 368170,
           "PlenumSessionID": 419967,
           "ItemTypeID": 2,
@@ -40090,66 +40150,6 @@
           "StatusID": 117,
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        }
-      },
-      "71489": {
-        "hash": "f180728b10e514f0d45ccd8b709e4a785437f3c3d01fefb4bf36cb16ee7c8ca0",
-        "record": {
-          "Id": 71489,
-          "ItemID": 480873,
-          "PlenumSessionID": 482216,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        }
-      },
-      "73669": {
-        "hash": "28520b92b8dbd34d055b907cdadbe2640c485f30df66a622d3b00e716e78c913",
-        "record": {
-          "Id": 73669,
-          "ItemID": 480873,
-          "PlenumSessionID": 480345,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        }
-      },
-      "30802": {
-        "hash": "248995fcd03915b0b7caed8ba06823504dd210866944cc3642486963062ab32a",
-        "record": {
-          "Id": 30802,
-          "ItemID": 483393,
-          "PlenumSessionID": 484920,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        }
-      },
-      "31764": {
-        "hash": "026a9f1df12b9197d77a7a727b93cf592bf93c40774de2e2b6dc99618e45dc88",
-        "record": {
-          "Id": 31764,
-          "ItemID": 483393,
-          "PlenumSessionID": 542787,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 26,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
         }
       }
     },
