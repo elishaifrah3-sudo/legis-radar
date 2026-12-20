@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:10:36.660389+00:00",
+  "generated_at": "2026-12-20T07:26:51.435181+00:00",
   "leg_status": {
     "knesset": "ok",
     "gov": "stale_fallback",
@@ -11,6 +11,36 @@
     "news": 138
   },
   "knesset_bills": [
+    {
+      "id": "kns-321954",
+      "title": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+      "stage": "פרטית",
+      "tier": 1,
+      "source_type": "knesset",
+      "outlet": "אתר הכנסת (OData רשמי)",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=321954",
+      "updated": "2026-12-20T09:12:06.107"
+    },
+    {
+      "id": "kns-323082",
+      "title": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+      "stage": "פרטית",
+      "tier": 1,
+      "source_type": "knesset",
+      "outlet": "אתר הכנסת (OData רשמי)",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=323082",
+      "updated": "2026-12-20T09:11:22.757"
+    },
+    {
+      "id": "kns-325305",
+      "title": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+      "stage": "ממשלתית",
+      "tier": 1,
+      "source_type": "knesset",
+      "outlet": "אתר הכנסת (OData רשמי)",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=325305",
+      "updated": "2026-12-20T09:10:47.383"
+    },
     {
       "id": "kns-368170",
       "title": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
@@ -230,36 +260,6 @@
       "outlet": "אתר הכנסת (OData רשמי)",
       "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2204887",
       "updated": "2026-12-20T08:56:03.03"
-    },
-    {
-      "id": "kns-2206973",
-      "title": "חוק הרשויות המקומיות (ריבית והפרשי הצמדה על תשלומי חובה) (תיקון מס' 3), התשפ\"ד–2024",
-      "stage": "פרטית",
-      "tier": 1,
-      "source_type": "knesset",
-      "outlet": "אתר הכנסת (OData רשמי)",
-      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2206973",
-      "updated": "2026-12-20T08:55:27.41"
-    },
-    {
-      "id": "kns-2217838",
-      "title": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשפ\"ד–2024",
-      "stage": "פרטית",
-      "tier": 1,
-      "source_type": "knesset",
-      "outlet": "אתר הכנסת (OData רשמי)",
-      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2217838",
-      "updated": "2026-12-20T08:54:25.717"
-    },
-    {
-      "id": "kns-2214443",
-      "title": "חוק לתיקון דיני הבחירות לרשויות המקומיות והוראות שעה לעניין הבחירות הקרובות, התשפ\"ד-2024",
-      "stage": "ממשלתית",
-      "tier": 1,
-      "source_type": "knesset",
-      "outlet": "אתר הכנסת (OData רשמי)",
-      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawBill.aspx?t=lawsuggestionssearch&lawitemid=2214443",
-      "updated": "2026-12-17T17:16:51.507"
     }
   ],
   "gov_announcements": [],
@@ -485,14 +485,14 @@
       "updated": "Thu, 05 Aug 2021 07:00:00 GMT"
     },
     {
-      "id": "news-f3b1b682f353133e",
-      "title": "יוזמות חקיקה נגד דיסאינפורמציה ו-fake news: סקירה בינלאומית - ISOC-IL",
+      "id": "news-46fa10d6f5375e6f",
+      "title": "מודל ה-Digital Markets Act לרגולציה של תחרות והגנת צרכן בשירותים מקוונים – סקירה מתעדכנת - ISOC-IL",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
       "outlet": "ISOC-IL",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUjNLQWZYY19sUGdZWGwtSXBmbWNhdjBKLTlXdDZhT2Q3aEhVUE1GV2RJcU02U1dDQ3VydGpmd1ctSzlhTFR0YThHV0NuUU11UmlaajdtbmlWRXVaajZrclR0X0ROcmxUeVByWkdZVk1rZEhKTHR1c3kzalhMSU1CQkE2bXBwNHB4VldYMm1EOGJud3pXTF9BRTBWaDJzZnRLTXJv?oc=5",
-      "updated": "Sun, 01 Dec 2024 08:00:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHRDUDVTYWFaNndqM09rYTBGTkhEMmRZa1AzQlI2c3VTM3lLbTZDaUNvMWxRZzc1cVFwOGNtdkRfSW1RU0pWcjdNR3Z2ZEpGMmtNbG84bmFWdmVmdjFmdzl4V1BfNzNBb1dkd29Udk1iQVFiaVd0eWk2UUt1STlRd0xHN2RVUmst?oc=5",
+      "updated": "Sun, 13 Jul 2025 21:00:32 GMT"
     },
     {
       "id": "news-5446b0f3eeec4581",
@@ -632,7 +632,7 @@
       "source_type": "news",
       "outlet": "כלכליסט",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLdXJrYWtncm80VnRsNEJPb3pqaXpJREhXa2ZjWHhuR3J2ZGk3ZmlOcHlVUmZNT1ZacFJ1WlhGaDJqaElXc3NhelJYRVMtd09ReDJ0RUl3VUp2SDNNSWVXZy1RVHM2Rkhw?oc=5",
-      "updated": "Mon, 07 Dec 2026 19:32:00 GMT"
+      "updated": "Thu, 01 Jan 1970 00:00:00 GMT"
     },
     {
       "id": "news-e467ab66bab204f1",
@@ -1195,14 +1195,14 @@
       "updated": "Thu, 07 Aug 2025 07:00:00 GMT"
     },
     {
-      "id": "news-96f750db7df83113",
-      "title": "מה צריכים לעשות עסקים קטנים ובינוניים כדי להגדיל את הגישה שלהם להון? - Vietnam.vn",
+      "id": "news-9e7e3b618ebca2d0",
+      "title": "דיאלוג יום ראשון: פתיחת זרימות הון עבור עסקים קטנים ובינוניים - Vietnam.vn",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
       "outlet": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZzFwXzVoMzRyX3lLSGRPZU9iVWxyd3VtUHZRVmRHbGxWejhsbWJndkJhVHMxQkd3RGtURGV2LUZySURHeWxDejYtMmZBQTJXZVpUV0Zzd3hqTmZ0VU1ISGJ3YU04RW9fT2FkVWw0NmRaMXVDRDY4My0tMmZlVnBUMzNVYkUtai02UHZWanFJdlp5Z0VG?oc=5",
-      "updated": "Sat, 19 Dec 2026 14:42:42 GMT"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb0w3eEFGSWtfMWJpVTEtLWtVSjlfNGM3aXNGVGE3bG5jM1FJdlhEWEFFTk1LbGxScFdZcy1jeE5hSGhBX0xhaWFzRl82X2x2SjFuaWFQeVJhMGhTZVd4WjZVc2Q1bnVaYUhoVWQxaFN6WjQtUUVHV2h3N1gxSXU1QWZNSldzUm0wdGZYZWxqT2RnYlJvdVo3WVB0ZWo?oc=5",
+      "updated": "Sun, 20 Dec 2026 02:30:19 GMT"
     },
     {
       "id": "news-4818ad7c98fa38c0",
@@ -1265,14 +1265,14 @@
       "updated": "Sun, 13 Dec 2026 11:18:14 GMT"
     },
     {
-      "id": "news-22788b793bf71c0b",
-      "title": "גם עסקים קטנים זקוקים לתשתיות ברמה ארגונית - Israel Defense",
+      "id": "news-96f750db7df83113",
+      "title": "מה צריכים לעשות עסקים קטנים ובינוניים כדי להגדיל את הגישה שלהם להון? - Vietnam.vn",
       "stage": "סיקור תקשורתי",
       "tier": 3,
       "source_type": "news",
-      "outlet": "Israel Defense",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RazRYclBRVEZPRGpRb3JQbGxhbW1lMDl0Ty1qalBtUmF4bVdxdkkyNDVCT0xISy16UmRRXzNYR2NMcFpBZV9NSS1lSXdNT3BweHNqdA?oc=5",
-      "updated": "Wed, 02 Dec 2026 08:33:50 GMT"
+      "outlet": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZzFwXzVoMzRyX3lLSGRPZU9iVWxyd3VtUHZRVmRHbGxWejhsbWJndkJhVHMxQkd3RGtURGV2LUZySURHeWxDejYtMmZBQTJXZVpUV0Zzd3hqTmZ0VU1ISGJ3YU04RW9fT2FkVWw0NmRaMXVDRDY4My0tMmZlVnBUMzNVYkUtai02UHZWanFJdlp5Z0VG?oc=5",
+      "updated": "Sat, 19 Dec 2026 14:42:42 GMT"
     },
     {
       "id": "news-09de4b843234a4e4",
@@ -1333,6 +1333,16 @@
       "outlet": "גלובס",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nUmxCeWZtNHpzdmdacFI4WE5SSllKc3paaVo2ZnpjdnZrVnN6LWNjdU11a2pKSUFzbjk3YzNocmViT1U3djJsWXVzTzNheW9qaVpBdGhMc19sVW9JdnlPb2tacUxXOUlm?oc=5",
       "updated": "Wed, 22 May 2019 07:00:00 GMT"
+    },
+    {
+      "id": "news-c997563406ca8bec",
+      "title": "שרת התחבורה טרנר: נקדם שדה תעופה נוסף בהקדם - PORT2PORT",
+      "stage": "סיקור תקשורתי",
+      "tier": 3,
+      "source_type": "news",
+      "outlet": "PORT2PORT",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxOa0VRUkRETUJpNi01YkdnYzEtdlFESUxBYkNNMjlyVHdaZDhHM2FjdE53UjlaQW5Ia1NzRElJdzJvUGVpcjVzT2JkSVZpeFdqSVJfVmYwRlF4clZOMUVkZFpxNkcyRGE0aHFqM1lYYWZRZ0J4Z3ZKXzE2UDIwS1Fnb2toOTV4QkJYVGpadEEtdW11emxIMWpNTkdJS19jWldMaDM2SUY4NV9hSGZ6d0l4Q2RHOUJZbUZfQ29pVklHNVlPaEMxTGlwV3VtNXlYZDE4OGNzX01CZVVYb1dHMV9LTU03aHFMOC1YaDdvcTJEZDFpZlI2eGFoSHlSQW92cWE1NWtRUHRXV0NDdS1FUFBRMUhXRnh1R3JwUjBaZ0M2aHhfMHBCcXBESHV1Zk1SbnJQLUJGOXRTMS15QlhuSG9wbnYxVlVUeDA3UWdtVE1RQzdLd2RCaF8zemhOVDh4ZzNreHplbTUwLUpWTXVWNXJxbjh1NDF4QU1lTU1HTWpnOGVSbXdjNFhHSy1KVTYwZGJkWFNyd2hJS09oZWNWYmVaN25uTEpYQXF0MktaOEQ2Q3g5UEp3NXRlMUdLSFIyYUR3OVdxanp0TmdCVWxJWWtjMXVCajJBRXZyS0Jz?oc=5",
+      "updated": "Wed, 16 Dec 2026 08:44:52 GMT"
     },
     {
       "id": "news-1894e6d67ce616c3",
@@ -1403,16 +1413,6 @@
       "outlet": "אמס",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fMl9ha1B5VkNSTTBDb0EzUVVoUDdPanQzd2hhVjBuNXc2NUd0MWNqWHhKVTBkNE5XRmVjOV95MFhnTmdLd0ktd2dueUp1dw?oc=5",
       "updated": "Wed, 30 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "id": "news-1b72b24ee57ca4e6",
-      "title": "הגיע ליועמ\"שית: רייטן, בן ברק ולזימי דורשים בדיקה של מחדל אבטחת התעופה הזרה - מעריב",
-      "stage": "סיקור תקשורתי",
-      "tier": 2,
-      "source_type": "news",
-      "outlet": "מעריב",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56UDY4Sm1HZDJ2OWplVDNUTzJYYi1sR1k4Q3FQZE1Wd2pnTGpVcl9NVjcyaV9CMlNEbE1fRFg0X1JQUEVhYkdDSDJOY3p3M24xWExPdHpzSDdUa2xMdHF1NDdCVHo?oc=5",
-      "updated": "Sun, 04 Oct 2026 07:00:00 GMT"
     },
     {
       "id": "news-8fdbf72d3054077a",

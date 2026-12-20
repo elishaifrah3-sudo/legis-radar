@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:10:36.777258+00:00",
+  "generated_at": "2026-12-20T07:26:51.539148+00:00",
   "entities": {
     "bills": {
       "2245507": {
@@ -30142,24 +30142,6 @@
       }
     },
     "questions": {
-      "454866": {
-        "hash": "4b7167782d20a880dc6a8f122ccf6756a229f81f5a1d2caf00b93e0188e0d856",
-        "record": {
-          "Id": 454866,
-          "Number": 3116,
-          "KnessetNum": 13,
-          "Name": "הנחות בתשלום אגרת רשות השידור",
-          "TypeID": 48,
-          "TypeDesc": "רגילה",
-          "StatusID": 9,
-          "PersonID": 441,
-          "GovMinistryID": 605,
-          "SubmitDate": null,
-          "ReplyMinisterDate": "1994-07-25T00:00:00+03:00",
-          "ReplyDatePlanned": "1994-06-14T00:00:00+03:00",
-          "LastUpdatedDate": "2026-12-20T09:10:20.453+02:00"
-        }
-      },
       "2198600": {
         "hash": "7d5b9b051b2d2ef52d02d54a3e950d140552b2464503a0a0602ac6b1dfdff63b",
         "record": {
@@ -31939,6 +31921,24 @@
           "SubmitDate": "2023-03-09T00:45:42.844+02:00",
           "ReplyMinisterDate": "2023-06-13T00:00:00+03:00",
           "ReplyDatePlanned": "2023-03-30T00:45:42.844+03:00",
+          "LastUpdatedDate": "2026-11-04T09:59:24.443+02:00"
+        }
+      },
+      "2202547": {
+        "hash": "05e2ee32dab333c27e8b23401c33485d6d574a834ea1abd86477cdd38eed2c1c",
+        "record": {
+          "Id": 2202547,
+          "Number": 140,
+          "KnessetNum": 25,
+          "Name": "בתי ספר וגני ילדים בתחום שיפוט המועצה האזורית אלקסום לא מחוברים לתשתית החשמל",
+          "TypeID": 48,
+          "TypeDesc": "רגילה",
+          "StatusID": 9,
+          "PersonID": 30558,
+          "GovMinistryID": 1004,
+          "SubmitDate": "2023-03-09T00:50:28.125+02:00",
+          "ReplyMinisterDate": "2024-02-25T00:00:00+02:00",
+          "ReplyDatePlanned": "2023-03-30T00:50:28.125+03:00",
           "LastUpdatedDate": "2026-11-04T09:59:24.443+02:00"
         }
       }
@@ -33946,6 +33946,162 @@
       }
     },
     "committee_agenda": {
+      "513091": {
+        "hash": "145ecdcaa2dc475312c9acbcd4b1ec7e7f094ca948207e866ea283de51f752aa",
+        "record": {
+          "Id": 513091,
+          "ItemID": 321954,
+          "CommitteeSessionID": 326374,
+          "Ordinal": 1,
+          "StatusID": 106,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "517258": {
+        "hash": "6ce63b41a5688f4336a443af7e42e21736660f8e50e2ca8e7dc430da1b296091",
+        "record": {
+          "Id": 517258,
+          "ItemID": 321954,
+          "CommitteeSessionID": 327353,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "517482": {
+        "hash": "1dbf6a212cc69414c8dc69af9a14d175fca2f4b81eaef8369578645c4cd44838",
+        "record": {
+          "Id": 517482,
+          "ItemID": 321954,
+          "CommitteeSessionID": 327541,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "518246": {
+        "hash": "23a73afd8f6a5f608aeaf5b4e98f01dd02210f22e18e2aa72b1a9717f8411714",
+        "record": {
+          "Id": 518246,
+          "ItemID": 321954,
+          "CommitteeSessionID": 328143,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "521376": {
+        "hash": "afb08f310d7dc81529ad9f371a85e6d920145f2dc6310d4cfea5afa36ec72e01",
+        "record": {
+          "Id": 521376,
+          "ItemID": 323082,
+          "CommitteeSessionID": 331021,
+          "Ordinal": 2,
+          "StatusID": 106,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "523635": {
+        "hash": "a5d2e63c4215cf7d2b43549f8d8ce832c92c6b468aae93b11463a9f0746a8634",
+        "record": {
+          "Id": 523635,
+          "ItemID": 323082,
+          "CommitteeSessionID": 331622,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "524061": {
+        "hash": "e1fb3babe6c992263ea3af547689b09fe65c7289cf5e1ac048b6cbeadc357380",
+        "record": {
+          "Id": 524061,
+          "ItemID": 323082,
+          "CommitteeSessionID": 332135,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "527398": {
+        "hash": "3f0cced72d0eeada927fc1e5cb6b73ba35980e00af6210fddcf9a6d7e29312d9",
+        "record": {
+          "Id": 527398,
+          "ItemID": 323082,
+          "CommitteeSessionID": 332804,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "528533": {
+        "hash": "e956aa1037eb0d3c3f5b84f79a8bf96e0cb6af1643a7002911b6b8270b6b4ae3",
+        "record": {
+          "Id": 528533,
+          "ItemID": 323082,
+          "CommitteeSessionID": 333680,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "529461": {
+        "hash": "744eba73343346b2b225d724ba3895ec89ef12a302e07b71f37ebc2b65afda82",
+        "record": {
+          "Id": 529461,
+          "ItemID": 323082,
+          "CommitteeSessionID": 334127,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "625877": {
+        "hash": "b2383d7bde6e574429eb3d6267c5073c03b139a653961babda2f2ccc25244d70",
+        "record": {
+          "Id": 625877,
+          "ItemID": 323082,
+          "CommitteeSessionID": 409325,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "512188": {
+        "hash": "8f1f3154bf972d7ea90c0d59ccc29b736583dd205f52a0dbc94588b8476a23c7",
+        "record": {
+          "Id": 512188,
+          "ItemID": 325305,
+          "CommitteeSessionID": 325478,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
+        }
+      },
       "620961": {
         "hash": "54648f315d3ca8922a38c1aa610d896d12940421b99a134fab4e2665a7b61e6d",
         "record": {
@@ -35088,162 +35244,6 @@
           "Name": "חוק בתי קברות צבאיים (תיקון מס' 5) (תיקון), התשפ\"ו–2026",
           "ItemTypeID": 2,
           "LastUpdatedDate": "2026-12-17T17:16:43.8+02:00"
-        }
-      },
-      "922723": {
-        "hash": "3860423ead6dd0d4cd8f13de2fb150fa0b728af9bae0e507d9d426e54f848c7a",
-        "record": {
-          "Id": 922723,
-          "ItemID": 2217506,
-          "CommitteeSessionID": 2237752,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק בתי קברות צבאיים (תיקון מס' 5) (תיקון), התשפ\"ו–2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T17:16:43.8+02:00"
-        }
-      },
-      "911651": {
-        "hash": "2f0d1360cdf87d8bd66c9af79e78b2ef2701abdefb5e248c9235022facc06e0d",
-        "record": {
-          "Id": 911651,
-          "ItemID": 2222052,
-          "CommitteeSessionID": 2226111,
-          "Ordinal": 2,
-          "StatusID": 106,
-          "Name": "חוק הבנקאות (שירות ללקוח) (תיקון מס' 38), התשפ\"ה–2025",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T17:16:22.06+02:00"
-        }
-      },
-      "913189": {
-        "hash": "09f25c72e6ffecde114b3c38763f41d7f2da5012ad428f0605feecaf1cf415f8",
-        "record": {
-          "Id": 913189,
-          "ItemID": 2222052,
-          "CommitteeSessionID": 2228128,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הבנקאות (שירות ללקוח) (תיקון מס' 38), התשפ\"ה–2025",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T17:16:22.06+02:00"
-        }
-      },
-      "914185": {
-        "hash": "5ba839bc7840fa73ae7587717295ccee0c120ec72e30075fc2425b483027111a",
-        "record": {
-          "Id": 914185,
-          "ItemID": 2222052,
-          "CommitteeSessionID": 2229633,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הבנקאות (שירות ללקוח) (תיקון מס' 38), התשפ\"ה–2025",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T17:16:22.06+02:00"
-        }
-      },
-      "918231": {
-        "hash": "0bf0b08f3b06471acc01b98e4e2fe63847650109052308b197d3fe97d851acae",
-        "record": {
-          "Id": 918231,
-          "ItemID": 2230366,
-          "CommitteeSessionID": 2233725,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק לתמיכה בפעולות לטובת נכים ונפגעי פעולות איבה (תיקוני חקיקה), התשפ\"ו–2025",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T16:57:54.687+02:00"
-        }
-      },
-      "919410": {
-        "hash": "b5486e9550a48a86b4d62367f2a91bdb8545d1cf77cabf14d3bc2b475bdd716f",
-        "record": {
-          "Id": 919410,
-          "ItemID": 2230366,
-          "CommitteeSessionID": 2234985,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק לתמיכה בפעולות לטובת נכים ונפגעי פעולות איבה (תיקוני חקיקה), התשפ\"ו–2025",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T16:57:54.687+02:00"
-        }
-      },
-      "919566": {
-        "hash": "00e0cfc012723a5e58c2d29ef6e709857e5fef4521d7ae936907408070d0a1b5",
-        "record": {
-          "Id": 919566,
-          "ItemID": 2230366,
-          "CommitteeSessionID": 2235133,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק לתמיכה בפעולות לטובת נכים ונפגעי פעולות איבה (תיקוני חקיקה), התשפ\"ו–2025",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T16:57:54.687+02:00"
-        }
-      },
-      "919990": {
-        "hash": "24e49c34da2093b0f171d5d72dc223838936bd5f00b7e6be68241eee8619e6e6",
-        "record": {
-          "Id": 919990,
-          "ItemID": 2230366,
-          "CommitteeSessionID": 2235428,
-          "Ordinal": 4,
-          "StatusID": 113,
-          "Name": "חוק לתמיכה בפעולות לטובת נכים ונפגעי פעולות איבה (תיקוני חקיקה), התשפ\"ו–2025",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T16:57:54.687+02:00"
-        }
-      },
-      "852569": {
-        "hash": "e55ba0d1fc6c18d6f98666ba0c18de88dc53aa0ba6dccdc7df340a77de2b1d0f",
-        "record": {
-          "Id": 852569,
-          "ItemID": 578427,
-          "CommitteeSessionID": 578723,
-          "Ordinal": 8,
-          "StatusID": 142,
-          "Name": "חוק הפיקוח על שירותים פיננסיים (תיקוני חקיקה), התשע\"ו-2016",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T16:31:30.087+02:00"
-        }
-      },
-      "852603": {
-        "hash": "74ee80a935773b2ea4d56e258ceade5aced8c223883b5b0b3968cda8d6700bb3",
-        "record": {
-          "Id": 852603,
-          "ItemID": 578427,
-          "CommitteeSessionID": 578771,
-          "Ordinal": 3,
-          "StatusID": 142,
-          "Name": "חוק הפיקוח על שירותים פיננסיים (תיקוני חקיקה), התשע\"ו-2016",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T16:31:30.087+02:00"
-        }
-      },
-      "852758": {
-        "hash": "308dfafa0a7d650f3f08582e1e092ff94e13b3a473a613b5f6ee3b143c06b013",
-        "record": {
-          "Id": 852758,
-          "ItemID": 578427,
-          "CommitteeSessionID": 579035,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הפיקוח על שירותים פיננסיים (תיקוני חקיקה), התשע\"ו-2016",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T16:31:30.087+02:00"
-        }
-      },
-      "852866": {
-        "hash": "587fc242646b5997d311140760647f4a091f927d534ef80fa1afc0c0ea569c24",
-        "record": {
-          "Id": 852866,
-          "ItemID": 578427,
-          "CommitteeSessionID": 579239,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הפיקוח על שירותים פיננסיים (תיקוני חקיקה), התשע\"ו-2016",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-17T16:31:30.087+02:00"
         }
       }
     },
@@ -38652,19 +38652,619 @@
       }
     },
     "plenum_items": {
-      "107995": {
-        "hash": "68856c7f50e37f2a0f85f6a88b2bfa7902749dc56c07a6b8314e4829a1890856",
+      "79482": {
+        "hash": "f391f63cc84630ecca71645495655a31460fb52ecb6c362610e730fc0d9cb977",
         "record": {
-          "Id": 107995,
-          "ItemID": 454866,
+          "Id": 79482,
+          "ItemID": 154725,
           "PlenumSessionID": 160745,
-          "ItemTypeID": 1,
-          "ItemTypeDesc": "שאילתה",
-          "Ordinal": 53,
-          "Name": "הנחות בתשלום אגרת רשות השידור",
-          "StatusID": null,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק שירות ביטחון (תיקון מס' 5), התשנ\"ד-1994",
+          "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:10:20.453+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80053": {
+        "hash": "423fa7ab03e297966761b0e6410f51b1e33b1428abd671b555d64317332c5533",
+        "record": {
+          "Id": 80053,
+          "ItemID": 155376,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 2,
+          "Name": "חוק הרופאים הווטרינרים (תיקון), התשנ\"ד-1993",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80056": {
+        "hash": "cc304d6c8409f744771eecb480e0557bd782b327c17d5a73bdc8d63c582d8b62",
+        "record": {
+          "Id": 80056,
+          "ItemID": 155376,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 3,
+          "Name": "חוק הרופאים הווטרינרים (תיקון), התשנ\"ד-1993",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80244": {
+        "hash": "8e037a6a19c2343178d5dbe22bca6082ca99124fb0a0a8b1d1b1464cae1dcddb",
+        "record": {
+          "Id": 80244,
+          "ItemID": 155892,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 4,
+          "Name": "הצעת חוק כביש ארצי לישראל, התשנ\"ד-1994",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80279": {
+        "hash": "b9185d66b81903f75b9bc3385f4d8c1571b0d2bd395d5a12a73a8b1abbed7a16",
+        "record": {
+          "Id": 80279,
+          "ItemID": 156011,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 5,
+          "Name": "חוק השיפוט הצבאי (תיקון מס' 25), התשנ\"ד-1994",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80281": {
+        "hash": "74e862095a74d849365c984a8e575651e69a37bd64a19c355c5ef052bd6feca1",
+        "record": {
+          "Id": 80281,
+          "ItemID": 156011,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 6,
+          "Name": "חוק השיפוט הצבאי (תיקון מס' 25), התשנ\"ד-1994",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80367": {
+        "hash": "16d17f865939599c07e9ba41d4c3f0edb7151345e63c2db44082823b264e3737",
+        "record": {
+          "Id": 80367,
+          "ItemID": 156241,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 7,
+          "Name": "חוק כביש ארצי לישראל, התשנ\"ה-1994",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80377": {
+        "hash": "3c2970db0f3bc122396a3e560b676095940dc01a78be319cbb597f2ccee6b919",
+        "record": {
+          "Id": 80377,
+          "ItemID": 156244,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 8,
+          "Name": "חוק רישוי עסקים (תיקון מס' 10), התשנ\"ד-1994",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80388": {
+        "hash": "d2ff510d00445f6ce4e2904efac50bd66313da3c5551db931a30c21babae4d79",
+        "record": {
+          "Id": 80388,
+          "ItemID": 156245,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 9,
+          "Name": "חוק רישוי עסקים (תיקון מס' 11) (מפעלים בטחוניים), התשנ\"ה-1994",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80847": {
+        "hash": "71aa253410fd3d802e87bc71bf745dd2b2465841525eccae744e3a9036e7d0c9",
+        "record": {
+          "Id": 80847,
+          "ItemID": 157604,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 10,
+          "Name": "חוק העונשין (תיקון מס' 39) (חלק מקדמי וחלק כללי), התשנ\"ד-1994",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "80849": {
+        "hash": "9032014547138d01b45977746a199a87f6edfcbcd079432fa184beeaa4649104",
+        "record": {
+          "Id": 80849,
+          "ItemID": 157604,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 11,
+          "Name": "חוק העונשין (תיקון מס' 39) (חלק מקדמי וחלק כללי), התשנ\"ד-1994",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "81167": {
+        "hash": "94866357c7cb3d17dd60c079b8ca6c69d8cff9dfaeec8cf8c5151da1eb8e2c5b",
+        "record": {
+          "Id": 81167,
+          "ItemID": 157725,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 12,
+          "Name": "חוק הביטוח הלאומי (תיקון מס' 93), התשנ\"ד-1994",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "81168": {
+        "hash": "b8674224f819e0e1945935b42377ca91ba8612decd5707036b07bb301195d044",
+        "record": {
+          "Id": 81168,
+          "ItemID": 157725,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 13,
+          "Name": "חוק הביטוח הלאומי (תיקון מס' 93), התשנ\"ד-1994",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "81288": {
+        "hash": "5e675e8e106ce720adc12a26af44aba6dd9e08d112ca780ffb17be8cdd3b6817",
+        "record": {
+          "Id": 81288,
+          "ItemID": 157765,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 14,
+          "Name": "חוק המקרקעין (תיקון מס' 16), התשנ\"ד-1994",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "82964": {
+        "hash": "6ea644d5002165dedecf010c403d022b57deb76977df166f34237b9d282d51b1",
+        "record": {
+          "Id": 82964,
+          "ItemID": 159515,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 15,
+          "Name": "חוק זכויות מבצעים (תיקון), התשנ\"ו-1996",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "83021": {
+        "hash": "3469a409e08232c81b0df3918b51f1e7d11889f76686479bd68db739e286f981",
+        "record": {
+          "Id": 83021,
+          "ItemID": 159521,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 16,
+          "Name": "חוק לתיקון פקודת פשיטת הרגל (מס' 3), התשנ\"ו-1996",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "84239": {
+        "hash": "c190e6c873b423f203b5c2cdee027a98ce83104ecde99eea57dd70b4a95ba57c",
+        "record": {
+          "Id": 84239,
+          "ItemID": 159949,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 17,
+          "Name": "חוק הביטוח הלאומי (תיקון מס' 92), התשנ\"ד-1994",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "84241": {
+        "hash": "15f4df12805ae82026b0fde3b2942c79f16be596e6e20767f96cf6fc0d8c2f04",
+        "record": {
+          "Id": 84241,
+          "ItemID": 159949,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 18,
+          "Name": "חוק הביטוח הלאומי (תיקון מס' 92), התשנ\"ד-1994",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "85406": {
+        "hash": "a450ee986647e406c70502ccfd236ef0bc81896ed80374387b41422ec9aa9c6a",
+        "record": {
+          "Id": 85406,
+          "ItemID": 162340,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 19,
+          "Name": "חוק כרטיסי חיוב (תיקון), התשנ\"ד-1994",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "85409": {
+        "hash": "ce969fde18ef2e8c795223ee043123cbec62425a483047609165d02ca07cf310",
+        "record": {
+          "Id": 85409,
+          "ItemID": 162340,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 20,
+          "Name": "חוק כרטיסי חיוב (תיקון), התשנ\"ד-1994",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "87065": {
+        "hash": "6d32675042d7e95b0d4fc9bda3cbbb49e5b1c8838871187ddc92bb14245b6ff3",
+        "record": {
+          "Id": 87065,
+          "ItemID": 164086,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 21,
+          "Name": "חוק לפיצוי נפגעי גזזת, התשנ\"ד-1994",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "87067": {
+        "hash": "577fb5c9f0a0c8f01d1f103c4cea20d0564678231315bc5e02bbbf9df7c89741",
+        "record": {
+          "Id": 87067,
+          "ItemID": 164086,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 22,
+          "Name": "חוק לפיצוי נפגעי גזזת, התשנ\"ד-1994",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "89229": {
+        "hash": "dadc8bbcf2f56309228a4838cf45d952a69609bcc476c4649ddac40d4506394c",
+        "record": {
+          "Id": 89229,
+          "ItemID": 165643,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 23,
+          "Name": "חוק קליטת חיילים משוחררים (תיקון), התשנ\"ד-1994",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
+        }
+      },
+      "19703": {
+        "hash": "fdc2d5199c0643c81a20b1c94686f7b509b31944ea53bd34af0eceaf1d0b0f83",
+        "record": {
+          "Id": 19703,
+          "ItemID": 321954,
+          "PlenumSessionID": 322550,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "20320": {
+        "hash": "9d6357c3c2753a33f4ebbceb163f915a69f729fc1a7e56725e1ed667cd4c5512",
+        "record": {
+          "Id": 20320,
+          "ItemID": 321954,
+          "PlenumSessionID": 325566,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 4,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "20699": {
+        "hash": "698b2a0ee320b53ec8b0551ec365746b215b4e17e70c3162e6f9d9ef65d8a132",
+        "record": {
+          "Id": 20699,
+          "ItemID": 321954,
+          "PlenumSessionID": 327780,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 39,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "20892": {
+        "hash": "dee3b895e6e61baa880fffcef7e40efe02404436c019753d4ab769aa504b80ae",
+        "record": {
+          "Id": 20892,
+          "ItemID": 321954,
+          "PlenumSessionID": 328083,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 26,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "20897": {
+        "hash": "9c00cfb86838ff92f5f33990538bd9ad67c4b92d6f93fcd16b279469084f55b0",
+        "record": {
+          "Id": 20897,
+          "ItemID": 321954,
+          "PlenumSessionID": 328083,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 27,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "70981": {
+        "hash": "c4aba3ca694b13e2714ef178d6555799a8128c120c8f26546dbfb6c0fb06bd25",
+        "record": {
+          "Id": 70981,
+          "ItemID": 321954,
+          "PlenumSessionID": 328083,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "92078": {
+        "hash": "b227599dc7a945e9511d6015ca7f17450e3950e232d63554793c4c18d2a629db",
+        "record": {
+          "Id": 92078,
+          "ItemID": 321954,
+          "PlenumSessionID": 327779,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        }
+      },
+      "20629": {
+        "hash": "b7864b9ae37dee6c8e0e39a6fc6382f869bab0cbb0132215738334b4035e1f39",
+        "record": {
+          "Id": 20629,
+          "ItemID": 323082,
+          "PlenumSessionID": 327680,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "21208": {
+        "hash": "519254e8cd14f32debe8cf2ae46fcb45cb796c517c50952e524fbe58c318a57f",
+        "record": {
+          "Id": 21208,
+          "ItemID": 323082,
+          "PlenumSessionID": 330286,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 25,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "21642": {
+        "hash": "79f6695400d4ba26a1ca38babba0f04944df8c394f6b1061a4809b6d168f97ec",
+        "record": {
+          "Id": 21642,
+          "ItemID": 323082,
+          "PlenumSessionID": 333296,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 11,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "24808": {
+        "hash": "214269f1ea1ea5ba292030a5e9acdb980a270a88ccb47dfbfaf9736f64beb930",
+        "record": {
+          "Id": 24808,
+          "ItemID": 323082,
+          "PlenumSessionID": 409320,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 14,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "24847": {
+        "hash": "49fbf27617762f19ffd179098ab43654fe480c80d3e0e3122ffb241116de31d3",
+        "record": {
+          "Id": 24847,
+          "ItemID": 323082,
+          "PlenumSessionID": 409320,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 15,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "70420": {
+        "hash": "dc6c58f63ed067f96488d69f1bc6a3fd721626929692066ada05e92b72efe49a",
+        "record": {
+          "Id": 70420,
+          "ItemID": 323082,
+          "PlenumSessionID": 409320,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "92002": {
+        "hash": "afde3427a394b66fab88fe3110e82eba93bf0e08cb6cb92ab65016844458be9c",
+        "record": {
+          "Id": 92002,
+          "ItemID": 323082,
+          "PlenumSessionID": 332961,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        }
+      },
+      "20255": {
+        "hash": "fa2f1a58eca3895a6ac2968e6c9aa794741ab12a8698c17af0e180c3c47756cd",
+        "record": {
+          "Id": 20255,
+          "ItemID": 325305,
+          "PlenumSessionID": 325099,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 6,
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
+        }
+      },
+      "20327": {
+        "hash": "3320d64c987ba4e40e11058b9c0c45c97b5b37aba04bdade4fb8049aee301bc0",
+        "record": {
+          "Id": 20327,
+          "ItemID": 325305,
+          "PlenumSessionID": 325566,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 7,
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
+        }
+      },
+      "20336": {
+        "hash": "22e05c8f6bd5e3c6e479729c2cec54609804be340bf0f2ef2d3db80bf89f49c9",
+        "record": {
+          "Id": 20336,
+          "ItemID": 325305,
+          "PlenumSessionID": 325566,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 8,
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
+        }
+      },
+      "73979": {
+        "hash": "57e61189fd9618288a834b6b505f056d2732876ad03b13da4d2ba61c71fd4cf8",
+        "record": {
+          "Id": 73979,
+          "ItemID": 325305,
+          "PlenumSessionID": 325099,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
         }
       },
       "23538": {
@@ -38770,351 +39370,6 @@
           "StatusID": 130,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
-        }
-      },
-      "79482": {
-        "hash": "823eb8af706c2e03caf25b2ca26d1f6f5ac18cc4ce4195b5b6170f48111ef896",
-        "record": {
-          "Id": 79482,
-          "ItemID": 154725,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק שירות ביטחון (תיקון מס' 5), התשנ\"ד-1994",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80053": {
-        "hash": "d55d32b0b5b0e787c05d9607df89a807e7cdb4ea8774fe81f0d5ed2ba63c9908",
-        "record": {
-          "Id": 80053,
-          "ItemID": 155376,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 2,
-          "Name": "חוק הרופאים הווטרינרים (תיקון), התשנ\"ד-1993",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80056": {
-        "hash": "b3e4618323b4fa2a6188b342d1b396ffb87a12d65b49e08480686a01548154cd",
-        "record": {
-          "Id": 80056,
-          "ItemID": 155376,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 3,
-          "Name": "חוק הרופאים הווטרינרים (תיקון), התשנ\"ד-1993",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80244": {
-        "hash": "9025b8f26510a70a1917e7649c886a9bcb9737f2bee3784a75a2139987a2c798",
-        "record": {
-          "Id": 80244,
-          "ItemID": 155892,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "הצעת חוק כביש ארצי לישראל, התשנ\"ד-1994",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80279": {
-        "hash": "4971e5016a5e3fb1c57bb282e43eb62b8cfcc1e1b55385514fce087188788e87",
-        "record": {
-          "Id": 80279,
-          "ItemID": 156011,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 5,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 25), התשנ\"ד-1994",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80281": {
-        "hash": "1375bdf4a7dd572c857d0bbbde9d166eb03db307edda48167570e9746eea1156",
-        "record": {
-          "Id": 80281,
-          "ItemID": 156011,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 25), התשנ\"ד-1994",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80367": {
-        "hash": "17583099cbcc19b5222f1bbdb823847dc7f30e18f27e9cbba77e4a1c774afdcf",
-        "record": {
-          "Id": 80367,
-          "ItemID": 156241,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 7,
-          "Name": "חוק כביש ארצי לישראל, התשנ\"ה-1994",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80377": {
-        "hash": "15d3cd12381d5f60d17a36cbe5824b7eef2416af25ada5ee5dad18a2c4bfb1b8",
-        "record": {
-          "Id": 80377,
-          "ItemID": 156244,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 8,
-          "Name": "חוק רישוי עסקים (תיקון מס' 10), התשנ\"ד-1994",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80388": {
-        "hash": "7a6c810c25d2b7f5c38af77a23e28986a765e26d16936f6738ab54e6c3e731a3",
-        "record": {
-          "Id": 80388,
-          "ItemID": 156245,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 9,
-          "Name": "חוק רישוי עסקים (תיקון מס' 11) (מפעלים בטחוניים), התשנ\"ה-1994",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80847": {
-        "hash": "ea0192037fe6e5561543ffb92c8fe36029765a13afec4f4b9bf970f35f7c2d6f",
-        "record": {
-          "Id": 80847,
-          "ItemID": 157604,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 10,
-          "Name": "חוק העונשין (תיקון מס' 39) (חלק מקדמי וחלק כללי), התשנ\"ד-1994",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "80849": {
-        "hash": "6a68c8c39a84cb6a393fd4af305756bf87784d85f5ef549e3cec645ef178cd47",
-        "record": {
-          "Id": 80849,
-          "ItemID": 157604,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 11,
-          "Name": "חוק העונשין (תיקון מס' 39) (חלק מקדמי וחלק כללי), התשנ\"ד-1994",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "81167": {
-        "hash": "0924eadc1476fd86b0ee226c5dd39a835228297384d047e64d5c8cd9fa8746ab",
-        "record": {
-          "Id": 81167,
-          "ItemID": 157725,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 12,
-          "Name": "חוק הביטוח הלאומי (תיקון מס' 93), התשנ\"ד-1994",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "81168": {
-        "hash": "cf14e3928162ab077ec2206b9090d267f03b2b5781745fd849369ad7dd40eff9",
-        "record": {
-          "Id": 81168,
-          "ItemID": 157725,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 13,
-          "Name": "חוק הביטוח הלאומי (תיקון מס' 93), התשנ\"ד-1994",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "81288": {
-        "hash": "a7d3478c21cd88f38d2c5d7ffdfd5fc23ad87288bac3904ce6b9b2f5e9103c6e",
-        "record": {
-          "Id": 81288,
-          "ItemID": 157765,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 14,
-          "Name": "חוק המקרקעין (תיקון מס' 16), התשנ\"ד-1994",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "82964": {
-        "hash": "8db025e405b88333bc22a37e2617f8319e3ae98f6fd597e706fcc04b2c5e2a5e",
-        "record": {
-          "Id": 82964,
-          "ItemID": 159515,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 15,
-          "Name": "חוק זכויות מבצעים (תיקון), התשנ\"ו-1996",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "83021": {
-        "hash": "daf487ceacce3b24d6099b6f6169b1e2f3a597e67c96034ff1f049061df3401d",
-        "record": {
-          "Id": 83021,
-          "ItemID": 159521,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 16,
-          "Name": "חוק לתיקון פקודת פשיטת הרגל (מס' 3), התשנ\"ו-1996",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "84239": {
-        "hash": "e2c3d0f98f558efe7295cf6dd7007a6a0f7f42848087d3b02217c707f35d32fb",
-        "record": {
-          "Id": 84239,
-          "ItemID": 159949,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 17,
-          "Name": "חוק הביטוח הלאומי (תיקון מס' 92), התשנ\"ד-1994",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "84241": {
-        "hash": "66d8e64c2ed2ef3138bdd129ce1e1e5dd5283d1773a2468a707831d8fa1bc33e",
-        "record": {
-          "Id": 84241,
-          "ItemID": 159949,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 18,
-          "Name": "חוק הביטוח הלאומי (תיקון מס' 92), התשנ\"ד-1994",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "85406": {
-        "hash": "a0e7d6442e1dee09f8e086c51dfa009f619672d8c8047224a4866698f03657b1",
-        "record": {
-          "Id": 85406,
-          "ItemID": 162340,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 19,
-          "Name": "חוק כרטיסי חיוב (תיקון), התשנ\"ד-1994",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "85409": {
-        "hash": "21761a6edf289e44063dd15e53e764f1f5cb22bfb4796e9364c96b039fe369b7",
-        "record": {
-          "Id": 85409,
-          "ItemID": 162340,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 20,
-          "Name": "חוק כרטיסי חיוב (תיקון), התשנ\"ד-1994",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "87065": {
-        "hash": "4f8465b1bcbe705eb24f3e463c43491135e13098d3ee6e9db6bc34fe597604a0",
-        "record": {
-          "Id": 87065,
-          "ItemID": 164086,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 21,
-          "Name": "חוק לפיצוי נפגעי גזזת, התשנ\"ד-1994",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "87067": {
-        "hash": "eb66998d4685fab2663a824738178d5fa53a97b9c6dcf07c2dd8805e3bd0acca",
-        "record": {
-          "Id": 87067,
-          "ItemID": 164086,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 22,
-          "Name": "חוק לפיצוי נפגעי גזזת, התשנ\"ד-1994",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        }
-      },
-      "89229": {
-        "hash": "166a71fc03b54d46126ed1ef87534487d6edc07ab0a205b6fa3110c94c583ccf",
-        "record": {
-          "Id": 89229,
-          "ItemID": 165643,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 23,
-          "Name": "חוק קליטת חיילים משוחררים (תיקון), התשנ\"ד-1994",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
         }
       },
       "24890": {
@@ -39895,261 +40150,6 @@
           "StatusID": 141,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        }
-      },
-      "32591": {
-        "hash": "ce45762f0883eb2beef3e2c0d8366aa6495c3ba085a3dd4318dff216905abbad",
-        "record": {
-          "Id": 32591,
-          "ItemID": 547673,
-          "PlenumSessionID": 547918,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 14,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        }
-      },
-      "33637": {
-        "hash": "a1f89aa211cfb02e03e3007341192f12c072291ca0a6e73b53758a9b5247db87",
-        "record": {
-          "Id": 33637,
-          "ItemID": 547673,
-          "PlenumSessionID": 554099,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        }
-      },
-      "33826": {
-        "hash": "e1a79fa6a24c42ac6e4377aea80252b0b25dcf4ef19007b6e4d816e0044cebd7",
-        "record": {
-          "Id": 33826,
-          "ItemID": 547673,
-          "PlenumSessionID": 554099,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 16,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        }
-      },
-      "71448": {
-        "hash": "08f79137201ae7888ab8a592836f27efd56c409dbfdd876116e8a94733083097",
-        "record": {
-          "Id": 71448,
-          "ItemID": 547673,
-          "PlenumSessionID": 553101,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        }
-      },
-      "32300": {
-        "hash": "861aab75a18ff02a761286c0f0163599591acb43aa925326472ba8df55a676cb",
-        "record": {
-          "Id": 32300,
-          "ItemID": 545751,
-          "PlenumSessionID": 546070,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        }
-      },
-      "32509": {
-        "hash": "5505bc91560200996b94f18f2f9b33ac9b572581a31e693e022cae8f41121ff2",
-        "record": {
-          "Id": 32509,
-          "ItemID": 545751,
-          "PlenumSessionID": 547350,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 8,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        }
-      },
-      "32754": {
-        "hash": "b3ac673e1e8c55fa5cd7e7b80d2ccb41c96c9b2212265dec0ed6ecebcac2a761",
-        "record": {
-          "Id": 32754,
-          "ItemID": 545751,
-          "PlenumSessionID": 548360,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 16,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        }
-      },
-      "32863": {
-        "hash": "afecef81725916b207ac92a4e7061aeb6ece6f0446657843387ddced92ab1441",
-        "record": {
-          "Id": 32863,
-          "ItemID": 545751,
-          "PlenumSessionID": 548908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 9,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        }
-      },
-      "32872": {
-        "hash": "081fbe2b13b2c1a872c232fbf40d2980801d6a5d61b071bada5fbf0253dd6344",
-        "record": {
-          "Id": 32872,
-          "ItemID": 545751,
-          "PlenumSessionID": 548908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 22,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        }
-      },
-      "90596": {
-        "hash": "41fd11ae3a3e72f6ec00f51a6a0aedc31efb25586c1bc295b3d353e94d79f0c3",
-        "record": {
-          "Id": 90596,
-          "ItemID": 545751,
-          "PlenumSessionID": 548908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        }
-      },
-      "103375": {
-        "hash": "965978a0626683a8b52b4e9dfe8c5ab0873f3df4b2611675c92bfe34f7600bbf",
-        "record": {
-          "Id": 103375,
-          "ItemID": 545751,
-          "PlenumSessionID": 548360,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        }
-      },
-      "31935": {
-        "hash": "e60e107e7c4d832a4f6d4d4fe8f3ec2a180a5f128c35ed300e6efbb87df07b15",
-        "record": {
-          "Id": 31935,
-          "ItemID": 543665,
-          "PlenumSessionID": 543331,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        }
-      },
-      "31952": {
-        "hash": "56413d98ce05228fbac08f184f6ddd703ff1e649056624960ae07acf1680df70",
-        "record": {
-          "Id": 31952,
-          "ItemID": 543665,
-          "PlenumSessionID": 543724,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        }
-      },
-      "32137": {
-        "hash": "6c4122002758357283da4df26e5fcf31e6a4e35618fba77bd8dbb00063bb9cb7",
-        "record": {
-          "Id": 32137,
-          "ItemID": 543665,
-          "PlenumSessionID": 544908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 39,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        }
-      },
-      "32143": {
-        "hash": "37319bccc34f7bef7449c3fd4c50ee027528939e3ff83bd4b08157b6be59e532",
-        "record": {
-          "Id": 32143,
-          "ItemID": 543665,
-          "PlenumSessionID": 544908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 49,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        }
-      },
-      "71660": {
-        "hash": "f291e8543d909161600d40605c8323d2fd8b149c00e7bb50b5d6abd087311edc",
-        "record": {
-          "Id": 71660,
-          "ItemID": 543665,
-          "PlenumSessionID": 544373,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        }
-      },
-      "37397": {
-        "hash": "df6d058fae35cf545a43815fdbf496c28909324f6ceddb0f1dd6b907e81f2733",
-        "record": {
-          "Id": 37397,
-          "ItemID": 566968,
-          "PlenumSessionID": 572985,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 46), התשע\"ז-2017",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:03:57.957+02:00"
         }
       }
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:10:36.777258+00:00",
+  "generated_at": "2026-12-20T07:26:51.539148+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -84,42 +84,19 @@
   },
   "changes": {
     "bills": {
-      "status": "full_id_baseline_initialized",
+      "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [],
       "modified_records": [],
       "added_count": 0,
       "modified_count": 0,
-      "full_id_comparison": false,
+      "full_id_comparison": true,
       "knesset_term": 26
     },
     "agendas": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 376596,
-          "Number": 4552,
-          "ClassificationID": 165,
-          "ClassificationDesc": "עצמאית",
-          "LeadingAgendaID": null,
-          "KnessetNum": 13,
-          "Name": "גנבת מכוניות לאור היום",
-          "SubTypeID": 57,
-          "SubTypeDesc": "רגילה",
-          "StatusID": 315,
-          "InitiatorPersonID": 2316,
-          "GovRecommendationID": null,
-          "GovRecommendationDesc": null,
-          "PresidentDecisionDate": null,
-          "PostopenmentReasonID": null,
-          "PostopenmentReasonDesc": null,
-          "CommitteeID": null,
-          "RecommendCommitteeID": null,
-          "MinisterPersonID": null,
-          "LastUpdatedDate": "2026-12-20T08:01:47.727+02:00"
-        }
-      ],
+      "added_to_sample_not_necessarily_new": [],
       "modified_records": [],
-      "added_count": 1,
+      "added_count": 0,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
@@ -128,19 +105,19 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 454866,
-          "Number": 3116,
-          "KnessetNum": 13,
-          "Name": "הנחות בתשלום אגרת רשות השידור",
+          "Id": 2202547,
+          "Number": 140,
+          "KnessetNum": 25,
+          "Name": "בתי ספר וגני ילדים בתחום שיפוט המועצה האזורית אלקסום לא מחוברים לתשתית החשמל",
           "TypeID": 48,
           "TypeDesc": "רגילה",
           "StatusID": 9,
-          "PersonID": 441,
-          "GovMinistryID": 605,
-          "SubmitDate": null,
-          "ReplyMinisterDate": "1994-07-25T00:00:00+03:00",
-          "ReplyDatePlanned": "1994-06-14T00:00:00+03:00",
-          "LastUpdatedDate": "2026-12-20T09:10:20.453+02:00"
+          "PersonID": 30558,
+          "GovMinistryID": 1004,
+          "SubmitDate": "2023-03-09T00:50:28.125+02:00",
+          "ReplyMinisterDate": "2024-02-25T00:00:00+02:00",
+          "ReplyDatePlanned": "2023-03-30T00:50:28.125+03:00",
+          "LastUpdatedDate": "2026-11-04T09:59:24.443+02:00"
         }
       ],
       "modified_records": [],
@@ -162,798 +139,128 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 620961,
-          "ItemID": 368170,
-          "CommitteeSessionID": 408152,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
-        },
-        {
-          "Id": 631889,
-          "ItemID": 368170,
-          "CommitteeSessionID": 412300,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
-        },
-        {
-          "Id": 661776,
-          "ItemID": 368170,
-          "CommitteeSessionID": 419339,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
-        },
-        {
-          "Id": 664470,
-          "ItemID": 368170,
-          "CommitteeSessionID": 420079,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
-        },
-        {
-          "Id": 639633,
-          "ItemID": 409181,
-          "CommitteeSessionID": 414441,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 683835,
-          "ItemID": 409181,
-          "CommitteeSessionID": 429144,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 691257,
-          "ItemID": 409181,
-          "CommitteeSessionID": 433311,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 735759,
-          "ItemID": 409181,
-          "CommitteeSessionID": 472879,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 667966,
-          "ItemID": 411891,
-          "CommitteeSessionID": 422223,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 41), התשע\"ב-2012",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:09:00.91+02:00"
-        },
-        {
-          "Id": 674679,
-          "ItemID": 411891,
-          "CommitteeSessionID": 426833,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 41), התשע\"ב-2012",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:09:00.91+02:00"
-        },
-        {
-          "Id": 567198,
-          "ItemID": 354617,
-          "CommitteeSessionID": 367529,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 570578,
-          "ItemID": 354617,
-          "CommitteeSessionID": 369150,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 574799,
-          "ItemID": 354617,
-          "CommitteeSessionID": 369916,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 575538,
-          "ItemID": 354617,
-          "CommitteeSessionID": 371169,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 621440,
-          "ItemID": 406228,
-          "CommitteeSessionID": 408190,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת הנוער ומועצת תלמידים ונוער), התשע\"א-2011",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
-        },
-        {
-          "Id": 627128,
-          "ItemID": 406228,
-          "CommitteeSessionID": 409716,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת הנוער ומועצת תלמידים ונוער), התשע\"א-2011",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
-        },
-        {
-          "Id": 748060,
-          "ItemID": 480873,
-          "CommitteeSessionID": 481950,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        },
-        {
-          "Id": 819494,
-          "ItemID": 483393,
-          "CommitteeSessionID": 543776,
-          "Ordinal": 3,
-          "StatusID": 106,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 820304,
-          "ItemID": 483393,
-          "CommitteeSessionID": 544221,
-          "Ordinal": 4,
-          "StatusID": 106,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 823585,
-          "ItemID": 483393,
-          "CommitteeSessionID": 547469,
-          "Ordinal": 2,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 831192,
-          "ItemID": 483393,
-          "CommitteeSessionID": 550185,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 831405,
-          "ItemID": 483393,
-          "CommitteeSessionID": 550335,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 831984,
-          "ItemID": 483393,
-          "CommitteeSessionID": 550569,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 831991,
-          "ItemID": 483393,
-          "CommitteeSessionID": 550575,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 843666,
-          "ItemID": 556197,
-          "CommitteeSessionID": 558484,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 843985,
-          "ItemID": 556197,
-          "CommitteeSessionID": 559016,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 844369,
-          "ItemID": 556197,
-          "CommitteeSessionID": 559525,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 830674,
-          "ItemID": 548059,
-          "CommitteeSessionID": 549661,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:06:04.01+02:00"
-        },
-        {
-          "Id": 830896,
-          "ItemID": 548059,
-          "CommitteeSessionID": 549953,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:06:04.01+02:00"
-        },
-        {
-          "Id": 837287,
-          "ItemID": 547673,
-          "CommitteeSessionID": 552759,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        },
-        {
-          "Id": 837848,
-          "ItemID": 547673,
-          "CommitteeSessionID": 553325,
-          "Ordinal": 3,
-          "StatusID": 169,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        },
-        {
-          "Id": 824007,
-          "ItemID": 545751,
-          "CommitteeSessionID": 547953,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        },
-        {
-          "Id": 825027,
-          "ItemID": 545751,
-          "CommitteeSessionID": 548791,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        },
-        {
-          "Id": 820244,
-          "ItemID": 543665,
-          "CommitteeSessionID": 544173,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        },
-        {
-          "Id": 820247,
-          "ItemID": 543665,
-          "CommitteeSessionID": 544182,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        },
-        {
-          "Id": 856524,
-          "ItemID": 566968,
-          "CommitteeSessionID": 2011965,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 46), התשע\"ז-2017",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:03:57.957+02:00"
-        },
-        {
-          "Id": 856982,
-          "ItemID": 566968,
-          "CommitteeSessionID": 2013083,
-          "Ordinal": 1,
-          "StatusID": 111,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 46), התשע\"ז-2017",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:03:57.957+02:00"
-        },
-        {
-          "Id": 861222,
-          "ItemID": 571475,
-          "CommitteeSessionID": 2019093,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 48), התשע\"ז-2017 ",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:03:24.11+02:00"
-        },
-        {
-          "Id": 861715,
-          "ItemID": 571475,
-          "CommitteeSessionID": 2020318,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 48), התשע\"ז-2017 ",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:03:24.11+02:00"
-        },
-        {
-          "Id": 865919,
-          "ItemID": 2023141,
-          "CommitteeSessionID": 2070624,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 14), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:02:48.533+02:00"
-        },
-        {
-          "Id": 866406,
-          "ItemID": 2023141,
-          "CommitteeSessionID": 2071946,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 14), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:02:48.533+02:00"
-        },
-        {
-          "Id": 863208,
-          "ItemID": 2024342,
-          "CommitteeSessionID": 2024929,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק לתיקון דיני הרשויות המקומיות (חוקי עזר בעניין פתיחתם וסגירתם של עסקים בימי מנוחה), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:02:06.903+02:00"
-        },
-        {
-          "Id": 863463,
-          "ItemID": 2024342,
-          "CommitteeSessionID": 2025658,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק לתיקון דיני הרשויות המקומיות (חוקי עזר בעניין פתיחתם וסגירתם של עסקים בימי מנוחה), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:02:06.903+02:00"
-        },
-        {
-          "Id": 863504,
-          "ItemID": 2024342,
-          "CommitteeSessionID": 2063231,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק לתיקון דיני הרשויות המקומיות (חוקי עזר בעניין פתיחתם וסגירתם של עסקים בימי מנוחה), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:02:06.903+02:00"
-        },
-        {
-          "Id": 863505,
-          "ItemID": 2024342,
-          "CommitteeSessionID": 2063232,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק לתיקון דיני הרשויות המקומיות (חוקי עזר בעניין פתיחתם וסגירתם של עסקים בימי מנוחה), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:02:06.903+02:00"
-        },
-        {
-          "Id": 863515,
-          "ItemID": 2024342,
-          "CommitteeSessionID": 2063259,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק לתיקון דיני הרשויות המקומיות (חוקי עזר בעניין פתיחתם וסגירתם של עסקים בימי מנוחה), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:02:06.903+02:00"
-        },
-        {
-          "Id": 864873,
-          "ItemID": 2063556,
-          "CommitteeSessionID": 2066333,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת נוער ומועצת תלמידים ונוער) (תיקון), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:01:45.217+02:00"
-        },
-        {
-          "Id": 866885,
-          "ItemID": 2071772,
-          "CommitteeSessionID": 2073216,
-          "Ordinal": 4,
-          "StatusID": 106,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 51 והוראת שעה), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:00:24.523+02:00"
-        },
-        {
-          "Id": 866909,
-          "ItemID": 2071772,
-          "CommitteeSessionID": 2073398,
+          "Id": 513091,
+          "ItemID": 321954,
+          "CommitteeSessionID": 326374,
           "Ordinal": 1,
           "StatusID": 106,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 51 והוראת שעה), התשע\"ח-2018",
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:00:24.523+02:00"
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
         },
         {
-          "Id": 866915,
-          "ItemID": 2071772,
-          "CommitteeSessionID": 2073445,
-          "Ordinal": 1,
-          "StatusID": 106,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 51 והוראת שעה), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:00:24.523+02:00"
-        },
-        {
-          "Id": 866930,
-          "ItemID": 2071772,
-          "CommitteeSessionID": 2073486,
+          "Id": 517258,
+          "ItemID": 321954,
+          "CommitteeSessionID": 327353,
           "Ordinal": 1,
           "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 51 והוראת שעה), התשע\"ח-2018",
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:00:24.523+02:00"
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
         },
         {
-          "Id": 867082,
-          "ItemID": 2071772,
-          "CommitteeSessionID": 2073747,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 51 והוראת שעה), התשע\"ח-2018",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:00:24.523+02:00"
-        },
-        {
-          "Id": 869850,
-          "ItemID": 2076852,
-          "CommitteeSessionID": 2078233,
+          "Id": 517482,
+          "ItemID": 321954,
+          "CommitteeSessionID": 327541,
           "Ordinal": 1,
           "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 35), התשע\"ט-2019",
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:59:25.197+02:00"
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
         },
         {
-          "Id": 869874,
-          "ItemID": 2076852,
-          "CommitteeSessionID": 2078285,
-          "Ordinal": 1,
-          "StatusID": 109,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 35), התשע\"ט-2019",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:59:25.197+02:00"
-        },
-        {
-          "Id": 875258,
-          "ItemID": 2147788,
-          "CommitteeSessionID": 2148527,
+          "Id": 518246,
+          "ItemID": 321954,
+          "CommitteeSessionID": 328143,
           "Ordinal": 1,
           "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 52 - הוראת שעה - נגיף הקורונה החדש), התשפ\"א-2020",
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:58:43.94+02:00"
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
         },
         {
-          "Id": 875460,
-          "ItemID": 2147788,
-          "CommitteeSessionID": 2149114,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 52 - הוראת שעה - נגיף הקורונה החדש), התשפ\"א-2020",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:58:43.94+02:00"
-        },
-        {
-          "Id": 875527,
-          "ItemID": 2147788,
-          "CommitteeSessionID": 2149280,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 52 - הוראת שעה - נגיף הקורונה החדש), התשפ\"א-2020",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:58:43.94+02:00"
-        },
-        {
-          "Id": 910746,
-          "ItemID": 2198087,
-          "CommitteeSessionID": 2224981,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 58), התשפ\"ו–2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:57:44.643+02:00"
-        },
-        {
-          "Id": 914105,
-          "ItemID": 2198087,
-          "CommitteeSessionID": 2229484,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 58), התשפ\"ו–2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:57:44.643+02:00"
-        },
-        {
-          "Id": 916054,
-          "ItemID": 2198087,
-          "CommitteeSessionID": 2231049,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 58), התשפ\"ו–2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:57:44.643+02:00"
-        },
-        {
-          "Id": 890886,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2206495,
-          "Ordinal": 1,
-          "StatusID": 104,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
-        },
-        {
-          "Id": 891018,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2206919,
-          "Ordinal": 4,
-          "StatusID": 106,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
-        },
-        {
-          "Id": 891052,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2207056,
+          "Id": 521376,
+          "ItemID": 323082,
+          "CommitteeSessionID": 331021,
           "Ordinal": 2,
           "StatusID": 106,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
         },
         {
-          "Id": 891297,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2207303,
+          "Id": 523635,
+          "ItemID": 323082,
+          "CommitteeSessionID": 331622,
           "Ordinal": 1,
           "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
         },
         {
-          "Id": 891309,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2207553,
+          "Id": 524061,
+          "ItemID": 323082,
+          "CommitteeSessionID": 332135,
           "Ordinal": 1,
           "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
         },
         {
-          "Id": 891430,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2207813,
+          "Id": 527398,
+          "ItemID": 323082,
+          "CommitteeSessionID": 332804,
           "Ordinal": 1,
           "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
         },
         {
-          "Id": 891446,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2207823,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
-        },
-        {
-          "Id": 891494,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2207900,
+          "Id": 528533,
+          "ItemID": 323082,
+          "CommitteeSessionID": 333680,
           "Ordinal": 1,
           "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
         },
         {
-          "Id": 891651,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2208123,
+          "Id": 529461,
+          "ItemID": 323082,
+          "CommitteeSessionID": 334127,
           "Ordinal": 1,
           "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
         },
         {
-          "Id": 891704,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2208262,
+          "Id": 625877,
+          "ItemID": 323082,
+          "CommitteeSessionID": 409325,
           "Ordinal": 1,
           "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
         },
         {
-          "Id": 891705,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2208262,
-          "Ordinal": 2,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
-        },
-        {
-          "Id": 891706,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2208270,
+          "Id": 512188,
+          "ItemID": 325305,
+          "CommitteeSessionID": 325478,
           "Ordinal": 1,
           "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
-        },
-        {
-          "Id": 891759,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2208327,
-          "Ordinal": 2,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
-        },
-        {
-          "Id": 891760,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2208327,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
-        },
-        {
-          "Id": 902541,
-          "ItemID": 2206973,
-          "CommitteeSessionID": 2217023,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (ריבית והפרשי הצמדה על תשלומי חובה) (תיקון מס' 3), התשפ\"ד–2024",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:55:27.41+02:00"
-        },
-        {
-          "Id": 903507,
-          "ItemID": 2206973,
-          "CommitteeSessionID": 2217825,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק הרשויות המקומיות (ריבית והפרשי הצמדה על תשלומי חובה) (תיקון מס' 3), התשפ\"ד–2024",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:55:27.41+02:00"
-        },
-        {
-          "Id": 904296,
-          "ItemID": 2217838,
-          "CommitteeSessionID": 2219116,
-          "Ordinal": 3,
-          "StatusID": 106,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשפ\"ד–2024",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:54:25.713+02:00"
-        },
-        {
-          "Id": 904386,
-          "ItemID": 2217838,
-          "CommitteeSessionID": 2218905,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשפ\"ד–2024",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:54:25.713+02:00"
-        },
-        {
-          "Id": 904594,
-          "ItemID": 2217838,
-          "CommitteeSessionID": 2219519,
-          "Ordinal": 1,
-          "StatusID": 111,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשפ\"ד–2024",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:54:25.713+02:00"
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
         }
       ],
       "modified_records": [],
-      "added_count": 79,
+      "added_count": 12,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
@@ -980,101 +287,223 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 107995,
-          "ItemID": 454866,
-          "PlenumSessionID": 160745,
-          "ItemTypeID": 1,
-          "ItemTypeDesc": "שאילתה",
-          "Ordinal": 53,
-          "Name": "הנחות בתשלום אגרת רשות השידור",
-          "StatusID": null,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:10:20.453+02:00"
-        },
-        {
-          "Id": 23538,
-          "ItemID": 368170,
-          "PlenumSessionID": 391209,
+          "Id": 19703,
+          "ItemID": 321954,
+          "PlenumSessionID": 322550,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
           "StatusID": 104,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
         },
         {
-          "Id": 24473,
-          "ItemID": 368170,
-          "PlenumSessionID": 406900,
+          "Id": 20320,
+          "ItemID": 321954,
+          "PlenumSessionID": 325566,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 4,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        },
+        {
+          "Id": 20699,
+          "ItemID": 321954,
+          "PlenumSessionID": 327780,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 39,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        },
+        {
+          "Id": 20892,
+          "ItemID": 321954,
+          "PlenumSessionID": 328083,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 26,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
-        },
-        {
-          "Id": 25299,
-          "ItemID": 368170,
-          "PlenumSessionID": 412897,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
-        },
-        {
-          "Id": 25300,
-          "ItemID": 368170,
-          "PlenumSessionID": 413238,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 5,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
-        },
-        {
-          "Id": 25981,
-          "ItemID": 368170,
-          "PlenumSessionID": 419972,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 40,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
           "StatusID": 114,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
         },
         {
-          "Id": 25982,
-          "ItemID": 368170,
-          "PlenumSessionID": 419972,
+          "Id": 20897,
+          "ItemID": 321954,
+          "PlenumSessionID": 328083,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 96,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
+          "Ordinal": 27,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
         },
         {
-          "Id": 70525,
-          "ItemID": 368170,
-          "PlenumSessionID": 419967,
+          "Id": 70981,
+          "ItemID": 321954,
+          "PlenumSessionID": 328083,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
           "StatusID": 130,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
         },
+        {
+          "Id": 92078,
+          "ItemID": 321954,
+          "PlenumSessionID": 327779,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשס\"ט-2009",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:12:06.107+02:00"
+        },
+        {
+          "Id": 20629,
+          "ItemID": 323082,
+          "PlenumSessionID": 327680,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        },
+        {
+          "Id": 21208,
+          "ItemID": 323082,
+          "PlenumSessionID": 330286,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 25,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        },
+        {
+          "Id": 21642,
+          "ItemID": 323082,
+          "PlenumSessionID": 333296,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 11,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        },
+        {
+          "Id": 24808,
+          "ItemID": 323082,
+          "PlenumSessionID": 409320,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 14,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        },
+        {
+          "Id": 24847,
+          "ItemID": 323082,
+          "PlenumSessionID": 409320,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 15,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        },
+        {
+          "Id": 70420,
+          "ItemID": 323082,
+          "PlenumSessionID": 409320,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        },
+        {
+          "Id": 92002,
+          "ItemID": 323082,
+          "PlenumSessionID": 332961,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
+        },
+        {
+          "Id": 20255,
+          "ItemID": 325305,
+          "PlenumSessionID": 325099,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 6,
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
+        },
+        {
+          "Id": 20327,
+          "ItemID": 325305,
+          "PlenumSessionID": 325566,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 7,
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
+        },
+        {
+          "Id": 20336,
+          "ItemID": 325305,
+          "PlenumSessionID": 325566,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 8,
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
+        },
+        {
+          "Id": 73979,
+          "ItemID": 325305,
+          "PlenumSessionID": 325099,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (אכיפה סביבתית - סמכויות פקחים) (תיקון מס' 2), התשס\"ט-2009",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:10:47.38+02:00"
+        }
+      ],
+      "modified_records": [
         {
           "Id": 79482,
           "ItemID": 154725,
@@ -1085,7 +514,7 @@
           "Name": "חוק שירות ביטחון (תיקון מס' 5), התשנ\"ד-1994",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80053,
@@ -1097,7 +526,7 @@
           "Name": "חוק הרופאים הווטרינרים (תיקון), התשנ\"ד-1993",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80056,
@@ -1109,7 +538,7 @@
           "Name": "חוק הרופאים הווטרינרים (תיקון), התשנ\"ד-1993",
           "StatusID": 114,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80244,
@@ -1121,7 +550,7 @@
           "Name": "הצעת חוק כביש ארצי לישראל, התשנ\"ד-1994",
           "StatusID": 150,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80279,
@@ -1133,7 +562,7 @@
           "Name": "חוק השיפוט הצבאי (תיקון מס' 25), התשנ\"ד-1994",
           "StatusID": 114,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80281,
@@ -1145,7 +574,7 @@
           "Name": "חוק השיפוט הצבאי (תיקון מס' 25), התשנ\"ד-1994",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80367,
@@ -1157,7 +586,7 @@
           "Name": "חוק כביש ארצי לישראל, התשנ\"ה-1994",
           "StatusID": 111,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80377,
@@ -1169,7 +598,7 @@
           "Name": "חוק רישוי עסקים (תיקון מס' 10), התשנ\"ד-1994",
           "StatusID": 111,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80388,
@@ -1181,7 +610,7 @@
           "Name": "חוק רישוי עסקים (תיקון מס' 11) (מפעלים בטחוניים), התשנ\"ה-1994",
           "StatusID": 111,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80847,
@@ -1193,7 +622,7 @@
           "Name": "חוק העונשין (תיקון מס' 39) (חלק מקדמי וחלק כללי), התשנ\"ד-1994",
           "StatusID": 114,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 80849,
@@ -1205,7 +634,7 @@
           "Name": "חוק העונשין (תיקון מס' 39) (חלק מקדמי וחלק כללי), התשנ\"ד-1994",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 81167,
@@ -1217,7 +646,7 @@
           "Name": "חוק הביטוח הלאומי (תיקון מס' 93), התשנ\"ד-1994",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 81168,
@@ -1229,7 +658,7 @@
           "Name": "חוק הביטוח הלאומי (תיקון מס' 93), התשנ\"ד-1994",
           "StatusID": 114,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 81288,
@@ -1241,7 +670,7 @@
           "Name": "חוק המקרקעין (תיקון מס' 16), התשנ\"ד-1994",
           "StatusID": 111,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 82964,
@@ -1253,7 +682,7 @@
           "Name": "חוק זכויות מבצעים (תיקון), התשנ\"ו-1996",
           "StatusID": 111,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 83021,
@@ -1265,7 +694,7 @@
           "Name": "חוק לתיקון פקודת פשיטת הרגל (מס' 3), התשנ\"ו-1996",
           "StatusID": 111,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 84239,
@@ -1277,7 +706,7 @@
           "Name": "חוק הביטוח הלאומי (תיקון מס' 92), התשנ\"ד-1994",
           "StatusID": 114,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 84241,
@@ -1289,7 +718,7 @@
           "Name": "חוק הביטוח הלאומי (תיקון מס' 92), התשנ\"ד-1994",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 85406,
@@ -1301,7 +730,7 @@
           "Name": "חוק כרטיסי חיוב (תיקון), התשנ\"ד-1994",
           "StatusID": 114,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 85409,
@@ -1313,7 +742,7 @@
           "Name": "חוק כרטיסי חיוב (תיקון), התשנ\"ד-1994",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 87065,
@@ -1325,7 +754,7 @@
           "Name": "חוק לפיצוי נפגעי גזזת, התשנ\"ד-1994",
           "StatusID": 114,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 87067,
@@ -1337,7 +766,7 @@
           "Name": "חוק לפיצוי נפגעי גזזת, התשנ\"ד-1994",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         },
         {
           "Id": 89229,
@@ -1349,840 +778,11 @@
           "Name": "חוק קליטת חיילים משוחררים (תיקון), התשנ\"ד-1994",
           "StatusID": 111,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:45.547+02:00"
-        },
-        {
-          "Id": 24890,
-          "ItemID": 409181,
-          "PlenumSessionID": 409682,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 25331,
-          "ItemID": 409181,
-          "PlenumSessionID": 413239,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 16,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 25579,
-          "ItemID": 409181,
-          "PlenumSessionID": 415198,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 25613,
-          "ItemID": 409181,
-          "PlenumSessionID": 415692,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 14,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 28588,
-          "ItemID": 409181,
-          "PlenumSessionID": 473926,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 28744,
-          "ItemID": 409181,
-          "PlenumSessionID": 473926,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 13,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 28851,
-          "ItemID": 409181,
-          "PlenumSessionID": 475376,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 9,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 10), התשע\"ב-2012",
-          "StatusID": 118,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:31.6+02:00"
-        },
-        {
-          "Id": 25212,
-          "ItemID": 411891,
-          "PlenumSessionID": 412554,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 41), התשע\"ב-2012",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:09:00.91+02:00"
-        },
-        {
-          "Id": 25651,
-          "ItemID": 411891,
-          "PlenumSessionID": 415694,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 26,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 41), התשע\"ב-2012",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:00.91+02:00"
-        },
-        {
-          "Id": 26154,
-          "ItemID": 411891,
-          "PlenumSessionID": 423404,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 13,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 41), התשע\"ב-2012",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:00.91+02:00"
-        },
-        {
-          "Id": 26751,
-          "ItemID": 411891,
-          "PlenumSessionID": 428579,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 17,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 41), התשע\"ב-2012",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:00.91+02:00"
-        },
-        {
-          "Id": 26906,
-          "ItemID": 411891,
-          "PlenumSessionID": 428579,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 27,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 41), התשע\"ב-2012",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:09:00.91+02:00"
-        },
-        {
-          "Id": 103242,
-          "ItemID": 411891,
-          "PlenumSessionID": 422813,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 41), התשע\"ב-2012",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:09:00.91+02:00"
-        },
-        {
-          "Id": 22837,
-          "ItemID": 354617,
-          "PlenumSessionID": 356191,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 22924,
-          "ItemID": 354617,
-          "PlenumSessionID": 364131,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 29,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 23212,
-          "ItemID": 354617,
-          "PlenumSessionID": 368313,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 47,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 23358,
-          "ItemID": 354617,
-          "PlenumSessionID": 370291,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 41,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 23381,
-          "ItemID": 354617,
-          "PlenumSessionID": 370291,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 42,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 70572,
-          "ItemID": 354617,
-          "PlenumSessionID": 370291,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 93916,
-          "ItemID": 354617,
-          "PlenumSessionID": 368312,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (ביטול איחוד המועצות המקומיות באקה אל גרבייה וג'ת), התש\"ע-2010",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:08:22.1+02:00"
-        },
-        {
-          "Id": 24332,
-          "ItemID": 406228,
-          "PlenumSessionID": 405991,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת הנוער ומועצת תלמידים ונוער), התשע\"א-2011",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
-        },
-        {
-          "Id": 24388,
-          "ItemID": 406228,
-          "PlenumSessionID": 406501,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 9,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת הנוער ומועצת תלמידים ונוער), התשע\"א-2011",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
-        },
-        {
-          "Id": 24905,
-          "ItemID": 406228,
-          "PlenumSessionID": 409685,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 24,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת הנוער ומועצת תלמידים ונוער), התשע\"א-2011",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
-        },
-        {
-          "Id": 25010,
-          "ItemID": 406228,
-          "PlenumSessionID": 409685,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 42,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת הנוער ומועצת תלמידים ונוער), התשע\"א-2011",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
-        },
-        {
-          "Id": 70441,
-          "ItemID": 406228,
-          "PlenumSessionID": 409682,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת הנוער ומועצת תלמידים ונוער), התשע\"א-2011",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
-        },
-        {
-          "Id": 30177,
-          "ItemID": 480873,
-          "PlenumSessionID": 480345,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 15,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        },
-        {
-          "Id": 30407,
-          "ItemID": 480873,
-          "PlenumSessionID": 482542,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        },
-        {
-          "Id": 30458,
-          "ItemID": 480873,
-          "PlenumSessionID": 482542,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 12,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        },
-        {
-          "Id": 71490,
-          "ItemID": 480873,
-          "PlenumSessionID": 482216,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        },
-        {
-          "Id": 73669,
-          "ItemID": 480873,
-          "PlenumSessionID": 480345,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        },
-        {
-          "Id": 30802,
-          "ItemID": 483393,
-          "PlenumSessionID": 484920,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 31764,
-          "ItemID": 483393,
-          "PlenumSessionID": 542787,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 26,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 32986,
-          "ItemID": 483393,
-          "PlenumSessionID": 549724,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 9,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 33208,
-          "ItemID": 483393,
-          "PlenumSessionID": 554099,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 33740,
-          "ItemID": 483393,
-          "PlenumSessionID": 554099,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 13,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 71553,
-          "ItemID": 483393,
-          "PlenumSessionID": 550458,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 103335,
-          "ItemID": 483393,
-          "PlenumSessionID": 549262,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        },
-        {
-          "Id": 34103,
-          "ItemID": 556197,
-          "PlenumSessionID": 556363,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 34393,
-          "ItemID": 556197,
-          "PlenumSessionID": 557743,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 25,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 34538,
-          "ItemID": 556197,
-          "PlenumSessionID": 559571,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 16,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 34616,
-          "ItemID": 556197,
-          "PlenumSessionID": 560028,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 7,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 34666,
-          "ItemID": 556197,
-          "PlenumSessionID": 560028,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 13,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 71093,
-          "ItemID": 556197,
-          "PlenumSessionID": 559573,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 105671,
-          "ItemID": 556197,
-          "PlenumSessionID": 558522,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 31), התשע\"ה-2014",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:06:35.627+02:00"
-        },
-        {
-          "Id": 32845,
-          "ItemID": 548059,
-          "PlenumSessionID": 548908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשע\"ד-2014",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:06:04.01+02:00"
-        },
-        {
-          "Id": 32927,
-          "ItemID": 548059,
-          "PlenumSessionID": 549264,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 17,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשע\"ד-2014",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:06:04.01+02:00"
-        },
-        {
-          "Id": 33021,
-          "ItemID": 548059,
-          "PlenumSessionID": 549717,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 11,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשע\"ד-2014",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:06:04.01+02:00"
-        },
-        {
-          "Id": 33045,
-          "ItemID": 548059,
-          "PlenumSessionID": 549724,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 11,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשע\"ד-2014",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:06:04.01+02:00"
-        },
-        {
-          "Id": 33057,
-          "ItemID": 548059,
-          "PlenumSessionID": 549724,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 15,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשע\"ד-2014",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:06:04.01+02:00"
-        },
-        {
-          "Id": 71581,
-          "ItemID": 548059,
-          "PlenumSessionID": 549724,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשע\"ד-2014",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:06:04.01+02:00"
-        },
-        {
-          "Id": 103382,
-          "ItemID": 548059,
-          "PlenumSessionID": 549717,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה), התשע\"ד-2014",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:06:04.01+02:00"
-        },
-        {
-          "Id": 32558,
-          "ItemID": 547673,
-          "PlenumSessionID": 547012,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        },
-        {
-          "Id": 32591,
-          "ItemID": 547673,
-          "PlenumSessionID": 547918,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 14,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        },
-        {
-          "Id": 33637,
-          "ItemID": 547673,
-          "PlenumSessionID": 554099,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        },
-        {
-          "Id": 33826,
-          "ItemID": 547673,
-          "PlenumSessionID": 554099,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 16,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        },
-        {
-          "Id": 71448,
-          "ItemID": 547673,
-          "PlenumSessionID": 553101,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 44), התשע\"ד-2014",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:05:34.597+02:00"
-        },
-        {
-          "Id": 32300,
-          "ItemID": 545751,
-          "PlenumSessionID": 546070,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        },
-        {
-          "Id": 32509,
-          "ItemID": 545751,
-          "PlenumSessionID": 547350,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 8,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        },
-        {
-          "Id": 32754,
-          "ItemID": 545751,
-          "PlenumSessionID": 548360,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 16,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        },
-        {
-          "Id": 32863,
-          "ItemID": 545751,
-          "PlenumSessionID": 548908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 9,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        },
-        {
-          "Id": 32872,
-          "ItemID": 545751,
-          "PlenumSessionID": 548908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 22,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        },
-        {
-          "Id": 90596,
-          "ItemID": 545751,
-          "PlenumSessionID": 548908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        },
-        {
-          "Id": 103375,
-          "ItemID": 545751,
-          "PlenumSessionID": 548360,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 11), התשע\"ד-2014",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:05:02.72+02:00"
-        },
-        {
-          "Id": 31935,
-          "ItemID": 543665,
-          "PlenumSessionID": 543331,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        },
-        {
-          "Id": 31952,
-          "ItemID": 543665,
-          "PlenumSessionID": 543724,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        },
-        {
-          "Id": 32137,
-          "ItemID": 543665,
-          "PlenumSessionID": 544908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 39,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        },
-        {
-          "Id": 32143,
-          "ItemID": 543665,
-          "PlenumSessionID": 544908,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 49,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        },
-        {
-          "Id": 71660,
-          "ItemID": 543665,
-          "PlenumSessionID": 544373,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (השעיית ראש רשות מקומית בשל הגשת כתב אישום) (תיקוני חקיקה), התשע\"ד-2013",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:04:30.74+02:00"
-        },
-        {
-          "Id": 37397,
-          "ItemID": 566968,
-          "PlenumSessionID": 572985,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 46), התשע\"ז-2017",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:03:57.957+02:00"
+          "LastUpdatedDate": "2026-12-20T09:20:45.43+02:00"
         }
       ],
-      "modified_records": [],
-      "added_count": 100,
-      "modified_count": 0,
+      "added_count": 18,
+      "modified_count": 23,
       "full_id_comparison": false,
       "knesset_term": null
     },
