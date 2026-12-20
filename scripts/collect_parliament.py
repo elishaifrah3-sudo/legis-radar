@@ -62,6 +62,93 @@ def fetch_entity(entity):
                 time.sleep(0.25)
     return None, {"status": "error", "errors": errors}
 
+
+def fetch_full_k26_bills():
+    """Full, stable-ID enumeration of the CURRENT term; not a laying-date claim.
+
+    Do not label last-update samples as new legislation. The first complete run
+    initializes a baseline; only future full-to-full ID comparisons are valid.
+    """
+    errors = []
+    for base, version, id_field in ((V4, "v4", "Id"), (V3, "v3", "BillID")):
+        records, seen = [], set()
+        skip, expected, next_url = 0, None, None
+        try:
+            for page in range(200):
+                params = None if next_url else {
+                    "$format": "json",
+                    "$filter": "KnessetNum eq 26",
+                    "$orderby": f"{id_field} asc",
+                    "$top": str(PAGE_SIZE),
+                    "$skip": str(skip),
+                }
+                if not next_url:
+                    params["$count" if version == "v4" else "$inlinecount"] = (
+                        "true" if version == "v4" else "allpages"
+                    )
+                url = next_url or base + "KNS_Bill"
+                response = session.get(url, params=params, timeout=35)
+                response.raise_for_status()
+                payload = response.json()
+                if "value" in payload:
+                    chunk = payload["value"]
+                    count = payload.get("@odata.count", payload.get("odata.count"))
+                    following = payload.get("@odata.nextLink") or payload.get("odata.nextLink")
+                elif "d" in payload:
+                    body = payload["d"]
+                    chunk = body.get("results", [])
+                    count = body.get("__count")
+                    following = body.get("__next")
+                else:
+                    raise ValueError("unrecognized OData payload")
+                if not isinstance(chunk, list):
+                    raise ValueError("missing record list")
+                if count is not None:
+                    expected = int(count)
+                for row in chunk:
+                    if int(row.get("KnessetNum") or -1) != 26:
+                        raise ValueError("non-K26 bill within a K26-filtered page")
+                    bill_id = row.get("Id") or row.get("BillID")
+                    if bill_id is None or str(bill_id) in seen:
+                        raise ValueError("missing or duplicate bill ID in full pagination")
+                    seen.add(str(bill_id))
+                    records.append(row)
+                skip += len(chunk)
+                if following:
+                    next_url = following if following.startswith("http") else urljoin(base, following)
+                else:
+                    next_url = None
+                if expected is not None and len(records) == expected:
+                    break
+                if not following and len(chunk) < PAGE_SIZE:
+                    break
+                if not chunk:
+                    break
+            else:
+                raise ValueError("full enumeration exceeded 200 pages")
+
+            if expected is not None and len(records) != expected:
+                raise ValueError(f"incomplete K26 set: read {len(records)} expected {expected}")
+            if not records:
+                raise ValueError("empty K26 set: refusal to overwrite a valid baseline")
+            return records, {
+                "status": "ok", "version": version,
+                "term": 26, "scope": "KNS_Bill KnessetNum eq 26",
+                "complete_for_id_list": True,
+                "ordered_by_last_update": False,
+                "count_sampled": len(records),
+                "expected_records": expected,
+                "pages": (len(records) + PAGE_SIZE - 1) // PAGE_SIZE,
+                "truncated_or_more_unchecked": False,
+                "method": "full_stable_id_pagination",
+                "caveat": "Full ID inventory does not prove submission or laying dates; check official bill PDFs and presidium decisions.",
+            }
+        except Exception as exc:
+            errors.append(f"{version}: {str(exc)[:190]}")
+            time.sleep(0.25)
+    return None, {"status": "error", "scope": "K26 full bills", "errors": errors}
+
+
 def scrub(value):
     if isinstance(value, dict):
         return {k: scrub(v) for k, v in value.items()
@@ -103,7 +190,7 @@ def main():
     has_baseline = bool(previous.get("entities"))
     entities, coverage, changes = {}, {}, {}
     for logical, entity in ENTITIES.items():
-        rows, state = fetch_entity(entity)
+        rows, state = (fetch_full_k26_bills() if logical == "bills" else fetch_entity(entity))
         coverage[logical] = state
         if rows is None:
             # Preserve previous data, explicitly mark stale. Never infer 'no changes' from failure.
@@ -117,14 +204,17 @@ def main():
             if ident:
                 current[ident] = {"hash": fingerprint(row), "record": row}
         old = previous.get("entities", {}).get(logical, {})
-        added = [x["record"] for ident, x in current.items() if ident not in old] if has_baseline else []
-        changed = [x["record"] for ident, x in current.items() if ident in old and x["hash"] != old[ident]["hash"]] if has_baseline else []
+        full_bill_baseline = bool(previous.get("coverage", {}).get("bills", {}).get("complete_for_id_list"))
+        added = [x["record"] for ident, x in current.items() if ident not in old] if has_baseline and (logical != "bills" or full_bill_baseline) else []
+        changed = [x["record"] for ident, x in current.items() if ident in old and x["hash"] != old[ident]["hash"]] if has_baseline and (logical != "bills" or full_bill_baseline) else []
         # An ID appearing in a limited rolling window is not necessarily first-ever created.
         changes[logical] = {
-            "status": "comparison_available" if has_baseline else "baseline_initialized",
+            "status": ("full_id_baseline_initialized" if logical == "bills" and not full_bill_baseline else ("comparison_available" if has_baseline else "baseline_initialized")),
             "added_to_sample_not_necessarily_new": added[:500],
             "modified_records": changed[:500],
             "added_count": len(added), "modified_count": len(changed),
+            "full_id_comparison": logical == "bills" and full_bill_baseline,
+            "knesset_term": 26 if logical == "bills" else None,
         }
         entities[logical] = current
         print(logical, state["status"], len(current), "added in sampled window", len(added), "modified", len(changed))
@@ -136,7 +226,7 @@ def main():
         "coverage": coverage,
         "changes": changes,
         "business_bills_added_to_sample": business,
-        "warning": "This is a bounded sample, not a full-table scan. New-to-sample IDs and LastUpdatedDate do NOT prove legislative creation or full coverage; verify CreationDate/KnessetNum and source before reporting as new."
+        "warning": "KNS_Bill for K26 uses a full, verified ID set; the first complete run initializes a new baseline and is NOT a set of new bills. Full-to-full changes are ID discoveries, not official filing or laying dates: verify against dated Knesset PDFs and presidium records. All other entities remain bounded samples; LastUpdatedDate is never a laying date."
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"generated_at": now, "entities": entities, "coverage": coverage}, ensure_ascii=False, indent=2), encoding="utf-8")
