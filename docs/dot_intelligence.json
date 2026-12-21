@@ -1960,13 +1960,13 @@
       ]
     },
     "post_handoff_verified_checkpoint": {
-      "checked_at": "2026-12-21T05:13:17.314Z",
+      "checked_at": "2026-12-21T09:36:47.499Z",
       "scope": "PUBLIC_ONLY_ROLLING_READBACK_NOT_CLOSED_DAY",
       "closed_day": {
         "date": "2026-12-20",
         "timeZone": "Asia/Jerusalem",
-        "windowStart": "2026-12-19T22:00:00Z",
-        "windowEnd": "2026-12-20T22:00:00Z",
+        "windowStart": "2026-12-19T22:00:00.000Z",
+        "windowEnd": "2026-12-20T22:00:00.000Z",
         "total": 112,
         "complete": 0,
         "withoutCompleteReceipt": 112,
@@ -1974,11 +1974,11 @@
         "scope": "CLOSED_PREVIOUS_LOCAL_DAY"
       },
       "rolling_24h": {
-        "checked_at": "2026-12-21T05:13:17.314Z",
-        "complete": 8,
-        "partial": 12,
+        "checked_at": "2026-12-21T09:36:47.499Z",
+        "complete": 9,
+        "partial": 9,
         "blocked": 0,
-        "unchecked": 92,
+        "unchecked": 94,
         "scope": "ROLLING_24H_NOT_CLOSED_DAY"
       }
     },
@@ -2317,6 +2317,29 @@
         "aggregate_receipts_without_same_window_detail_in_latest_view": 0,
         "sources": [],
         "scope_note": "קריאה חוזרת לאותו חלון. לא התקבלה קבלה מלאה חדשה. כיסוי אוספים מוצהרים אינו כיסוי מלא של מפרסם; קבלה קודמת שלא הוכיחה את כל ארבעת האוספים לא נספרת כעת."
+      },
+      {
+        "checked_at": "2026-12-21T05:13:17.314Z",
+        "scope": "PUBLIC_ONLY_ROLLING_READBACK_NOT_CLOSED_DAY",
+        "closed_day": {
+          "date": "2026-12-20",
+          "timeZone": "Asia/Jerusalem",
+          "windowStart": "2026-12-19T22:00:00Z",
+          "windowEnd": "2026-12-20T22:00:00Z",
+          "total": 112,
+          "complete": 0,
+          "withoutCompleteReceipt": 112,
+          "uniqueCompleteEvidence": 0,
+          "scope": "CLOSED_PREVIOUS_LOCAL_DAY"
+        },
+        "rolling_24h": {
+          "checked_at": "2026-12-21T05:13:17.314Z",
+          "complete": 8,
+          "partial": 12,
+          "blocked": 0,
+          "unchecked": 92,
+          "scope": "ROLLING_24H_NOT_CLOSED_DAY"
+        }
       }
     ],
     "gaps": [
@@ -2326,7 +2349,25 @@
     ]
   },
   "new_post_report_events": [],
-  "late_discoveries_from_previous_day": [],
+  "late_discoveries_from_previous_day": [
+    {
+      "source_id": "mof-procurement",
+      "canonical_id": "mr:4000624659:update:2026-12-20",
+      "notice_id": 4000624659,
+      "url": "https://mr.gov.il/ilgstorefront/he/p/4000624659",
+      "source_day_jerusalem": "2026-12-20",
+      "published_at": null,
+      "event_at": null,
+      "updated_at": null,
+      "display_heading": "שב״ס: נדחתה ההגשה למכרז המשותף לאספקת ציוד רפואי מתכלה",
+      "submission_opens": "2027-01-11T12:00:00+02:00",
+      "deadline": "2027-01-18T12:00:00+02:00",
+      "summary": "עדכון מ־20.12 למכרז 33/2026 של שב״ס, משטרת ישראל וכבאות והצלה. ההגשה תיפתח ב־11.1 בשעה 12:00 ותיסגר ב־18.1 בשעה 12:00. זהו עדכון מועדים, לא פרסום ראשון או זכייה.",
+      "kind": "SUBMISSION_DEADLINE_UPDATED",
+      "evidence_class": "OFFICIAL_PUBLIC_NOTICE",
+      "supplement": true
+    }
+  ],
   "historical_delta": {
     "status": "NO_FULL_COMPARABLE_SNAPSHOT",
     "prior_handoff": "2026-12-18",
