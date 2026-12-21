@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:45:30.494500+00:00",
+  "generated_at": "2026-12-21T08:13:14.517790+00:00",
   "entities": {
     "bills": {
       "2245507": {
@@ -31944,6 +31944,26 @@
       }
     },
     "committee_sessions": {
+      "2248337": {
+        "hash": "86da20d7cf4f6e4488ea6ae9c55b2fb5eaa0fc45073190a75210a9819cbdb235",
+        "record": {
+          "Id": 2248337,
+          "Number": 16,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4290,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248337",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-20T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-21T09:46:22.4+02:00"
+        }
+      },
       "2248422": {
         "hash": "612eefa5c7aba0d4e1e3fbb636da4b5225eca34bc38bd73157e203554d368a78",
         "record": {
@@ -33564,26 +33584,6 @@
           "LastUpdatedDate": "2026-12-16T13:25:20.907+02:00"
         }
       },
-      "2248337": {
-        "hash": "178041f243cfff6320c937f626bb0593da80fb04604d3eeb5d5971886e1dcee4",
-        "record": {
-          "Id": 2248337,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248337",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-20T10:00:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-16T13:25:11.523+02:00"
-        }
-      },
       "2248279": {
         "hash": "8b3b8a3da840b59bc297b69ddb426ebc48051ddfe9c5dd5a4f79cdcee95a4708",
         "record": {
@@ -33946,6 +33946,19 @@
       }
     },
     "committee_agenda": {
+      "864207": {
+        "hash": "db5830ee94c8fc12f1bb14dc5a871b6bfbb90b7545844b37e840ad7c1d722982",
+        "record": {
+          "Id": 864207,
+          "ItemID": 2064242,
+          "CommitteeSessionID": 2064825,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        }
+      },
       "917828": {
         "hash": "a9ef0cee5f7abc4f194c90522b5e248e404a0d5bb3d0cabb440db8e9d2443dbd",
         "record": {
@@ -35232,22 +35245,51 @@
           "ItemTypeID": 2,
           "LastUpdatedDate": "2026-12-20T08:57:44.643+02:00"
         }
-      },
-      "890886": {
-        "hash": "3a06672c9ae53f9553cbc5c51fcd97b92581904ce8d061b58bb3603074ed08f6",
-        "record": {
-          "Id": 890886,
-          "ItemID": 2204887,
-          "CommitteeSessionID": 2206495,
-          "Ordinal": 1,
-          "StatusID": 104,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 53), התשפ\"ג-2023 ",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T08:56:03.03+02:00"
-        }
       }
     },
     "positions": {
+      "34544": {
+        "hash": "e9e24690a7393a23b9c466ef13efbb11b9fb3c90b6636ea0e8418b305199c427",
+        "record": {
+          "Id": 34544,
+          "PersonID": 30957,
+          "PositionID": 50,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-10T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": 1479,
+          "GovMinistryName": "משרד ראש הממשלה",
+          "DutyDesc": "סגן ראש הממשלה",
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": 38,
+          "CommitteeID": null,
+          "CommitteeName": null,
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-21T10:01:59.613+02:00"
+        }
+      },
+      "34620": {
+        "hash": "139c51d57446303322919e6752a52647b938b6d5dd3c24a2cc17e41408b4ffdc",
+        "record": {
+          "Id": 34620,
+          "PersonID": 30957,
+          "PositionID": 39,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-10T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": 1479,
+          "GovMinistryName": "משרד ראש הממשלה",
+          "DutyDesc": "שר במשרד ראש הממשלה",
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": 38,
+          "CommitteeID": null,
+          "CommitteeName": null,
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-21T10:01:51.363+02:00"
+        }
+      },
       "34579": {
         "hash": "c20a5d448aa7914d1f8425c7912e8b2c0c45d92bf17705c37d53999d5811bd66",
         "record": {
@@ -37305,48 +37347,6 @@
           "IsCurrent": false,
           "LastUpdatedDate": "2026-12-16T09:32:39.01+02:00"
         }
-      },
-      "34316": {
-        "hash": "0971152dbe91e0dacfb5af51e98bd7beeb0ab1b16e059df18f42262d4ab2c617",
-        "record": {
-          "Id": 34316,
-          "PersonID": 30743,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-11-11T00:00:00+02:00",
-          "FinishDate": "2026-12-10T00:00:00+02:00",
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4289,
-          "CommitteeName": "הוועדה הזמנית לענייני חוץ וביטחון",
-          "IsCurrent": false,
-          "LastUpdatedDate": "2026-12-16T09:32:22.463+02:00"
-        }
-      },
-      "34529": {
-        "hash": "b4cb0d614fe75841e33c2017b4acf34c6791c00be34339e3372f872ec270999c",
-        "record": {
-          "Id": 34529,
-          "PersonID": 30965,
-          "PositionID": 66,
-          "KnessetNum": 26,
-          "StartDate": "2026-11-30T00:00:00+02:00",
-          "FinishDate": "2026-12-10T00:00:00+02:00",
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4300,
-          "CommitteeName": "הוועדה המיוחדת לשוויון חברתי-כלכלי",
-          "IsCurrent": false,
-          "LastUpdatedDate": "2026-12-16T09:32:07.683+02:00"
-        }
       }
     },
     "plenum_sessions": {
@@ -38652,6 +38652,81 @@
       }
     },
     "plenum_items": {
+      "60831": {
+        "hash": "6c2c7c8d208b755d18bcb2ae4dd0d4752d7830b1d3c2a4b6cabc5e368af7c312",
+        "record": {
+          "Id": 60831,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2063778,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        }
+      },
+      "61071": {
+        "hash": "960a5e9935ee06edd0d7624e8cd68476ce78a85882cb35d5974e63a523451b7f",
+        "record": {
+          "Id": 61071,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2065376,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        }
+      },
+      "155156": {
+        "hash": "e135d164a8745c583fad3714cbffdecabbdf231990a6b96dea89afd83f554b80",
+        "record": {
+          "Id": 155156,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2064070,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 17,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        }
+      },
+      "155338": {
+        "hash": "faf467a4703d0cd58387d50bd2daa564f5d9ea563685431628f40f89bcabf7ea",
+        "record": {
+          "Id": 155338,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2065553,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 2,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        }
+      },
+      "155361": {
+        "hash": "8268c82f4953121acd943a6923b7ece727cef081dca29503b08b92afa1f0867b",
+        "record": {
+          "Id": 155361,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2065553,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 3,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        }
+      },
       "100367": {
         "hash": "ad418e9603c79c0f24031947c9e2c9655a15ee5316f62fe241eb9890c61bb4fa",
         "record": {
@@ -38817,10 +38892,10 @@
           "LastUpdatedDate": "2026-12-20T11:40:05.017+02:00"
         }
       },
-      "66364": {
-        "hash": "143c0d6c299003b5bf2976ed813080b6e72c726b8d6c5a0095d9cd7f5b33049d",
+      "66363": {
+        "hash": "70e53993d99bdef95eb5c862490200510328fe5021b7e837d6562ad184d064a9",
         "record": {
-          "Id": 66364,
+          "Id": 66363,
           "ItemID": 148741,
           "PlenumSessionID": 158906,
           "ItemTypeID": 2,
@@ -38847,10 +38922,10 @@
           "LastUpdatedDate": "2026-12-20T11:32:33.073+02:00"
         }
       },
-      "66369": {
-        "hash": "c41713db9f29688365662a44a552d619dc9342fc95713f1ae749f6adf4c6d423",
+      "66368": {
+        "hash": "a1811bad0bb01de4595af8b9870f1f389be2cde40b6364a8fb0e1d3aeda0f62e",
         "record": {
-          "Id": 66369,
+          "Id": 66368,
           "ItemID": 148741,
           "PlenumSessionID": 436268,
           "ItemTypeID": 2,
@@ -38922,10 +38997,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "80054": {
-        "hash": "ba7713b9d6b3d1c4d363bd1a8116e94cace38c33dbc8095994f3c3105e97d6b0",
+      "80053": {
+        "hash": "3c776f67283448dea80d36bb32c8bc3c02edbc6d77a3b4ca19fd340e2a810b50",
         "record": {
-          "Id": 80054,
+          "Id": 80053,
           "ItemID": 155376,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -38937,10 +39012,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "80055": {
-        "hash": "a06e0ebef09deb7b8425e0151e4fc71b4c05472ea8c88a59b18273eb7bf286bc",
+      "80056": {
+        "hash": "da866b4882ccd5dc30921b1f7618c505109be6aee329b47551b3971b051ebad8",
         "record": {
-          "Id": 80055,
+          "Id": 80056,
           "ItemID": 155376,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -38982,10 +39057,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "80281": {
-        "hash": "b7988ada32a3d4e19d5a78a895ffe776db3b49ba451cf2b7c4b5257f18e48fe8",
+      "80280": {
+        "hash": "1dbf7f9774d60ccad5eef440203c3665a03358712c3087efd016c9c2eb3a9277",
         "record": {
-          "Id": 80281,
+          "Id": 80280,
           "ItemID": 156011,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -39057,10 +39132,10 @@
           "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
         }
       },
-      "80849": {
-        "hash": "7921bf53edc42c72327587078ad44d4a310c4806a7c714bec0583f020ac72c2a",
+      "80848": {
+        "hash": "190f5a17e2b8a1f6b8cbe5d035147b0663af549f43e435a7786b1c53334ecedf",
         "record": {
-          "Id": 80849,
+          "Id": 80848,
           "ItemID": 157604,
           "PlenumSessionID": 160745,
           "ItemTypeID": 2,
@@ -39537,10 +39612,10 @@
           "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
         }
       },
-      "70419": {
-        "hash": "f613705449e9838595e207d70a2b8903c179a34d9e742d021df27f9ce004889c",
+      "70420": {
+        "hash": "dc6c58f63ed067f96488d69f1bc6a3fd721626929692066ada05e92b72efe49a",
         "record": {
-          "Id": 70419,
+          "Id": 70420,
           "ItemID": 323082,
           "PlenumSessionID": 409320,
           "ItemTypeID": 2,
@@ -40076,84 +40151,42 @@
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
         }
-      },
-      "25010": {
-        "hash": "ed83f88017a1e7fe00e1513408225c994f9e3d6c5fe58756501b01474feace30",
-        "record": {
-          "Id": 25010,
-          "ItemID": 406228,
-          "PlenumSessionID": 409685,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 42,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת הנוער ומועצת תלמידים ונוער), התשע\"א-2011",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
-        }
-      },
-      "70441": {
-        "hash": "a0112985924b15ca6abeb4c1b5737cf317f80c3709af56d6d2c366cc231ba702",
-        "record": {
-          "Id": 70441,
-          "ItemID": 406228,
-          "PlenumSessionID": 409682,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (מנהל יחידת הנוער ומועצת תלמידים ונוער), התשע\"א-2011",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:08:16.52+02:00"
-        }
-      },
-      "30177": {
-        "hash": "36ded85f18eb0d84da09513c7e724bb17fec49a427753062aa6b1d1cf0a6a3b9",
-        "record": {
-          "Id": 30177,
-          "ItemID": 480873,
-          "PlenumSessionID": 480345,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 15,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        }
-      },
-      "30407": {
-        "hash": "69947ecdba4a696408efa7aa54f007d5cca6de3d5d7541c3f777e2a409697a28",
-        "record": {
-          "Id": 30407,
-          "ItemID": 480873,
-          "PlenumSessionID": 482542,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        }
-      },
-      "30458": {
-        "hash": "cf530ccc4d81f49a22054a756066370e7d7076e59286d59431c70c9ddb6d2eb5",
-        "record": {
-          "Id": 30458,
-          "ItemID": 480873,
-          "PlenumSessionID": 482542,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 12,
-          "Name": "חוק הרשויות המקומיות (בחירות) (הוראת שעה), התשע\"ג-2013",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-20T09:07:46.333+02:00"
-        }
       }
     },
     "bill_initiators": {
+      "230168": {
+        "hash": "47aaa286a4673012e326011bdd958cd3acf318b3005b6dae8ed6b62bc94c0ac7",
+        "record": {
+          "Id": 230168,
+          "BillID": 2245518,
+          "PersonID": 30691,
+          "IsInitiator": true,
+          "Ordinal": 1,
+          "LastUpdatedDate": "2026-12-21T10:10:47.28+02:00"
+        }
+      },
+      "230409": {
+        "hash": "f92ce3b1e8af8f9dafebe4cd34a204a23d3d87eff14f983a04b83e080b5d2e02",
+        "record": {
+          "Id": 230409,
+          "BillID": 2245682,
+          "PersonID": 30691,
+          "IsInitiator": true,
+          "Ordinal": 1,
+          "LastUpdatedDate": "2026-12-21T10:10:47.28+02:00"
+        }
+      },
+      "230482": {
+        "hash": "37081e79ff3c77a4739cd282901fb862dc8d08889694f3636baceb0fe6af85a0",
+        "record": {
+          "Id": 230482,
+          "BillID": 2245726,
+          "PersonID": 30691,
+          "IsInitiator": true,
+          "Ordinal": 1,
+          "LastUpdatedDate": "2026-12-21T10:10:47.28+02:00"
+        }
+      },
       "97961": {
         "hash": "4f80ccec5fb4da2bc098ee96349b4b0bee39871efb99ca790244364af50ddecf",
         "record": {
@@ -41219,39 +41252,6 @@
           "IsInitiator": true,
           "Ordinal": 3,
           "LastUpdatedDate": "2026-11-30T17:57:24.537+02:00"
-        }
-      },
-      "233699": {
-        "hash": "f5384b30afb2f9be24a36a766456ca4ac602ea960206dc508f31cab1c09ee80c",
-        "record": {
-          "Id": 233699,
-          "BillID": 2246791,
-          "PersonID": 30991,
-          "IsInitiator": true,
-          "Ordinal": 2,
-          "LastUpdatedDate": "2026-11-30T17:57:24.537+02:00"
-        }
-      },
-      "233690": {
-        "hash": "8efd6c1db5c89fb1de733d57d9f44549ce2ce65d44907138ed0abd0f6a8d9def",
-        "record": {
-          "Id": 233690,
-          "BillID": 2246795,
-          "PersonID": 30994,
-          "IsInitiator": true,
-          "Ordinal": 3,
-          "LastUpdatedDate": "2026-11-30T16:43:30.677+02:00"
-        }
-      },
-      "233691": {
-        "hash": "6fbc8c2d747266fdcaedd7f1b9a49e1eb611a87c91a8a0390e61adc8d5473a71",
-        "record": {
-          "Id": 233691,
-          "BillID": 2246795,
-          "PersonID": 30991,
-          "IsInitiator": true,
-          "Ordinal": 2,
-          "LastUpdatedDate": "2026-11-30T16:43:30.677+02:00"
         }
       }
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:45:30.494500+00:00",
+  "generated_at": "2026-12-21T08:13:14.517790+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -113,26 +113,92 @@
     "committee_sessions": {
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [],
-      "modified_records": [],
+      "modified_records": [
+        {
+          "Id": 2248337,
+          "Number": 16,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4290,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248337",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-20T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-21T09:46:22.4+02:00"
+        }
+      ],
       "added_count": 0,
-      "modified_count": 0,
+      "modified_count": 1,
       "full_id_comparison": false,
       "knesset_term": null
     },
     "committee_agenda": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
+      "added_to_sample_not_necessarily_new": [
+        {
+          "Id": 864207,
+          "ItemID": 2064242,
+          "CommitteeSessionID": 2064825,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        }
+      ],
       "modified_records": [],
-      "added_count": 0,
+      "added_count": 1,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
     "positions": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
+      "added_to_sample_not_necessarily_new": [
+        {
+          "Id": 34544,
+          "PersonID": 30957,
+          "PositionID": 50,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-10T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": 1479,
+          "GovMinistryName": "משרד ראש הממשלה",
+          "DutyDesc": "סגן ראש הממשלה",
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": 38,
+          "CommitteeID": null,
+          "CommitteeName": null,
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-21T10:01:59.613+02:00"
+        },
+        {
+          "Id": 34620,
+          "PersonID": 30957,
+          "PositionID": 39,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-10T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": 1479,
+          "GovMinistryName": "משרד ראש הממשלה",
+          "DutyDesc": "שר במשרד ראש הממשלה",
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": 38,
+          "CommitteeID": null,
+          "CommitteeName": null,
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-21T10:01:51.363+02:00"
+        }
+      ],
       "modified_records": [],
-      "added_count": 0,
+      "added_count": 2,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
@@ -150,29 +216,186 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 70526,
-          "ItemID": 368170,
-          "PlenumSessionID": 419967,
+          "Id": 60831,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2063778,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "חוק הרשויות המקומיות (בחירות) (תיקון מס' 40), התשע\"א-2011",
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        },
+        {
+          "Id": 61071,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2065376,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
           "StatusID": 130,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-20T09:10:05.543+02:00"
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        },
+        {
+          "Id": 155156,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2064070,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 17,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        },
+        {
+          "Id": 155338,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2065553,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 2,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        },
+        {
+          "Id": 155361,
+          "ItemID": 2064242,
+          "PlenumSessionID": 2065553,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 3,
+          "Name": "חוק חתימה אלקטרונית (תיקון מס' 3), התשע\"ח-2018",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-21T08:44:55.22+02:00"
+        },
+        {
+          "Id": 66363,
+          "ItemID": 148741,
+          "PlenumSessionID": 158906,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 4,
+          "Name": "חוק הגנת השכר (תיקון מס' 10), התשל\"ג-1973",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T11:32:33.073+02:00"
+        },
+        {
+          "Id": 66368,
+          "ItemID": 148741,
+          "PlenumSessionID": 436268,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 28,
+          "Name": "חוק הגנת השכר (תיקון מס' 10), התשל\"ג-1973",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T11:32:33.073+02:00"
+        },
+        {
+          "Id": 80053,
+          "ItemID": 155376,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 2,
+          "Name": "חוק הרופאים הווטרינרים (תיקון), התשנ\"ד-1993",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
+        },
+        {
+          "Id": 80056,
+          "ItemID": 155376,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 3,
+          "Name": "חוק הרופאים הווטרינרים (תיקון), התשנ\"ד-1993",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
+        },
+        {
+          "Id": 80280,
+          "ItemID": 156011,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 6,
+          "Name": "חוק השיפוט הצבאי (תיקון מס' 25), התשנ\"ד-1994",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
+        },
+        {
+          "Id": 80848,
+          "ItemID": 157604,
+          "PlenumSessionID": 160745,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 11,
+          "Name": "חוק העונשין (תיקון מס' 39) (חלק מקדמי וחלק כללי), התשנ\"ד-1994",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-20T11:24:49.28+02:00"
+        },
+        {
+          "Id": 70420,
+          "ItemID": 323082,
+          "PlenumSessionID": 409320,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם) (תיקון מס' 28), התשע\"א-2011",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-20T09:11:22.757+02:00"
         }
       ],
       "modified_records": [],
-      "added_count": 1,
+      "added_count": 12,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
     "bill_initiators": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
+      "added_to_sample_not_necessarily_new": [
+        {
+          "Id": 230168,
+          "BillID": 2245518,
+          "PersonID": 30691,
+          "IsInitiator": true,
+          "Ordinal": 1,
+          "LastUpdatedDate": "2026-12-21T10:10:47.28+02:00"
+        },
+        {
+          "Id": 230409,
+          "BillID": 2245682,
+          "PersonID": 30691,
+          "IsInitiator": true,
+          "Ordinal": 1,
+          "LastUpdatedDate": "2026-12-21T10:10:47.28+02:00"
+        },
+        {
+          "Id": 230482,
+          "BillID": 2245726,
+          "PersonID": 30691,
+          "IsInitiator": true,
+          "Ordinal": 1,
+          "LastUpdatedDate": "2026-12-21T10:10:47.28+02:00"
+        }
+      ],
       "modified_records": [],
-      "added_count": 0,
+      "added_count": 3,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
