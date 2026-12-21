@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-18T07:51:54.844Z",
+  "updated_at": "2026-12-21T07:12:59.821Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -193,7 +193,7 @@
       "priority": "P1",
       "status": "ongoing",
       "dependencies": [],
-      "updated_at": "2026-12-18T07:51:54.844Z",
+      "updated_at": "2026-12-21T07:12:59.821Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -238,6 +238,18 @@
             "https://knesset-power-map.vercel.app/api/dossier-research?id=30990",
             "https://knesset-power-map.vercel.app/api/dossier-research?id=30925"
           ]
+        },
+        {
+          "checked_at": "2026-12-21T07:12:59.821Z",
+          "deployment": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY",
+          "result": "verified_production_readback_of_corrected_roles_30990_30925",
+          "observed": "קריאה חיה לפי המזהים 30990 ו־30925 מחזירה את חתימות השברים המעודכנות ואת רשומות התפקיד 34611 ו־34552. מזהי הכרטיסים k26-3-11 ו־k26-3-05 נשמרו. חברות וסיעה לא פעילות של 30925 מוצגות כשורות היסטוריות, ותפקיד שרת האוצר פעיל. זה אימות לתיקון שני התיקים שכבר פורסם, לא לרשימת החברים המלאה.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=30990",
+            "https://knesset-power-map.vercel.app/api/dossier-research?id=30925",
+            "https://knesset-power-map.vercel.app/api/roster-roles"
+          ],
+          "commit": "8c62a7922f7a1de807073490e0600546fc496ba7"
         }
       ]
     },
@@ -572,7 +584,7 @@
       "priority": "P1",
       "status": "open",
       "dependencies": [],
-      "updated_at": "2026-12-18T07:51:07.321Z",
+      "updated_at": "2026-12-21T07:12:59.821Z",
       "updated_by": "dot",
       "test_results": [
         {
@@ -609,6 +621,19 @@
             "https://knesset-power-map.vercel.app/api/dot-intelligence",
             "https://knesset-power-map.vercel.app/meetings.html",
             "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/dot_intelligence.json"
+          ]
+        },
+        {
+          "checked_at": "2026-12-21T07:12:59.821Z",
+          "deployment": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY",
+          "result": "verified_calendar_projection_gap_21dec_session_2248422",
+          "observed": "המסירה מ־21.12 כוללת שש ישיבות קדימה, ובהן 2248422 ב־09:30. /api/dot-intelligence חי מחזיר reportDate 21.12, 14 רשומות תקשורת ו־14 רשומות ממשלה אך מערך sessions ריק. /meetings.html כולל את 2247410 ההיסטורית ואינו כולל אף אחת משש הישיבות. אין להסיק שהלוח הרשמי ריק.",
+          "expected": "למפות את committee_activity.forward_calendar לנתיב הצגת הפגישות לפי session_id, ללא שינוי בפגישות אישיות וללא ערבוב עם סטטוס שנצפה בעבר.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/dot-intelligence",
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://github.com/elishaifrah3-sudo/legis-radar/blob/3cc8a5ecdace7c67d427c317080080670e93a0f9/docs/dot_intelligence.json",
+            "https://main.knesset.gov.il/APPS/committees/4288/sessions/2248422"
           ]
         }
       ]
