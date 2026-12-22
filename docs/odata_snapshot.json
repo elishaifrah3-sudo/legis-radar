@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T18:28:58.112209+00:00",
+  "generated_at": "2026-12-22T01:09:00.843213+00:00",
   "entities": {
     "bills": {
       "1058734": {
-        "hash": "d2157435544912510e5198f61e630f90cc75e16af0fb5c86906b25b12bd56e6d",
+        "hash": "e2248626884ce444efe7272508e8b240b88e75f39106d1232edfd0984ed70471",
         "record": {
           "Id": 1058734,
           "KnessetNum": 26,
@@ -13,8 +13,8 @@
           "SubTypeID": 53,
           "SubTypeDesc": "ממשלתית",
           "PrivateNumber": null,
-          "CommitteeID": null,
-          "StatusID": 111,
+          "CommitteeID": 4290,
+          "StatusID": 113,
           "Number": 1969,
           "PostponementReasonID": null,
           "PostponementReasonDesc": null,
@@ -27,7 +27,7 @@
           "PageNumber": null,
           "IsContinuationBill": null,
           "SummaryLaw": null,
-          "LastUpdatedDate": "2026-12-21T19:03:15.987+02:00"
+          "LastUpdatedDate": "2026-12-21T21:06:23.797+02:00"
         }
       },
       "2245507": {
@@ -37740,6 +37740,66 @@
       }
     },
     "committee_sessions": {
+      "2248346": {
+        "hash": "4b97a8e797eafa849c63c439fe0ad94ff37c70c781b2a67568c39370fb98b865",
+        "record": {
+          "Id": 2248346,
+          "Number": null,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4290,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248346",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-24T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-21T21:50:48.927+02:00"
+        }
+      },
+      "2248340": {
+        "hash": "913da553d46e6fcb7b3748ce347e0922b4a4acded7f77c26345b59ac1d0f479d",
+        "record": {
+          "Id": 2248340,
+          "Number": null,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4290,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248340",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-23T09:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-21T21:46:53.457+02:00"
+        }
+      },
+      "2248481": {
+        "hash": "5edfa6523e049857df269766beb24cfea206bdc44645bbe334610fdb03f68d1b",
+        "record": {
+          "Id": 2248481,
+          "Number": 16,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4288,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248481",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-22T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-21T21:27:19.337+02:00"
+        }
+      },
       "2026202": {
         "hash": "58ae043ae809cb07cbc1379faa6955f732f98447c7923f19fb41cfd6821903ee",
         "record": {
@@ -37878,26 +37938,6 @@
           "FinishDate": null,
           "Note": null,
           "LastUpdatedDate": "2026-12-21T17:06:51.193+02:00"
-        }
-      },
-      "2248481": {
-        "hash": "ba9650ea69da7852cc20a4564542739d7d8b2fcd11abc66fe7ef035b0f482e25",
-        "record": {
-          "Id": 2248481,
-          "Number": 16,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4288,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248481",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-22T09:30:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-21T16:36:50.227+02:00"
         }
       },
       "2036541": {
@@ -38638,26 +38678,6 @@
           "FinishDate": "1973-10-09T12:30:00+02:00",
           "Note": "חוקת התשלומים למשפחות חיילים בשירות חובה, התשל\"ד-1973; צו בדבר תשלומים לחיילי מילואים בשירות חירום",
           "LastUpdatedDate": "2026-12-20T15:08:59.13+02:00"
-        }
-      },
-      "2248346": {
-        "hash": "6dbbcb691f37c4af0efec8478f6472f0887636c8c8df989bdb4c7fcfa09755b4",
-        "record": {
-          "Id": 2248346,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248346",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-24T10:00:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-20T15:04:51.96+02:00"
         }
       },
       "2035645": {
@@ -39719,31 +39739,37 @@
           "Note": "ארוחת ערב חגיגית של ועדת הכנסת עם סיום הכנסת השביעית",
           "LastUpdatedDate": "2026-12-17T11:52:59.433+02:00"
         }
-      },
-      "2037129": {
-        "hash": "1455f6f98098eb4225a4bcca9eb66036e04a4624a3893bb23409585c8ef6d81c",
-        "record": {
-          "Id": 2037129,
-          "Number": 246,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 387,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2037129",
-          "BroadcastUrl": null,
-          "StartDate": "1973-07-19T10:00:00+03:00",
-          "FinishDate": "1973-07-19T11:20:00+03:00",
-          "Note": "הגדלת הזמן שהוקצב לדיון בהערות ועדת הכספים לדוח מבקר המדינה; החלטות גמלאות לנושאי משרה ברשויות השלטון (חברי הכנסת ושאיריהם) (תיקון מס' 2), התשל\"ג-1973; החלטת ועדת הכנסת בדבר תשלום קצובה עבור עיתונות; החלטת שכר חברי הכנסת (תשלום בעד שירותים רפואיים), התשל\"ג-1973; פניית חבר הכנסת הורביץ להעביר את הדיון בהצעת החוק למניעת מפגעים (הגנה בפני כלי טיס), התשל\"ג-1973 מוועדת הכלכלה לוועדה לאקולוגיה",
-          "LastUpdatedDate": "2026-12-17T11:48:19.61+02:00"
-        }
       }
     },
     "committee_agenda": {
+      "927775": {
+        "hash": "8b10e67386e52e4a7742c46625c61b966f9147a76f706adccb46d01798b67ecb",
+        "record": {
+          "Id": 927775,
+          "ItemID": 2246768,
+          "CommitteeSessionID": 2248346,
+          "Ordinal": 1,
+          "StatusID": null,
+          "Name": "שינויים בתקציב לשנת 2026",
+          "ItemTypeID": 11,
+          "LastUpdatedDate": "2026-12-21T21:50:32.587+02:00"
+        }
+      },
+      "927774": {
+        "hash": "67c272bdc2aec510f9c017a387cb783b1bad6370fb162e33293886c90d8aab9f",
+        "record": {
+          "Id": 927774,
+          "ItemID": 1058734,
+          "CommitteeSessionID": 2248340,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-21T21:43:39.67+02:00"
+        }
+      },
       "927766": {
-        "hash": "fc644600b25f7df570aea8d4a867b4086fb6c6f1b260909836b7eb9489248083",
+        "hash": "16e8db898e03863623de3e05145abfac1cf1c00c460ab23296e9a5db711c226e",
         "record": {
           "Id": 927766,
           "ItemID": 1058734,
@@ -39752,7 +39778,7 @@
           "StatusID": 141,
           "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-21T19:03:15.98+02:00"
+          "LastUpdatedDate": "2026-12-21T21:06:23.797+02:00"
         }
       },
       "927488": {
@@ -40496,19 +40522,6 @@
           "LastUpdatedDate": "2026-12-20T15:34:53.647+02:00"
         }
       },
-      "927765": {
-        "hash": "4a982a61ae2d981caabfeaaa2718dda8601e5d7bf51aaab9d4fc69199b822769",
-        "record": {
-          "Id": 927765,
-          "ItemID": 2246764,
-          "CommitteeSessionID": 2248346,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "ישיבת ועדת הכספים",
-          "ItemTypeID": 11,
-          "LastUpdatedDate": "2026-12-20T15:03:51.21+02:00"
-        }
-      },
       "927764": {
         "hash": "478ada50664606d6c0d69ef00595e3da0484b3e6a092143758066b98c99532c2",
         "record": {
@@ -41024,19 +41037,6 @@
           "CommitteeSessionID": 547469,
           "Ordinal": 2,
           "StatusID": 108,
-          "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
-        }
-      },
-      "831192": {
-        "hash": "6dd270ac76b72c4df2a22ed0b10a619a5eeb377608c182a79725761ca29f2ec6",
-        "record": {
-          "Id": 831192,
-          "ItemID": 483393,
-          "CommitteeSessionID": 550185,
-          "Ordinal": 1,
-          "StatusID": 113,
           "Name": "חוק הרשויות המקומיות (מימון בחירות) (תיקון מס' 12), התשע\"ד-2014",
           "ItemTypeID": 2,
           "LastUpdatedDate": "2026-12-20T09:07:03.827+02:00"
@@ -43147,16 +43147,16 @@
     },
     "plenum_sessions": {
       "2248201": {
-        "hash": "b58e11f51eff5b8ca3a6e22de41f60ab8e15db7e1ebb9476a1f8f900997402d7",
+        "hash": "68477b1d4b523414388211690cc24990c22fb7dac2b32219d216f34d4883c0fd",
         "record": {
           "Id": 2248201,
           "Number": 18,
           "KnessetNum": 26,
           "Name": "ישיבת מליאה בתאריך 21/12/2026 בשעה 16:00",
           "StartDate": "2026-12-21T16:00:00+02:00",
-          "FinishDate": null,
+          "FinishDate": "2026-12-21T21:10:00+02:00",
           "IsSpecialMeeting": false,
-          "LastUpdatedDate": "2026-12-21T15:42:15.007+02:00"
+          "LastUpdatedDate": "2026-12-21T21:06:28.097+02:00"
         }
       },
       "160746": {
@@ -44448,23 +44448,8 @@
       }
     },
     "plenum_items": {
-      "107995": {
-        "hash": "0a8d02dbd3d981f0d8923c86fbf0145ef69b13ec0a360475300c7db8408361bf",
-        "record": {
-          "Id": 107995,
-          "ItemID": 1058734,
-          "PlenumSessionID": 2248201,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-21T19:03:15.98+02:00"
-        }
-      },
       "170151": {
-        "hash": "614c6ff487db70a4dfbb32754efee72b41eed1cc8bb1d4f7b04bc4073d3c6bc7",
+        "hash": "1fc11f6604f722fcbe90794b147c54c74760b4c2b056f875e8f0f7ac971e9e70",
         "record": {
           "Id": 170151,
           "ItemID": 1058734,
@@ -44475,7 +44460,37 @@
           "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
           "StatusID": 111,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-21T19:03:15.98+02:00"
+          "LastUpdatedDate": "2026-12-21T21:06:32.597+02:00"
+        }
+      },
+      "170152": {
+        "hash": "dafe08f5aac95d3f49dac8a117b5f3d21d1c9fbfb36ed63ff18aec6c641c2fb2",
+        "record": {
+          "Id": 170152,
+          "ItemID": 2248453,
+          "PlenumSessionID": 2248201,
+          "ItemTypeID": 9,
+          "ItemTypeDesc": "פריטי מליאה",
+          "Ordinal": 3,
+          "Name": "נאום בכורה של חבר הכנסת בכר עואודה",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-21T21:06:32.427+02:00"
+        }
+      },
+      "107995": {
+        "hash": "a71d49214d7b3e60ea5cf0ae362520a49ed9231dd5720db0f3a47edcf1b514bd",
+        "record": {
+          "Id": 107995,
+          "ItemID": 1058734,
+          "PlenumSessionID": 2248201,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-21T21:06:23.797+02:00"
         }
       },
       "106947": {
@@ -45931,21 +45946,6 @@
           "StatusID": 104,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-21T15:54:18.97+02:00"
-        }
-      },
-      "108138": {
-        "hash": "7891e417d516e008e5fa3631bf46335ecf18ae13fccb317d05babbec02791407",
-        "record": {
-          "Id": 108138,
-          "ItemID": 2248160,
-          "PlenumSessionID": 2248201,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק לתיקון פקודת מס הכנסה (חישוב שווי שימוש ברכב לשומרי שבת וחג), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-21T15:54:18.953+02:00"
         }
       }
     },
