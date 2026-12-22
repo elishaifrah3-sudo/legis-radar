@@ -3049,6 +3049,11 @@
           2246308,
           true,
           1
+        ],
+        [
+          2246989,
+          true,
+          1
         ]
       ],
       "coverage": {
@@ -3062,8 +3067,8 @@
         },
         "bills": {
           "status": "checked",
-          "scope": "Knesset 26",
-          "count": 39,
+          "scope": "Knesset 26; prior inventory plus verified P/1161 differential update, not a complete current count",
+          "count": 40,
           "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_BillInitiator?%24filter=PersonID+eq+30702"
         },
         "votes": {
@@ -3089,8 +3094,8 @@
         },
         "strategic_positions": {
           "status": "partial_human_research",
-          "checked_at": "2026-12-09T15:06:09.897Z",
-          "evidence_count": 8
+          "checked_at": "2026-12-22T07:25:10Z",
+          "evidence_count": 9
         },
         "meeting_preparation": {
           "status": "partial_human_research",
@@ -3232,7 +3237,15 @@
         "הבאת עובדים זרים לישראל": {
           "status": "specific_evidence_limited_scope",
           "source": "https://fs.knesset.gov.il/26/law/26_lst_16768048.pdf",
-          "as_of": "2026-12-09"
+          "as_of": "2026-12-21",
+          "additional_evidence": [
+            {
+              "date": "2026-12-21",
+              "url": "https://fs.knesset.gov.il/26/law/26_lst_17209161.pdf",
+              "type": "official_bill",
+              "scope": "הסרת חסם תכנוני למגורי עובדים זרים בחקלאות בלבד; אינה ראיה לתמיכה במכסת מסחר ושירותים."
+            }
+          ]
         },
         "שבתון יום א׳": {
           "status": "no_evidence_in_reviewed_sample",
@@ -3517,6 +3530,27 @@
               {
                 "url": "https://fs.knesset.gov.il/25/law/25_lsr_14184767.pdf",
                 "title": "מסמך רשמי להקשר ההצבעה"
+              }
+            ]
+          },
+          {
+            "topic": "הבאת עובדים זרים לישראל",
+            "kind": "legislation",
+            "detail": "מציעה להקל על הקמת מבנים זמניים למגורי עובדים זרים בשטח החקלאי שבו הם מועסקים, באמצעות תיקונים לחוק התכנון והבנייה. תחולה לחקלאות בלבד; אין ראיה לתמיכה בהגדלת מכסות במסחר ושירותים.",
+            "date": "2026-12-21",
+            "bill_number": "פ/1161/26",
+            "attribution": "יוזמת אישית לפי הנוסח הרשמי ורשומה 232532 במאגר הכנסת; לא החלטת סיעה.",
+            "status": "הונחה לדיון מוקדם; לא דין מחייב.",
+            "sources": [
+              {
+                "url": "https://fs.knesset.gov.il/26/law/26_lst_17209161.pdf",
+                "title": "נוסח רשמי פ/1161/26, הכנסת",
+                "date": "2026-12-21"
+              },
+              {
+                "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill(2246989)",
+                "title": "רשומת ההצעה הרשמית",
+                "date": "2026-12-21"
               }
             ]
           }
@@ -8350,6 +8384,13 @@
       "status_id": 104,
       "laid_on": "2026-12-07",
       "pdf": "https://fs.knesset.gov.il/26/law/26_lst_16768324.pdf"
+    },
+    "2246989": {
+      "number": "פ/1161/26",
+      "title": "הצעת חוק התכנון והבנייה (תיקון - הקמת מבנים ארעיים בשטחים חקלאיים), התשפ\"ז-2026",
+      "status_id": 104,
+      "laid_on": "2026-12-21",
+      "pdf": "https://fs.knesset.gov.il/26/law/26_lst_17209161.pdf"
     },
     "2247021": {
       "number": "פ/639/26",
