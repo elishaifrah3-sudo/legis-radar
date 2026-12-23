@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:46:19.525237+00:00",
+  "generated_at": "2026-12-23T01:54:36.153303+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -121,40 +121,9 @@
     },
     "committee_agenda": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 913542,
-          "ItemID": 2207388,
-          "CommitteeSessionID": 2228502,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "הצעת חוק לתיקון סדרי הדין (חקירת עדים) (תיקון - מתן עדות שלא בפני הנאשם בעבירת נטילת דמי חסות), התשפ\"ג-2023",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T20:22:55.207+02:00"
-        },
-        {
-          "Id": 916961,
-          "ItemID": 2207388,
-          "CommitteeSessionID": 2232319,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "הצעת חוק לתיקון סדרי הדין (חקירת עדים) (תיקון - מתן עדות שלא בפני הנאשם בעבירת נטילת דמי חסות), התשפ\"ג-2023",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T20:22:55.207+02:00"
-        },
-        {
-          "Id": 32057,
-          "ItemID": 67528,
-          "CommitteeSessionID": 65586,
-          "Ordinal": 10,
-          "StatusID": 113,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 43), התשס\"ד-2003",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T19:19:04.05+02:00"
-        }
-      ],
+      "added_to_sample_not_necessarily_new": [],
       "modified_records": [],
-      "added_count": 3,
+      "added_count": 0,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
@@ -171,20 +140,9 @@
     "plenum_sessions": {
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [],
-      "modified_records": [
-        {
-          "Id": 2248202,
-          "Number": 19,
-          "KnessetNum": 26,
-          "Name": "ישיבת מליאה בתאריך 22/12/2026 בשעה 16:00",
-          "StartDate": "2026-12-22T16:00:00+02:00",
-          "FinishDate": "2026-12-22T17:20:00+02:00",
-          "IsSpecialMeeting": false,
-          "LastUpdatedDate": "2026-12-22T18:03:22.663+02:00"
-        }
-      ],
+      "modified_records": [],
       "added_count": 0,
-      "modified_count": 1,
+      "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
@@ -192,31 +150,7 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 89011,
-          "ItemID": 2207388,
-          "PlenumSessionID": 2207081,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק לתיקון סדרי הדין (חקירת עדים) (תיקון - מתן עדות שלא בפני הנאשם בעבירת נטילת דמי חסות), התשפ\"ג-2023",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-22T20:22:55.207+02:00"
-        },
-        {
-          "Id": 167186,
-          "ItemID": 2207388,
-          "PlenumSessionID": 2224067,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 7,
-          "Name": "הצעת חוק לתיקון סדרי הדין (חקירת עדים) (תיקון - מתן עדות שלא בפני הנאשם בעבירת נטילת דמי חסות), התשפ\"ג-2023",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-22T20:22:55.207+02:00"
-        },
-        {
-          "Id": 77806,
+          "Id": 77805,
           "ItemID": 2159916,
           "PlenumSessionID": 2161016,
           "ItemTypeID": 2,
@@ -228,55 +162,7 @@
           "LastUpdatedDate": "2026-12-22T19:33:29.833+02:00"
         },
         {
-          "Id": 161589,
-          "ItemID": 2159916,
-          "PlenumSessionID": 2165338,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 37,
-          "Name": "הצעת חוק למניעת פגיעה במדינת ישראל באמצעות חרם (תיקון - מניעת זכאות לפרס), התשפ\"א-2021",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-22T19:33:29.833+02:00"
-        },
-        {
-          "Id": 3133,
-          "ItemID": 67528,
-          "PlenumSessionID": 14847,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 107,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 43), התשס\"ד-2003",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-22T19:19:04.05+02:00"
-        },
-        {
-          "Id": 3138,
-          "ItemID": 67528,
-          "PlenumSessionID": 16784,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 44,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 43), התשס\"ד-2003",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-22T19:19:04.05+02:00"
-        },
-        {
-          "Id": 4184,
-          "ItemID": 67528,
-          "PlenumSessionID": 16784,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 43,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 43), התשס\"ד-2003",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-22T19:19:04.05+02:00"
-        },
-        {
-          "Id": 90997,
+          "Id": 90996,
           "ItemID": 67528,
           "PlenumSessionID": 16554,
           "ItemTypeID": 2,
@@ -288,103 +174,67 @@
           "LastUpdatedDate": "2026-12-22T19:19:04.05+02:00"
         },
         {
-          "Id": 100821,
-          "ItemID": 67528,
-          "PlenumSessionID": 14843,
+          "Id": 70208,
+          "ItemID": 2088304,
+          "PlenumSessionID": 2140328,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 43), התשס\"ד-2003",
+          "Name": "הצעת חוק להרחבת הייצוג ההולם של בני האוכלוסייה החרדית בתאגידים ציבוריים וברשויות מקומיות (תיקוני חקיקה), התשפ\"א–2020",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-22T17:15:58.657+02:00"
+        },
+        {
+          "Id": 77821,
+          "ItemID": 2160845,
+          "PlenumSessionID": 2161016,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק חובת המכרזים (תיקון - עידוד עסקים להעסקת בני החברה הערבית והחרדית), התשפ\"א-2021",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-22T14:12:53.99+02:00"
+        },
+        {
+          "Id": 62595,
+          "ItemID": 2076437,
+          "PlenumSessionID": 2075875,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק המקרקעין (תיקון מס' 33), התשע\"ט-2018",
           "StatusID": 141,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-22T19:19:04.05+02:00"
+          "LastUpdatedDate": "2026-12-22T09:36:55.683+02:00"
         },
         {
-          "Id": 1897,
-          "ItemID": 29621,
-          "PlenumSessionID": 29580,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 8,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 49), התשס\"ד-2004",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-22T19:18:50.413+02:00"
-        },
-        {
-          "Id": 3132,
-          "ItemID": 29621,
-          "PlenumSessionID": 14847,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 106,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 49), התשס\"ד-2004",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-22T19:18:50.413+02:00"
-        },
-        {
-          "Id": 3383,
-          "ItemID": 29621,
-          "PlenumSessionID": 29580,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 9,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 49), התשס\"ד-2004",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-22T19:18:50.413+02:00"
-        },
-        {
-          "Id": 69853,
-          "ItemID": 29621,
-          "PlenumSessionID": 29011,
+          "Id": 73876,
+          "ItemID": 2150293,
+          "PlenumSessionID": 2149334,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 49), התשס\"ד-2004",
+          "Name": "חוק המקרקעין (תיקון מס' 34), התשפ\"א-2020 ",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-22T09:35:50.787+02:00"
+        },
+        {
+          "Id": 74345,
+          "ItemID": 2150293,
+          "PlenumSessionID": 2150821,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק המקרקעין (תיקון מס' 34), התשפ\"א-2020 ",
           "StatusID": 130,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-22T19:18:50.413+02:00"
+          "LastUpdatedDate": "2026-12-22T09:35:50.787+02:00"
         },
         {
-          "Id": 100794,
-          "ItemID": 29621,
-          "PlenumSessionID": 14843,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק השיפוט הצבאי (תיקון מס' 49), התשס\"ד-2004",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-22T19:18:50.413+02:00"
-        },
-        {
-          "Id": 170157,
-          "ItemID": 14738,
-          "PlenumSessionID": 14847,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 123,
-          "Name": "תופעת שמירת זכות השתיקה על ידי אישי ציבור בחקירתם במשטרה",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-22T18:58:41.09+02:00"
-        },
-        {
-          "Id": 92128,
-          "ItemID": 328469,
-          "PlenumSessionID": 404733,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק המקרקעין (תיקון מס' 31), התשע\"א-2011",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-22T09:39:25.167+02:00"
-        },
-        {
-          "Id": 90322,
+          "Id": 90321,
           "ItemID": 2210753,
           "PlenumSessionID": 2210586,
           "ItemTypeID": 2,
@@ -397,7 +247,7 @@
         }
       ],
       "modified_records": [],
-      "added_count": 17,
+      "added_count": 8,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
