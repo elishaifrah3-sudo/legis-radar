@@ -7471,16 +7471,6 @@
           true
         ],
         [
-          34336,
-          66,
-          26,
-          "2026-11-11",
-          null,
-          4290,
-          "הוועדה הזמנית לענייני כספים",
-          true
-        ],
-        [
           34386,
           66,
           26,
@@ -7489,9 +7479,29 @@
           4291,
           "הוועדה המשותפת לוועדה הזמנית לענייני כספים ולוועדה הזמנית לענייני חוץ וביטחון, לתקציב הביטחון",
           true
+        ],
+        [
+          34546,
+          57,
+          26,
+          "2026-12-10",
+          null,
+          null,
+          "משרד האנרגיה והתשתיות",
+          true
         ]
       ],
       "past_roles": [
+        [
+          34336,
+          66,
+          26,
+          "2026-11-11",
+          "2026-12-10",
+          4290,
+          "הוועדה הזמנית לענייני כספים",
+          false
+        ],
         [
           33766,
           54,
@@ -7917,7 +7927,9 @@
         },
         "roles": {
           "status": "checked",
-          "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30685"
+          "source": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30685+and+KnessetNum+eq+26&%24count=true&%24orderby=Id+asc",
+          "checked_at": "2026-12-23T07:38:00Z",
+          "scope": "Knesset 26; government 38 row 34546 verified separately"
         },
         "bills": {
           "status": "checked",
@@ -7983,7 +7995,7 @@
             ]
           },
           {
-            "text": "הובילה בכנסת הקודמת דיוני ועדה בבינה מלאכותית. חברות בוועדת הכספים הזמנית ובוועדה המשותפת לתקציב הביטחון בכנסת ה-26 מופיעה במראה הנתונים.",
+            "text": "הובילה בכנסת הקודמת דיוני ועדה בבינה מלאכותית. בכנסת ה-26 כיהנה בוועדת הכספים הזמנית מ-11.11 עד 10.12.2026; חברותה בוועדה המשותפת לתקציב הביטחון עדיין רשומה כפעילה.",
             "sources": [
               {
                 "url": "https://main.knesset.gov.il/news/pressreleases/pages/press09072026c.aspx",
@@ -7995,6 +8007,11 @@
                 "url": "https://public.org.il/mks/30685",
                 "title": "חברות בוועדות הכנסת ה-26",
                 "type": "official_data_mirror"
+              },
+              {
+                "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30685+and+KnessetNum+eq+26&%24count=true&%24orderby=Id+asc",
+                "title": "רשומות תפקידים 34336 ו-34386 בכנסת ה-26",
+                "type": "official"
               }
             ]
           },
@@ -8036,12 +8053,17 @@
             ]
           },
           {
-            "text": "בכנסת ה־26: חברת ועדה בהוועדה הזמנית לענייני כספים מאז 2026-11-11.",
+            "text": "בכנסת ה-26: חברת הוועדה הזמנית לענייני כספים מ-11.11.2026 עד 10.12.2026, לפי רשומה 34336.",
             "sources": [
               {
                 "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30685",
                 "title": "רישום תפקידים רשמי בכנסת",
                 "date": null
+              },
+              {
+                "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30685+and+KnessetNum+eq+26&%24count=true&%24orderby=Id+asc",
+                "title": "רשומת חברות רשמית 34336",
+                "type": "official"
               }
             ]
           },
@@ -8052,6 +8074,22 @@
                 "url": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30685",
                 "title": "רישום תפקידים רשמי בכנסת",
                 "date": null
+              }
+            ]
+          },
+          {
+            "text": "מכהנת כשרת האנרגיה והתשתיות בממשלה ה-38 מ-10.12.2026 לפי רשומת הכנסת 34546. כהונתה בכנסת רשומה כפעילה בנפרד.",
+            "sources": [
+              {
+                "url": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=PersonID+eq+30685+and+GovernmentNum+eq+38&%24count=true&%24orderby=Id+asc",
+                "title": "רשומה ממשלתית בכנסת 34546",
+                "date": "2026-12-10",
+                "type": "official"
+              },
+              {
+                "url": "https://www.gov.il/he/departments/Units/minister_office",
+                "title": "לשכת שרת האנרגיה והתשתיות",
+                "type": "official"
               }
             ]
           }
