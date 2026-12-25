@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:01:38.838858+00:00",
+  "generated_at": "2026-12-25T09:44:18.258699+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -150,7 +150,7 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 88668,
+          "Id": 88669,
           "ItemID": 165061,
           "PlenumSessionID": 437591,
           "ItemTypeID": 2,
@@ -162,7 +162,7 @@
           "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
         },
         {
-          "Id": 88695,
+          "Id": 88696,
           "ItemID": 165064,
           "PlenumSessionID": 437591,
           "ItemTypeID": 2,
@@ -174,7 +174,7 @@
           "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
         },
         {
-          "Id": 71768,
+          "Id": 71767,
           "ItemID": 150604,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -186,7 +186,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 71784,
+          "Id": 71783,
           "ItemID": 150624,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -198,7 +198,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 71787,
+          "Id": 71786,
           "ItemID": 150624,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -210,7 +210,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 71891,
+          "Id": 71890,
           "ItemID": 150635,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -222,7 +222,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 71902,
+          "Id": 71901,
           "ItemID": 150637,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -234,7 +234,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 73183,
+          "Id": 73184,
           "ItemID": 151368,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -246,7 +246,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 83037,
+          "Id": 83036,
           "ItemID": 2163514,
           "PlenumSessionID": 2194121,
           "ItemTypeID": 2,
@@ -258,7 +258,7 @@
           "LastUpdatedDate": "2026-12-24T08:45:32.443+02:00"
         },
         {
-          "Id": 76237,
+          "Id": 76236,
           "ItemID": 2157026,
           "PlenumSessionID": 2158286,
           "ItemTypeID": 2,
@@ -270,7 +270,7 @@
           "LastUpdatedDate": "2026-12-24T08:45:06.847+02:00"
         },
         {
-          "Id": 74844,
+          "Id": 74845,
           "ItemID": 151852,
           "PlenumSessionID": 436977,
           "ItemTypeID": 2,
@@ -282,7 +282,7 @@
           "LastUpdatedDate": "2026-12-24T08:38:48.23+02:00"
         },
         {
-          "Id": 73752,
+          "Id": 73751,
           "ItemID": 151466,
           "PlenumSessionID": 159973,
           "ItemTypeID": 2,
@@ -292,6 +292,54 @@
           "StatusID": 150,
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-12-24T08:36:27.347+02:00"
+        },
+        {
+          "Id": 88223,
+          "ItemID": 164817,
+          "PlenumSessionID": 437587,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק הסעד (טיפול במפגרים) (תיקון - סידור חוץ ביתי וסידור יומי), התשנ\"ט-1998",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-23T11:14:16.08+02:00"
+        },
+        {
+          "Id": 91512,
+          "ItemID": 169942,
+          "PlenumSessionID": 437587,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 8,
+          "Name": "חוק מידע גנטי, התשס\"א-2000",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-23T11:14:16.08+02:00"
+        },
+        {
+          "Id": 94256,
+          "ItemID": 174463,
+          "PlenumSessionID": 437587,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 9,
+          "Name": "חוק סדרי השלטון והמשפט (ביטול החלת המשפט, השיפוט והמינהל), התשנ\"ט-1999",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-23T11:14:16.08+02:00"
+        },
+        {
+          "Id": 85066,
+          "ItemID": 162156,
+          "PlenumSessionID": 437524,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק סיוג ויתור על שטח, התשנ\"ו-1996",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-23T11:13:38.047+02:00"
         }
       ],
       "modified_records": [
@@ -301,14 +349,14 @@
           "PlenumSessionID": 436862,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 27,
+          "Ordinal": 28,
           "Name": "הצעת חוק הרשויות המקומיות (בחירות) (תיקון - חלוקת מנדטים), התשמ\"ו-1986",
           "StatusID": 150,
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-12-23T15:43:21.8+02:00"
         }
       ],
-      "added_count": 12,
+      "added_count": 16,
       "modified_count": 1,
       "full_id_comparison": false,
       "knesset_term": null
