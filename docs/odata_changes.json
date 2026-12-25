@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:44:18.258699+00:00",
+  "generated_at": "2026-12-25T16:57:55.533025+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -150,31 +150,43 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 88669,
-          "ItemID": 165061,
+          "Id": 88482,
+          "ItemID": 164968,
           "PlenumSessionID": 437591,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 5,
-          "Name": "חוק הבחירות לכנסת ולראש הממשלה (תיקון מס' 36), התשנ\"ט-1999",
-          "StatusID": 111,
+          "Ordinal": 1,
+          "Name": "הצעת חוק מבקר המדינה (תיקון מס' 33), התשנ\"ט-1999",
+          "StatusID": 114,
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
         },
         {
-          "Id": 88696,
-          "ItemID": 165064,
+          "Id": 88577,
+          "ItemID": 165053,
           "PlenumSessionID": 437591,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "חוק השמות (תיקון מס' 4), התשנ\"ט-1999",
-          "StatusID": 111,
+          "Ordinal": 4,
+          "Name": "חוק הביטוח הלאומי (תיקון מס' 31), התשנ\"ט-1999",
+          "StatusID": 117,
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
         },
         {
-          "Id": 71767,
+          "Id": 99431,
+          "ItemID": 378308,
+          "PlenumSessionID": 437591,
+          "ItemTypeID": 4,
+          "ItemTypeDesc": "הצעה לסדר היום",
+          "Ordinal": 11,
+          "Name": "קברים יהודיים קדמונים ורשות העתיקות.",
+          "StatusID": 305,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
+        },
+        {
+          "Id": 71768,
           "ItemID": 150604,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -186,7 +198,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 71783,
+          "Id": 71784,
           "ItemID": 150624,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -198,7 +210,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 71786,
+          "Id": 71787,
           "ItemID": 150624,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -210,7 +222,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 71890,
+          "Id": 71891,
           "ItemID": 150635,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -222,7 +234,7 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 71901,
+          "Id": 71902,
           "ItemID": 150637,
           "PlenumSessionID": 436798,
           "ItemTypeID": 2,
@@ -234,55 +246,19 @@
           "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         },
         {
-          "Id": 73184,
-          "ItemID": 151368,
-          "PlenumSessionID": 436798,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 9,
-          "Name": "חוק לעידוד השקעות הון (תיקון מס' 26), התשמ\"ו-1986",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
-        },
-        {
-          "Id": 83036,
-          "ItemID": 2163514,
-          "PlenumSessionID": 2194121,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק זכויות נפגעי עבירה (תיקון מס' 16) (הרחבת זכויות נפגעי עבירה), התשפ\"ב–2022",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-24T08:45:32.443+02:00"
-        },
-        {
-          "Id": 76236,
-          "ItemID": 2157026,
-          "PlenumSessionID": 2158286,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק זכויות נפגעי עבירה (תיקון - חובת יידוע נפגעי עבירה בדבר זכויותיהם), התשפ\"א-2021",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-24T08:45:06.847+02:00"
-        },
-        {
-          "Id": 74845,
+          "Id": 52702,
           "ItemID": 151852,
-          "PlenumSessionID": 436977,
+          "PlenumSessionID": 436964,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
           "Name": "הצעת חוק חינוך (תיקון - מטרות החינוך), התשמ\"ח-1988",
-          "StatusID": 150,
-          "IsDiscussion": 1,
+          "StatusID": 104,
+          "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-24T08:38:48.23+02:00"
         },
         {
-          "Id": 73751,
+          "Id": 73752,
           "ItemID": 151466,
           "PlenumSessionID": 159973,
           "ItemTypeID": 2,
@@ -294,7 +270,19 @@
           "LastUpdatedDate": "2026-12-24T08:36:27.347+02:00"
         },
         {
-          "Id": 88223,
+          "Id": 73416,
+          "ItemID": 151394,
+          "PlenumSessionID": 436861,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק חיילים משוחררים (תיקון), התשמ\"ו-1986",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-23T16:21:58.597+02:00"
+        },
+        {
+          "Id": 88224,
           "ItemID": 164817,
           "PlenumSessionID": 437587,
           "ItemTypeID": 2,
@@ -306,19 +294,7 @@
           "LastUpdatedDate": "2026-12-23T11:14:16.08+02:00"
         },
         {
-          "Id": 91512,
-          "ItemID": 169942,
-          "PlenumSessionID": 437587,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 8,
-          "Name": "חוק מידע גנטי, התשס\"א-2000",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-23T11:14:16.08+02:00"
-        },
-        {
-          "Id": 94256,
+          "Id": 94257,
           "ItemID": 174463,
           "PlenumSessionID": 437587,
           "ItemTypeID": 2,
@@ -330,7 +306,7 @@
           "LastUpdatedDate": "2026-12-23T11:14:16.08+02:00"
         },
         {
-          "Id": 85066,
+          "Id": 85067,
           "ItemID": 162156,
           "PlenumSessionID": 437524,
           "ItemTypeID": 2,
@@ -342,22 +318,9 @@
           "LastUpdatedDate": "2026-12-23T11:13:38.047+02:00"
         }
       ],
-      "modified_records": [
-        {
-          "Id": 73695,
-          "ItemID": 151446,
-          "PlenumSessionID": 436862,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 28,
-          "Name": "הצעת חוק הרשויות המקומיות (בחירות) (תיקון - חלוקת מנדטים), התשמ\"ו-1986",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-23T15:43:21.8+02:00"
-        }
-      ],
-      "added_count": 16,
-      "modified_count": 1,
+      "modified_records": [],
+      "added_count": 14,
+      "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
