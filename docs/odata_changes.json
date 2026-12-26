@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:57:34.506770+00:00",
+  "generated_at": "2026-12-26T08:10:48.371384+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -148,108 +148,10 @@
     },
     "plenum_items": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 88481,
-          "ItemID": 164968,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק מבקר המדינה (תיקון מס' 33), התשנ\"ט-1999",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        },
-        {
-          "Id": 88576,
-          "ItemID": 165053,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "חוק הביטוח הלאומי (תיקון מס' 31), התשנ\"ט-1999",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        },
-        {
-          "Id": 99430,
-          "ItemID": 378308,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 11,
-          "Name": "קברים יהודיים קדמונים ורשות העתיקות.",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        },
-        {
-          "Id": 52703,
-          "ItemID": 151852,
-          "PlenumSessionID": 436964,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק חינוך (תיקון - מטרות החינוך), התשמ\"ח-1988",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-24T08:38:48.23+02:00"
-        },
-        {
-          "Id": 73415,
-          "ItemID": 151394,
-          "PlenumSessionID": 436861,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק חיילים משוחררים (תיקון), התשמ\"ו-1986",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-23T16:21:58.597+02:00"
-        },
-        {
-          "Id": 91513,
-          "ItemID": 169942,
-          "PlenumSessionID": 437587,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 8,
-          "Name": "חוק מידע גנטי, התשס\"א-2000",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-23T11:14:16.08+02:00"
-        }
-      ],
-      "modified_records": [
-        {
-          "Id": 73750,
-          "ItemID": 151465,
-          "PlenumSessionID": 159918,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 12,
-          "Name": "הצעת חוק חסינות חברי כנסת זכויותיהם וחובותיהם (תיקון מס' 4), התשמ\"ה-1984",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T08:40:55.673+02:00"
-        },
-        {
-          "Id": 73695,
-          "ItemID": 151446,
-          "PlenumSessionID": 436862,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 27,
-          "Name": "הצעת חוק הרשויות המקומיות (בחירות) (תיקון - חלוקת מנדטים), התשמ\"ו-1986",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-23T15:43:21.8+02:00"
-        }
-      ],
-      "added_count": 6,
-      "modified_count": 2,
+      "added_to_sample_not_necessarily_new": [],
+      "modified_records": [],
+      "added_count": 0,
+      "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
