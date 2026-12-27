@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:52:52.930636+00:00",
+  "generated_at": "2026-12-27T17:13:47.300871+00:00",
   "entities": {
     "bills": {
       "1058734": {
@@ -4035,7 +4035,7 @@
         }
       },
       "2245692": {
-        "hash": "73ced5d341e8cdc942915a841fe65a59c079ef520fd84f926711db8dc80aa654",
+        "hash": "a72ff3709a32dbc0c55500952c779214056966c70cfd14cef58296050b31cfc4",
         "record": {
           "Id": 2245692,
           "KnessetNum": 26,
@@ -4059,7 +4059,7 @@
           "PageNumber": null,
           "IsContinuationBill": null,
           "SummaryLaw": null,
-          "LastUpdatedDate": "2026-11-18T01:31:00.737+02:00"
+          "LastUpdatedDate": "2026-12-27T15:53:48.35+02:00"
         }
       },
       "2245693": {
@@ -35938,6 +35938,60 @@
       }
     },
     "questions": {
+      "2248439": {
+        "hash": "d00c8ee29cda729ab88d7516be219d3e060fb045b38892e0eed5e99182e68567",
+        "record": {
+          "Id": 2248439,
+          "Number": 38,
+          "KnessetNum": 26,
+          "Name": "התפרצות מחלת הכלבת",
+          "TypeID": 48,
+          "TypeDesc": "רגילה",
+          "StatusID": 6,
+          "PersonID": 30719,
+          "GovMinistryID": 1485,
+          "SubmitDate": "2026-12-27T13:35:35.6777174+02:00",
+          "ReplyMinisterDate": null,
+          "ReplyDatePlanned": "2027-01-17T13:35:35.6777174+02:00",
+          "LastUpdatedDate": "2026-12-27T13:35:36.303+02:00"
+        }
+      },
+      "2248478": {
+        "hash": "591e1ec1aa7624a389a9d2c6698e1f1ba518c956f6d4c2bf9e2b6baf228090eb",
+        "record": {
+          "Id": 2248478,
+          "Number": 37,
+          "KnessetNum": 26,
+          "Name": "תפקיד השר יורם כהן בממשלה ",
+          "TypeID": 48,
+          "TypeDesc": "רגילה",
+          "StatusID": 6,
+          "PersonID": 12951,
+          "GovMinistryID": 1479,
+          "SubmitDate": "2026-12-27T13:23:15.762+02:00",
+          "ReplyMinisterDate": null,
+          "ReplyDatePlanned": "2027-01-17T13:23:15.762+02:00",
+          "LastUpdatedDate": "2026-12-27T13:35:16.43+02:00"
+        }
+      },
+      "2248553": {
+        "hash": "55b98edd8c45c05606f2b9f5c0627b23d2b5549c2aaf2102d9f8c149d3f9c2f3",
+        "record": {
+          "Id": 2248553,
+          "Number": 36,
+          "KnessetNum": 26,
+          "Name": "הטלת סגר כולל על ראס אל אחמר",
+          "TypeID": 48,
+          "TypeDesc": "רגילה",
+          "StatusID": 6,
+          "PersonID": 30719,
+          "GovMinistryID": 1490,
+          "SubmitDate": "2026-12-27T13:06:00.2343824+02:00",
+          "ReplyMinisterDate": null,
+          "ReplyDatePlanned": "2027-01-17T13:06:00.2343824+02:00",
+          "LastUpdatedDate": "2026-12-27T13:06:00.843+02:00"
+        }
+      },
       "2248526": {
         "hash": "f1bfcc2b8a46a370039b1be444058cb13480e90cd2e139fe57cf14780547c4f3",
         "record": {
@@ -37683,63 +37737,469 @@
           "ReplyDatePlanned": "2023-03-14T15:03:17.348+02:00",
           "LastUpdatedDate": "2026-11-04T09:59:24.443+02:00"
         }
-      },
-      "2201662": {
-        "hash": "9f63bec70ac2b19fea6d1692f6f80f95649f4a56f19369f3f6cb3d6c5d9ed2a5",
-        "record": {
-          "Id": 2201662,
-          "Number": 117,
-          "KnessetNum": 25,
-          "Name": "פרוייקט שבת ישראלית",
-          "TypeID": 48,
-          "TypeDesc": "רגילה",
-          "StatusID": 9,
-          "PersonID": 30106,
-          "GovMinistryID": 589,
-          "SubmitDate": "2023-02-21T16:47:23.543+02:00",
-          "ReplyMinisterDate": "2025-02-06T00:00:00+02:00",
-          "ReplyDatePlanned": "2023-03-14T00:00:00+02:00",
-          "LastUpdatedDate": "2026-11-04T09:59:24.443+02:00"
-        }
-      },
-      "2201671": {
-        "hash": "1ada547d22b7914ded36bea2258c3847801a152898c104a7be5732f5af0531d6",
-        "record": {
-          "Id": 2201671,
-          "Number": 118,
-          "KnessetNum": 25,
-          "Name": "הפיקוח הרגולטורי על קבלני חתימות בפרויקט התחדשות עירונית",
-          "TypeID": 48,
-          "TypeDesc": "רגילה",
-          "StatusID": 9,
-          "PersonID": 30719,
-          "GovMinistryID": 1146,
-          "SubmitDate": "2023-02-26T09:47:46.489+02:00",
-          "ReplyMinisterDate": "2024-01-30T00:00:00+02:00",
-          "ReplyDatePlanned": "2023-03-19T09:47:46.489+02:00",
-          "LastUpdatedDate": "2026-11-04T09:59:24.443+02:00"
-        }
-      },
-      "2201768": {
-        "hash": "748d5bc17ac9b4eb99fcef841ba6fb4748f8954e059c2cee85a3ff9d2dcb4a5b",
-        "record": {
-          "Id": 2201768,
-          "Number": 120,
-          "KnessetNum": 25,
-          "Name": "הסתה",
-          "TypeID": 48,
-          "TypeDesc": "רגילה",
-          "StatusID": 9,
-          "PersonID": 30874,
-          "GovMinistryID": 876,
-          "SubmitDate": "2023-02-26T09:53:51.364+02:00",
-          "ReplyMinisterDate": "2024-07-03T00:00:00+03:00",
-          "ReplyDatePlanned": "2023-03-19T09:53:51.364+02:00",
-          "LastUpdatedDate": "2026-11-04T09:59:24.443+02:00"
-        }
       }
     },
     "committee_sessions": {
+      "2034783": {
+        "hash": "5c70c542389434075b283c323ae52f739354e3c4e7500551a6a03c553c6801f8",
+        "record": {
+          "Id": 2034783,
+          "Number": 100,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034783",
+          "BroadcastUrl": null,
+          "StartDate": "1971-05-31T12:00:00+03:00",
+          "FinishDate": "1971-05-31T13:10:00+03:00",
+          "Note": "המשך הדיון בחוק המועצות למוצרי פירות וירקות (ייצור ויבוא ), התש\"ל - 1970",
+          "LastUpdatedDate": "2026-12-27T16:16:37.08+02:00"
+        }
+      },
+      "2248676": {
+        "hash": "136aef00bb1b64beb3700e443442a6a4f32ca207f0d775036efffcf5cc3d2f82",
+        "record": {
+          "Id": 2248676,
+          "Number": 3,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4314,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת העבודה והרווחה (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248676",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-30T09:00:00+02:00",
+          "FinishDate": null,
+          "Note": "הישיבה לחברי הוועדה בלבד",
+          "LastUpdatedDate": "2026-12-27T15:17:25.67+02:00"
+        }
+      },
+      "2034773": {
+        "hash": "339b889cb0a6e1cdd8dc0494743790a15308067049cb3c8341afc927b0a42376",
+        "record": {
+          "Id": 2034773,
+          "Number": 90,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034773",
+          "BroadcastUrl": null,
+          "StartDate": "1971-03-29T11:00:00+02:00",
+          "FinishDate": "1971-03-29T13:00:00+02:00",
+          "Note": "חוק רשות לתיירות מרפא, התשל\"א -1971",
+          "LastUpdatedDate": "2026-12-27T15:04:18.797+02:00"
+        }
+      },
+      "2248718": {
+        "hash": "73dcb9feb0087f1c5c038639fbae71974ee14b45a6898345177cfd123f6e1b94",
+        "record": {
+          "Id": 2248718,
+          "Number": 2,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4308,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248718",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-28T09:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-27T15:02:54.257+02:00"
+        }
+      },
+      "2034771": {
+        "hash": "04fe671eddac27f4cd67be215cc566888dfec77dccf24f5d5ae6163a18e3239c",
+        "record": {
+          "Id": 2034771,
+          "Number": 88,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034771",
+          "BroadcastUrl": null,
+          "StartDate": "1971-03-23T11:00:00+02:00",
+          "FinishDate": "1971-03-23T12:35:00+02:00",
+          "Note": "חוק מועצת הפירות (ייצור ושיווק), התש\"ל-1970 (המשך דיון)",
+          "LastUpdatedDate": "2026-12-27T14:51:24.36+02:00"
+        }
+      },
+      "2034770": {
+        "hash": "d7a297d3864a8f38ab4a957edc42fc38852b74825db24fd7fe5c3569d2a8ab7f",
+        "record": {
+          "Id": 2034770,
+          "Number": 87,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034770",
+          "BroadcastUrl": null,
+          "StartDate": "1971-03-22T11:00:00+02:00",
+          "FinishDate": "1971-03-22T12:50:00+02:00",
+          "Note": "שיבושים במסירת דברי דואר",
+          "LastUpdatedDate": "2026-12-27T14:49:50.2+02:00"
+        }
+      },
+      "2034769": {
+        "hash": "78e9661acbe4008218caae67194763f2ab4875ec24ad217960e3006a55904c09",
+        "record": {
+          "Id": 2034769,
+          "Number": 86,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034769",
+          "BroadcastUrl": null,
+          "StartDate": "1971-03-17T09:00:00+02:00",
+          "FinishDate": "1971-03-17T11:00:00+02:00",
+          "Note": "המשך הדיון בחוק הפקוח על מצרכים ושירותים (תיקון מס' 2), התש\"ל-1970",
+          "LastUpdatedDate": "2026-12-27T14:48:48.277+02:00"
+        }
+      },
+      "2034768": {
+        "hash": "2c6c98599e4827c244ce473470e3b3be8fb8d8c70e138a77a3c4117957be9d3d",
+        "record": {
+          "Id": 2034768,
+          "Number": 85,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034768",
+          "BroadcastUrl": null,
+          "StartDate": "1971-03-16T11:00:00+02:00",
+          "FinishDate": "1971-03-16T12:10:00+02:00",
+          "Note": "חוק מועצת הפירות (ייצור ושיווק), התש\"ל-1970. (המשך הדיון)",
+          "LastUpdatedDate": "2026-12-27T14:46:14.73+02:00"
+        }
+      },
+      "2034767": {
+        "hash": "e62264798bd7cbae8f43488a889b3cb3fa95ecdf34f6c3fdc70d0a367c82d2e5",
+        "record": {
+          "Id": 2034767,
+          "Number": 84,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034767",
+          "BroadcastUrl": null,
+          "StartDate": "1971-03-10T09:00:00+02:00",
+          "FinishDate": "1971-03-10T11:00:00+02:00",
+          "Note": "חוק הפיקוח על המצרכים ושירותים (תיקון מס' 8), התש\"ל -1970; חוק הפיקוח על מצרכים ושירותים (תיקון מס' 8), התש\"ל-1970חוק התקנים, התשי\"ג-1953-כללים לעיבוד תקנים ישראליים זמניים קיום ישיבה פתוחה לקהל ולעיתונאים בעניין שיבושים בחלוקת דברי דואר; קיום ישיבה פתוחה לקהל ולעתונאים בעניין שיבושים בחלוקת דברי דואר",
+          "LastUpdatedDate": "2026-12-27T14:45:24.54+02:00"
+        }
+      },
+      "2034766": {
+        "hash": "dbec33134e7add5152ff9f0d09ca8a7dc7bc75e3afbc3611f1a02fd27a490962",
+        "record": {
+          "Id": 2034766,
+          "Number": 83,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034766",
+          "BroadcastUrl": null,
+          "StartDate": "1971-03-09T11:00:00+02:00",
+          "FinishDate": "1971-03-09T13:00:00+02:00",
+          "Note": "חוק מועצת הפירות (ייצור ושיווק ) (המשך דיון)",
+          "LastUpdatedDate": "2026-12-27T14:44:51.963+02:00"
+        }
+      },
+      "2034764": {
+        "hash": "a1cfe8d82bc61e82712d0aee50556c30f7960d81c340fff53a4b2690dc551603",
+        "record": {
+          "Id": 2034764,
+          "Number": 81,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034764",
+          "BroadcastUrl": null,
+          "StartDate": "1971-03-03T09:00:00+02:00",
+          "FinishDate": "1971-03-03T11:45:00+02:00",
+          "Note": "חוק הפקוח על מצרכים ושירותים (תיקון מס' 8), התש\"ל-1970",
+          "LastUpdatedDate": "2026-12-27T14:36:50.813+02:00"
+        }
+      },
+      "2034763": {
+        "hash": "8f4cb7d786fbc9df11de6973333aea465ad0ffedde685cb8aa992e338b023cfa",
+        "record": {
+          "Id": 2034763,
+          "Number": 80,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034763",
+          "BroadcastUrl": null,
+          "StartDate": "1971-03-02T11:00:00+02:00",
+          "FinishDate": "1971-03-02T12:35:00+02:00",
+          "Note": "תכנית \"השוק היהודי\"",
+          "LastUpdatedDate": "2026-12-27T14:35:55.123+02:00"
+        }
+      },
+      "2034761": {
+        "hash": "2053184bfea401768c234064b13fd237d43a91fd653018781d2125f97cd556b7",
+        "record": {
+          "Id": 2034761,
+          "Number": 78,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034761",
+          "BroadcastUrl": null,
+          "StartDate": "1971-02-24T09:00:00+02:00",
+          "FinishDate": "1971-02-24T10:45:00+02:00",
+          "Note": "דין וחשבון על ביצוע מסקנות הוועדה בעניין \"הגנת צרכני הגז\"",
+          "LastUpdatedDate": "2026-12-27T14:35:01.567+02:00"
+        }
+      },
+      "2034760": {
+        "hash": "d2173026880786e45880ff0b2650c8edd03f1f717f182ca4073a9488b5f93e49",
+        "record": {
+          "Id": 2034760,
+          "Number": 77,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034760",
+          "BroadcastUrl": null,
+          "StartDate": "1971-02-23T11:00:00+02:00",
+          "FinishDate": "1971-02-23T13:00:00+02:00",
+          "Note": "חוק לתיקון פקודת התעבורה",
+          "LastUpdatedDate": "2026-12-27T14:34:27.54+02:00"
+        }
+      },
+      "2034759": {
+        "hash": "a5447255a385743baa2ab374fc2dc58ae28aacd278cf8e0cf455f7255ad9d4de",
+        "record": {
+          "Id": 2034759,
+          "Number": 76,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034759",
+          "BroadcastUrl": null,
+          "StartDate": "1971-02-16T11:00:00+02:00",
+          "FinishDate": "1971-02-16T13:00:00+02:00",
+          "Note": "חוק מועצת הפירות (ייצור ושיווק), התש\"ל-1970 (המשך הדיון)",
+          "LastUpdatedDate": "2026-12-27T14:33:48.157+02:00"
+        }
+      },
+      "2034758": {
+        "hash": "07e28d4b8a63d5d0c8f3722cec60b503bb286e7dad980e339c5d59c0d8db9d08",
+        "record": {
+          "Id": 2034758,
+          "Number": 75,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034758",
+          "BroadcastUrl": null,
+          "StartDate": "1971-02-15T11:00:00+02:00",
+          "FinishDate": "1971-02-15T12:25:00+02:00",
+          "Note": "חוק הפיקוח ל מצרכים ושירותים (תיקון מס' 2), התש\"ל-1970",
+          "LastUpdatedDate": "2026-12-27T14:29:50.133+02:00"
+        }
+      },
+      "2034756": {
+        "hash": "c8611d3c29b40636f514d5a0b5ea1d1c86088bb53ce762b1bb8dcd793049c0bd",
+        "record": {
+          "Id": 2034756,
+          "Number": 73,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034756",
+          "BroadcastUrl": null,
+          "StartDate": "1971-02-09T11:00:00+02:00",
+          "FinishDate": "1971-02-09T12:10:00+02:00",
+          "Note": "חוק מועצת הפירות (ייצור ושיווק), התש\"ל -1970(המשך דיון)",
+          "LastUpdatedDate": "2026-12-27T14:27:50.42+02:00"
+        }
+      },
+      "2248577": {
+        "hash": "8408678a946fb2ecdf2eef51d39c3254615b1bde69bc790d35e65b192c20b442",
+        "record": {
+          "Id": 2248577,
+          "Number": 1,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4308,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248577",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-23T16:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-27T14:18:40.9+02:00"
+        }
+      },
+      "2034750": {
+        "hash": "77c3356da09a2f2b7ee8aaf9768091fc3d6909e6368a68bd77b38e358e2cb1c6",
+        "record": {
+          "Id": 2034750,
+          "Number": 67,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034750",
+          "BroadcastUrl": null,
+          "StartDate": "1971-01-04T12:30:00+02:00",
+          "FinishDate": "1971-01-04T14:00:00+02:00",
+          "Note": "סקירת המנהל הכללי של משרד הפיתוח על המצב במפעלי כימיקלים ופוספטים ותעשיות כימיות ערד",
+          "LastUpdatedDate": "2026-12-27T14:16:11.37+02:00"
+        }
+      },
+      "2034749": {
+        "hash": "aa906d31d97c0739186488c53efcaa5f06b1e98a3306a607cef4d4c1901eab5f",
+        "record": {
+          "Id": 2034749,
+          "Number": 66,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034749",
+          "BroadcastUrl": null,
+          "StartDate": "1970-12-30T11:15:00+02:00",
+          "FinishDate": "1970-12-30T12:50:00+02:00",
+          "Note": "המשך הדיון בהצעה לסדר היום של ח\"כ שושנה ארבלי- אלמוזלינו \"העסקת ימאים זרים בצי- הסוהר הישראלי",
+          "LastUpdatedDate": "2026-12-27T14:00:03.253+02:00"
+        }
+      },
+      "2248588": {
+        "hash": "5e86cac35a5d5e68caffa1bf80073ee145a9746eb495e9ac450e07f55f7e0c3b",
+        "record": {
+          "Id": 2248588,
+          "Number": null,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4316,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הפנים והגנת הסביבה (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248588",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-28T12:00:00+02:00",
+          "FinishDate": null,
+          "Note": "בהשתתפות יור השלטון המקומי מר חיים ביבס",
+          "LastUpdatedDate": "2026-12-27T13:56:21.017+02:00"
+        }
+      },
+      "2034746": {
+        "hash": "8df2b0424ab6271f179f01d3f84a044cd522ebd9b61420c3d470fee10b69e3c8",
+        "record": {
+          "Id": 2034746,
+          "Number": 63,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034746",
+          "BroadcastUrl": null,
+          "StartDate": "1970-12-24T11:15:00+02:00",
+          "FinishDate": "1970-12-24T12:25:00+02:00",
+          "Note": "\"העסקת עובדים זרים בצי הסוחר הישראלי\"-הצעה לסדר-היום של חברת הכנסת שושנה ארבלי-אלמוזלינו",
+          "LastUpdatedDate": "2026-12-27T13:49:37.647+02:00"
+        }
+      },
+      "2034745": {
+        "hash": "3d6ea057c2cf060ac6f532cbd15e9ecdd9d5707ebaac49358e53d24b6e3986f3",
+        "record": {
+          "Id": 2034745,
+          "Number": 62,
+          "KnessetNum": 7,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 269,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אחר",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034745",
+          "BroadcastUrl": null,
+          "StartDate": "1970-12-22T10:00:00+02:00",
+          "FinishDate": "1970-12-22T11:30:00+02:00",
+          "Note": "חוק מועצת הפירות (יצור ושיווק), התשל\"-1970",
+          "LastUpdatedDate": "2026-12-27T13:48:56.203+02:00"
+        }
+      },
       "2248654": {
         "hash": "b12a2239325fba0640685d2208d355679776b7d0ee40b4a7698c06b17dabf529",
         "record": {
@@ -37938,26 +38398,6 @@
           "FinishDate": "1970-11-04T11:00:00+02:00",
           "Note": "סקירת סגן שר האוצר על עניני הנפט",
           "LastUpdatedDate": "2026-12-27T11:43:01.257+02:00"
-        }
-      },
-      "2248676": {
-        "hash": "b900f812204ee5b054524f8977dacb6aa68fd0743d486c81c8b197d49d700d0b",
-        "record": {
-          "Id": 2248676,
-          "Number": 3,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4314,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת העבודה והרווחה (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248676",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-30T09:00:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-27T11:39:54.527+02:00"
         }
       },
       "2248673": {
@@ -39200,26 +39640,6 @@
           "LastUpdatedDate": "2026-12-24T13:54:24.85+02:00"
         }
       },
-      "2248588": {
-        "hash": "9eec91884b3a5d562cdb34de2301e44936d0d4101c718f30777d39285f1d00be",
-        "record": {
-          "Id": 2248588,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4316,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הפנים והגנת הסביבה (קומה 1, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248588",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-28T12:00:00+02:00",
-          "FinishDate": null,
-          "Note": "בהשתתפות יור השלטון המקומי מר חיים ביבס",
-          "LastUpdatedDate": "2026-12-24T13:51:38.35+02:00"
-        }
-      },
       "2036641": {
         "hash": "e3d36eae9327a3aeb774b05c55d50e14b99661f1bd402c882be5e1961e4a73fe",
         "record": {
@@ -39319,429 +39739,256 @@
           "Note": null,
           "LastUpdatedDate": "2026-12-24T12:36:44.983+02:00"
         }
-      },
-      "2248565": {
-        "hash": "0608ea4c9df21f1e953570c880902e8a5e0b7ac386ad72237ca5286685943bb9",
-        "record": {
-          "Id": 2248565,
-          "Number": 1,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4320,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248565",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-23T17:20:00+02:00",
-          "FinishDate": null,
-          "Note": "בכפוף לאישור הצעת הוועדה המסדרת להרכב הוועדה במליאה",
-          "LastUpdatedDate": "2026-12-24T12:01:03.977+02:00"
-        }
-      },
-      "2036636": {
-        "hash": "a5544f795d7afcbe3f55d040bbe43717c33d88edb9665a398135fd7cef8a490b",
-        "record": {
-          "Id": 2036636,
-          "Number": 130,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036636",
-          "BroadcastUrl": null,
-          "StartDate": "1971-06-28T09:00:00+03:00",
-          "FinishDate": "1971-06-28T11:05:00+03:00",
-          "Note": "אישור תיקוני טעויות בחוק המכר (מכר טובין בין-לאומי); אישור תקנות לפי חוק הגנת הדייר; חוק זכות יוצרים (תיקון מס' 3); חוק טיפול באבידות-העברה לוועדת משנה; חוק למניעת מעשי שוחד בתחרויות ספורט-הצעת חבר-הכנסת י. ה. קלינגהופר",
-          "LastUpdatedDate": "2026-12-24T11:56:22.437+02:00"
-        }
-      },
-      "2036635": {
-        "hash": "068e47a1971d39ac3888f4f67ecfba94ff486fbbc2398a3ebbe7d7ff30755926",
-        "record": {
-          "Id": 2036635,
-          "Number": 129,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036635",
-          "BroadcastUrl": null,
-          "StartDate": "1971-06-23T08:30:00+03:00",
-          "FinishDate": "1971-06-23T11:00:00+03:00",
-          "Note": "חוק יחסי ממון בין בני-זוג, התשכ\"ט-1969",
-          "LastUpdatedDate": "2026-12-24T11:55:30.79+02:00"
-        }
-      },
-      "2036634": {
-        "hash": "6c5635c791146564309942b645b35e4b8ce5353428884073b1288ef75965bc5c",
-        "record": {
-          "Id": 2036634,
-          "Number": 128,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036634",
-          "BroadcastUrl": null,
-          "StartDate": "1971-06-21T09:00:00+03:00",
-          "FinishDate": "1971-06-21T11:15:00+03:00",
-          "Note": "חוק למניעת מעשי שוחד בתחרויות ספורט, התשל\"א-1971(של חבר-הכנסת) י. ה. קלינגהופר); שונות; תקנות הגנת הדייר (אחזקת הבית והתיקונים), התשל\"א-1971",
-          "LastUpdatedDate": "2026-12-24T11:49:14.197+02:00"
-        }
-      },
-      "2036633": {
-        "hash": "7344b730d5649e478cdfb6b5013ac34678ea7226a202f17a3480b2470be88e94",
-        "record": {
-          "Id": 2036633,
-          "Number": 127,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036633",
-          "BroadcastUrl": null,
-          "StartDate": "1971-06-16T08:00:00+03:00",
-          "FinishDate": "1971-06-16T11:00:00+03:00",
-          "Note": "חוק הרשויות המקומיות (בחירת ראש הרשות וכהונתו); חוק לתיקון פקודת זכות יוצרים (מס' 3)",
-          "LastUpdatedDate": "2026-12-24T11:47:09.327+02:00"
-        }
-      },
-      "2036632": {
-        "hash": "ce18552c8b32a82bd366116e371552e5a267182e6c4cef6f8dfa1e21d31d2ad4",
-        "record": {
-          "Id": 2036632,
-          "Number": 126,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036632",
-          "BroadcastUrl": null,
-          "StartDate": "1971-06-14T09:00:00+03:00",
-          "FinishDate": "1971-06-14T11:05:00+03:00",
-          "Note": "חוק לשכת עורכי הדין (תיקון מס' 6) ;חוק לשכת עורכי-הדין (תיקון מס' 7) -העברה לוועדת משנה; שונות; תקנות הגנת הדייר (אחזקת הבית ותיקונם), התשל\"א - 1971",
-          "LastUpdatedDate": "2026-12-24T11:45:31.297+02:00"
-        }
-      },
-      "2036631": {
-        "hash": "b14b35f79072423f2d9c98d77ad59ac711f03fbbd37ae33235ec10f25badea0c",
-        "record": {
-          "Id": 2036631,
-          "Number": 125,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036631",
-          "BroadcastUrl": null,
-          "StartDate": "1971-06-07T09:00:00+03:00",
-          "FinishDate": "1971-06-07T11:10:00+03:00",
-          "Note": "חוק המטלטלין (הוראות משלימות) -העברה לוועדת משנה; חוק השכירות, התשל\"א-1971; סדר עבודת הוועדה",
-          "LastUpdatedDate": "2026-12-24T11:43:13.367+02:00"
-        }
-      },
-      "2036629": {
-        "hash": "3897f1b46e85c286357cc1b5102353d259f32d05de092e794c20178f16b9e8ae",
-        "record": {
-          "Id": 2036629,
-          "Number": 123,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036629",
-          "BroadcastUrl": null,
-          "StartDate": "1971-05-31T09:00:00+03:00",
-          "FinishDate": "1971-05-31T11:05:00+03:00",
-          "Note": "חוק השכירות, התשל\"א-1971",
-          "LastUpdatedDate": "2026-12-24T10:56:05.51+02:00"
-        }
-      },
-      "2036628": {
-        "hash": "f48a4e76b88bb459c6db741137869596c74c783e045e7466c991f3e3aeaaeb9f",
-        "record": {
-          "Id": 2036628,
-          "Number": 122,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036628",
-          "BroadcastUrl": null,
-          "StartDate": "1971-05-26T08:50:00+03:00",
-          "FinishDate": null,
-          "Note": "חוק השכירות, התשל\"א-1971. (נוסח לבן); קביעת סדר עבודת הוועדה",
-          "LastUpdatedDate": "2026-12-24T10:54:25.55+02:00"
-        }
-      },
-      "2036627": {
-        "hash": "7a5cc56b033487b4564b4fc37a910c2af799f8074d0ce9e931a38f16a099668d",
-        "record": {
-          "Id": 2036627,
-          "Number": 121,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036627",
-          "BroadcastUrl": null,
-          "StartDate": "1971-05-24T09:00:00+03:00",
-          "FinishDate": "1971-05-24T11:05:00+03:00",
-          "Note": "חוק השכירות, התשל\"א - 1971",
-          "LastUpdatedDate": "2026-12-24T10:52:51.477+02:00"
-        }
-      },
-      "2036626": {
-        "hash": "75e8daa8f1eef04e1a206a35d268af7d35a342f4ff7cb37c8e73b6350a37c516",
-        "record": {
-          "Id": 2036626,
-          "Number": 120,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036626",
-          "BroadcastUrl": null,
-          "StartDate": "1971-05-19T08:30:00+03:00",
-          "FinishDate": "1971-05-19T11:00:00+03:00",
-          "Note": "חוק לתיקון פקודת זכות יוצרים (מס'3), התשל\"א-1971; סדרי עבודת הוועדה",
-          "LastUpdatedDate": "2026-12-24T10:51:28.49+02:00"
-        }
-      },
-      "2248609": {
-        "hash": "48657a46205b90df0ca7d998620e06e700af92c5bea7421a997a31885e487b05",
-        "record": {
-          "Id": 2248609,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4296,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכלכלה (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248609",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-30T09:30:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-24T10:12:56.587+02:00"
-        }
-      },
-      "2036624": {
-        "hash": "ad2c287757e187cb683e2d39b7c597af1b0d58a7b689d91406fea1c5a1a0251a",
-        "record": {
-          "Id": 2036624,
-          "Number": 118,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036624",
-          "BroadcastUrl": null,
-          "StartDate": "1971-05-12T09:30:00+03:00",
-          "FinishDate": "1971-05-12T10:30:00+03:00",
-          "Note": "אזכרה לד\"ר ישראל שלמה בן מאיר ז\"ל",
-          "LastUpdatedDate": "2026-12-24T10:08:36.36+02:00"
-        }
-      },
-      "2036621": {
-        "hash": "60f92c1484dd294d425b3b6121b0b29a2e1d3cc97d1100abb4fc7c16bef8b068",
-        "record": {
-          "Id": 2036621,
-          "Number": 115,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036621",
-          "BroadcastUrl": null,
-          "StartDate": "1971-04-21T12:00:00+03:00",
-          "FinishDate": "1971-04-21T14:00:00+03:00",
-          "Note": "התייחדות עם זכרו של חבר-הכנסת ישראל שלמה בן-מאיר ז\"ל; חוק הגנת הדייר -תשי\"ד 1964 -תקנות לאחזקת הבית ותיקונים",
-          "LastUpdatedDate": "2026-12-24T09:53:40.85+02:00"
-        }
-      },
-      "2248567": {
-        "hash": "c3de95b62a1330c7d123e35bdd640e860edc572e60eb1f65ad4169a3b385d9bd",
-        "record": {
-          "Id": 2248567,
-          "Number": 20,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248567",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-23T16:20:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-24T09:51:57.49+02:00"
-        }
-      },
-      "2248548": {
-        "hash": "9b475c17b6bee76c657d69621907fd5a133fd3ec45355dd82e7372d3c4319566",
-        "record": {
-          "Id": 2248548,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4317,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ירושלים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248548",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-28T09:00:00+02:00",
-          "FinishDate": "2026-12-28T11:00:00+02:00",
-          "Note": null,
-          "LastUpdatedDate": "2026-12-24T09:29:55.47+02:00"
-        }
-      },
-      "2036620": {
-        "hash": "52e89d24edb8364e63e911df288fad5aa6ed0fead93154f3367fcfa5d8c7fd46",
-        "record": {
-          "Id": 2036620,
-          "Number": 114,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036620",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-31T08:00:00+02:00",
-          "FinishDate": "1971-03-31T09:00:00+02:00",
-          "Note": "חוק הגנת הדייר-תשי\"ד 1954 תקנות לאחזקת הבית ותיקונים",
-          "LastUpdatedDate": "2026-12-24T09:24:03.163+02:00"
-        }
-      },
-      "2036619": {
-        "hash": "dca337f8e9c3ed41fea45331e07182eb752eaf503caeba9686638d495a9683c0",
-        "record": {
-          "Id": 2036619,
-          "Number": 113,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036619",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-29T09:00:00+02:00",
-          "FinishDate": "1971-03-29T11:00:00+02:00",
-          "Note": "חוק האזרחות (תיקון), התשל\"א-1970",
-          "LastUpdatedDate": "2026-12-24T09:22:49.763+02:00"
-        }
-      },
-      "2036616": {
-        "hash": "cc774073d02d5cfe0de7dd312ea4b215af1389c184c40f8856a67142e240870f",
-        "record": {
-          "Id": 2036616,
-          "Number": 110,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036616",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-22T09:00:00+02:00",
-          "FinishDate": "1971-03-22T11:00:00+02:00",
-          "Note": "חוק הגנת הדייר (הוראות שונות) (מס' 2), התש\"ל - 1970",
-          "LastUpdatedDate": "2026-12-24T09:20:27.78+02:00"
-        }
-      },
-      "2036615": {
-        "hash": "e8e23735d6dffac67222f61081cbe08e8c7753a27de784823b5de7a6b1495328",
-        "record": {
-          "Id": 2036615,
-          "Number": 109,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036615",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-17T08:00:00+02:00",
-          "FinishDate": "1971-03-17T11:00:00+02:00",
-          "Note": "חוק הגנת הדייר (הוראות שונות) (מס' 2), התש\"ל-1970",
-          "LastUpdatedDate": "2026-12-24T09:19:17.243+02:00"
-        }
-      },
-      "2036614": {
-        "hash": "b3c06a9db771ee6720bce97cb6bb3b2368c3fce6051fe4e46123e0d4c0717bed",
-        "record": {
-          "Id": 2036614,
-          "Number": 108,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036614",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-15T09:00:00+02:00",
-          "FinishDate": "1971-03-15T12:45:00+02:00",
-          "Note": "א) חוק הגנת הדייר (הוראות שונות) (מס' 2); ב) חוק לתיקון דיני העונשין (דרכי ענישה) (תיקון), התש\"ל - 1970; ג) חוק רואי חשבון (תיקון), התשל\"א - 1970; ד) תקנות מרשם האוכלוסין (רישום בתעודת זהות) (קבלת ציוד מהג\"א), התשל\"א - 1970; ה) חוק לתיקון פקודת החוק הפלילי (מס' 33)",
-          "LastUpdatedDate": "2026-12-24T09:18:16.037+02:00"
-        }
       }
     },
     "committee_agenda": {
+      "927841": {
+        "hash": "11f700864252c336f07db5cfc0a4a359a191573cc7a7942cc2daf72b6eb00e40",
+        "record": {
+          "Id": 927841,
+          "ItemID": 2248719,
+          "CommitteeSessionID": 2248718,
+          "Ordinal": 1,
+          "StatusID": null,
+          "Name": "הקמת ועדה משותפת של ועדת הכספים וועדת החוץ והביטחון לתקציב הביטחון לפי חוק יסודות התקציב, התשמ\"ה-1985 ",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-27T15:04:41.173+02:00"
+        }
+      },
+      "927840": {
+        "hash": "e31e7238da1bbb4dabaceddd1cdf15291f57295232fc5fdb204db736c86f919c",
+        "record": {
+          "Id": 927840,
+          "ItemID": 2248721,
+          "CommitteeSessionID": 2248718,
+          "Ordinal": 2,
+          "StatusID": null,
+          "Name": "הקמת ועדה משותפת של ועדת הכנסת וועדת הכספים לתקציב הכנסת לפי חוק יסודות התקציב, התשמ\"ה-1985",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-27T15:03:12.523+02:00"
+        }
+      },
+      "927834": {
+        "hash": "cc9e9f5c0af47f5049dde73f2a516e590afff5e9f404a55814bdd16695552370",
+        "record": {
+          "Id": 927834,
+          "ItemID": 2248499,
+          "CommitteeSessionID": 2248718,
+          "Ordinal": 4,
+          "StatusID": null,
+          "Name": "המלצה לבחירת סגנים ליושב ראש הכנסת, לפי סעיף 2(א) לתקנון הכנסת.",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-27T15:02:54.243+02:00"
+        }
+      },
+      "927835": {
+        "hash": "708e7d718e438de3b1bc1b9e0be6bc76e90e9d7428f2abb024d37761f33df10a",
+        "record": {
+          "Id": 927835,
+          "ItemID": 2248720,
+          "CommitteeSessionID": 2248718,
+          "Ordinal": 3,
+          "StatusID": null,
+          "Name": "הגדלת מספר החברים בוועדת החוץ והביטחון, לפי סעיף 3(ד) לחוק הכנסת",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-27T15:02:54.243+02:00"
+        }
+      },
+      "918242": {
+        "hash": "57456227f22ef038228d6002f98a9b396a7202715c63dd0d62a701c73a5fb069",
+        "record": {
+          "Id": 918242,
+          "ItemID": 2220892,
+          "CommitteeSessionID": 2233737,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "הצעת חוק בתי המשפט (תיקון מס' 108) (פרסום פסיקה בענייני משפחה), התשפ\"ו–2025",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T14:53:46.553+02:00"
+        }
+      },
+      "919022": {
+        "hash": "9c314d84a36821e596fe0393e9e1eb77e79b119d1732112235bcaeceea30d147",
+        "record": {
+          "Id": 919022,
+          "ItemID": 2220892,
+          "CommitteeSessionID": 2234614,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "הצעת חוק בתי המשפט (תיקון מס' 108) (פרסום פסיקה בענייני משפחה), התשפ\"ו–2025",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T14:53:46.553+02:00"
+        }
+      },
+      "920080": {
+        "hash": "2cd98bd4fd821b88123298c58d489e81d1c84895dbdc46a0c0ec4863346e1fc4",
+        "record": {
+          "Id": 920080,
+          "ItemID": 2220892,
+          "CommitteeSessionID": 2235504,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "הצעת חוק בתי המשפט (תיקון מס' 108) (פרסום פסיקה בענייני משפחה), התשפ\"ו–2025",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T14:53:46.553+02:00"
+        }
+      },
+      "927773": {
+        "hash": "4ba17d278ddf980616ad45b6e6b621602b2f3605b68af7eeb7c2846fcdab8747",
+        "record": {
+          "Id": 927773,
+          "ItemID": 2248499,
+          "CommitteeSessionID": 2248481,
+          "Ordinal": 3,
+          "StatusID": null,
+          "Name": "המלצה לבחירת סגנים ליושב ראש הכנסת, לפי סעיף 2(א) לתקנון הכנסת.",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-27T14:21:21.03+02:00"
+        }
+      },
+      "889285": {
+        "hash": "35dbcf2203ecd8fca27dc9a9375644a64239c9eaa2fa7d385b0b28cf2f8d8b42",
+        "record": {
+          "Id": 889285,
+          "ItemID": 2201741,
+          "CommitteeSessionID": 2204428,
+          "Ordinal": 2,
+          "StatusID": null,
+          "Name": "הקמת ועדה משותפת של ועדת הכספים וועדת החוץ והביטחון לתקציב הביטחון",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-27T14:15:25.96+02:00"
+        }
+      },
+      "900838": {
+        "hash": "925e612f525c1780421f4b875228eedd9614f88b439cc77357b91119d3e79bb4",
+        "record": {
+          "Id": 900838,
+          "ItemID": 150511,
+          "CommitteeSessionID": 2046217,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
+        }
+      },
+      "900839": {
+        "hash": "1946a08def7bb13e4f440aac5663a3860fc7a6959e00641ca2e89ecafab06599",
+        "record": {
+          "Id": 900839,
+          "ItemID": 150511,
+          "CommitteeSessionID": 2046218,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
+        }
+      },
+      "900840": {
+        "hash": "2614b81b7486ea81738cf4b50d3f7707a08a99fb9815716194a47edb86afeee9",
+        "record": {
+          "Id": 900840,
+          "ItemID": 150511,
+          "CommitteeSessionID": 2046232,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
+        }
+      },
+      "900841": {
+        "hash": "dad079edbbe8f6e443242d136a99e196653a615dc9bedf7f58c57fe53722dae7",
+        "record": {
+          "Id": 900841,
+          "ItemID": 150511,
+          "CommitteeSessionID": 2046233,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
+        }
+      },
+      "879664": {
+        "hash": "c858579ee1c423f40fc57dc27479c55d8c647b866a088f62f4a725ea64685967",
+        "record": {
+          "Id": 879664,
+          "ItemID": 2159667,
+          "CommitteeSessionID": 2159801,
+          "Ordinal": 3,
+          "StatusID": 113,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
+      "879778": {
+        "hash": "28c01e85f2cbed19ffcf8b59731f8100b5d5e72058f5ad844a62e6a84db052b6",
+        "record": {
+          "Id": 879778,
+          "ItemID": 2159667,
+          "CommitteeSessionID": 2160152,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
+      "879781": {
+        "hash": "88496190b091711a94c8c6999d5f552ffbb5640206172552baecf2a36595cc75",
+        "record": {
+          "Id": 879781,
+          "ItemID": 2159667,
+          "CommitteeSessionID": 2160220,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
+      "879799": {
+        "hash": "52d0cfe47e5e112238e4e2e010ebb311565382ca2bb5f8dab5f5afc82d417ba0",
+        "record": {
+          "Id": 879799,
+          "ItemID": 2159667,
+          "CommitteeSessionID": 2160266,
+          "Ordinal": 4,
+          "StatusID": 113,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
+      "879802": {
+        "hash": "478cdb4edce46dd8cf7182b6e5c00cab03ba6f1614444b4f36cd389b8727029e",
+        "record": {
+          "Id": 879802,
+          "ItemID": 2159667,
+          "CommitteeSessionID": 2160310,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
+      "879811": {
+        "hash": "12ae95af323545c24abce62b853271164b0dd00701351034267e7e33eca269f7",
+        "record": {
+          "Id": 879811,
+          "ItemID": 2159667,
+          "CommitteeSessionID": 2160315,
+          "Ordinal": 6,
+          "StatusID": 178,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
       "900830": {
         "hash": "7e97f1f1e4d3a22a2522723ff6490643e1abaf3272524a2d72cb691ca3ab9904",
         "record": {
@@ -40793,253 +41040,6 @@
           "Name": "חוק השיפוט הצבאי (תיקון מס' 43), התשס\"ד-2003",
           "ItemTypeID": 2,
           "LastUpdatedDate": "2026-12-22T19:19:04.05+02:00"
-        }
-      },
-      "876287": {
-        "hash": "06b16c755e9760cfa99426cd25932deecbc2bb890aee9031e6084944ad71dbbd",
-        "record": {
-          "Id": 876287,
-          "ItemID": 2088304,
-          "CommitteeSessionID": 2150974,
-          "Ordinal": 4,
-          "StatusID": 106,
-          "Name": "הצעת חוק להרחבת הייצוג ההולם של בני האוכלוסייה החרדית בתאגידים ציבוריים וברשויות מקומיות (תיקוני חקיקה), התשפ\"א–2020",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T17:15:58.657+02:00"
-        }
-      },
-      "876318": {
-        "hash": "a5183e60d6516e31ac1ef00b4339920dd9723adfa8ad64f41784d98089921df4",
-        "record": {
-          "Id": 876318,
-          "ItemID": 2088304,
-          "CommitteeSessionID": 2151090,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "הצעת חוק להרחבת הייצוג ההולם של בני האוכלוסייה החרדית בתאגידים ציבוריים וברשויות מקומיות (תיקוני חקיקה), התשפ\"א–2020",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T17:15:58.657+02:00"
-        }
-      },
-      "884877": {
-        "hash": "fe896664f41c706fc5dfd39bf488ba58e130dc19b89315476fa3cfaaac818ccf",
-        "record": {
-          "Id": 884877,
-          "ItemID": 2088304,
-          "CommitteeSessionID": 2194272,
-          "Ordinal": 1,
-          "StatusID": 175,
-          "Name": "הצעת חוק להרחבת הייצוג ההולם של בני האוכלוסייה החרדית בתאגידים ציבוריים וברשויות מקומיות (תיקוני חקיקה), התשפ\"א–2020",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T17:15:58.657+02:00"
-        }
-      },
-      "881490": {
-        "hash": "a6dc4d63f1c49d0db142dd9da36e346eeb76a7928665da890e90d0cda9cdc0c6",
-        "record": {
-          "Id": 881490,
-          "ItemID": 2158663,
-          "CommitteeSessionID": 2166288,
-          "Ordinal": 11,
-          "StatusID": 106,
-          "Name": "הצעת חוק החברות הממשלתיות (תיקון - ייצוג הולם לאוכלוסייה הערבית), התשפ\"א-2021",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T15:21:32.303+02:00"
-        }
-      },
-      "881491": {
-        "hash": "4ef6e857bb3a694117eb49126d6d477580fc667dd516c35ff260b36cfd2b151d",
-        "record": {
-          "Id": 881491,
-          "ItemID": 2163118,
-          "CommitteeSessionID": 2166288,
-          "Ordinal": 12,
-          "StatusID": 106,
-          "Name": "הצעת חוק החברות הממשלתיות (תיקון - ייצוג הולם לאוכלוסייה הערבית), התשפ\"ב-2021",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T15:21:24.53+02:00"
-        }
-      },
-      "927773": {
-        "hash": "7271ee2ab395e8fb2ce98a78c1582004b9bc82889b01a88e9639e630650afdc0",
-        "record": {
-          "Id": 927773,
-          "ItemID": 2248499,
-          "CommitteeSessionID": 2248481,
-          "Ordinal": 3,
-          "StatusID": null,
-          "Name": "המלצה לבחירת סגנים ליושב ראש הכנסת, לפי סעיף 2(א) לתקנון הכנסת.",
-          "ItemTypeID": 6000,
-          "LastUpdatedDate": "2026-12-22T15:16:51.707+02:00"
-        }
-      },
-      "927779": {
-        "hash": "bb9fad97f8a7a631f53cc9aae4d7d0d0eddad358af6b5f4b2bd7d9e9589d3270",
-        "record": {
-          "Id": 927779,
-          "ItemID": 148666,
-          "CommitteeSessionID": 2036593,
-          "Ordinal": 2,
-          "StatusID": 113,
-          "Name": "חוק שירות המדינה (משמעת) (תיקון מס' 2), התשל\"א-1971",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T14:47:48.633+02:00"
-        }
-      },
-      "913956": {
-        "hash": "e84b0576f9151746817d96cb5792b05a196426fc0a5088aa56114553571463aa",
-        "record": {
-          "Id": 913956,
-          "ItemID": 2226985,
-          "CommitteeSessionID": 2229256,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק המועצה לענף הלול (ייצור ושיווק) (תיקון מס' 18 והוראת שעה) (תיקון), התשפ\"ו–2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T13:23:30.243+02:00"
-        }
-      },
-      "914093": {
-        "hash": "03c8208b0317de6f1e95d2f9d2f0a559c9a213433c8a5e1d24860574e493e053",
-        "record": {
-          "Id": 914093,
-          "ItemID": 2226985,
-          "CommitteeSessionID": 2229452,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק המועצה לענף הלול (ייצור ושיווק) (תיקון מס' 18 והוראת שעה) (תיקון), התשפ\"ו–2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T13:23:30.243+02:00"
-        }
-      },
-      "914551": {
-        "hash": "d149461bdade0cb245b29b341506b8cc9aa7b9d9e83abd62eb49fed7e266a06e",
-        "record": {
-          "Id": 914551,
-          "ItemID": 2226985,
-          "CommitteeSessionID": 2230338,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק המועצה לענף הלול (ייצור ושיווק) (תיקון מס' 18 והוראת שעה) (תיקון), התשפ\"ו–2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T13:23:30.243+02:00"
-        }
-      },
-      "917202": {
-        "hash": "a92fd7672574f2cd29936c607c1397d23d4255916f09b757b81470d5a4291573",
-        "record": {
-          "Id": 917202,
-          "ItemID": 2226985,
-          "CommitteeSessionID": 2232619,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק המועצה לענף הלול (ייצור ושיווק) (תיקון מס' 18 והוראת שעה) (תיקון), התשפ\"ו–2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T13:23:30.243+02:00"
-        }
-      },
-      "918106": {
-        "hash": "b3038511dd4c65c7571c14ea73f8cba265b7289fa00b1bd6e6a740c00d626cca",
-        "record": {
-          "Id": 918106,
-          "ItemID": 2226985,
-          "CommitteeSessionID": 2233589,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק המועצה לענף הלול (ייצור ושיווק) (תיקון מס' 18 והוראת שעה) (תיקון), התשפ\"ו–2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T13:23:30.243+02:00"
-        }
-      },
-      "887786": {
-        "hash": "ecf727b453798f95eacec757dfaa49fdf450b3f96e4850d3e290e79ef67841d8",
-        "record": {
-          "Id": 887786,
-          "ItemID": 2199527,
-          "CommitteeSessionID": 2201566,
-          "Ordinal": 2,
-          "StatusID": 104,
-          "Name": "הצעת חוק לימוד חובה (תיקון - חינוך חינם לפעוטות ולילדים), התשפ\"ג-2023",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T11:16:29.72+02:00"
-        }
-      },
-      "927776": {
-        "hash": "e3defd77d2daea6fdce6944c726cfd49b10838a17f1e27bf5bc103eacd9002f5",
-        "record": {
-          "Id": 927776,
-          "ItemID": 148666,
-          "CommitteeSessionID": 2036569,
-          "Ordinal": 2,
-          "StatusID": 108,
-          "Name": "חוק שירות המדינה (משמעת) (תיקון מס' 2), התשל\"א-1971",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T10:36:34.98+02:00"
-        }
-      },
-      "85124": {
-        "hash": "4ed83196748fcf8f2fd804fcc71c7492beae3e68782e04418e5da200073d0825",
-        "record": {
-          "Id": 85124,
-          "ItemID": 100772,
-          "CommitteeSessionID": 124484,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק המקרקעין (תיקון מס' 27), התשס\"ו-2006",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T09:43:59.107+02:00"
-        }
-      },
-      "85543": {
-        "hash": "3735105cbbf3a7d5e0611bb2c5260c50d16a9b5f223adb49ffa261b6fdd4b80d",
-        "record": {
-          "Id": 85543,
-          "ItemID": 100772,
-          "CommitteeSessionID": 124478,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק המקרקעין (תיקון מס' 27), התשס\"ו-2006",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T09:43:59.107+02:00"
-        }
-      },
-      "86782": {
-        "hash": "5f327ca02c1132b0727170e38b96ce1fd264d46cc72c2b6944b70d1e60a9f190",
-        "record": {
-          "Id": 86782,
-          "ItemID": 100772,
-          "CommitteeSessionID": 126013,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק המקרקעין (תיקון מס' 27), התשס\"ו-2006",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T09:43:59.107+02:00"
-        }
-      },
-      "48637": {
-        "hash": "a93f736cc4d26cdd191e81d2cce29f24e292e9fcd7020f85197484797087efcd",
-        "record": {
-          "Id": 48637,
-          "ItemID": 83979,
-          "CommitteeSessionID": 94850,
-          "Ordinal": 3,
-          "StatusID": 106,
-          "Name": "חוק המקרקעין (תיקון מס' 26), התשס\"ה-2005",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T09:42:22.703+02:00"
-        }
-      },
-      "60487": {
-        "hash": "bf4a8a78331dffcc9c5c650359378f38574d2bddd33a9ae3b9f81b3d916d5bee",
-        "record": {
-          "Id": 60487,
-          "ItemID": 83979,
-          "CommitteeSessionID": 103165,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק המקרקעין (תיקון מס' 26), התשס\"ה-2005",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-22T09:42:22.703+02:00"
         }
       }
     },
@@ -44448,6 +44448,321 @@
       }
     },
     "plenum_items": {
+      "170188": {
+        "hash": "fe2e9631db40be8382e89e52e2b1de8e185a349e1b75d0f83ef86cb96fe16332",
+        "record": {
+          "Id": 170188,
+          "ItemID": 165168,
+          "PlenumSessionID": 161175,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 29,
+          "Name": "חוק המפלגות (תיקון מס' 9), התשנ\"ט-1999",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T16:03:00.403+02:00"
+        }
+      },
+      "107094": {
+        "hash": "30c0beeead481ad9fab3026b3dbc44a226003d803ea0ac4a2cee09d7f1c4c6c0",
+        "record": {
+          "Id": 107094,
+          "ItemID": 2245692,
+          "PlenumSessionID": 2246405,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק הרשות לגיל הרך, התשפ\"ז-2026",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-27T15:53:48.35+02:00"
+        }
+      },
+      "86425": {
+        "hash": "0c098b16c27811b62aa4fb6e17c164c21d4578e3b240bfa595fa236b819da5f2",
+        "record": {
+          "Id": 86425,
+          "ItemID": 2199957,
+          "PlenumSessionID": 2200451,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק-יסוד: הממשלה (תיקון - חובת מינוי ממלא מקום ראש הממשלה)",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-27T15:01:51.793+02:00"
+        }
+      },
+      "166337": {
+        "hash": "c88c7e0c9970f0cb90a9f2a1e7ab0fd92b49a9cc24d3c8560acc96e95e23f46a",
+        "record": {
+          "Id": 166337,
+          "ItemID": 2199957,
+          "PlenumSessionID": 2217970,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 12,
+          "Name": "הצעת חוק-יסוד: הממשלה (תיקון - חובת מינוי ממלא מקום ראש הממשלה)",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T15:01:51.793+02:00"
+        }
+      },
+      "99463": {
+        "hash": "35ebe1c6937747da089aeb7a6b5ce32c96ca6d38274a37e0ee9e5952adfe37b8",
+        "record": {
+          "Id": 99463,
+          "ItemID": 2220892,
+          "PlenumSessionID": 2220706,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק בתי המשפט (תיקון מס' 108) (פרסום פסיקה בענייני משפחה), התשפ\"ו–2025",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-27T14:53:46.553+02:00"
+        }
+      },
+      "105404": {
+        "hash": "7209b26eafd0cdaeaa0f25808bcc8afb9a5afdd320105149efaad362ff18cc34",
+        "record": {
+          "Id": 105404,
+          "ItemID": 2220892,
+          "PlenumSessionID": 2236093,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק בתי המשפט (תיקון מס' 108) (פרסום פסיקה בענייני משפחה), התשפ\"ו–2025",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-27T14:53:46.553+02:00"
+        }
+      },
+      "168220": {
+        "hash": "f41511e949e2209413d5415e52d68ef98f06d2709f9708af220d5d143badd811",
+        "record": {
+          "Id": 168220,
+          "ItemID": 2220892,
+          "PlenumSessionID": 2232212,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 7,
+          "Name": "הצעת חוק בתי המשפט (תיקון מס' 108) (פרסום פסיקה בענייני משפחה), התשפ\"ו–2025",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T14:53:46.553+02:00"
+        }
+      },
+      "108218": {
+        "hash": "c90ba15a2a1a797701a3d0c008567c29d6bfbbb7e48d2b4c47f051019c11cc56",
+        "record": {
+          "Id": 108218,
+          "ItemID": 150116,
+          "PlenumSessionID": 159791,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק היטל על שירותים מיובאים (הוראת שעה), התשמ\"ה-1984",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-27T13:45:21.61+02:00"
+        }
+      },
+      "71557": {
+        "hash": "3c0544d4ff253c6d95d5a44ec2c1c89ac978cb3335a8c4133a88de80cd753ce4",
+        "record": {
+          "Id": 71557,
+          "ItemID": 150511,
+          "PlenumSessionID": 436792,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
+        }
+      },
+      "71558": {
+        "hash": "7ddb7459ec7052e187a53c98bc5da9dac4e2c146ec397195fe581c85aa10b89a",
+        "record": {
+          "Id": 71558,
+          "ItemID": 150511,
+          "PlenumSessionID": 436792,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 2,
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
+        }
+      },
+      "108217": {
+        "hash": "ff1cf48871262d1c23c585eaa5c8d9f4aee411825e039c97eea94dbcdedc8907",
+        "record": {
+          "Id": 108217,
+          "ItemID": 150511,
+          "PlenumSessionID": 159791,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
+        }
+      },
+      "150357": {
+        "hash": "11d9e379d1ccfbea0b42650be16fdbb906848a8a57bcde0cd9045da8e8f78e42",
+        "record": {
+          "Id": 150357,
+          "ItemID": 150511,
+          "PlenumSessionID": 436784,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 11,
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
+        }
+      },
+      "170187": {
+        "hash": "239fe8ee4dd4001bbf5e4ba8681c850e61a3002b2ce37ea3b4b072741e026d04",
+        "record": {
+          "Id": 170187,
+          "ItemID": 150511,
+          "PlenumSessionID": 436749,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 4,
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
+        }
+      },
+      "70237": {
+        "hash": "db689f864b1248349af9caa907adcd8ce16a10235b6864513e331c0c7a265458",
+        "record": {
+          "Id": 70237,
+          "ItemID": 150116,
+          "PlenumSessionID": 436749,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק היטל על שירותים מיובאים (הוראת שעה), התשמ\"ה-1984",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:39:07.827+02:00"
+        }
+      },
+      "70246": {
+        "hash": "c1d392e498f965acbd4ac1cc40d3dd3d436254dcf2688120ce04d2a7e2a39f0f",
+        "record": {
+          "Id": 70246,
+          "ItemID": 150119,
+          "PlenumSessionID": 436749,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 2,
+          "Name": "חוק שירות ביטחון (תיקון מס' 17), התשמ\"ה-1984",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:39:07.827+02:00"
+        }
+      },
+      "170186": {
+        "hash": "b0dc476bd07495bc61ae4477c183629328fcb598e2dd1f2852e6c018dfd1ac57",
+        "record": {
+          "Id": 170186,
+          "ItemID": 150283,
+          "PlenumSessionID": 436749,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 3,
+          "Name": "חוק לתיקון פקודת מס הכנסה (מס' 66), התשמ\"ה-1985",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:39:07.827+02:00"
+        }
+      },
+      "77267": {
+        "hash": "c4393a439f3d55eaacc9b7da845a4e70342b0d0c82416cf152f26ec8084f57cd",
+        "record": {
+          "Id": 77267,
+          "ItemID": 2159667,
+          "PlenumSessionID": 2159546,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
+      "77495": {
+        "hash": "3e28916dc2aa32fdbfb13b979ebb826203ef72d1fd8e35e31b456e0f0c01bed3",
+        "record": {
+          "Id": 77495,
+          "ItemID": 2159667,
+          "PlenumSessionID": 2159830,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
+      "160728": {
+        "hash": "c5f736f04c4ec12ca20c83f636b770b3ca2ff0a55b7ab2bcd1790612ca47f730",
+        "record": {
+          "Id": 160728,
+          "ItemID": 2159667,
+          "PlenumSessionID": 2159547,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 3,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
+      "160824": {
+        "hash": "174a671126f7f57c86245bddd3bb70c8512ee98ae35a1b5e6e7eb1c7e246d37e",
+        "record": {
+          "Id": 160824,
+          "ItemID": 2159667,
+          "PlenumSessionID": 2159830,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 48,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
+      "160852": {
+        "hash": "b527e34f2af0dd48aaa1517cc24c62b1c688deb0c36f6add1b89bf0f27e8adf4",
+        "record": {
+          "Id": 160852,
+          "ItemID": 2159667,
+          "PlenumSessionID": 2159830,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 49,
+          "Name": "הצעת חוק הדיינים (תיקון מס' 29), התשפ\"א-2021",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T13:06:56.817+02:00"
+        }
+      },
       "42209": {
         "hash": "0f742d74b4562a0c538679b85a10f4234c9c4479ae37a388a93626a8c0e145b6",
         "record": {
@@ -44463,10 +44778,10 @@
           "LastUpdatedDate": "2026-12-27T12:18:57.407+02:00"
         }
       },
-      "72971": {
-        "hash": "cbea5f119af1e30a5b9224e1d7b9f740f4a2890b4c99dd0bb8bc4a290b7f04f9",
+      "72969": {
+        "hash": "ef057058c63c5c7cbdbb4d625f5dd1a70fec9ddb6eba6d85c89f7d8cda7c9988",
         "record": {
-          "Id": 72971,
+          "Id": 72969,
           "ItemID": 151282,
           "PlenumSessionID": 436821,
           "ItemTypeID": 2,
@@ -44478,10 +44793,10 @@
           "LastUpdatedDate": "2026-12-27T12:18:57.407+02:00"
         }
       },
-      "97937": {
-        "hash": "37b42930773356010c028fc19c8383168c1b9aa20ac0f96bb8d55e1ffe27085e",
+      "97934": {
+        "hash": "955fceeef071cbc8ee14df2a1a790bd5b960df8e6430193ff4850a2eb6780b11",
         "record": {
-          "Id": 97937,
+          "Id": 97934,
           "ItemID": 376678,
           "PlenumSessionID": 160747,
           "ItemTypeID": 4,
@@ -44493,10 +44808,10 @@
           "LastUpdatedDate": "2026-12-27T12:17:54.353+02:00"
         }
       },
-      "97938": {
-        "hash": "bca2d89dd0fb638040c5b03088f79198e1b4d0cb3849b32341006fbcf516c9c0",
+      "97935": {
+        "hash": "c1b0fa7d340cdf3cae7b878471c9e6dffa98129048eda46877f2c85f1ae383e0",
         "record": {
-          "Id": 97938,
+          "Id": 97935,
           "ItemID": 376679,
           "PlenumSessionID": 160747,
           "ItemTypeID": 4,
@@ -44508,10 +44823,10 @@
           "LastUpdatedDate": "2026-12-27T12:17:54.353+02:00"
         }
       },
-      "97939": {
-        "hash": "794a81ba19e44a8c70285633d3be975cef71cceac69e577468d7af66e5886105",
+      "97936": {
+        "hash": "62d78ee12c92994205aae40dd88fe38b3b676e9a1d3cfe166d18a40f7a154c5c",
         "record": {
-          "Id": 97939,
+          "Id": 97936,
           "ItemID": 376680,
           "PlenumSessionID": 160747,
           "ItemTypeID": 4,
@@ -44523,10 +44838,10 @@
           "LastUpdatedDate": "2026-12-27T12:17:54.353+02:00"
         }
       },
-      "97940": {
-        "hash": "06e111580c3e40b29cad9cf63c93dba1c42486bea76bb7f89d903dd5d027e2cf",
+      "97937": {
+        "hash": "c70f746ae7d249bb7884690a234e7da21810a0e8841c0d3eb176c7ce075fc11f",
         "record": {
-          "Id": 97940,
+          "Id": 97937,
           "ItemID": 376681,
           "PlenumSessionID": 160747,
           "ItemTypeID": 4,
@@ -44538,10 +44853,10 @@
           "LastUpdatedDate": "2026-12-27T12:17:54.353+02:00"
         }
       },
-      "97941": {
-        "hash": "3f661fae66b0fc3fb96e4c3cb2a2bafa2a5a82a3ce26ac6dbf65146f4cfd6b5c",
+      "97938": {
+        "hash": "4c84de63e65905600fd768f9262b74ddbee5bf9db186a0b4b239df7135515c2e",
         "record": {
-          "Id": 97941,
+          "Id": 97938,
           "ItemID": 376682,
           "PlenumSessionID": 160747,
           "ItemTypeID": 4,
@@ -44553,10 +44868,10 @@
           "LastUpdatedDate": "2026-12-27T12:17:54.353+02:00"
         }
       },
-      "80229": {
-        "hash": "1fb93d98e61e5fd766365395a58deb02ffb514698b606c7c12d0a96a1858d46a",
+      "80226": {
+        "hash": "f8eebb8735766ef1a2838b0bbb4e17db6d6d2c9faab0ff78b3b8a6d87371bff7",
         "record": {
-          "Id": 80229,
+          "Id": 80226,
           "ItemID": 155776,
           "PlenumSessionID": 160747,
           "ItemTypeID": 2,
@@ -44568,10 +44883,10 @@
           "LastUpdatedDate": "2026-12-27T12:17:54.34+02:00"
         }
       },
-      "80235": {
-        "hash": "39f990940c0c1a9ea97ec34efcdc5f8b096324e01033f62cf06a12fab2e0a9a9",
+      "80232": {
+        "hash": "eeb092a40aadfc215220176a3d84a7832354fef27939556fc53e1e6bc2475a7c",
         "record": {
-          "Id": 80235,
+          "Id": 80232,
           "ItemID": 155806,
           "PlenumSessionID": 160747,
           "ItemTypeID": 2,
@@ -44583,10 +44898,10 @@
           "LastUpdatedDate": "2026-12-27T12:17:54.34+02:00"
         }
       },
-      "71283": {
-        "hash": "9da852b556b63e56721802e75eb8f0fd6ea445e792f1a089eef89ff24ec306ac",
+      "71280": {
+        "hash": "94be397b07820121c3971f1d28887ce66b8d4d66a810ed81533719dfb5472ed0",
         "record": {
-          "Id": 71283,
+          "Id": 71280,
           "ItemID": 150283,
           "PlenumSessionID": 436763,
           "ItemTypeID": 2,
@@ -44598,10 +44913,10 @@
           "LastUpdatedDate": "2026-12-27T12:14:26.777+02:00"
         }
       },
-      "71284": {
-        "hash": "696d13dc3b7ea06592231890ecbfc00b1ad38963a2f3a4ae4e0942798bff4085",
+      "71281": {
+        "hash": "7c64fc217cc37bec4028a9f5e0c7eccd8a46eb8678ea511c3b06690f2dc498c1",
         "record": {
-          "Id": 71284,
+          "Id": 71281,
           "ItemID": 150283,
           "PlenumSessionID": 436774,
           "ItemTypeID": 2,
@@ -44613,10 +44928,10 @@
           "LastUpdatedDate": "2026-12-27T12:14:26.777+02:00"
         }
       },
-      "71285": {
-        "hash": "0d9d7b0c58f07d0f6d8849d0b1f432fd3aa513b4aa911869a5a00ad654de16b7",
+      "71282": {
+        "hash": "37938e5d7fb49b8fa7ebf33cee18093411578c88c9d3b90c34a4ce23be6e1420",
         "record": {
-          "Id": 71285,
+          "Id": 71282,
           "ItemID": 150283,
           "PlenumSessionID": 436774,
           "ItemTypeID": 2,
@@ -44628,10 +44943,10 @@
           "LastUpdatedDate": "2026-12-27T12:14:26.777+02:00"
         }
       },
-      "108220": {
-        "hash": "00cd634f65ede417e9256c967c60a2cc109c29a8ccb88e2e6b7f87d174668447",
+      "108216": {
+        "hash": "2c8353a5a6d41fa2c8e69e7a4e43f0316ed0f3013528985848b6a0c1270f11bd",
         "record": {
-          "Id": 108220,
+          "Id": 108216,
           "ItemID": 150283,
           "PlenumSessionID": 159791,
           "ItemTypeID": 2,
@@ -44641,51 +44956,6 @@
           "StatusID": 141,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-27T12:14:26.777+02:00"
-        }
-      },
-      "170188": {
-        "hash": "fa2329eda2f6f774a630db8cfc192cbcd07f4c5e97d88b913ac2f9901cd83b48",
-        "record": {
-          "Id": 170188,
-          "ItemID": 150283,
-          "PlenumSessionID": 436749,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "חוק לתיקון פקודת מס הכנסה (מס' 66), התשמ\"ה-1985",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-27T12:14:26.777+02:00"
-        }
-      },
-      "70240": {
-        "hash": "7b1221b338f39468058f5fd447957bcffce15faea500818b30e388692c00eb82",
-        "record": {
-          "Id": 70240,
-          "ItemID": 150116,
-          "PlenumSessionID": 436749,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק היטל על שירותים מיובאים (הוראת שעה), התשמ\"ה-1984",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-27T12:13:41.99+02:00"
-        }
-      },
-      "70249": {
-        "hash": "039776234ba0a8a6401473a10c032c4487560a605392ea2c8ae445ba72ceb09f",
-        "record": {
-          "Id": 70249,
-          "ItemID": 150119,
-          "PlenumSessionID": 436749,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 2,
-          "Name": "חוק שירות ביטחון (תיקון מס' 17), התשמ\"ה-1984",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-27T12:13:41.99+02:00"
         }
       },
       "42671": {
@@ -44703,10 +44973,10 @@
           "LastUpdatedDate": "2026-12-27T12:03:45.257+02:00"
         }
       },
-      "151601": {
-        "hash": "91df6ab2357910df848e5def09a74e99df3738f62f65dd0138f0e94fde32ec1b",
+      "151599": {
+        "hash": "bc8349878b1d26a2ebf8155caa34cd647cdd7e8bacc7105954391c26dc9401fd",
         "record": {
-          "Id": 151601,
+          "Id": 151599,
           "ItemID": 151595,
           "PlenumSessionID": 160043,
           "ItemTypeID": 2,
@@ -44718,10 +44988,10 @@
           "LastUpdatedDate": "2026-12-27T12:03:45.257+02:00"
         }
       },
-      "77130": {
-        "hash": "b235b55ee1a42c1afc4904ebf3777cd2e0694ad70dd5f42076478fd14408375b",
+      "77127": {
+        "hash": "4d931e8f4ee2e4e5ee5ca9f813ff76cc68f8aefcbf56c9e9750d85689db5875e",
         "record": {
-          "Id": 77130,
+          "Id": 77127,
           "ItemID": 153111,
           "PlenumSessionID": 437141,
           "ItemTypeID": 2,
@@ -44733,10 +45003,10 @@
           "LastUpdatedDate": "2026-12-27T11:40:15.117+02:00"
         }
       },
-      "77132": {
-        "hash": "15c874512fda76d7e918e1b165aa8f648464de0932fd8bd145d6c25a8c1efbed",
+      "77129": {
+        "hash": "40fef9ac955ebca1cac311fb0cd83a7e466f43a50016fcd1a70ac636fdbb4b6e",
         "record": {
-          "Id": 77132,
+          "Id": 77129,
           "ItemID": 153111,
           "PlenumSessionID": 437149,
           "ItemTypeID": 2,
@@ -44748,10 +45018,10 @@
           "LastUpdatedDate": "2026-12-27T11:40:15.117+02:00"
         }
       },
-      "77135": {
-        "hash": "4f1b816c7d64c0b6295a351895a621377c7468ffef1dfce44f552bfc68e784a2",
+      "77132": {
+        "hash": "e472166714b7fa3e6046e295d5db6a896b4db23ac172f9fabe1bd18c52d5528f",
         "record": {
-          "Id": 77135,
+          "Id": 77132,
           "ItemID": 153111,
           "PlenumSessionID": 437149,
           "ItemTypeID": 2,
@@ -44808,10 +45078,10 @@
           "LastUpdatedDate": "2026-12-27T11:26:59.693+02:00"
         }
       },
-      "54491": {
-        "hash": "d7b2bbded6f8db412ed78bbfe14daaa9c4b8309ade86b82bba87ae9a41251c6d",
+      "54488": {
+        "hash": "fe0d2f08e2f6e2eaa556b60086cd7b654336dbdf60497794aadd51ad598b6439",
         "record": {
-          "Id": 54491,
+          "Id": 54488,
           "ItemID": 165066,
           "PlenumSessionID": 437563,
           "ItemTypeID": 2,
@@ -44823,10 +45093,10 @@
           "LastUpdatedDate": "2026-12-27T11:26:59.693+02:00"
         }
       },
-      "88725": {
-        "hash": "b220280a8e89ac1e2b8035aa786c1db818f7c86d3ed4108f4ccc8a5ad8ac15cb",
+      "88722": {
+        "hash": "ac572494fbe1fe35db87bec6c7a67846c68911f7b83ca8a5419646f0e85e1985",
         "record": {
-          "Id": 88725,
+          "Id": 88722,
           "ItemID": 165066,
           "PlenumSessionID": 161175,
           "ItemTypeID": 2,
@@ -44838,10 +45108,10 @@
           "LastUpdatedDate": "2026-12-27T11:26:59.693+02:00"
         }
       },
-      "88727": {
-        "hash": "ec02a3ad69984a6fa1b7310c752011a8333a28f1ee15f712f3ec4e0e8dfac621",
+      "88724": {
+        "hash": "48cec3750153f3e131bcd1a6f70bde68b7c30cb117541ac17bcf1b26f36c6845",
         "record": {
-          "Id": 88727,
+          "Id": 88724,
           "ItemID": 165066,
           "PlenumSessionID": 161175,
           "ItemTypeID": 2,
@@ -44853,10 +45123,10 @@
           "LastUpdatedDate": "2026-12-27T11:26:59.693+02:00"
         }
       },
-      "88730": {
-        "hash": "91d773d3746aecf5f8f63c47604c328eaa428a954bfb13eab31145945d8b88be",
+      "88727": {
+        "hash": "95981237562bf0c8242124dbf6fba560fe9d25f7eaf93fd946d6a16d3fe82d7c",
         "record": {
-          "Id": 88730,
+          "Id": 88727,
           "ItemID": 165066,
           "PlenumSessionID": 437576,
           "ItemTypeID": 2,
@@ -44868,10 +45138,10 @@
           "LastUpdatedDate": "2026-12-27T11:26:59.693+02:00"
         }
       },
-      "170187": {
-        "hash": "ca972a32a86f7f08eb4e7dfff15b67892085c9449c0ce79f3d888f55039c18fc",
+      "170185": {
+        "hash": "5dbe167b235b219992ab6ecb45825aedfcc618e09364e9abe8241f561411673e",
         "record": {
-          "Id": 170187,
+          "Id": 170185,
           "ItemID": 165066,
           "PlenumSessionID": 161173,
           "ItemTypeID": 2,
@@ -44883,10 +45153,10 @@
           "LastUpdatedDate": "2026-12-27T11:26:59.693+02:00"
         }
       },
-      "46063": {
-        "hash": "0c4a0959191d195a840bd3428bdeef8294f115cd3765ad034825de47cd2e857e",
+      "46061": {
+        "hash": "403f85df345dd32c5d6aa4e2c5e7db6e5a9a8a20d185c9ee326aea1db09bfe31",
         "record": {
-          "Id": 46063,
+          "Id": 46061,
           "ItemID": 151565,
           "PlenumSessionID": 436918,
           "ItemTypeID": 2,
@@ -44898,10 +45168,10 @@
           "LastUpdatedDate": "2026-12-27T11:25:40.323+02:00"
         }
       },
-      "74231": {
-        "hash": "9310c20a4adacb7e8ff16a8f18b6373f907e39c1f4d7d3fb55ad3a776a23d865",
+      "74228": {
+        "hash": "80d04289d4e7aaf37e02c25ab6ad73b6a93be161d2816a053dbfb2c2fb952b9c",
         "record": {
-          "Id": 74231,
+          "Id": 74228,
           "ItemID": 151565,
           "PlenumSessionID": 160060,
           "ItemTypeID": 2,
@@ -44913,10 +45183,10 @@
           "LastUpdatedDate": "2026-12-27T11:25:40.323+02:00"
         }
       },
-      "74557": {
-        "hash": "667d790fe6b5e294d4ccc95d4f662b082258d831420fc39f15356825a7a79693",
+      "74554": {
+        "hash": "d9526d1578d2c31938b16c1869c42ab1c3ae2b04bb2d67afd9dcce5fcc66ebd6",
         "record": {
-          "Id": 74557,
+          "Id": 74554,
           "ItemID": 2156595,
           "PlenumSessionID": 2158103,
           "ItemTypeID": 2,
@@ -44928,10 +45198,10 @@
           "LastUpdatedDate": "2026-12-27T11:21:11.88+02:00"
         }
       },
-      "77948": {
-        "hash": "ab36efa53c28d26bd8b7d3244bb595980e6e749ec7f62ba300f6de7169c74ce1",
+      "77945": {
+        "hash": "4d0cb567732128752a667572fa634ea3f3a6a482c57afaffda5c4dc2c73472c5",
         "record": {
-          "Id": 77948,
+          "Id": 77945,
           "ItemID": 2156595,
           "PlenumSessionID": 2161017,
           "ItemTypeID": 2,
@@ -44943,10 +45213,10 @@
           "LastUpdatedDate": "2026-12-27T11:21:11.88+02:00"
         }
       },
-      "78725": {
-        "hash": "7578e4f2dab3b02ba0d238cf737dcedf09345515557677b14954f894afb7cb9c",
+      "78722": {
+        "hash": "c1946f00aa450c3c55da82f294d24200ad6c7d97cb2fd0424b975bbd8ae6eb61",
         "record": {
-          "Id": 78725,
+          "Id": 78722,
           "ItemID": 2156595,
           "PlenumSessionID": 2164434,
           "ItemTypeID": 2,
@@ -44958,10 +45228,10 @@
           "LastUpdatedDate": "2026-12-27T11:21:11.88+02:00"
         }
       },
-      "160492": {
-        "hash": "360426969a5f766e668c09035cbf543fc836fbd1a6e55e2633dab0cabec8746d",
+      "160490": {
+        "hash": "a19f540ba3e3fed8d4f3455c19acec151910de3ef7632deceb289e7c8f19af2e",
         "record": {
-          "Id": 160492,
+          "Id": 160490,
           "ItemID": 2156595,
           "PlenumSessionID": 2158737,
           "ItemTypeID": 2,
@@ -44973,10 +45243,10 @@
           "LastUpdatedDate": "2026-12-27T11:21:11.88+02:00"
         }
       },
-      "161065": {
-        "hash": "b9a63e679df68369ddf8a3e9a991a8b5d6a13597adf46d94643cc03329c56e3a",
+      "161063": {
+        "hash": "7f62bac7b307b03c13b7bea5fd449737c87d65d4bc2d5e181dcd533a74f7d497",
         "record": {
-          "Id": 161065,
+          "Id": 161063,
           "ItemID": 2156595,
           "PlenumSessionID": 2162338,
           "ItemTypeID": 2,
@@ -44988,10 +45258,10 @@
           "LastUpdatedDate": "2026-12-27T11:21:11.88+02:00"
         }
       },
-      "161643": {
-        "hash": "ea6470abb87daca10a483b039c5fdbf9965c82b97206881044c8ecfac401e41d",
+      "161641": {
+        "hash": "8d45744aef44930758bded3d03a6792487b20161c8e526e07ec7d8ac4ecca416",
         "record": {
-          "Id": 161643,
+          "Id": 161641,
           "ItemID": 2156595,
           "PlenumSessionID": 2165336,
           "ItemTypeID": 2,
@@ -45003,10 +45273,10 @@
           "LastUpdatedDate": "2026-12-27T11:21:11.88+02:00"
         }
       },
-      "161651": {
-        "hash": "166c66d9d063868b209e83ce8068b554997add60c6bfceb098518740b6d954e4",
+      "161649": {
+        "hash": "7455935b3134159572963caa01e4432526570b8e1222f24d58b4eca7c4a166d3",
         "record": {
-          "Id": 161651,
+          "Id": 161649,
           "ItemID": 2156595,
           "PlenumSessionID": 2165336,
           "ItemTypeID": 2,
@@ -45018,10 +45288,10 @@
           "LastUpdatedDate": "2026-12-27T11:21:11.88+02:00"
         }
       },
-      "170178": {
-        "hash": "cba91496c50ce224ecd55036e80e449bcb1b9a59f132c8b8f53004e104131951",
+      "170176": {
+        "hash": "8a4fb36d5e7c2040660436b8e23c51a6110d51d559490f8500b0c3c7331f610a",
         "record": {
-          "Id": 170178,
+          "Id": 170176,
           "ItemID": 2248521,
           "PlenumSessionID": 2248202,
           "ItemTypeID": 9,
@@ -45033,10 +45303,10 @@
           "LastUpdatedDate": "2026-12-27T10:59:12.34+02:00"
         }
       },
-      "170170": {
-        "hash": "e029d211c24a847bc8f10e051b675679f86fdbc8b9d4e4fcf4fbb70817cc1a60",
+      "170168": {
+        "hash": "151626e8c26a4ac42972bd30276f91b3f9c06434f47cd8a27fc71d7b129c9a17",
         "record": {
-          "Id": 170170,
+          "Id": 170168,
           "ItemID": 2248420,
           "PlenumSessionID": 2248202,
           "ItemTypeID": 9,
@@ -45048,10 +45318,10 @@
           "LastUpdatedDate": "2026-12-27T10:58:49.87+02:00"
         }
       },
-      "170181": {
-        "hash": "7764691de687b0d6ec4e5490dba98f6db9566347562eab5482e02db82c770e5f",
+      "170179": {
+        "hash": "a49a274e47f1190284da570e5fdee394641a4678e887d6a8e124345865f12717",
         "record": {
-          "Id": 170181,
+          "Id": 170179,
           "ItemID": 2248543,
           "PlenumSessionID": 2248203,
           "ItemTypeID": 6000,
@@ -45063,10 +45333,10 @@
           "LastUpdatedDate": "2026-12-27T10:58:21.1+02:00"
         }
       },
-      "170182": {
-        "hash": "21cf3a2c2f2c87b563c88ce0b2084c189d755814b3b845c25b067dc8c37a004d",
+      "170180": {
+        "hash": "af666c6ba094cd961f8b3bc7a6a5f6079d3588f9e418efc8f07924dab46f295e",
         "record": {
-          "Id": 170182,
+          "Id": 170180,
           "ItemID": 2248425,
           "PlenumSessionID": 2248203,
           "ItemTypeID": 6000,
@@ -45078,10 +45348,10 @@
           "LastUpdatedDate": "2026-12-27T10:57:21.58+02:00"
         }
       },
-      "170180": {
-        "hash": "a23be0172391ff2d14e30772ed4cb4c03b4a190f45f5d02bde59036dc9b4d15c",
+      "170178": {
+        "hash": "3086114a7eb56ceec7ccb528d09f960cab1e2d19d91cfb6e9234f999863ad4e0",
         "record": {
-          "Id": 170180,
+          "Id": 170178,
           "ItemID": 2248550,
           "PlenumSessionID": 2248203,
           "ItemTypeID": 9,
@@ -45093,10 +45363,10 @@
           "LastUpdatedDate": "2026-12-27T10:19:37.237+02:00"
         }
       },
-      "170176": {
-        "hash": "a46e9d1eee6d3be7de5a4e2cc533c17580a3b536e3696049b2a720510b701c9f",
+      "170174": {
+        "hash": "7f8d67b8d9380175fa4bc215fb5dc838c0eb4b2a10a5c94f204ee7358d03cb58",
         "record": {
-          "Id": 170176,
+          "Id": 170174,
           "ItemID": 2248437,
           "PlenumSessionID": 2248203,
           "ItemTypeID": 1,
@@ -45108,10 +45378,10 @@
           "LastUpdatedDate": "2026-12-27T10:18:59.79+02:00"
         }
       },
-      "170175": {
-        "hash": "f80a5e660fbf18848e2e8a1d655c353ee34e4605e169c49565ae84c93e501cbc",
+      "170173": {
+        "hash": "4b989705d70c007ca069beae4030ccb128021b837df7b08d859c49a1d6cdfd20",
         "record": {
-          "Id": 170175,
+          "Id": 170173,
           "ItemID": 2248410,
           "PlenumSessionID": 2248203,
           "ItemTypeID": 1,
@@ -45123,10 +45393,10 @@
           "LastUpdatedDate": "2026-12-27T10:17:45.567+02:00"
         }
       },
-      "170174": {
-        "hash": "875cc13f9d923900514a4cf7d85f3adc9b132f64ae73e6d334a1e5570377bc23",
+      "170172": {
+        "hash": "930807fd6176569ee8caa989311706a9a0b55ff952126c179c153c0a0ebe2ff3",
         "record": {
-          "Id": 170174,
+          "Id": 170172,
           "ItemID": 2248424,
           "PlenumSessionID": 2248203,
           "ItemTypeID": 1,
@@ -45138,10 +45408,10 @@
           "LastUpdatedDate": "2026-12-27T10:17:07.317+02:00"
         }
       },
-      "170173": {
-        "hash": "f4fdc53c26c47acd406cbb2eb013db95bbd886e2dcc3b7b644c517b0aee9231d",
+      "170171": {
+        "hash": "047271f408b1edca645a8edbe4e8408783557bd09366e793b28363521ced7501",
         "record": {
-          "Id": 170173,
+          "Id": 170171,
           "ItemID": 2248413,
           "PlenumSessionID": 2248203,
           "ItemTypeID": 1,
@@ -45153,10 +45423,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:34.293+02:00"
         }
       },
-      "79419": {
-        "hash": "8afd34ae07c45ad480e36b83971457aa0af8a13baf3986579151e990e8dfe60a",
+      "79416": {
+        "hash": "12db6ce71451bf96e79d440d78514afaa201d04a354011b2d7f200a98910e88e",
         "record": {
-          "Id": 79419,
+          "Id": 79416,
           "ItemID": 154578,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45168,10 +45438,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "79421": {
-        "hash": "373272181d20ee6faa169c19ad25efcbe09140c8d4093faa72e363e4f1c56380",
+      "79418": {
+        "hash": "441a373a2d1629d999b13d3df977a6bbc4caa68da61c8a7c28255ba23dbf6bdd",
         "record": {
-          "Id": 79421,
+          "Id": 79418,
           "ItemID": 154578,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45183,10 +45453,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "80103": {
-        "hash": "812f1d62c473872c8720bf5dc7a8974dff8bcc70ab453c0df122aebe3c5e05dc",
+      "80100": {
+        "hash": "1bb705aec9d095304098344eab89ef8d5fd59752c98687ce82dbe6ba070fb240",
         "record": {
-          "Id": 80103,
+          "Id": 80100,
           "ItemID": 155424,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45198,10 +45468,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "80123": {
-        "hash": "19fa6dad03912f9bb6cab0b48707c9a1dd887a7a59d3d047451da1711d17a6b9",
+      "80120": {
+        "hash": "6d7d208507a525e1bb9bdf3524275a5302acedd3ed3c7efc1e8c1b4865c8f954",
         "record": {
-          "Id": 80123,
+          "Id": 80120,
           "ItemID": 155472,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45213,10 +45483,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "80124": {
-        "hash": "437689f94b279beab49561baf5d4acb5ec1943caac6fa79fae7c6d5250767494",
+      "80121": {
+        "hash": "fb596113e50428aed42f0f2b3a207ddf97b604e139b36afcb01c96c9df60d623",
         "record": {
-          "Id": 80124,
+          "Id": 80121,
           "ItemID": 155472,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45228,10 +45498,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "80164": {
-        "hash": "abe46aa56f5694201b2c386b7394a4303da1f10f456d24b63ba327fc1358f033",
+      "80161": {
+        "hash": "e4533d019657ed3b92593e46f45a54799e7718f14dac3310230445a1170c9fb4",
         "record": {
-          "Id": 80164,
+          "Id": 80161,
           "ItemID": 155591,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45243,10 +45513,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "80165": {
-        "hash": "9f2d0a89e6f52de6faa78d3e42cde480869d1e0dfc0a849c32db376f41eb6d1f",
+      "80162": {
+        "hash": "1173e0ed02aed9450c0e8f96e1541351be1e49d93b27e1ad3428ca0ccf0d07fc",
         "record": {
-          "Id": 80165,
+          "Id": 80162,
           "ItemID": 155591,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45258,10 +45528,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "80795": {
-        "hash": "9972038326b914e0bce1c13aa4bfea8374962af293fa983082283e0b4b1ca8b6",
+      "80792": {
+        "hash": "ecfd8785fb6fa99ab0c6629221252d31462988af364025f228c8c86ee349c753",
         "record": {
-          "Id": 80795,
+          "Id": 80792,
           "ItemID": 157543,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45273,10 +45543,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "81029": {
-        "hash": "fee53c7ceab517aa42dc93633a390e9ec761795d31f303fec37b9e74b765d186",
+      "81027": {
+        "hash": "45e531b674bd2ccde8c2c50dba3a0a80f4972a686e1f087cad088f9896ff6add",
         "record": {
-          "Id": 81029,
+          "Id": 81027,
           "ItemID": 157661,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45288,10 +45558,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "81032": {
-        "hash": "b42d29fac998cfa90311aea8051a9dc662d9274e076e309a147c6c44074637ea",
+      "81030": {
+        "hash": "d4e71845a2b5d3f7dbe1a82c90c065a1cd6e14a85931a7e6692c1f2698bd5b0b",
         "record": {
-          "Id": 81032,
+          "Id": 81030,
           "ItemID": 157661,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45303,10 +45573,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "81550": {
-        "hash": "cb1996b7cbeb7aa9c6d287b45b7189e62d40d67206dce6f5beac1a40f18d0cb9",
+      "81548": {
+        "hash": "8a8b51af6ec70994aa16cfad82612618e99161616b5e1a666c41b4d9b1035ed5",
         "record": {
-          "Id": 81550,
+          "Id": 81548,
           "ItemID": 157911,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45318,10 +45588,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "81919": {
-        "hash": "83f51a37c766ef7763496f78486d66c286345785c1d910853e04e7a858a60752",
+      "81916": {
+        "hash": "15ee27f0ee75e6dab3bd041be5877aad39640ff1a49a93e6e2a920ed3804a21a",
         "record": {
-          "Id": 81919,
+          "Id": 81916,
           "ItemID": 158390,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45333,10 +45603,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "84533": {
-        "hash": "b7ceb8144bd1d0aceeea1f74ede2ebfdb8da85abd2b99e35f8e77bf90ae1b94e",
+      "84531": {
+        "hash": "078d4def0317dcd36428868690e6ea1c5f8b8e8424c67c23c3d2a59276a3b1b3",
         "record": {
-          "Id": 84533,
+          "Id": 84531,
           "ItemID": 160734,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45348,10 +45618,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "84535": {
-        "hash": "f8349b6593ef641e69d1dbc7bcf903529132da945c8c82dfbf329eada39a9bb3",
+      "84532": {
+        "hash": "114ce121ef414cd8904a23869fef8fa993bbbd6bc50bf2256cd5e4c53ff5d953",
         "record": {
-          "Id": 84535,
+          "Id": 84532,
           "ItemID": 160734,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45363,10 +45633,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "94178": {
-        "hash": "0eda1908feb1b7b9ad314f8ab22524c31a6acba999a3352077e557108b3f3a03",
+      "94175": {
+        "hash": "3653cf77951759759d6a4ca363bcc2accb2fae1588a7ac02e2c526640312b879",
         "record": {
-          "Id": 94178,
+          "Id": 94175,
           "ItemID": 174429,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45378,10 +45648,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "94414": {
-        "hash": "1820298f1e021b7378ccef830e21f453fc5a010409b2e0c884909783ad97223c",
+      "94410": {
+        "hash": "da08eebb481d033e434b54c0649a23ec8fea150d95f05f1d11244fb5dec23bd9",
         "record": {
-          "Id": 94414,
+          "Id": 94410,
           "ItemID": 174481,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45393,10 +45663,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "169087": {
-        "hash": "c88101332355b45c9391f51314d988b120567929eb78b9bec0c9d8ec5ec71eb7",
+      "169085": {
+        "hash": "232cbb09acf26e0fa98f0a6b1eaf421f342445386d6a04535f87f1a76adc5cf9",
         "record": {
-          "Id": 169087,
+          "Id": 169085,
           "ItemID": 156876,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -45408,10 +45678,10 @@
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       },
-      "103960": {
-        "hash": "765f6cdbe0689ff2117ad0028f497c737ad7f72be575b41d4a3c4ce231e804e9",
+      "103956": {
+        "hash": "c457d219ec6a9151708fb14d5eb1f316840121067af4811401bdc8c7b6906d8e",
         "record": {
-          "Id": 103960,
+          "Id": 103956,
           "ItemID": 2228735,
           "PlenumSessionID": 2227966,
           "ItemTypeID": 2,
@@ -45423,10 +45693,10 @@
           "LastUpdatedDate": "2026-12-27T10:00:28.69+02:00"
         }
       },
-      "168120": {
-        "hash": "6246d18cacba8cbc17fc13b1d7656d74d3991818b4a0feea978cd363fb8a3945",
+      "168118": {
+        "hash": "6ed0f16f34afef5d16f7d3b42438963d2720d7581953a85c3d1191aa3aa2e763",
         "record": {
-          "Id": 168120,
+          "Id": 168118,
           "ItemID": 2228735,
           "PlenumSessionID": 2231738,
           "ItemTypeID": 2,
@@ -45438,10 +45708,10 @@
           "LastUpdatedDate": "2026-12-27T10:00:28.69+02:00"
         }
       },
-      "105739": {
-        "hash": "6066b8036ac0ddf5d7de97f3a511759989a53da0165d0baab63ddd6e1e5950de",
+      "105735": {
+        "hash": "2f64b65e9820c3348820b2741e5df43433641d9cf3d1a00c33c3632f50dcb6ff",
         "record": {
-          "Id": 105739,
+          "Id": 105735,
           "ItemID": 1046391,
           "PlenumSessionID": 2237522,
           "ItemTypeID": 2,
@@ -45453,10 +45723,10 @@
           "LastUpdatedDate": "2026-12-27T09:53:06.12+02:00"
         }
       },
-      "105935": {
-        "hash": "f2ffe9287d8e21aeb32215413679a59f3c2efd1aa117b13e2b6548fd2dfe5304",
+      "105931": {
+        "hash": "c6401da17f6ce00ac52b58966ca18a44706aeab6d7740a5b7ef1179b1e71c4be",
         "record": {
-          "Id": 105935,
+          "Id": 105931,
           "ItemID": 1046391,
           "PlenumSessionID": 2237710,
           "ItemTypeID": 2,
@@ -45468,10 +45738,10 @@
           "LastUpdatedDate": "2026-12-27T09:53:06.12+02:00"
         }
       },
-      "168909": {
-        "hash": "c6fe5a3bd4a25c268dd60b62509d1878d71f378606d96ed1ee52b83eb3903c6b",
+      "168907": {
+        "hash": "e90be8b5c2b5927bff07ed7c9e0f1ed4ee1566496f05e93aebb8500b359557ab",
         "record": {
-          "Id": 168909,
+          "Id": 168907,
           "ItemID": 1046391,
           "PlenumSessionID": 2237708,
           "ItemTypeID": 2,
@@ -45483,10 +45753,10 @@
           "LastUpdatedDate": "2026-12-27T09:53:06.12+02:00"
         }
       },
-      "168940": {
-        "hash": "2752b3761da525f9cb0858de48f6bea2658c21ec07ce90ce1e9f31230d17f6f7",
+      "168938": {
+        "hash": "2ca105e7f32a1d4d7834edbcb67cdcd6138e3f32441c3e260c319561dcb7d000",
         "record": {
-          "Id": 168940,
+          "Id": 168938,
           "ItemID": 1046391,
           "PlenumSessionID": 2237710,
           "ItemTypeID": 2,
@@ -45498,10 +45768,10 @@
           "LastUpdatedDate": "2026-12-27T09:53:06.12+02:00"
         }
       },
-      "168945": {
-        "hash": "d22128d293f3051d1e1710c18ccc2578bab2977c9fa7ee698aac8b8b2a57dd3c",
+      "168943": {
+        "hash": "7e27506df87d716042dfef014ec0a919f2648bc4feaaf9ba76291223b93b57ba",
         "record": {
-          "Id": 168945,
+          "Id": 168943,
           "ItemID": 1046391,
           "PlenumSessionID": 2237710,
           "ItemTypeID": 2,
@@ -45513,10 +45783,10 @@
           "LastUpdatedDate": "2026-12-27T09:53:06.12+02:00"
         }
       },
-      "105254": {
-        "hash": "2d9aa24384470501e92b9b73d48408d305244018271d73801c3206853893f319",
+      "105250": {
+        "hash": "8a136b97b4064d04ee8e9a2092dfb2b222cba4ad7f7437b856bbaa919e6c852c",
         "record": {
-          "Id": 105254,
+          "Id": 105250,
           "ItemID": 2235351,
           "PlenumSessionID": 2235334,
           "ItemTypeID": 2,
@@ -45528,10 +45798,10 @@
           "LastUpdatedDate": "2026-12-24T17:10:48.047+02:00"
         }
       },
-      "106258": {
-        "hash": "e389534cfc8681ee597664c25fc847ea625f0791397dfeef68dcc5a6c331c4bb",
+      "106254": {
+        "hash": "d48c409574715543170e57dc78c9ab09e3e034105402e0b1c75276e9b9a853e8",
         "record": {
-          "Id": 106258,
+          "Id": 106254,
           "ItemID": 2235351,
           "PlenumSessionID": 2238582,
           "ItemTypeID": 2,
@@ -45543,10 +45813,10 @@
           "LastUpdatedDate": "2026-12-24T17:10:48.047+02:00"
         }
       },
-      "168827": {
-        "hash": "59cfcfe8554d7b3c9f4793dc88568cccf5c51e485221cf40d3a4ea56993b91c4",
+      "168825": {
+        "hash": "bb998fa0fdeec51e053e4ca49e0a33817ab0ee65b9ce952ea3efdd3b6b784bb1",
         "record": {
-          "Id": 168827,
+          "Id": 168825,
           "ItemID": 2235351,
           "PlenumSessionID": 2237213,
           "ItemTypeID": 2,
@@ -45558,10 +45828,10 @@
           "LastUpdatedDate": "2026-12-24T17:10:48.047+02:00"
         }
       },
-      "169071": {
-        "hash": "af715bd64cdecb0aff80aa1470530616abc22bea4d36e20df2352f29e2fa2cf9",
+      "169069": {
+        "hash": "c0c8c7816de695066e9f33753d0098ad74c89e74b70394069b3e239220e1e432",
         "record": {
-          "Id": 169071,
+          "Id": 169069,
           "ItemID": 2235351,
           "PlenumSessionID": 2238583,
           "ItemTypeID": 2,
@@ -45573,10 +45843,10 @@
           "LastUpdatedDate": "2026-12-24T17:10:48.047+02:00"
         }
       },
-      "169083": {
-        "hash": "88a81a11acc822be1cdf70d1e66c470e4ba4fa3cac52ef9b7b6fea7e0da4df09",
+      "169081": {
+        "hash": "7e884c3b5eb41d243be7a7eead65b553ba97c6d6deff45beb180b1371e52b564",
         "record": {
-          "Id": 169083,
+          "Id": 169081,
           "ItemID": 2235351,
           "PlenumSessionID": 2238583,
           "ItemTypeID": 2,
@@ -45588,10 +45858,10 @@
           "LastUpdatedDate": "2026-12-24T17:10:48.047+02:00"
         }
       },
-      "105736": {
-        "hash": "559bef38ca452b63e9078ddca6b517e038e398fd49757872faa4283f72d926d6",
+      "105732": {
+        "hash": "ded5ee23ae4a52b1b4121557b81653c17319b5567bcf76bbeb6b3a1ad121a207",
         "record": {
-          "Id": 105736,
+          "Id": 105732,
           "ItemID": 1046277,
           "PlenumSessionID": 2237522,
           "ItemTypeID": 2,
@@ -45603,10 +45873,10 @@
           "LastUpdatedDate": "2026-12-24T11:29:52.907+02:00"
         }
       },
-      "105936": {
-        "hash": "8721622f746cda76179772c4f204633d2ee50e17d5ffcd30293df9c16d3da0b6",
+      "105932": {
+        "hash": "e0bda604303951c2822ac289ee9ee8cef236910ca650fa12077daa5fcd3c94ab",
         "record": {
-          "Id": 105936,
+          "Id": 105932,
           "ItemID": 1046277,
           "PlenumSessionID": 2237710,
           "ItemTypeID": 2,
@@ -45618,10 +45888,10 @@
           "LastUpdatedDate": "2026-12-24T11:29:52.907+02:00"
         }
       },
-      "168910": {
-        "hash": "fdcbe647032f169cb69553459790c6012307d1c3a215d88b4cf14b52ec66d9e2",
+      "168908": {
+        "hash": "b38ef3fbf531d07df45440466da90d96a1692cebad2743b6be0609f526c5e6f2",
         "record": {
-          "Id": 168910,
+          "Id": 168908,
           "ItemID": 1046277,
           "PlenumSessionID": 2237708,
           "ItemTypeID": 2,
@@ -45633,10 +45903,10 @@
           "LastUpdatedDate": "2026-12-24T11:29:52.907+02:00"
         }
       },
-      "168941": {
-        "hash": "bfa77bebcf43ec5ad1b19c978bd28110193ebea3471b44a502a86860f0aa1800",
+      "168939": {
+        "hash": "653b592dc9c0852f146b09fd8e1f3602cf14f36165ccfd035d38c549ff237afc",
         "record": {
-          "Id": 168941,
+          "Id": 168939,
           "ItemID": 1046277,
           "PlenumSessionID": 2237710,
           "ItemTypeID": 2,
@@ -45648,10 +45918,10 @@
           "LastUpdatedDate": "2026-12-24T11:29:52.907+02:00"
         }
       },
-      "168944": {
-        "hash": "98f3a293ece8ea6dfcd1742aa703acea23f7f3431bd82d497ea238cd71f001ff",
+      "168942": {
+        "hash": "ccf8970b640a121c929ab8702547943fa5e83ca79fafda33c9f4aaabc4f0f855",
         "record": {
-          "Id": 168944,
+          "Id": 168942,
           "ItemID": 1046277,
           "PlenumSessionID": 2237710,
           "ItemTypeID": 2,
@@ -45663,10 +45933,10 @@
           "LastUpdatedDate": "2026-12-24T11:29:52.907+02:00"
         }
       },
-      "102328": {
-        "hash": "1aa0149312a128ddb81d5edbc547f81f5b2e3e4bb5aa2d7660658e49bf4f3e27",
+      "102324": {
+        "hash": "99152b9391d30e5030a707b5f957d1a4e6d65b0792858ae21fdce6da7b2cb445",
         "record": {
-          "Id": 102328,
+          "Id": 102324,
           "ItemID": 150576,
           "PlenumSessionID": 159855,
           "ItemTypeID": 2,
@@ -45676,276 +45946,6 @@
           "StatusID": 141,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-24T10:18:22.193+02:00"
-        }
-      },
-      "88485": {
-        "hash": "fc98d34799cf32ddaa09d7d4ee18f55348b34b93eda791a130c52106da8e7456",
-        "record": {
-          "Id": 88485,
-          "ItemID": 164968,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק מבקר המדינה (תיקון מס' 33), התשנ\"ט-1999",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "88490": {
-        "hash": "f2575fe59616eadfb6766a4d7c32a4361d5a13d810608c23564f500d8d8827d7",
-        "record": {
-          "Id": 88490,
-          "ItemID": 164970,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 2,
-          "Name": "הצעת חוק הבטחת הכנסה (תיקון - פיצוי קורבנות השואה), התשנ\"ט-1999",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "88579": {
-        "hash": "833a674774852bf22bc7ba710368fc655de49b65fa30c96228e98e22744e3076",
-        "record": {
-          "Id": 88579,
-          "ItemID": 165053,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 3,
-          "Name": "חוק הביטוח הלאומי (תיקון מס' 31), התשנ\"ט-1999",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "88580": {
-        "hash": "4b2ab53e4d586e2e379a8ca941556316c2796209140d291fe73417e9ab757700",
-        "record": {
-          "Id": 88580,
-          "ItemID": 165053,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "חוק הביטוח הלאומי (תיקון מס' 31), התשנ\"ט-1999",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "88673": {
-        "hash": "6c933b582ba94ac8fb488d315f9a0a1cde0d8418aedfe4d5076744f2b3342550",
-        "record": {
-          "Id": 88673,
-          "ItemID": 165061,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 5,
-          "Name": "חוק הבחירות לכנסת ולראש הממשלה (תיקון מס' 36), התשנ\"ט-1999",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "88700": {
-        "hash": "73653a62995c45405b6516cc7d99c6934ca4e343cf6a22f5b5ec1e949608e92c",
-        "record": {
-          "Id": 88700,
-          "ItemID": 165064,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "חוק השמות (תיקון מס' 4), התשנ\"ט-1999",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "99428": {
-        "hash": "80298c9c5d3e5635c8e1e01ccd0f70c0a3a57284f0de5cd464fb2f5ec600dcf4",
-        "record": {
-          "Id": 99428,
-          "ItemID": 378303,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 7,
-          "Name": "הטבח בקוסובו.",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "99433": {
-        "hash": "55a71ba5d898b7e055c9a1a2ed7af91415e57633d655ca124cf794a46513cc4f",
-        "record": {
-          "Id": 99433,
-          "ItemID": 378307,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 10,
-          "Name": "התפטרותו של פרופ' חיים הררי מתפקידו כיושב-ראש הוועדה לחינוך מדעי.",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "99434": {
-        "hash": "056bb30a67b84e42155c4a761c132b090a59d8960c78a4c539dac023daee97fd",
-        "record": {
-          "Id": 99434,
-          "ItemID": 378308,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 11,
-          "Name": "קברים יהודיים קדמונים ורשות העתיקות.",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "170118": {
-        "hash": "ba77cef511e10fc1606e068926d0a7b3bb11dcec51e065796cd33b09e7a66139",
-        "record": {
-          "Id": 170118,
-          "ItemID": 164881,
-          "PlenumSessionID": 437591,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 47,
-          "Name": "הצעת חוק הלוואות לדיור (תיקון - השתתפות בשכר דירה), התשנ\"ט-1998",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:16:50.883+02:00"
-        }
-      },
-      "39183": {
-        "hash": "387fbb53b59663386c3bed02c013a98af8b21e6f942ad59166dba076fc64bbd6",
-        "record": {
-          "Id": 39183,
-          "ItemID": 151787,
-          "PlenumSessionID": 436884,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק לקביעת משכורות בכוחות הבטחון, התשמ\"ז-1986",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-24T10:14:04.35+02:00"
-        }
-      },
-      "71666": {
-        "hash": "a1823e44056fe476cec1bafe5b4e627738c940490e96ef8ff95fcf3c88662ef8",
-        "record": {
-          "Id": 71666,
-          "ItemID": 150562,
-          "PlenumSessionID": 436798,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק מס הכנסה (עידוד להשכרת דירות) (הוראת שעה ותיקוני חוק) (תיקון מס' 3), התשמ\"ה-1985",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
-        }
-      },
-      "71668": {
-        "hash": "a3724f4cd9449a0afe98f98683f6a91d5db086ed6d7cd4a330ec5b45d56efedc",
-        "record": {
-          "Id": 71668,
-          "ItemID": 150562,
-          "PlenumSessionID": 436798,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 2,
-          "Name": "חוק מס הכנסה (עידוד להשכרת דירות) (הוראת שעה ותיקוני חוק) (תיקון מס' 3), התשמ\"ה-1985",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
-        }
-      },
-      "71770": {
-        "hash": "2fdb1037e3dd4a1e022d1bb9411b6c6f17abea04917353b54aa56d89742a4759",
-        "record": {
-          "Id": 71770,
-          "ItemID": 150604,
-          "PlenumSessionID": 436798,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 3,
-          "Name": "הצעת חוק מילווה קצר מועד (תיקון מס' 2), התשמ\"ה-1985",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
-        }
-      },
-      "71786": {
-        "hash": "dd008ab598a363f8a72354cfa4eb447f5125835a1970cf7a46a8f826630e85c8",
-        "record": {
-          "Id": 71786,
-          "ItemID": 150624,
-          "PlenumSessionID": 436798,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 5,
-          "Name": "חוק מילווה המדינה (תיקון מס' 4), התשמ\"ה-1985",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
-        }
-      },
-      "71789": {
-        "hash": "2328b4ac829aaa944e80d7aa240771ceb5775d7cec86c4b68973bf2f051fcc6a",
-        "record": {
-          "Id": 71789,
-          "ItemID": 150624,
-          "PlenumSessionID": 436798,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "חוק מילווה המדינה (תיקון מס' 4), התשמ\"ה-1985",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
-        }
-      },
-      "71845": {
-        "hash": "95a18ffa55280fea7fb0d17b39ed1bf060b05eac2a505c9405b7b57d42be96ed",
-        "record": {
-          "Id": 71845,
-          "ItemID": 150630,
-          "PlenumSessionID": 436798,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "חוק כינוס הכנסת (הוראת שעה), התשמ\"ה-1985",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
-        }
-      },
-      "71893": {
-        "hash": "bd82e81dd746d3db5a7b62fc57ef7498f5cefe3269c411b358959d0eddb29f5e",
-        "record": {
-          "Id": 71893,
-          "ItemID": 150635,
-          "PlenumSessionID": 436798,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 8,
-          "Name": "חוק מילווה קצר מועד (תיקון מס' 3), התשמ\"ה-1985",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-24T10:08:29.92+02:00"
         }
       }
     },
