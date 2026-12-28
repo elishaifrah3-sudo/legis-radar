@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:45:08.111776+00:00",
+  "generated_at": "2026-12-28T01:52:16.630558+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -150,67 +150,67 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 86424,
-          "ItemID": 2199957,
-          "PlenumSessionID": 2200451,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק-יסוד: הממשלה (תיקון - חובת מינוי ממלא מקום ראש הממשלה)",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-27T15:01:51.793+02:00"
-        },
-        {
-          "Id": 70238,
-          "ItemID": 150116,
-          "PlenumSessionID": 436749,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק היטל על שירותים מיובאים (הוראת שעה), התשמ\"ה-1984",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-27T13:39:07.827+02:00"
-        },
-        {
-          "Id": 70247,
-          "ItemID": 150119,
-          "PlenumSessionID": 436749,
+          "Id": 71559,
+          "ItemID": 150511,
+          "PlenumSessionID": 436792,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 2,
-          "Name": "חוק שירות ביטחון (תיקון מס' 17), התשמ\"ה-1984",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-27T13:39:07.827+02:00"
-        },
-        {
-          "Id": 77130,
-          "ItemID": 153111,
-          "PlenumSessionID": 437149,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 3,
-          "Name": "חוק לתיקון פקודת התעבורה (תיקון מס' 24), התשנ\"א-1990",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-27T11:40:15.117+02:00"
-        },
-        {
-          "Id": 77133,
-          "ItemID": 153111,
-          "PlenumSessionID": 437149,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "חוק לתיקון פקודת התעבורה (תיקון מס' 24), התשנ\"א-1990",
+          "Name": "חוק מיסוי נקודות קיצבה (הוראת שעה) (תיקון מס' 2), התשמ\"ה-1985",
           "StatusID": 117,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-27T11:40:15.117+02:00"
+          "LastUpdatedDate": "2026-12-27T13:40:05.443+02:00"
         },
         {
-          "Id": 78721,
+          "Id": 88723,
+          "ItemID": 165066,
+          "PlenumSessionID": 161175,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 16,
+          "Name": "חוק הביטוח הלאומי (תיקון מס' 33), התשנ\"ט-1999",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T11:26:59.693+02:00"
+        },
+        {
+          "Id": 88728,
+          "ItemID": 165066,
+          "PlenumSessionID": 437576,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 11,
+          "Name": "חוק הביטוח הלאומי (תיקון מס' 33), התשנ\"ט-1999",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T11:26:59.693+02:00"
+        },
+        {
+          "Id": 74227,
+          "ItemID": 151565,
+          "PlenumSessionID": 160060,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק לתיקון פקודת הראיות (חיסיון עיתונאי), התשמ\"ז-1987",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-27T11:25:40.323+02:00"
+        },
+        {
+          "Id": 74553,
+          "ItemID": 2156595,
+          "PlenumSessionID": 2158103,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק העונשין (תיקון מס' 140 – הוראת שעה), התשפ\"ב-2021",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-27T11:21:11.88+02:00"
+        },
+        {
+          "Id": 78722,
           "ItemID": 2156595,
           "PlenumSessionID": 2164434,
           "ItemTypeID": 2,
@@ -222,7 +222,7 @@
           "LastUpdatedDate": "2026-12-27T11:21:11.88+02:00"
         },
         {
-          "Id": 79417,
+          "Id": 79416,
           "ItemID": 154578,
           "PlenumSessionID": 160746,
           "ItemTypeID": 2,
@@ -232,22 +232,10 @@
           "StatusID": 117,
           "IsDiscussion": 1,
           "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
-        },
-        {
-          "Id": 94411,
-          "ItemID": 174481,
-          "PlenumSessionID": 160746,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 16,
-          "Name": "חוק המחשבים, התשנ\"ה-1995",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-27T10:16:06.21+02:00"
         }
       ],
       "modified_records": [],
-      "added_count": 8,
+      "added_count": 7,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
