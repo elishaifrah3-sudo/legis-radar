@@ -1,0 +1,3628 @@
+{
+  "schema_version": "1.0",
+  "knesset": 26,
+  "verified_at": "2026-12-29T09:13:41.276Z",
+  "source": {
+    "positions": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+    "committees": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Committee?%24filter=KnessetNum+eq+26&%24format=json",
+    "person": "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_Person?$select=Id,FirstName,LastName",
+    "government": "https://www.gov.il/he/pages/gov38"
+  },
+  "scope": "Current parliamentary roster and active roles; direct official ministry notices and published directories for directors. Missing evidence is not a vacancy. Historical cards not reassigned.",
+  "roster": [
+    {
+      "person_id": 965,
+      "site_id": "k26-1-01",
+      "name": "בנימין נתניהו",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34151
+    },
+    {
+      "person_id": 30083,
+      "site_id": "k26-1-02",
+      "name": "אלי כהן",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34146
+    },
+    {
+      "person_id": 30300,
+      "site_id": "k26-1-03",
+      "name": "אמיר אוחנה",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34139
+    },
+    {
+      "person_id": 12951,
+      "site_id": "k26-1-04",
+      "name": "יריב לוין",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34150
+    },
+    {
+      "person_id": 12959,
+      "site_id": "k26-1-05",
+      "name": "מירי מרים רגב",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34156
+    },
+    {
+      "person_id": 468,
+      "site_id": "k26-1-06",
+      "name": "ישראל כץ",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34149
+    },
+    {
+      "person_id": 1027,
+      "site_id": "k26-1-07",
+      "name": "גדעון סער",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34206
+    },
+    {
+      "person_id": 30701,
+      "site_id": "k26-1-08",
+      "name": "אופיר כץ",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34147
+    },
+    {
+      "person_id": 30935,
+      "site_id": "k26-1-09",
+      "name": "טליק גואילי",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34197
+    },
+    {
+      "person_id": 30057,
+      "site_id": "k26-1-10",
+      "name": "יואב קיש",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34154
+    },
+    {
+      "person_id": 30936,
+      "site_id": "k26-1-11",
+      "name": "יעקב ברדוגו",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34248
+    },
+    {
+      "person_id": 30058,
+      "site_id": "k26-1-12",
+      "name": "מכלוף מיקי זוהר",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34145
+    },
+    {
+      "person_id": 30833,
+      "site_id": "k26-1-13",
+      "name": "אלמוג כהן",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34204
+    },
+    {
+      "person_id": 30786,
+      "site_id": "k26-1-14",
+      "name": "עמיחי שיקלי",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34157
+    },
+    {
+      "person_id": 30938,
+      "site_id": "k26-1-15",
+      "name": "אלישע מדן",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34198
+    },
+    {
+      "person_id": 30939,
+      "site_id": "k26-1-16",
+      "name": "דוד פטר",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34199
+    },
+    {
+      "person_id": 30853,
+      "site_id": "k26-1-17",
+      "name": "משה סעדה",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34152
+    },
+    {
+      "person_id": 556,
+      "site_id": "k26-1-18",
+      "name": "חיים כץ",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34148
+    },
+    {
+      "person_id": 23564,
+      "site_id": "k26-1-19",
+      "name": "דוד אמסלם",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34140
+    },
+    {
+      "person_id": 30702,
+      "site_id": "k26-1-20",
+      "name": "חוה אתי עטייה",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34153
+    },
+    {
+      "person_id": 30835,
+      "site_id": "k26-1-21",
+      "name": "בועז ביסמוט",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34142
+    },
+    {
+      "person_id": 23558,
+      "site_id": "k26-1-22",
+      "name": "דוד ביטן",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34141
+    },
+    {
+      "person_id": 30704,
+      "site_id": "k26-1-23",
+      "name": "שלמה קרעי",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34155
+    },
+    {
+      "person_id": 30700,
+      "site_id": "k26-1-24",
+      "name": "ניר ברקת",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34143
+    },
+    {
+      "person_id": 1025,
+      "site_id": "k26-1-25",
+      "name": "גילה גמליאל",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34144
+    },
+    {
+      "person_id": 860,
+      "site_id": "k26-1-26",
+      "name": "אלי גולדשמידט",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34205
+    },
+    {
+      "person_id": 30941,
+      "site_id": "k26-1-27",
+      "name": "ארז תדמור",
+      "faction": "הליכוד",
+      "official_faction": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה",
+      "membership_id": 34200
+    },
+    {
+      "person_id": 30836,
+      "site_id": "k26-2-01",
+      "name": "גדי איזנקוט",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34218
+    },
+    {
+      "person_id": 30957,
+      "site_id": "k26-2-02",
+      "name": "יורם כהן",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34228
+    },
+    {
+      "person_id": 30685,
+      "site_id": "k26-2-03",
+      "name": "אורית פרקש הכהן",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34233
+    },
+    {
+      "person_id": 30662,
+      "site_id": "k26-2-05",
+      "name": "מתן כהנא",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34229
+    },
+    {
+      "person_id": 30959,
+      "site_id": "k26-2-07",
+      "name": "שאול מרידור",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34230
+    },
+    {
+      "person_id": 30960,
+      "site_id": "k26-2-08",
+      "name": "תאיר איפרגן",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34219
+    },
+    {
+      "person_id": 30961,
+      "site_id": "k26-2-09",
+      "name": "אושרת גני גונן",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34222
+    },
+    {
+      "person_id": 30962,
+      "site_id": "k26-2-10",
+      "name": "שירה שפירא",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34236
+    },
+    {
+      "person_id": 30963,
+      "site_id": "k26-2-11",
+      "name": "ענבר הרוש גיטי",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34223
+    },
+    {
+      "person_id": 23591,
+      "site_id": "k26-2-12",
+      "name": "אלעזר שטרן",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34235
+    },
+    {
+      "person_id": 30964,
+      "site_id": "k26-2-13",
+      "name": "כמיל אבו רוקן",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34246
+    },
+    {
+      "person_id": 30965,
+      "site_id": "k26-2-14",
+      "name": "דבורה בכר",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34221
+    },
+    {
+      "person_id": 30966,
+      "site_id": "k26-2-15",
+      "name": "אלקס ריף",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34234
+    },
+    {
+      "person_id": 30967,
+      "site_id": "k26-2-16",
+      "name": "ענבר יחזקאלי",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34227
+    },
+    {
+      "person_id": 30084,
+      "site_id": "k26-2-17",
+      "name": "רועי פולקמן",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34231
+    },
+    {
+      "person_id": 30968,
+      "site_id": "k26-2-18",
+      "name": "ישראל זרי",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34224
+    },
+    {
+      "person_id": 30969,
+      "site_id": "k26-2-19",
+      "name": "טל אוחנה",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34247
+    },
+    {
+      "person_id": 30970,
+      "site_id": "k26-2-20",
+      "name": "אליסף פרץ",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34232
+    },
+    {
+      "person_id": 30971,
+      "site_id": "k26-2-21",
+      "name": "יפה טבג'ה",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34225
+    },
+    {
+      "person_id": 31000,
+      "site_id": "k26-official-31000",
+      "name": "ניר חג'בי",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34539
+    },
+    {
+      "person_id": 31004,
+      "site_id": "k26-official-31004",
+      "name": "רון ברקאי",
+      "faction": "ישר!",
+      "official_faction": "ישר!",
+      "membership_id": 34594
+    },
+    {
+      "person_id": 23511,
+      "site_id": "k26-3-01",
+      "name": "נפתלי בנט",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34179
+    },
+    {
+      "person_id": 30102,
+      "site_id": "k26-3-04",
+      "name": "מירב בן ארי",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34182
+    },
+    {
+      "person_id": 30927,
+      "site_id": "k26-3-07",
+      "name": "מיכל נגרי",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34185
+    },
+    {
+      "person_id": 30693,
+      "site_id": "k26-3-08",
+      "name": "איתן גינזבורג",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34186
+    },
+    {
+      "person_id": 30686,
+      "site_id": "k26-3-09",
+      "name": "מירב כהן",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34187
+    },
+    {
+      "person_id": 30928,
+      "site_id": "k26-3-10",
+      "name": "יונתן שלו",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34188
+    },
+    {
+      "person_id": 30990,
+      "site_id": "k26-3-11",
+      "name": "ברוריה נעים ארמן",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34249
+    },
+    {
+      "person_id": 30691,
+      "site_id": "k26-3-12",
+      "name": "רם בן ברק",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34250
+    },
+    {
+      "person_id": 31005,
+      "site_id": "k26-official-31005",
+      "name": "אמיר סטרוגו",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34590
+    },
+    {
+      "person_id": 30776,
+      "site_id": "k26-official-30776",
+      "name": "ולדימיר בליאק",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34609
+    },
+    {
+      "person_id": 30854,
+      "site_id": "k26-official-30854",
+      "name": "נאור שירי",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34592
+    },
+    {
+      "person_id": 31006,
+      "site_id": "k26-official-31006",
+      "name": "ניסן זאבי",
+      "faction": "ביחד",
+      "official_faction": "ביחד בראשות נפתלי בנט",
+      "membership_id": 34600
+    },
+    {
+      "person_id": 30069,
+      "site_id": "k26-4-01",
+      "name": "יוסף ג'בארין",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34207
+    },
+    {
+      "person_id": 560,
+      "site_id": "k26-4-02",
+      "name": "אחמד טיבי",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34209
+    },
+    {
+      "person_id": 30949,
+      "site_id": "k26-4-03",
+      "name": "פאתן גטאס",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34208
+    },
+    {
+      "person_id": 30950,
+      "site_id": "k26-4-04",
+      "name": "בכר עואודה",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34212
+    },
+    {
+      "person_id": 30719,
+      "site_id": "k26-4-05",
+      "name": "עופר כסיף",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34210
+    },
+    {
+      "person_id": 30558,
+      "site_id": "k26-4-06",
+      "name": "יוסף עטאונה",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34213
+    },
+    {
+      "person_id": 30951,
+      "site_id": "k26-4-07",
+      "name": "מהא כרכבי סבאח",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34211
+    },
+    {
+      "person_id": 30991,
+      "site_id": "k26-4-08",
+      "name": "אחמד דראושה",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34251
+    },
+    {
+      "person_id": 30992,
+      "site_id": "k26-4-09",
+      "name": "נהאיה ושאחי",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34252
+    },
+    {
+      "person_id": 30993,
+      "site_id": "k26-4-10",
+      "name": "חסן אלנסאסרה",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34253
+    },
+    {
+      "person_id": 30994,
+      "site_id": "k26-4-11",
+      "name": "האיתם זחאלקה",
+      "faction": "הרשימה המשותפת",
+      "official_faction": "הרשימה המשותפת",
+      "membership_id": 34254
+    },
+    {
+      "person_id": 30743,
+      "site_id": "k26-5-01",
+      "name": "יאיר גולן",
+      "faction": "הדמוקרטים",
+      "official_faction": "הדמוקרטים",
+      "membership_id": 34189
+    },
+    {
+      "person_id": 30929,
+      "site_id": "k26-5-05",
+      "name": "יאיא (יאיר) פינק",
+      "faction": "הדמוקרטים",
+      "official_faction": "הדמוקרטים",
+      "membership_id": 34193
+    },
+    {
+      "person_id": 30818,
+      "site_id": "k26-5-06",
+      "name": "גבי לסקי",
+      "faction": "הדמוקרטים",
+      "official_faction": "הדמוקרטים",
+      "membership_id": 34194
+    },
+    {
+      "person_id": 30930,
+      "site_id": "k26-5-07",
+      "name": "עמרי רונן",
+      "faction": "הדמוקרטים",
+      "official_faction": "הדמוקרטים",
+      "membership_id": 34195
+    },
+    {
+      "person_id": 23653,
+      "site_id": "k26-5-08",
+      "name": "מיכל רוזין",
+      "faction": "הדמוקרטים",
+      "official_faction": "הדמוקרטים",
+      "membership_id": 34196
+    },
+    {
+      "person_id": 31001,
+      "site_id": "k26-official-31001",
+      "name": "משה רדמן",
+      "faction": "הדמוקרטים",
+      "official_faction": "הדמוקרטים",
+      "membership_id": 34571
+    },
+    {
+      "person_id": 31003,
+      "site_id": "k26-official-31003",
+      "name": "נמרוד שפר",
+      "faction": "הדמוקרטים",
+      "official_faction": "הדמוקרטים",
+      "membership_id": 34577
+    },
+    {
+      "person_id": 31002,
+      "site_id": "k26-official-31002",
+      "name": "סומייה בשיר",
+      "faction": "הדמוקרטים",
+      "official_faction": "הדמוקרטים",
+      "membership_id": 34573
+    },
+    {
+      "person_id": 30713,
+      "site_id": "k26-6-01",
+      "name": "מנסור עבאס",
+      "faction": "רע״ם",
+      "official_faction": "הרשימה הערבית המאוחדת - רע\"ם",
+      "membership_id": 34178
+    },
+    {
+      "person_id": 30695,
+      "site_id": "k26-6-02",
+      "name": "יואב סגלוביץ'",
+      "faction": "רע״ם",
+      "official_faction": "הרשימה הערבית המאוחדת - רע\"ם",
+      "membership_id": 34245
+    },
+    {
+      "person_id": 30752,
+      "site_id": "k26-6-03",
+      "name": "ווליד טאהא",
+      "faction": "רע״ם",
+      "official_faction": "הרשימה הערבית המאוחדת - רע\"ם",
+      "membership_id": 34177
+    },
+    {
+      "person_id": 30840,
+      "site_id": "k26-6-04",
+      "name": "ואליד אלהואשלה",
+      "faction": "רע״ם",
+      "official_faction": "הרשימה הערבית המאוחדת - רע\"ם",
+      "membership_id": 34175
+    },
+    {
+      "person_id": 30758,
+      "site_id": "k26-6-05",
+      "name": "אימאן ח'טיב יאסין",
+      "faction": "רע״ם",
+      "official_faction": "הרשימה הערבית המאוחדת - רע\"ם",
+      "membership_id": 34176
+    },
+    {
+      "person_id": 30843,
+      "site_id": "k26-6-06",
+      "name": "יאסר חוג'יראת",
+      "faction": "רע״ם",
+      "official_faction": "הרשימה הערבית המאוחדת - רע\"ם",
+      "membership_id": 34255
+    },
+    {
+      "person_id": 30995,
+      "site_id": "k26-6-07",
+      "name": "איברהים אל טורי",
+      "faction": "רע״ם",
+      "official_faction": "הרשימה הערבית המאוחדת - רע\"ם",
+      "membership_id": 34256
+    },
+    {
+      "person_id": 30996,
+      "site_id": "k26-6-08",
+      "name": "עבד אלכרים מסרי",
+      "faction": "רע״ם",
+      "official_faction": "הרשימה הערבית המאוחדת - רע\"ם",
+      "membership_id": 34257
+    },
+    {
+      "person_id": 427,
+      "site_id": "k26-7-01",
+      "name": "אביגדור ליברמן",
+      "faction": "ישראל ביתנו",
+      "official_faction": "ישראל ביתנו בראשות אביגדור ליברמן",
+      "membership_id": 34170
+    },
+    {
+      "person_id": 30997,
+      "site_id": "k26-7-02",
+      "name": "רפאל בן שטרית",
+      "faction": "ישראל ביתנו",
+      "official_faction": "ישראל ביתנו בראשות אביגדור ליברמן",
+      "membership_id": 34258
+    },
+    {
+      "person_id": 30974,
+      "site_id": "k26-7-03",
+      "name": "טליה לנקרי",
+      "faction": "ישראל ביתנו",
+      "official_faction": "ישראל ביתנו בראשות אביגדור ליברמן",
+      "membership_id": 34237
+    },
+    {
+      "person_id": 23560,
+      "site_id": "k26-7-05",
+      "name": "יוליה מלינובסקי",
+      "faction": "ישראל ביתנו",
+      "official_faction": "ישראל ביתנו בראשות אביגדור ליברמן",
+      "membership_id": 34171
+    },
+    {
+      "person_id": 30975,
+      "site_id": "k26-7-06",
+      "name": "שרון שרעבי",
+      "faction": "ישראל ביתנו",
+      "official_faction": "ישראל ביתנו בראשות אביגדור ליברמן",
+      "membership_id": 34238
+    },
+    {
+      "person_id": 12938,
+      "site_id": "k26-7-07",
+      "name": "חמד עמאר",
+      "faction": "ישראל ביתנו",
+      "official_faction": "ישראל ביתנו בראשות אביגדור ליברמן",
+      "membership_id": 34172
+    },
+    {
+      "person_id": 30722,
+      "site_id": "k26-official-30722",
+      "name": "יבגני סובה",
+      "faction": "ישראל ביתנו",
+      "official_faction": "ישראל ביתנו בראשות אביגדור ליברמן",
+      "membership_id": 34570
+    },
+    {
+      "person_id": 30811,
+      "site_id": "k26-8-01",
+      "name": "איתמר בן גביר",
+      "faction": "עוצמה יהודית",
+      "official_faction": "עוצמה יהודית בראשות איתמר בן גביר",
+      "membership_id": 34240
+    },
+    {
+      "person_id": 30860,
+      "site_id": "k26-8-02",
+      "name": "טלי גוטליב",
+      "faction": "עוצמה יהודית",
+      "official_faction": "עוצמה יהודית בראשות איתמר בן גביר",
+      "membership_id": 34241
+    },
+    {
+      "person_id": 30847,
+      "site_id": "k26-8-03",
+      "name": "יצחק שמעון וסרלאוף",
+      "faction": "עוצמה יהודית",
+      "official_faction": "עוצמה יהודית בראשות איתמר בן גביר",
+      "membership_id": 34243
+    },
+    {
+      "person_id": 30857,
+      "site_id": "k26-8-04",
+      "name": "עמיחי אליהו",
+      "faction": "עוצמה יהודית",
+      "official_faction": "עוצמה יהודית בראשות איתמר בן גביר",
+      "membership_id": 34239
+    },
+    {
+      "person_id": 30849,
+      "site_id": "k26-8-05",
+      "name": "לימור סון הר מלך",
+      "faction": "עוצמה יהודית",
+      "official_faction": "עוצמה יהודית בראשות איתמר בן גביר",
+      "membership_id": 34244
+    },
+    {
+      "person_id": 30867,
+      "site_id": "k26-8-06",
+      "name": "יצחק קרויזר",
+      "faction": "עוצמה יהודית",
+      "official_faction": "עוצמה יהודית בראשות איתמר בן גביר",
+      "membership_id": 34174
+    },
+    {
+      "person_id": 30981,
+      "site_id": "k26-8-07",
+      "name": "חנמאל דורפמן",
+      "faction": "עוצמה יהודית",
+      "official_faction": "עוצמה יהודית בראשות איתמר בן גביר",
+      "membership_id": 34242
+    },
+    {
+      "person_id": 23641,
+      "site_id": "k26-9-01",
+      "name": "יעקב אשר",
+      "faction": "יהדות התורה",
+      "official_faction": "יהדות התורה",
+      "membership_id": 34166
+    },
+    {
+      "person_id": 30672,
+      "site_id": "k26-9-03",
+      "name": "יצחק פינדרוס",
+      "faction": "יהדות התורה",
+      "official_faction": "יהדות התורה",
+      "membership_id": 34168
+    },
+    {
+      "person_id": 563,
+      "site_id": "k26-9-04",
+      "name": "מאיר פרוש",
+      "faction": "יהדות התורה",
+      "official_faction": "יהדות התורה",
+      "membership_id": 34169
+    },
+    {
+      "person_id": 30953,
+      "site_id": "k26-9-05",
+      "name": "משה רוזנטל",
+      "faction": "יהדות התורה",
+      "official_faction": "יהדות התורה",
+      "membership_id": 34216
+    },
+    {
+      "person_id": 30954,
+      "site_id": "k26-9-06",
+      "name": "אליקים שטארק",
+      "faction": "יהדות התורה",
+      "official_faction": "יהדות התורה",
+      "membership_id": 34217
+    },
+    {
+      "person_id": 30955,
+      "site_id": "k26-9-07",
+      "name": "יהודה וויספיש",
+      "faction": "יהדות התורה",
+      "official_faction": "יהדות התורה",
+      "membership_id": 34215
+    },
+    {
+      "person_id": 30671,
+      "site_id": "k26-official-30671",
+      "name": "יעקב טסלר",
+      "faction": "יהדות התורה",
+      "official_faction": "יהדות התורה",
+      "membership_id": 34569
+    },
+    {
+      "person_id": 30601,
+      "site_id": "k26-10-02",
+      "name": "ינון אזולאי",
+      "faction": "ש״ס",
+      "official_faction": "התאחדות הספרדים שומרי תורה תנועתו של מרן הרב עובדיה יוסף זצ\"ל",
+      "membership_id": 34161
+    },
+    {
+      "person_id": 30470,
+      "site_id": "k26-10-03",
+      "name": "מיכאל מלכיאלי",
+      "faction": "ש״ס",
+      "official_faction": "התאחדות הספרדים שומרי תורה תנועתו של מרן הרב עובדיה יוסף זצ\"ל",
+      "membership_id": 34165
+    },
+    {
+      "person_id": 28513,
+      "site_id": "k26-10-04",
+      "name": "יואב בן צור",
+      "faction": "ש״ס",
+      "official_faction": "התאחדות הספרדים שומרי תורה תנועתו של מרן הרב עובדיה יוסף זצ\"ל",
+      "membership_id": 34163
+    },
+    {
+      "person_id": 30804,
+      "site_id": "k26-10-05",
+      "name": "חיים ביטון",
+      "faction": "ש״ס",
+      "official_faction": "התאחדות הספרדים שומרי תורה תנועתו של מרן הרב עובדיה יוסף זצ\"ל",
+      "membership_id": 34162
+    },
+    {
+      "person_id": 30765,
+      "site_id": "k26-official-30765",
+      "name": "אוריאל בוסו",
+      "faction": "ש״ס",
+      "official_faction": "התאחדות הספרדים שומרי תורה תנועתו של מרן הרב עובדיה יוסף זצ\"ל",
+      "membership_id": 34265
+    },
+    {
+      "person_id": 30770,
+      "site_id": "k26-official-30770",
+      "name": "יוסף טייב",
+      "faction": "ש״ס",
+      "official_faction": "התאחדות הספרדים שומרי תורה תנועתו של מרן הרב עובדיה יוסף זצ\"ל",
+      "membership_id": 34267
+    },
+    {
+      "person_id": 30055,
+      "site_id": "k26-11-01",
+      "name": "בצלאל סמוטריץ'",
+      "faction": "הציונות הדתית",
+      "official_faction": "הציונות הדתית",
+      "membership_id": 34159
+    },
+    {
+      "person_id": 23551,
+      "site_id": "k26-11-03",
+      "name": "אורית מלכה סטרוק",
+      "faction": "הציונות הדתית",
+      "official_faction": "הציונות הדתית",
+      "membership_id": 34158
+    },
+    {
+      "person_id": 30812,
+      "site_id": "k26-11-04",
+      "name": "שמחה רוטמן",
+      "faction": "הציונות הדתית",
+      "official_faction": "הציונות הדתית",
+      "membership_id": 34160
+    },
+    {
+      "person_id": 30947,
+      "site_id": "k26-11-05",
+      "name": "צבי מור",
+      "faction": "הציונות הדתית",
+      "official_faction": "הציונות הדתית",
+      "membership_id": 34203
+    },
+    {
+      "person_id": 30948,
+      "site_id": "k26-11-06",
+      "name": "איתמר איתם",
+      "faction": "הציונות הדתית",
+      "official_faction": "הציונות הדתית",
+      "membership_id": 34202
+    },
+    {
+      "person_id": 23556,
+      "site_id": "k26-11-02",
+      "name": "משה זלמן פייגלין",
+      "faction": "זהות",
+      "official_faction": "זהות",
+      "membership_id": 34201
+    }
+  ],
+  "committees": [
+    {
+      "id": 4289,
+      "name": "ועדת החוץ והביטחון",
+      "people": [
+        "רם בן ברק",
+        "איתמר בן גביר",
+        "אלי כהן",
+        "אליקים שטארק",
+        "אמיר אוחנה",
+        "בועז ביסמוט",
+        "בצלאל סמוטריץ'",
+        "גדעון סער",
+        "טליה לנקרי",
+        "יואב סגלוביץ'",
+        "יונתן שלו",
+        "ינון אזולאי",
+        "ישראל כץ",
+        "מיכל רוזין",
+        "ניר חג'בי",
+        "עמרי רונן",
+        "ענבר הרוש גיטי",
+        "אורית מלכה סטרוק",
+        "אלי גולדשמידט",
+        "אליסף פרץ",
+        "גבי לסקי",
+        "דוד אמסלם",
+        "חיים כץ",
+        "טלי גוטליב",
+        "יאיא (יאיר) פינק",
+        "יבגני סובה",
+        "יואב בן צור",
+        "יפה טבג'ה",
+        "מירב כהן",
+        "מכלוף מיקי זוהר",
+        "נאור שירי"
+      ],
+      "roles": {
+        "ישראל כץ": 1,
+        "חיים כץ": 2,
+        "אלי גולדשמידט": 2,
+        "גדעון סער": 1,
+        "אורית מלכה סטרוק": 2,
+        "דוד אמסלם": 2,
+        "מיכל רוזין": 1,
+        "יואב בן צור": 2,
+        "בצלאל סמוטריץ'": 1,
+        "מכלוף מיקי זוהר": 2,
+        "אלי כהן": 1,
+        "אמיר אוחנה": 1,
+        "ינון אזולאי": 1,
+        "מירב כהן": 2,
+        "רם בן ברק": 0,
+        "יואב סגלוביץ'": 1,
+        "יבגני סובה": 2,
+        "איתמר בן גביר": 1,
+        "גבי לסקי": 2,
+        "בועז ביסמוט": 1,
+        "נאור שירי": 2,
+        "טלי גוטליב": 2,
+        "יונתן שלו": 1,
+        "יאיא (יאיר) פינק": 2,
+        "עמרי רונן": 1,
+        "אליקים שטארק": 1,
+        "ענבר הרוש גיטי": 1,
+        "אליסף פרץ": 2,
+        "יפה טבג'ה": 2,
+        "טליה לנקרי": 1,
+        "ניר חג'בי": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204289%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 468,
+          "record_id": 34877,
+          "position_id": 42
+        },
+        {
+          "person_id": 556,
+          "record_id": 34880,
+          "position_id": 67
+        },
+        {
+          "person_id": 860,
+          "record_id": 34883,
+          "position_id": 67
+        },
+        {
+          "person_id": 1027,
+          "record_id": 34878,
+          "position_id": 42
+        },
+        {
+          "person_id": 23551,
+          "record_id": 34712,
+          "position_id": 67
+        },
+        {
+          "person_id": 23564,
+          "record_id": 34882,
+          "position_id": 67
+        },
+        {
+          "person_id": 23653,
+          "record_id": 34697,
+          "position_id": 66
+        },
+        {
+          "person_id": 28513,
+          "record_id": 34447,
+          "position_id": 67
+        },
+        {
+          "person_id": 30055,
+          "record_id": 34710,
+          "position_id": 42
+        },
+        {
+          "person_id": 30058,
+          "record_id": 34881,
+          "position_id": 67
+        },
+        {
+          "person_id": 30083,
+          "record_id": 34875,
+          "position_id": 42
+        },
+        {
+          "person_id": 30300,
+          "record_id": 34876,
+          "position_id": 42
+        },
+        {
+          "person_id": 30601,
+          "record_id": 34321,
+          "position_id": 42
+        },
+        {
+          "person_id": 30686,
+          "record_id": 34696,
+          "position_id": 67
+        },
+        {
+          "person_id": 30691,
+          "record_id": 34313,
+          "position_id": 42
+        },
+        {
+          "person_id": 30691,
+          "record_id": 34601,
+          "position_id": 41
+        },
+        {
+          "person_id": 30695,
+          "record_id": 34326,
+          "position_id": 42
+        },
+        {
+          "person_id": 30722,
+          "record_id": 34602,
+          "position_id": 67
+        },
+        {
+          "person_id": 30811,
+          "record_id": 34701,
+          "position_id": 42
+        },
+        {
+          "person_id": 30818,
+          "record_id": 34698,
+          "position_id": 67
+        },
+        {
+          "person_id": 30835,
+          "record_id": 34879,
+          "position_id": 42
+        },
+        {
+          "person_id": 30854,
+          "record_id": 34858,
+          "position_id": 67
+        },
+        {
+          "person_id": 30860,
+          "record_id": 34325,
+          "position_id": 67
+        },
+        {
+          "person_id": 30928,
+          "record_id": 34695,
+          "position_id": 42
+        },
+        {
+          "person_id": 30929,
+          "record_id": 34700,
+          "position_id": 67
+        },
+        {
+          "person_id": 30930,
+          "record_id": 34699,
+          "position_id": 42
+        },
+        {
+          "person_id": 30954,
+          "record_id": 34320,
+          "position_id": 42
+        },
+        {
+          "person_id": 30963,
+          "record_id": 34606,
+          "position_id": 66
+        },
+        {
+          "person_id": 30970,
+          "record_id": 34534,
+          "position_id": 67
+        },
+        {
+          "person_id": 30971,
+          "record_id": 34859,
+          "position_id": 67
+        },
+        {
+          "person_id": 30974,
+          "record_id": 34605,
+          "position_id": 66
+        },
+        {
+          "person_id": 31000,
+          "record_id": 34603,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4290,
+      "name": "ועדת הכספים",
+      "people": [
+        "יצחק פינדרוס",
+        "אחמד טיבי",
+        "אימאן ח'טיב יאסין",
+        "אלמוג כהן",
+        "אמיר סטרוגו",
+        "ארז תדמור",
+        "בכר עואודה",
+        "ולדימיר בליאק",
+        "חוה אתי עטייה",
+        "ינון אזולאי",
+        "יצחק קרויזר",
+        "ישראל זרי",
+        "משה רדמן",
+        "פאתן גטאס",
+        "צבי מור",
+        "רון ברקאי",
+        "רפאל בן שטרית",
+        "שלמה קרעי",
+        "מיכל רוזין",
+        "נאור שירי",
+        "ניסן זאבי"
+      ],
+      "roles": {
+        "אחמד טיבי": 1,
+        "מיכל רוזין": 2,
+        "ינון אזולאי": 1,
+        "יצחק פינדרוס": 0,
+        "חוה אתי עטייה": 1,
+        "שלמה קרעי": 1,
+        "אימאן ח'טיב יאסין": 1,
+        "ולדימיר בליאק": 1,
+        "אלמוג כהן": 1,
+        "נאור שירי": 2,
+        "יצחק קרויזר": 1,
+        "ארז תדמור": 1,
+        "צבי מור": 1,
+        "פאתן גטאס": 1,
+        "בכר עואודה": 1,
+        "ישראל זרי": 1,
+        "רפאל בן שטרית": 1,
+        "משה רדמן": 1,
+        "רון ברקאי": 1,
+        "אמיר סטרוגו": 1,
+        "ניסן זאבי": 2
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204290%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 560,
+          "record_id": 34339,
+          "position_id": 42
+        },
+        {
+          "person_id": 23653,
+          "record_id": 34677,
+          "position_id": 67
+        },
+        {
+          "person_id": 30601,
+          "record_id": 34796,
+          "position_id": 42
+        },
+        {
+          "person_id": 30672,
+          "record_id": 34598,
+          "position_id": 41
+        },
+        {
+          "person_id": 30702,
+          "record_id": 34330,
+          "position_id": 66
+        },
+        {
+          "person_id": 30704,
+          "record_id": 34670,
+          "position_id": 42
+        },
+        {
+          "person_id": 30758,
+          "record_id": 34341,
+          "position_id": 66
+        },
+        {
+          "person_id": 30776,
+          "record_id": 34613,
+          "position_id": 42
+        },
+        {
+          "person_id": 30833,
+          "record_id": 34669,
+          "position_id": 42
+        },
+        {
+          "person_id": 30854,
+          "record_id": 34675,
+          "position_id": 67
+        },
+        {
+          "person_id": 30867,
+          "record_id": 34797,
+          "position_id": 42
+        },
+        {
+          "person_id": 30941,
+          "record_id": 34671,
+          "position_id": 42
+        },
+        {
+          "person_id": 30947,
+          "record_id": 34335,
+          "position_id": 42
+        },
+        {
+          "person_id": 30949,
+          "record_id": 34798,
+          "position_id": 42
+        },
+        {
+          "person_id": 30950,
+          "record_id": 34374,
+          "position_id": 42
+        },
+        {
+          "person_id": 30968,
+          "record_id": 34672,
+          "position_id": 42
+        },
+        {
+          "person_id": 30997,
+          "record_id": 34582,
+          "position_id": 42
+        },
+        {
+          "person_id": 31001,
+          "record_id": 34674,
+          "position_id": 42
+        },
+        {
+          "person_id": 31004,
+          "record_id": 34612,
+          "position_id": 42
+        },
+        {
+          "person_id": 31005,
+          "record_id": 34673,
+          "position_id": 42
+        },
+        {
+          "person_id": 31006,
+          "record_id": 34676,
+          "position_id": 67
+        }
+      ]
+    },
+    {
+      "id": 4291,
+      "name": "הוועדה המשותפת לתקציב הביטחון",
+      "people": [
+        "אביגדור ליברמן",
+        "אורית פרקש הכהן",
+        "אליקים שטארק",
+        "בועז ביסמוט",
+        "יאיר גולן",
+        "ינון אזולאי",
+        "לימור סון הר מלך",
+        "צבי מור",
+        "רם בן ברק"
+      ],
+      "roles": {
+        "אביגדור ליברמן": 1,
+        "ינון אזולאי": 1,
+        "אורית פרקש הכהן": 1,
+        "רם בן ברק": 1,
+        "יאיר גולן": 1,
+        "בועז ביסמוט": 1,
+        "לימור סון הר מלך": 1,
+        "צבי מור": 1,
+        "אליקים שטארק": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204291%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 427,
+          "record_id": 34377,
+          "position_id": 42
+        },
+        {
+          "person_id": 30601,
+          "record_id": 34388,
+          "position_id": 42
+        },
+        {
+          "person_id": 30685,
+          "record_id": 34386,
+          "position_id": 66
+        },
+        {
+          "person_id": 30691,
+          "record_id": 34380,
+          "position_id": 42
+        },
+        {
+          "person_id": 30743,
+          "record_id": 34381,
+          "position_id": 42
+        },
+        {
+          "person_id": 30835,
+          "record_id": 34385,
+          "position_id": 42
+        },
+        {
+          "person_id": 30849,
+          "record_id": 34382,
+          "position_id": 66
+        },
+        {
+          "person_id": 30947,
+          "record_id": 34389,
+          "position_id": 42
+        },
+        {
+          "person_id": 30954,
+          "record_id": 34383,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4292,
+      "name": "ועדת המשנה למודיעין, שירותים חשאיים ושו\"ן",
+      "people": [
+        "אביגדור ליברמן",
+        "בועז ביסמוט",
+        "יאיר גולן",
+        "ינון אזולאי",
+        "רם בן ברק",
+        "יורם כהן"
+      ],
+      "roles": {
+        "אביגדור ליברמן": 1,
+        "ינון אזולאי": 1,
+        "רם בן ברק": 1,
+        "יאיר גולן": 1,
+        "בועז ביסמוט": 1,
+        "יורם כהן": 2
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204292%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 427,
+          "record_id": 34402,
+          "position_id": 42
+        },
+        {
+          "person_id": 30601,
+          "record_id": 34406,
+          "position_id": 42
+        },
+        {
+          "person_id": 30691,
+          "record_id": 34407,
+          "position_id": 42
+        },
+        {
+          "person_id": 30743,
+          "record_id": 34404,
+          "position_id": 42
+        },
+        {
+          "person_id": 30835,
+          "record_id": 34403,
+          "position_id": 42
+        },
+        {
+          "person_id": 30957,
+          "record_id": 34408,
+          "position_id": 67
+        }
+      ]
+    },
+    {
+      "id": 4296,
+      "name": "ועדת הכלכלה",
+      "people": [
+        "ואליד אלהואשלה",
+        "אוריאל בוסו",
+        "איתמר איתם",
+        "אלישע מדן",
+        "אלקס ריף",
+        "דוד ביטן",
+        "חנמאל דורפמן",
+        "מיכל נגרי",
+        "משה רדמן",
+        "רועי פולקמן",
+        "שלמה קרעי",
+        "שרון שרעבי",
+        "משה זלמן פייגלין",
+        "נאור שירי",
+        "ניסן זאבי"
+      ],
+      "roles": {
+        "משה זלמן פייגלין": 2,
+        "דוד ביטן": 1,
+        "רועי פולקמן": 1,
+        "שלמה קרעי": 1,
+        "אוריאל בוסו": 1,
+        "ואליד אלהואשלה": 0,
+        "נאור שירי": 2,
+        "מיכל נגרי": 1,
+        "אלישע מדן": 1,
+        "איתמר איתם": 1,
+        "אלקס ריף": 1,
+        "שרון שרעבי": 1,
+        "חנמאל דורפמן": 1,
+        "משה רדמן": 1,
+        "ניסן זאבי": 2
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204296%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 23556,
+          "record_id": 34792,
+          "position_id": 67
+        },
+        {
+          "person_id": 23558,
+          "record_id": 34786,
+          "position_id": 42
+        },
+        {
+          "person_id": 30084,
+          "record_id": 34781,
+          "position_id": 42
+        },
+        {
+          "person_id": 30704,
+          "record_id": 34787,
+          "position_id": 42
+        },
+        {
+          "person_id": 30765,
+          "record_id": 34789,
+          "position_id": 42
+        },
+        {
+          "person_id": 30840,
+          "record_id": 34778,
+          "position_id": 42
+        },
+        {
+          "person_id": 30840,
+          "record_id": 34780,
+          "position_id": 41
+        },
+        {
+          "person_id": 30854,
+          "record_id": 34793,
+          "position_id": 67
+        },
+        {
+          "person_id": 30927,
+          "record_id": 34782,
+          "position_id": 66
+        },
+        {
+          "person_id": 30938,
+          "record_id": 34785,
+          "position_id": 42
+        },
+        {
+          "person_id": 30948,
+          "record_id": 34790,
+          "position_id": 42
+        },
+        {
+          "person_id": 30966,
+          "record_id": 34779,
+          "position_id": 66
+        },
+        {
+          "person_id": 30975,
+          "record_id": 34784,
+          "position_id": 42
+        },
+        {
+          "person_id": 30981,
+          "record_id": 34788,
+          "position_id": 42
+        },
+        {
+          "person_id": 31001,
+          "record_id": 34783,
+          "position_id": 42
+        },
+        {
+          "person_id": 31006,
+          "record_id": 34794,
+          "position_id": 67
+        }
+      ]
+    },
+    {
+      "id": 4301,
+      "name": "הוועדה המיוחדת לענייני הצעירים",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204301%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4302,
+      "name": "ועדת המשנה של הוועדה המשותפת לתקציב הביטחון לענייני יחידות הסמך הביטחוניות במשרד ראה\"מ",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204302%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4303,
+      "name": "ועדת האתיקה",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204303%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4304,
+      "name": "ועדת הבריאות",
+      "people": [
+        "אחמד טיבי",
+        "אופיר כץ",
+        "אוריאל בוסו",
+        "אלמוג כהן",
+        "אמיר סטרוגו",
+        "טל אוחנה",
+        "טליה לנקרי",
+        "יאסר חוג'יראת",
+        "יפה טבג'ה",
+        "לימור סון הר מלך",
+        "סומייה בשיר",
+        "פאתן גטאס",
+        "צבי מור"
+      ],
+      "roles": {
+        "אחמד טיבי": 0,
+        "אופיר כץ": 1,
+        "אוריאל בוסו": 1,
+        "אלמוג כהן": 1,
+        "יאסר חוג'יראת": 1,
+        "לימור סון הר מלך": 1,
+        "צבי מור": 1,
+        "פאתן גטאס": 1,
+        "טל אוחנה": 1,
+        "יפה טבג'ה": 1,
+        "טליה לנקרי": 1,
+        "סומייה בשיר": 1,
+        "אמיר סטרוגו": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204304%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 560,
+          "record_id": 34817,
+          "position_id": 42
+        },
+        {
+          "person_id": 560,
+          "record_id": 34830,
+          "position_id": 41
+        },
+        {
+          "person_id": 30701,
+          "record_id": 34825,
+          "position_id": 42
+        },
+        {
+          "person_id": 30765,
+          "record_id": 34829,
+          "position_id": 42
+        },
+        {
+          "person_id": 30833,
+          "record_id": 34826,
+          "position_id": 42
+        },
+        {
+          "person_id": 30843,
+          "record_id": 34819,
+          "position_id": 42
+        },
+        {
+          "person_id": 30849,
+          "record_id": 34828,
+          "position_id": 66
+        },
+        {
+          "person_id": 30947,
+          "record_id": 34827,
+          "position_id": 42
+        },
+        {
+          "person_id": 30949,
+          "record_id": 34818,
+          "position_id": 42
+        },
+        {
+          "person_id": 30969,
+          "record_id": 34820,
+          "position_id": 66
+        },
+        {
+          "person_id": 30971,
+          "record_id": 34821,
+          "position_id": 66
+        },
+        {
+          "person_id": 30974,
+          "record_id": 34824,
+          "position_id": 66
+        },
+        {
+          "person_id": 31002,
+          "record_id": 34823,
+          "position_id": 66
+        },
+        {
+          "person_id": 31005,
+          "record_id": 34822,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4305,
+      "name": "ועדת החוקה, חוק ומשפט",
+      "people": [
+        "יאיא (יאיר) פינק",
+        "דוד פטר",
+        "חיים ביטון",
+        "טלי גוטליב",
+        "מיכל רוזין",
+        "מנסור עבאס",
+        "משה סעדה",
+        "ניסן זאבי",
+        "עופר כסיף",
+        "עמיחי שיקלי",
+        "ענבר הרוש גיטי",
+        "ענבר יחזקאלי",
+        "רפאל בן שטרית",
+        "שמחה רוטמן",
+        "אלי גולדשמידט",
+        "גבי לסקי"
+      ],
+      "roles": {
+        "אלי גולדשמידט": 2,
+        "מיכל רוזין": 1,
+        "מנסור עבאס": 1,
+        "עופר כסיף": 1,
+        "עמיחי שיקלי": 1,
+        "חיים ביטון": 1,
+        "שמחה רוטמן": 1,
+        "גבי לסקי": 2,
+        "משה סעדה": 1,
+        "טלי גוטליב": 1,
+        "יאיא (יאיר) פינק": 0,
+        "דוד פטר": 1,
+        "ענבר הרוש גיטי": 1,
+        "ענבר יחזקאלי": 1,
+        "רפאל בן שטרית": 1,
+        "ניסן זאבי": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204305%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 860,
+          "record_id": 34813,
+          "position_id": 67
+        },
+        {
+          "person_id": 23653,
+          "record_id": 34809,
+          "position_id": 66
+        },
+        {
+          "person_id": 30713,
+          "record_id": 34810,
+          "position_id": 42
+        },
+        {
+          "person_id": 30719,
+          "record_id": 34808,
+          "position_id": 42
+        },
+        {
+          "person_id": 30786,
+          "record_id": 34802,
+          "position_id": 42
+        },
+        {
+          "person_id": 30804,
+          "record_id": 34816,
+          "position_id": 42
+        },
+        {
+          "person_id": 30812,
+          "record_id": 34812,
+          "position_id": 42
+        },
+        {
+          "person_id": 30818,
+          "record_id": 34814,
+          "position_id": 67
+        },
+        {
+          "person_id": 30853,
+          "record_id": 34804,
+          "position_id": 42
+        },
+        {
+          "person_id": 30860,
+          "record_id": 34815,
+          "position_id": 66
+        },
+        {
+          "person_id": 30929,
+          "record_id": 34800,
+          "position_id": 42
+        },
+        {
+          "person_id": 30929,
+          "record_id": 34801,
+          "position_id": 41
+        },
+        {
+          "person_id": 30939,
+          "record_id": 34803,
+          "position_id": 42
+        },
+        {
+          "person_id": 30963,
+          "record_id": 34805,
+          "position_id": 66
+        },
+        {
+          "person_id": 30967,
+          "record_id": 34806,
+          "position_id": 66
+        },
+        {
+          "person_id": 30997,
+          "record_id": 34811,
+          "position_id": 42
+        },
+        {
+          "person_id": 31006,
+          "record_id": 34807,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4306,
+      "name": "ועדת החינוך התרבות והספורט",
+      "people": [
+        "יבגני סובה",
+        "אחמד דראושה",
+        "חיים ביטון",
+        "חסן אלנסאסרה",
+        "טליק גואילי",
+        "יוסף עטאונה",
+        "יפה טבג'ה",
+        "ישראל זרי",
+        "משה זלמן פייגלין",
+        "נאור שירי",
+        "עבד אלכרים מסרי",
+        "עמיחי אליהו",
+        "אמיר סטרוגו",
+        "סומייה בשיר",
+        "צבי מור"
+      ],
+      "roles": {
+        "משה זלמן פייגלין": 1,
+        "יוסף עטאונה": 1,
+        "יבגני סובה": 0,
+        "חיים ביטון": 1,
+        "נאור שירי": 1,
+        "עמיחי אליהו": 1,
+        "טליק גואילי": 1,
+        "צבי מור": 2,
+        "ישראל זרי": 1,
+        "יפה טבג'ה": 1,
+        "אחמד דראושה": 1,
+        "חסן אלנסאסרה": 1,
+        "עבד אלכרים מסרי": 1,
+        "סומייה בשיר": 2,
+        "אמיר סטרוגו": 2
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204306%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 23556,
+          "record_id": 34770,
+          "position_id": 42
+        },
+        {
+          "person_id": 30558,
+          "record_id": 34764,
+          "position_id": 42
+        },
+        {
+          "person_id": 30722,
+          "record_id": 34758,
+          "position_id": 42
+        },
+        {
+          "person_id": 30722,
+          "record_id": 34775,
+          "position_id": 41
+        },
+        {
+          "person_id": 30804,
+          "record_id": 34769,
+          "position_id": 42
+        },
+        {
+          "person_id": 30854,
+          "record_id": 34763,
+          "position_id": 42
+        },
+        {
+          "person_id": 30857,
+          "record_id": 34768,
+          "position_id": 42
+        },
+        {
+          "person_id": 30935,
+          "record_id": 34776,
+          "position_id": 66
+        },
+        {
+          "person_id": 30947,
+          "record_id": 34771,
+          "position_id": 67
+        },
+        {
+          "person_id": 30968,
+          "record_id": 34760,
+          "position_id": 42
+        },
+        {
+          "person_id": 30971,
+          "record_id": 34761,
+          "position_id": 66
+        },
+        {
+          "person_id": 30991,
+          "record_id": 34765,
+          "position_id": 42
+        },
+        {
+          "person_id": 30993,
+          "record_id": 34766,
+          "position_id": 42
+        },
+        {
+          "person_id": 30996,
+          "record_id": 34767,
+          "position_id": 42
+        },
+        {
+          "person_id": 31002,
+          "record_id": 34774,
+          "position_id": 67
+        },
+        {
+          "person_id": 31005,
+          "record_id": 34772,
+          "position_id": 67
+        }
+      ]
+    },
+    {
+      "id": 4308,
+      "name": "ועדת הכנסת",
+      "people": [
+        "רועי פולקמן",
+        "אופיר כץ",
+        "אורית מלכה סטרוק",
+        "אחמד טיבי",
+        "אלי גולדשמידט",
+        "דוד פטר",
+        "ואליד אלהואשלה",
+        "ווליד טאהא",
+        "טלי גוטליב",
+        "יבגני סובה",
+        "יואב בן צור",
+        "יונתן שלו",
+        "יוסף עטאונה",
+        "ישראל זרי",
+        "מיכל רוזין",
+        "מירב כהן",
+        "משה סעדה"
+      ],
+      "roles": {
+        "אחמד טיבי": 1,
+        "אלי גולדשמידט": 1,
+        "אורית מלכה סטרוק": 1,
+        "מיכל רוזין": 1,
+        "יואב בן צור": 1,
+        "רועי פולקמן": 0,
+        "יוסף עטאונה": 1,
+        "מירב כהן": 1,
+        "אופיר כץ": 1,
+        "יבגני סובה": 1,
+        "ווליד טאהא": 1,
+        "ואליד אלהואשלה": 1,
+        "משה סעדה": 1,
+        "טלי גוטליב": 1,
+        "יונתן שלו": 1,
+        "דוד פטר": 1,
+        "ישראל זרי": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204308%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 560,
+          "record_id": 34662,
+          "position_id": 42
+        },
+        {
+          "person_id": 860,
+          "record_id": 34658,
+          "position_id": 42
+        },
+        {
+          "person_id": 23551,
+          "record_id": 34668,
+          "position_id": 66
+        },
+        {
+          "person_id": 23653,
+          "record_id": 34664,
+          "position_id": 66
+        },
+        {
+          "person_id": 28513,
+          "record_id": 34735,
+          "position_id": 42
+        },
+        {
+          "person_id": 30084,
+          "record_id": 34653,
+          "position_id": 42
+        },
+        {
+          "person_id": 30084,
+          "record_id": 34654,
+          "position_id": 41
+        },
+        {
+          "person_id": 30558,
+          "record_id": 34663,
+          "position_id": 42
+        },
+        {
+          "person_id": 30686,
+          "record_id": 34660,
+          "position_id": 66
+        },
+        {
+          "person_id": 30701,
+          "record_id": 34655,
+          "position_id": 42
+        },
+        {
+          "person_id": 30722,
+          "record_id": 34667,
+          "position_id": 42
+        },
+        {
+          "person_id": 30752,
+          "record_id": 34666,
+          "position_id": 42
+        },
+        {
+          "person_id": 30840,
+          "record_id": 34665,
+          "position_id": 42
+        },
+        {
+          "person_id": 30853,
+          "record_id": 34657,
+          "position_id": 42
+        },
+        {
+          "person_id": 30860,
+          "record_id": 34734,
+          "position_id": 66
+        },
+        {
+          "person_id": 30928,
+          "record_id": 34661,
+          "position_id": 42
+        },
+        {
+          "person_id": 30939,
+          "record_id": 34656,
+          "position_id": 42
+        },
+        {
+          "person_id": 30968,
+          "record_id": 34659,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4309,
+      "name": "ועדת המדע והטכנולוגיה",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204309%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4310,
+      "name": "הוועדה המיוחדת לזכויות הילד",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204310%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4311,
+      "name": "הוועדה המיוחדת למאבק בשימוש בסמים ובאלכוהול",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204311%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4312,
+      "name": "הוועדה המיוחדת לעובדים זרים",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204312%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4313,
+      "name": "הוועדה המיוחדת לפניות הציבור",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204313%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4314,
+      "name": "ועדת העבודה והרווחה",
+      "people": [
+        "גבי לסקי",
+        "איברהים אל טורי",
+        "אליסף פרץ",
+        "אלישע מדן",
+        "אלמוג כהן",
+        "אלקס ריף",
+        "חוה אתי עטייה",
+        "טליק גואילי",
+        "יואב בן צור",
+        "יצחק שמעון וסרלאוף",
+        "נאור שירי",
+        "נהאיה ושאחי",
+        "ענבר יחזקאלי",
+        "רפאל בן שטרית",
+        "יאיא (יאיר) פינק",
+        "צבי מור"
+      ],
+      "roles": {
+        "יואב בן צור": 1,
+        "חוה אתי עטייה": 1,
+        "גבי לסקי": 0,
+        "אלמוג כהן": 1,
+        "יצחק שמעון וסרלאוף": 1,
+        "נאור שירי": 1,
+        "יאיא (יאיר) פינק": 2,
+        "טליק גואילי": 1,
+        "אלישע מדן": 1,
+        "צבי מור": 2,
+        "אלקס ריף": 1,
+        "ענבר יחזקאלי": 1,
+        "אליסף פרץ": 1,
+        "נהאיה ושאחי": 1,
+        "איברהים אל טורי": 1,
+        "רפאל בן שטרית": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204314%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 28513,
+          "record_id": 34752,
+          "position_id": 42
+        },
+        {
+          "person_id": 30702,
+          "record_id": 34747,
+          "position_id": 66
+        },
+        {
+          "person_id": 30818,
+          "record_id": 34739,
+          "position_id": 66
+        },
+        {
+          "person_id": 30818,
+          "record_id": 34757,
+          "position_id": 41
+        },
+        {
+          "person_id": 30833,
+          "record_id": 34749,
+          "position_id": 42
+        },
+        {
+          "person_id": 30847,
+          "record_id": 34751,
+          "position_id": 42
+        },
+        {
+          "person_id": 30854,
+          "record_id": 34746,
+          "position_id": 42
+        },
+        {
+          "person_id": 30929,
+          "record_id": 34755,
+          "position_id": 67
+        },
+        {
+          "person_id": 30935,
+          "record_id": 34750,
+          "position_id": 66
+        },
+        {
+          "person_id": 30938,
+          "record_id": 34748,
+          "position_id": 42
+        },
+        {
+          "person_id": 30947,
+          "record_id": 34753,
+          "position_id": 67
+        },
+        {
+          "person_id": 30966,
+          "record_id": 34740,
+          "position_id": 66
+        },
+        {
+          "person_id": 30967,
+          "record_id": 34741,
+          "position_id": 66
+        },
+        {
+          "person_id": 30970,
+          "record_id": 34742,
+          "position_id": 42
+        },
+        {
+          "person_id": 30992,
+          "record_id": 34745,
+          "position_id": 66
+        },
+        {
+          "person_id": 30995,
+          "record_id": 34744,
+          "position_id": 42
+        },
+        {
+          "person_id": 30997,
+          "record_id": 34743,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4315,
+      "name": "ועדת העלייה, הקליטה והתפוצות",
+      "people": [
+        "אורית מלכה סטרוק",
+        "אלקס ריף",
+        "דוד ביטן",
+        "ולדימיר בליאק",
+        "יבגני סובה",
+        "יוסף טייב",
+        "יריב לוין",
+        "עמיחי אליהו",
+        "עמיחי שיקלי",
+        "רועי פולקמן"
+      ],
+      "roles": {
+        "יריב לוין": 1,
+        "אורית מלכה סטרוק": 1,
+        "דוד ביטן": 1,
+        "רועי פולקמן": 1,
+        "יבגני סובה": 1,
+        "יוסף טייב": 1,
+        "ולדימיר בליאק": 1,
+        "עמיחי שיקלי": 1,
+        "עמיחי אליהו": 1,
+        "אלקס ריף": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204315%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 12951,
+          "record_id": 34864,
+          "position_id": 42
+        },
+        {
+          "person_id": 23551,
+          "record_id": 34869,
+          "position_id": 66
+        },
+        {
+          "person_id": 23558,
+          "record_id": 34866,
+          "position_id": 42
+        },
+        {
+          "person_id": 30084,
+          "record_id": 34871,
+          "position_id": 42
+        },
+        {
+          "person_id": 30722,
+          "record_id": 34868,
+          "position_id": 42
+        },
+        {
+          "person_id": 30770,
+          "record_id": 34872,
+          "position_id": 42
+        },
+        {
+          "person_id": 30776,
+          "record_id": 34867,
+          "position_id": 42
+        },
+        {
+          "person_id": 30786,
+          "record_id": 34865,
+          "position_id": 42
+        },
+        {
+          "person_id": 30857,
+          "record_id": 34873,
+          "position_id": 42
+        },
+        {
+          "person_id": 30966,
+          "record_id": 34870,
+          "position_id": 66
+        }
+      ]
+    },
+    {
+      "id": 4316,
+      "name": "ועדת הפנים והגנת הסביבה",
+      "people": [
+        "יהודה וויספיש",
+        "איתמר איתם",
+        "אליסף פרץ",
+        "אלישע מדן",
+        "האיתם זחאלקה",
+        "ווליד טאהא",
+        "חוה אתי עטייה",
+        "יוליה מלינובסקי",
+        "מיכאל מלכיאלי",
+        "ניסן זאבי",
+        "סומייה בשיר",
+        "עמיחי אליהו",
+        "עמיחי שיקלי",
+        "רון ברקאי",
+        "גבי לסקי",
+        "ולדימיר בליאק"
+      ],
+      "roles": {
+        "יוליה מלינובסקי": 1,
+        "מיכאל מלכיאלי": 1,
+        "חוה אתי עטייה": 1,
+        "ווליד טאהא": 1,
+        "ולדימיר בליאק": 2,
+        "עמיחי שיקלי": 1,
+        "גבי לסקי": 2,
+        "עמיחי אליהו": 1,
+        "אלישע מדן": 1,
+        "איתמר איתם": 1,
+        "יהודה וויספיש": 0,
+        "אליסף פרץ": 1,
+        "האיתם זחאלקה": 1,
+        "סומייה בשיר": 1,
+        "רון ברקאי": 1,
+        "ניסן זאבי": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204316%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 23560,
+          "record_id": 34690,
+          "position_id": 66
+        },
+        {
+          "person_id": 30470,
+          "record_id": 34708,
+          "position_id": 42
+        },
+        {
+          "person_id": 30702,
+          "record_id": 34683,
+          "position_id": 66
+        },
+        {
+          "person_id": 30752,
+          "record_id": 34689,
+          "position_id": 42
+        },
+        {
+          "person_id": 30776,
+          "record_id": 34692,
+          "position_id": 67
+        },
+        {
+          "person_id": 30786,
+          "record_id": 34681,
+          "position_id": 42
+        },
+        {
+          "person_id": 30818,
+          "record_id": 34693,
+          "position_id": 67
+        },
+        {
+          "person_id": 30857,
+          "record_id": 34711,
+          "position_id": 42
+        },
+        {
+          "person_id": 30938,
+          "record_id": 34682,
+          "position_id": 42
+        },
+        {
+          "person_id": 30948,
+          "record_id": 34691,
+          "position_id": 42
+        },
+        {
+          "person_id": 30955,
+          "record_id": 34679,
+          "position_id": 42
+        },
+        {
+          "person_id": 30955,
+          "record_id": 34680,
+          "position_id": 41
+        },
+        {
+          "person_id": 30970,
+          "record_id": 34684,
+          "position_id": 42
+        },
+        {
+          "person_id": 30994,
+          "record_id": 34687,
+          "position_id": 42
+        },
+        {
+          "person_id": 31002,
+          "record_id": 34688,
+          "position_id": 66
+        },
+        {
+          "person_id": 31004,
+          "record_id": 34685,
+          "position_id": 42
+        },
+        {
+          "person_id": 31006,
+          "record_id": 34686,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4317,
+      "name": "הוועדה לביטחון לאומי",
+      "people": [
+        "מירב כהן",
+        "איתמר בן גביר",
+        "אלישע מדן",
+        "אלמוג כהן",
+        "ארז תדמור",
+        "טל אוחנה",
+        "טליק גואילי",
+        "יואב סגלוביץ'",
+        "ניסן זאבי",
+        "ניר חג'בי",
+        "עמיחי שיקלי",
+        "שרון שרעבי",
+        "איתמר איתם",
+        "אלקס ריף",
+        "עמרי רונן"
+      ],
+      "roles": {
+        "מירב כהן": 0,
+        "יואב סגלוביץ'": 1,
+        "עמיחי שיקלי": 1,
+        "איתמר בן גביר": 1,
+        "אלמוג כהן": 1,
+        "עמרי רונן": 2,
+        "טליק גואילי": 1,
+        "אלישע מדן": 1,
+        "ארז תדמור": 1,
+        "איתמר איתם": 2,
+        "אלקס ריף": 2,
+        "טל אוחנה": 1,
+        "שרון שרעבי": 1,
+        "ניר חג'בי": 1,
+        "ניסן זאבי": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204317%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 30686,
+          "record_id": 34717,
+          "position_id": 66
+        },
+        {
+          "person_id": 30686,
+          "record_id": 34762,
+          "position_id": 41
+        },
+        {
+          "person_id": 30695,
+          "record_id": 34728,
+          "position_id": 42
+        },
+        {
+          "person_id": 30786,
+          "record_id": 34721,
+          "position_id": 42
+        },
+        {
+          "person_id": 30811,
+          "record_id": 34730,
+          "position_id": 42
+        },
+        {
+          "person_id": 30833,
+          "record_id": 34720,
+          "position_id": 42
+        },
+        {
+          "person_id": 30930,
+          "record_id": 34733,
+          "position_id": 67
+        },
+        {
+          "person_id": 30935,
+          "record_id": 34719,
+          "position_id": 66
+        },
+        {
+          "person_id": 30938,
+          "record_id": 34723,
+          "position_id": 42
+        },
+        {
+          "person_id": 30941,
+          "record_id": 34724,
+          "position_id": 42
+        },
+        {
+          "person_id": 30948,
+          "record_id": 34731,
+          "position_id": 67
+        },
+        {
+          "person_id": 30966,
+          "record_id": 34732,
+          "position_id": 67
+        },
+        {
+          "person_id": 30969,
+          "record_id": 34725,
+          "position_id": 66
+        },
+        {
+          "person_id": 30975,
+          "record_id": 34729,
+          "position_id": 42
+        },
+        {
+          "person_id": 31000,
+          "record_id": 34726,
+          "position_id": 42
+        },
+        {
+          "person_id": 31006,
+          "record_id": 34727,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4318,
+      "name": "הוועדה למיזמים ציבוריים",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204318%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4319,
+      "name": "הוועדה לענייני ביקורת המדינה",
+      "people": [
+        "משה סעדה",
+        "אליסף פרץ",
+        "ולדימיר בליאק",
+        "חנמאל דורפמן",
+        "טליק גואילי",
+        "יואב בן צור",
+        "יונתן שלו",
+        "ניר חג'בי",
+        "עבד אלכרים מסרי",
+        "עמרי רונן",
+        "שלמה קרעי",
+        "שמחה רוטמן",
+        "שרון שרעבי"
+      ],
+      "roles": {
+        "יואב בן צור": 1,
+        "שלמה קרעי": 1,
+        "ולדימיר בליאק": 1,
+        "שמחה רוטמן": 1,
+        "משה סעדה": 0,
+        "יונתן שלו": 1,
+        "עמרי רונן": 1,
+        "טליק גואילי": 1,
+        "אליסף פרץ": 1,
+        "שרון שרעבי": 1,
+        "חנמאל דורפמן": 1,
+        "עבד אלכרים מסרי": 1,
+        "ניר חג'בי": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204319%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 28513,
+          "record_id": 34897,
+          "position_id": 42
+        },
+        {
+          "person_id": 30704,
+          "record_id": 34894,
+          "position_id": 42
+        },
+        {
+          "person_id": 30776,
+          "record_id": 34890,
+          "position_id": 42
+        },
+        {
+          "person_id": 30812,
+          "record_id": 34898,
+          "position_id": 42
+        },
+        {
+          "person_id": 30853,
+          "record_id": 34885,
+          "position_id": 42
+        },
+        {
+          "person_id": 30853,
+          "record_id": 34886,
+          "position_id": 41
+        },
+        {
+          "person_id": 30928,
+          "record_id": 34889,
+          "position_id": 42
+        },
+        {
+          "person_id": 30930,
+          "record_id": 34891,
+          "position_id": 42
+        },
+        {
+          "person_id": 30935,
+          "record_id": 34895,
+          "position_id": 66
+        },
+        {
+          "person_id": 30970,
+          "record_id": 34887,
+          "position_id": 42
+        },
+        {
+          "person_id": 30975,
+          "record_id": 34893,
+          "position_id": 42
+        },
+        {
+          "person_id": 30981,
+          "record_id": 34896,
+          "position_id": 42
+        },
+        {
+          "person_id": 30996,
+          "record_id": 34892,
+          "position_id": 42
+        },
+        {
+          "person_id": 31000,
+          "record_id": 34888,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4320,
+      "name": "הוועדה לפיקוח על הקרן לאזרחי ישראל",
+      "people": [
+        "מיכל נגרי",
+        "דוד ביטן",
+        "לימור סון הר מלך",
+        "מיכאל מלכיאלי",
+        "עמרי רונן",
+        "רועי פולקמן"
+      ],
+      "roles": {
+        "דוד ביטן": 1,
+        "רועי פולקמן": 1,
+        "מיכאל מלכיאלי": 1,
+        "לימור סון הר מלך": 1,
+        "מיכל נגרי": 0,
+        "עמרי רונן": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204320%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 23558,
+          "record_id": 34831,
+          "position_id": 42
+        },
+        {
+          "person_id": 30084,
+          "record_id": 34650,
+          "position_id": 42
+        },
+        {
+          "person_id": 30470,
+          "record_id": 34754,
+          "position_id": 42
+        },
+        {
+          "person_id": 30849,
+          "record_id": 34860,
+          "position_id": 66
+        },
+        {
+          "person_id": 30927,
+          "record_id": 34647,
+          "position_id": 41
+        },
+        {
+          "person_id": 30930,
+          "record_id": 34648,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4321,
+      "name": "הוועדה לקידום מעמד האישה ולשוויון מגדרי",
+      "people": [
+        "מהא כרכבי סבאח",
+        "אורית מלכה סטרוק",
+        "אימאן ח'טיב יאסין",
+        "אלי גולדשמידט",
+        "אלקס ריף",
+        "טליק גואילי",
+        "יבגני סובה",
+        "יוסף טייב",
+        "לימור סון הר מלך",
+        "משה זלמן פייגלין",
+        "נהאיה ושאחי",
+        "ענבר יחזקאלי"
+      ],
+      "roles": {
+        "אלי גולדשמידט": 1,
+        "אורית מלכה סטרוק": 1,
+        "משה זלמן פייגלין": 1,
+        "יבגני סובה": 1,
+        "אימאן ח'טיב יאסין": 1,
+        "יוסף טייב": 1,
+        "לימור סון הר מלך": 1,
+        "טליק גואילי": 1,
+        "מהא כרכבי סבאח": 0,
+        "אלקס ריף": 1,
+        "ענבר יחזקאלי": 1,
+        "נהאיה ושאחי": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204321%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 860,
+          "record_id": 34702,
+          "position_id": 42
+        },
+        {
+          "person_id": 23551,
+          "record_id": 34713,
+          "position_id": 66
+        },
+        {
+          "person_id": 23556,
+          "record_id": 34714,
+          "position_id": 42
+        },
+        {
+          "person_id": 30722,
+          "record_id": 34709,
+          "position_id": 42
+        },
+        {
+          "person_id": 30758,
+          "record_id": 34707,
+          "position_id": 66
+        },
+        {
+          "person_id": 30770,
+          "record_id": 34718,
+          "position_id": 42
+        },
+        {
+          "person_id": 30849,
+          "record_id": 34722,
+          "position_id": 66
+        },
+        {
+          "person_id": 30935,
+          "record_id": 34862,
+          "position_id": 66
+        },
+        {
+          "person_id": 30951,
+          "record_id": 34705,
+          "position_id": 66
+        },
+        {
+          "person_id": 30951,
+          "record_id": 34795,
+          "position_id": 41
+        },
+        {
+          "person_id": 30966,
+          "record_id": 34703,
+          "position_id": 66
+        },
+        {
+          "person_id": 30967,
+          "record_id": 34704,
+          "position_id": 66
+        },
+        {
+          "person_id": 30992,
+          "record_id": 34706,
+          "position_id": 66
+        }
+      ]
+    },
+    {
+      "id": 4322,
+      "name": "ועדת המשנה (של הוועדה המשותפת לתקציב הביטחון) לענייני שירותים חשאיים",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204322%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4323,
+      "name": "ועדת המשנה (של הוועדה המשותפת לתקציב הביטחון) לתקציב הגופים המיוחדים",
+      "people": [],
+      "roles": {},
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204323%20and%20IsCurrent%20eq%20true",
+      "member_ids": []
+    },
+    {
+      "id": 4324,
+      "name": "הוועדה המשותפת של ועדת הכספים ושל ועדת החוץ והביטחון לתקציב הביטחון",
+      "people": [
+        "רם בן ברק",
+        "איתמר בן גביר",
+        "ארז תדמור",
+        "בצלאל סמוטריץ'",
+        "ולדימיר בליאק",
+        "טליה לנקרי",
+        "ינון אזולאי",
+        "יצחק פינדרוס",
+        "מיכל רוזין",
+        "ענבר הרוש גיטי",
+        "רון ברקאי",
+        "שלמה קרעי"
+      ],
+      "roles": {
+        "מיכל רוזין": 1,
+        "בצלאל סמוטריץ'": 1,
+        "ינון אזולאי": 1,
+        "יצחק פינדרוס": 1,
+        "רם בן ברק": 0,
+        "שלמה קרעי": 1,
+        "ולדימיר בליאק": 1,
+        "איתמר בן גביר": 1,
+        "ארז תדמור": 1,
+        "ענבר הרוש גיטי": 1,
+        "טליה לנקרי": 1,
+        "רון ברקאי": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204324%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 23653,
+          "record_id": 34838,
+          "position_id": 66
+        },
+        {
+          "person_id": 30055,
+          "record_id": 34834,
+          "position_id": 42
+        },
+        {
+          "person_id": 30601,
+          "record_id": 34841,
+          "position_id": 42
+        },
+        {
+          "person_id": 30672,
+          "record_id": 34839,
+          "position_id": 42
+        },
+        {
+          "person_id": 30691,
+          "record_id": 34832,
+          "position_id": 42
+        },
+        {
+          "person_id": 30691,
+          "record_id": 34833,
+          "position_id": 41
+        },
+        {
+          "person_id": 30704,
+          "record_id": 34842,
+          "position_id": 42
+        },
+        {
+          "person_id": 30776,
+          "record_id": 34840,
+          "position_id": 42
+        },
+        {
+          "person_id": 30811,
+          "record_id": 34835,
+          "position_id": 42
+        },
+        {
+          "person_id": 30941,
+          "record_id": 34843,
+          "position_id": 42
+        },
+        {
+          "person_id": 30963,
+          "record_id": 34836,
+          "position_id": 66
+        },
+        {
+          "person_id": 30974,
+          "record_id": 34837,
+          "position_id": 66
+        },
+        {
+          "person_id": 31004,
+          "record_id": 34844,
+          "position_id": 42
+        }
+      ]
+    },
+    {
+      "id": 4325,
+      "name": "הוועדה המשותפת של ועדת הכנסת ושל ועדת הכספים לתקציב הכנסת",
+      "people": [
+        "רועי פולקמן",
+        "אופיר כץ",
+        "אחמד טיבי",
+        "אמיר סטרוגו",
+        "דוד פטר",
+        "ינון אזולאי",
+        "יצחק פינדרוס",
+        "יצחק קרויזר",
+        "מיכל רוזין",
+        "רפאל בן שטרית"
+      ],
+      "roles": {
+        "אחמד טיבי": 1,
+        "מיכל רוזין": 1,
+        "רועי פולקמן": 0,
+        "ינון אזולאי": 1,
+        "יצחק פינדרוס": 1,
+        "אופיר כץ": 1,
+        "יצחק קרויזר": 1,
+        "דוד פטר": 1,
+        "רפאל בן שטרית": 1,
+        "אמיר סטרוגו": 1
+      },
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?$filter=CommitteeID%20eq%204325%20and%20IsCurrent%20eq%20true",
+      "member_ids": [
+        {
+          "person_id": 560,
+          "record_id": 34849,
+          "position_id": 42
+        },
+        {
+          "person_id": 23653,
+          "record_id": 34852,
+          "position_id": 66
+        },
+        {
+          "person_id": 30084,
+          "record_id": 34847,
+          "position_id": 42
+        },
+        {
+          "person_id": 30084,
+          "record_id": 34848,
+          "position_id": 41
+        },
+        {
+          "person_id": 30601,
+          "record_id": 34854,
+          "position_id": 42
+        },
+        {
+          "person_id": 30672,
+          "record_id": 34856,
+          "position_id": 42
+        },
+        {
+          "person_id": 30701,
+          "record_id": 34850,
+          "position_id": 42
+        },
+        {
+          "person_id": 30867,
+          "record_id": 34853,
+          "position_id": 42
+        },
+        {
+          "person_id": 30939,
+          "record_id": 34851,
+          "position_id": 42
+        },
+        {
+          "person_id": 30997,
+          "record_id": 34855,
+          "position_id": 42
+        },
+        {
+          "person_id": 31005,
+          "record_id": 34857,
+          "position_id": 42
+        }
+      ]
+    }
+  ],
+  "government": [
+    {
+      "id": "gov-k26-427-34555",
+      "personId": 427,
+      "name": "אביגדור ליברמן",
+      "group": "משרד ראש הממשלה",
+      "role": "ממלא מקום ראש הממשלה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-427-34556",
+      "personId": 427,
+      "name": "אביגדור ליברמן",
+      "group": "משרד הביטחון",
+      "role": "שר הביטחון",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-12938-34585",
+      "personId": 12938,
+      "name": "חמד עמאר",
+      "group": "משרד הביטחון",
+      "role": "סגן שר במשרד הביטחון",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-23591-34550",
+      "personId": 23591,
+      "name": "אלעזר שטרן",
+      "group": "משרד החקלאות וביטחון המזון",
+      "role": "שר החקלאות וביטחון המזון",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-23594-34559",
+      "personId": 23594,
+      "name": "יאיר לפיד",
+      "group": "משרד החוץ",
+      "role": "שר החוץ",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-23641-34583",
+      "personId": 23641,
+      "name": "יעקב אשר",
+      "group": "משרד הפנים",
+      "role": "סגן שר במשרד הפנים",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30102-34560",
+      "personId": 30102,
+      "name": "מירב בן ארי",
+      "group": "משרד התיירות",
+      "role": "שרת התיירות",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30102-34561",
+      "personId": 30102,
+      "name": "מירב בן ארי",
+      "group": "השרה המקשרת בין הממשלה לכנסת",
+      "role": "השרה המקשרת בין הממשלה לבין הכנסת",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30106-34565",
+      "personId": 30106,
+      "name": "נעמה לזימי",
+      "group": "משרד העבודה והרווחה",
+      "role": "שרת העבודה והרווחה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30121-34557",
+      "personId": 30121,
+      "name": "עודד פורר",
+      "group": "משרד המשפטים",
+      "role": "שר המשפטים",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30685-34546",
+      "personId": 30685,
+      "name": "אורית פרקש הכהן",
+      "group": "משרד האנרגיה והתשתיות",
+      "role": "שרת האנרגיה והתשתיות",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30693-34554",
+      "personId": 30693,
+      "name": "איתן גינזבורג",
+      "group": "משרד הבריאות",
+      "role": "שר הבריאות",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30741-34558",
+      "personId": 30741,
+      "name": "אלכס קושניר",
+      "group": "משרד העלייה, הקליטה והתפוצות",
+      "role": "שר העלייה, הקליטה והתפוצות",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30743-34563",
+      "personId": 30743,
+      "name": "יאיר גולן",
+      "group": "משרד ראש הממשלה",
+      "role": "סגן ראש הממשלה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30743-34564",
+      "personId": 30743,
+      "name": "יאיר גולן",
+      "group": "המשרד לביטחון פנים",
+      "role": "השר לביטחון פנים",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30807-34566",
+      "personId": 30807,
+      "name": "גלעד קריב",
+      "group": "משרד התרבות והספורט",
+      "role": "שר התרבות והספורט",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30808-34567",
+      "personId": 30808,
+      "name": "אפרת רייטן מרום",
+      "group": "משרד התקשורת",
+      "role": "שרת התקשורת",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30836-34541",
+      "personId": 30836,
+      "name": "גדי איזנקוט",
+      "group": "משרד ראש הממשלה",
+      "role": "ראש הממשלה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30836-34542",
+      "personId": 30836,
+      "name": "גדי איזנקוט",
+      "group": "משרד הפנים",
+      "role": "שר הפנים",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30836-34543",
+      "personId": 30836,
+      "name": "גדי איזנקוט",
+      "group": "המשרד לשירותי דת",
+      "role": "השר לשירותי דת",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30846-34568",
+      "personId": 30846,
+      "name": "יצחק גולדקנופ",
+      "group": "משרד הבינוי והשיכון",
+      "role": "שר הבינוי והשיכון",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30924-34553",
+      "personId": 30924,
+      "name": "קרן טרנר",
+      "group": "משרד התחבורה והבטיחות בדרכים",
+      "role": "שרת התחבורה והבטיחות בדרכים",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30925-34552",
+      "personId": 30925,
+      "name": "לירן אבישר בן חורין",
+      "group": "משרד האוצר",
+      "role": "שרת האוצר",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30926-34562",
+      "personId": 30926,
+      "name": "נעם תיבון",
+      "group": "המשרד להגנת הסביבה",
+      "role": "השר להגנת הסביבה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30953-34587",
+      "personId": 30953,
+      "name": "משה רוזנטל",
+      "group": "משרד החינוך",
+      "role": "סגן שרה במשרד החינוך",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30957-34544",
+      "personId": 30957,
+      "name": "יורם כהן",
+      "group": "משרד ראש הממשלה",
+      "role": "סגן ראש הממשלה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30957-34620",
+      "personId": 30957,
+      "name": "יורם כהן",
+      "group": "משרד ראש הממשלה",
+      "role": "שר במשרד ראש הממשלה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30958-34545",
+      "personId": 30958,
+      "name": "עדי אלטשולר",
+      "group": "משרד החינוך",
+      "role": "שרת החינוך",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30959-34547",
+      "personId": 30959,
+      "name": "שאול מרידור",
+      "group": "משרד הכלכלה והתעשייה",
+      "role": "שר הכלכלה והתעשייה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30960-34549",
+      "personId": 30960,
+      "name": "תאיר איפרגן",
+      "group": "משרד החדשנות, המדע והטכנולוגיה",
+      "role": "שרת החדשנות, המדע והטכנולוגיה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30961-34551",
+      "personId": 30961,
+      "name": "אושרת גני גונן",
+      "group": "משרד המנהלות וההתיישבות",
+      "role": "שרת המנהלות וההתיישבות",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30962-34548",
+      "personId": 30962,
+      "name": "שירה שפירא",
+      "group": "משרד המורשת, החוסן הלאומי והלכידות החברתית",
+      "role": "שרת המורשת, החוסן הלאומי והלכידות החברתית",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30964-34589",
+      "personId": 30964,
+      "name": "כמיל אבו רוקן",
+      "group": "משרד ראש הממשלה",
+      "role": "סגן שר במשרד ראש הממשלה",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30965-34584",
+      "personId": 30965,
+      "name": "דבורה בכר",
+      "group": "משרד החוץ",
+      "role": "סגנית שר במשרד החוץ",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-30990-34611",
+      "personId": 30990,
+      "name": "ברוריה נעים ארמן",
+      "group": "משרד האוצר",
+      "role": "סגנית שרה במשרד האוצר",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "gov-k26-31003-34588",
+      "personId": 31003,
+      "name": "נמרוד שפר",
+      "group": "המשרד לביטחון פנים",
+      "role": "סגן שר במשרד לביטחון פנים",
+      "sector": "government",
+      "source": "https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26&%24format=json",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "name": "ישראל מלאכי",
+      "group": "משרד האוצר",
+      "role": "מנכ״ל משרד האוצר",
+      "source": "https://www.gov.il/he/Departments/ministry_of_finance",
+      "status": "current",
+      "id": "office-6-dg",
+      "sector": "government",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "name": "ספי מנדלוביץ׳",
+      "group": "משרד הבריאות",
+      "role": "מ״מ מנכ״ל - אומת ב־13.12",
+      "source": "https://www.gov.il/he/pages/13122026-01",
+      "status": "current",
+      "id": "office-10-dg",
+      "sector": "government",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "name": "יעל מזוז הרפז",
+      "group": "משרד התקשורת",
+      "role": "מנכ״לית",
+      "source": "https://www.gov.il/he/pages/28122026_2",
+      "status": "current",
+      "id": "gov-dg-communications-20261228",
+      "sector": "government",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "name": "אורי אפלבום",
+      "group": "משרד התחבורה והבטיחות בדרכים",
+      "role": "מינוי מנכ״ל אושר ב־21.12 - תחילת כהונה לא אומתה",
+      "source": "https://www.gov.il/he/departments/ministry_of_transport_and_road_safety",
+      "status": "approved",
+      "id": "gov-dg-transport-20261221",
+      "sector": "government",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "name": "קובי הבר",
+      "group": "משרד ראש הממשלה",
+      "role": "מינוי מנכ״ל הוכרז - אישור ותחילה לא אומתו",
+      "source": "https://www.gov.il/he/pages/spoke-haber111226",
+      "status": "announced",
+      "id": "gov-dg-pmo-20261211",
+      "sector": "government",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "name": "אורית קוטב",
+      "group": "משרד העבודה",
+      "role": "מינוי מנכ״לית הוכרז - אישור ותחילה לא אומתו",
+      "source": "https://www.gov.il/he/departments/molsa",
+      "status": "announced",
+      "id": "gov-dg-labor-20261216",
+      "sector": "government",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "name": "גיל ריבוש",
+      "group": "משרד הרווחה והביטחון החברתי",
+      "role": "מינוי מנכ״ל הוכרז - אישור ותחילה לא אומתו",
+      "source": "https://www.gov.il/he/departments/molsa",
+      "status": "announced",
+      "id": "gov-dg-welfare-20261216",
+      "sector": "government",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "name": "ראובן פינסקי",
+      "group": "משרד המורשת, החוסן הלאומי והלכידות החברתית",
+      "role": "מנכ״ל משרד המורשת לפי אתר המשרד",
+      "source": "https://www.gov.il/he/departments/ministry_of_heritage/govil-landing-page",
+      "status": "listed",
+      "id": "gov-dg-heritage-202612",
+      "sector": "government",
+      "verifiedAt": "2026-12-29T09:13:41.276Z"
+    },
+    {
+      "id": "office-15-dg",
+      "name": "נאוה זקן",
+      "group": "משרד הכלכלה והתעשייה",
+      "role": "מ״מ מנכ״לית לפי אתר המשרד",
+      "source": "https://www.gov.il/he/Departments/ministry_of_economy?ID=46",
+      "status": "current",
+      "verifiedAt": "2026-12-29T09:13:41.276Z",
+      "sector": "government"
+    },
+    {
+      "id": "office-17-dg",
+      "name": "איתמר דוננפלד",
+      "group": "משרד המשפטים",
+      "role": "מנכ״ל לפי אתר המשרד",
+      "source": "https://www.gov.il/he/departments/ministry_of_justice",
+      "status": "current",
+      "verifiedAt": "2026-12-29T09:13:41.276Z",
+      "sector": "government"
+    },
+    {
+      "id": "office-7-dg",
+      "name": "יוסי דיין",
+      "group": "משרד האנרגיה והתשתיות",
+      "role": "מנכ״ל לפי אתר המשרד",
+      "source": "https://www.gov.il/he/departments/ministry_of_energy",
+      "status": "current",
+      "verifiedAt": "2026-12-29T09:13:41.276Z",
+      "sector": "government"
+    },
+    {
+      "id": "office-9-dg",
+      "name": "יהודה מורגנשטרן",
+      "group": "משרד הבינוי והשיכון",
+      "role": "מנכ״ל לפי אתר המשרד",
+      "source": "https://www.gov.il/he/departments/ministry_of_construction_and_housing",
+      "status": "current",
+      "verifiedAt": "2026-12-29T09:13:41.276Z",
+      "sector": "government"
+    },
+    {
+      "id": "gov-dg-interior-20261217",
+      "name": "חיים יפרח",
+      "group": "משרד הפנים",
+      "role": "מ״מ מנכ״ל - מונה ב־17.12",
+      "source": "https://www.gov.il/he/departments/ministry_of_interior?lang=heb&openAgent=",
+      "status": "current",
+      "verifiedAt": "2026-12-29T09:13:41.276Z",
+      "sector": "government"
+    },
+    {
+      "id": "office-27-dg",
+      "name": "כפיר כהן",
+      "group": "משרד התרבות והספורט",
+      "role": "מנכ״ל לפי אתר המשרד",
+      "source": "https://www.gov.il/he/Departments/ministry_of_culture_and_sport/",
+      "status": "current",
+      "verifiedAt": "2026-12-29T09:13:41.276Z",
+      "sector": "government"
+    },
+    {
+      "id": "office-24-dg",
+      "name": "מיכאל יצחקוב",
+      "group": "משרד התיירות",
+      "role": "מנכ״ל - אומת בטקס חילופי השרים",
+      "source": "https://www.gov.il/he/pages/ministerial-handover-ceremony",
+      "status": "current",
+      "verifiedAt": "2026-12-29T09:13:41.276Z",
+      "sector": "government"
+    }
+  ],
+  "limitations": {
+    "dossier_research_missing_current": [
+      31000,
+      31004,
+      31005,
+      30776,
+      30854,
+      31006,
+      31001,
+      31003,
+      31002,
+      30722,
+      30671
+    ],
+    "directors": "Not a complete ministerial DG census; confirmed appointment, acting, officially listed, and announcement status distinct.",
+    "committee_count_without_named_records": 11,
+    "gris_conflict": 30965
+  }
+}
