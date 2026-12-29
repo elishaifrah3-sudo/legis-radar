@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:30:31.100228+00:00",
+  "generated_at": "2026-12-29T03:22:42.862498+00:00",
   "entities": {
     "bills": {
       "1058734": {
@@ -48775,16 +48775,16 @@
     },
     "plenum_sessions": {
       "2248416": {
-        "hash": "e539faba8375759afcbc9986df4279a1928925d0f5979ec8a934c26c81c9b624",
+        "hash": "234de79834314336d38e852a5e5c54c5be47b1c2df87054c3f70bf693c8db3e0",
         "record": {
           "Id": 2248416,
           "Number": 21,
           "KnessetNum": 26,
           "Name": "ישיבת מליאה בתאריך 28/12/2026 בשעה 16:00",
           "StartDate": "2026-12-28T16:00:00+02:00",
-          "FinishDate": null,
+          "FinishDate": "2026-12-29T00:10:00+02:00",
           "IsSpecialMeeting": false,
-          "LastUpdatedDate": "2026-12-28T15:45:30.09+02:00"
+          "LastUpdatedDate": "2026-12-29T00:08:32.74+02:00"
         }
       },
       "160747": {
@@ -50077,7 +50077,7 @@
     },
     "plenum_items": {
       "170390": {
-        "hash": "379b1157abf489f27dc8c751b660a6e82c7d7e95fabf107e5049a951c6b7aec1",
+        "hash": "9a3a852c86cc9bf9f8972ecc3d174fbacfd1757d3c12077b4a95c52cb7d36fcb",
         "record": {
           "Id": 170390,
           "ItemID": 2248746,
@@ -50088,7 +50088,142 @@
           "Name": "נאום בכורה של חבר הכנסת אחמד דראושה",
           "StatusID": null,
           "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-28T21:46:09.243+02:00"
+          "LastUpdatedDate": "2026-12-29T00:08:44.083+02:00"
+        }
+      },
+      "170391": {
+        "hash": "bef5badd85f45c8593994993d501a7c95b33607935b08636972c6a3a98494d40",
+        "record": {
+          "Id": 170391,
+          "ItemID": 2248747,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 10,
+          "Name": "הודעת הממשלה בהתאם לסעיף 31(ב) לחוק יסוד: הממשלה, להעביר לשר הכלכלה והתעשייה את הסמכויות הנתונות לראש הממשלה, לפי הסעיפים המפורטים בחוק עקרונות האסדרה, התשפ\"ב-2021",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-29T00:08:44.003+02:00"
+        }
+      },
+      "170398": {
+        "hash": "bc4b62bd857c90e0dfd713abd51b4222e6ac22a1863676031a0b003e38dcb12e",
+        "record": {
+          "Id": 170398,
+          "ItemID": 2234108,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 4,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "StatusID": 120,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-29T00:08:43.88+02:00"
+        }
+      },
+      "170394": {
+        "hash": "c02e40dfc90183f88de0609cb04ef1691d8f7308930f525283283fe22e4096ea",
+        "record": {
+          "Id": 170394,
+          "ItemID": 2248753,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 7,
+          "Name": "הודעת הממשלה בהתאם לסעיף 31(ד) לחוק יסוד: הממשלה, להעביר ממשרד לשיתוף פעולה אזורי למשרד הכלכלה והתעשייה את שטח הפעולה: רשות החברות הממשלתיות",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-29T00:08:43.817+02:00"
+        }
+      },
+      "170392": {
+        "hash": "67fa885bcfea7325845906707d87f25ffb05d08393cdc5090a7527fd3f69fbc1",
+        "record": {
+          "Id": 170392,
+          "ItemID": 2248748,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 8,
+          "Name": "הודעת הממשלה בהתאם לסעיף 31(ב) לחוק יסוד: הממשלה, להעביר לשר הכלכלה והתעשייה את הסמכויות שהועברו לשר לשיתוף פעולה אזורי בהחלטת ממשלה מספר 460 (מיום 19.4.2023) לפי מספר חוקים",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-29T00:08:43.74+02:00"
+        }
+      },
+      "170395": {
+        "hash": "4b6e07ba7703cc58045225fc96b54ea095eaa7c5a40b0addf4191973eb3f42f5",
+        "record": {
+          "Id": 170395,
+          "ItemID": 2248754,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 9,
+          "Name": "הודעת הממשלה בהתאם לסעיף 31(ד) לחוק יסוד: הממשלה, להעביר ממשרד ראש הממשלה למשרד הכלכלה והתעשייה את שטח הפעולה: רשות האסדרה",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-29T00:08:43.66+02:00"
+        }
+      },
+      "170399": {
+        "hash": "fce73068d46c370497a2ee2b1e0a09940dd3de44dd309cc4a947c7739cf44daf",
+        "record": {
+          "Id": 170399,
+          "ItemID": 2248499,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 11,
+          "Name": "המלצה לבחירת סגנים ליושב ראש הכנסת, לפי סעיף 2(א) לתקנון הכנסת.",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-29T00:08:43.443+02:00"
+        }
+      },
+      "170397": {
+        "hash": "5262d3b54cf13235ec01342c245b67396d87e5dcaa3722c573248fb7e3a518e6",
+        "record": {
+          "Id": 170397,
+          "ItemID": 2240463,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 5,
+          "Name": "פרק י\"ב (פיקוח על מוצרי עישון לצורכי מס) מתוך הצעת חוק התוכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנת התקציב 2026), התשפ\"ו-2026",
+          "StatusID": 120,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-29T00:08:43.24+02:00"
+        }
+      },
+      "170396": {
+        "hash": "7eb94d866fc94259c2c32bfd77c692ed8ffb5b48ab95cec71f5f980e48c5fa01",
+        "record": {
+          "Id": 170396,
+          "ItemID": 2228735,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 6,
+          "Name": "הצעת חוק להסדרת עסקאות איגוח, התשפ\"ה-2025 ",
+          "StatusID": 120,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-29T00:08:42.38+02:00"
+        }
+      },
+      "170400": {
+        "hash": "682a226439ae396ab1fd906bbed3bd22888a74c04c2acc80dbc0953e8507918d",
+        "record": {
+          "Id": 170400,
+          "ItemID": 2248720,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 12,
+          "Name": "הגדלת מספר החברים בוועדת החוץ והביטחון, לפי סעיף 3(ד) לחוק הכנסת",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-29T00:08:41.147+02:00"
         }
       },
       "107130": {
@@ -51439,141 +51574,6 @@
           "StatusID": 104,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-28T15:45:50.783+02:00"
-        }
-      },
-      "108352": {
-        "hash": "6d2333690cc23e972f6ec811d00c340f86bb22b47c4f72e85b8d83cb007179f8",
-        "record": {
-          "Id": 108352,
-          "ItemID": 2248257,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק ביטוח בריאות ממלכתי (תיקון - זמינות שירותים רפואיים), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-28T15:45:50.783+02:00"
-        }
-      },
-      "108353": {
-        "hash": "6583c36b7767944de80f0140c44f26762d95da6c5b6bcc2b85f898d83cf6da18",
-        "record": {
-          "Id": 108353,
-          "ItemID": 2247350,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק לתיקון פקודת העיריות (חובת גילוי מסמכי תאגיד עירוני), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-28T15:45:50.783+02:00"
-        }
-      },
-      "108343": {
-        "hash": "5e831204b5088b22546c4ceb3d14082e8ad35514bb974cf9ece99b4a816c2c85",
-        "record": {
-          "Id": 108343,
-          "ItemID": 2247218,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הסדרת העיסוק בייצוג על ידי יועצי מס (תיקון - היתר ליועץ פנסיוני לייצג לפני רשות מס), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-28T15:45:50.767+02:00"
-        }
-      },
-      "108344": {
-        "hash": "96f3cfdbbe4c983726061ec64c66a7e1d54446b30252f420f9e81fb06bce7e6f",
-        "record": {
-          "Id": 108344,
-          "ItemID": 2247785,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק-יסוד: הכנסת (תיקון - הזכות להיבחר)",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-28T15:45:50.767+02:00"
-        }
-      },
-      "108345": {
-        "hash": "84a9cf03ffaea6e1f014eb4fffb697de173bec701a0263120f81a9795e145017",
-        "record": {
-          "Id": 108345,
-          "ItemID": 2247568,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק ביטוח בריאות ממלכתי (תיקון - ביטול הגבלת זכותו של תושב גלמוד ששהה מחוץ לישראל), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-28T15:45:50.767+02:00"
-        }
-      },
-      "108346": {
-        "hash": "9774ecfb7ae80ed5f96aca229bc98ec15b533e873475b587d9fc2dc4d567027a",
-        "record": {
-          "Id": 108346,
-          "ItemID": 2247623,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק העונשין (תיקון - ייצוא חומר הנחשב לסם מסוכן בחוץ לארץ), התשפ''ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-28T15:45:50.767+02:00"
-        }
-      },
-      "108347": {
-        "hash": "cd1efa29da848857e15edbea0fced0ed503e3a22f976f2cad52c4af400d18aa3",
-        "record": {
-          "Id": 108347,
-          "ItemID": 2247557,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הביטוח הלאומי (תיקון - ביטול מבחן הכנסה לצורך קביעת זכאות ניצול שואה לגמלת סיעוד), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-28T15:45:50.767+02:00"
-        }
-      },
-      "108348": {
-        "hash": "e11f6f65b10fff607da7d2ba7750aa447c3c3bd3cffe05453e019084c15f55a8",
-        "record": {
-          "Id": 108348,
-          "ItemID": 2247284,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק פריסת תשלום חוב ללא תוספת ריבית או אגרה, התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-28T15:45:50.767+02:00"
-        }
-      },
-      "108337": {
-        "hash": "ccb6690516cdffea02dea5b61f71f5d9747c4920c94a66ade16f2bab08d571e5",
-        "record": {
-          "Id": 108337,
-          "ItemID": 2247866,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק ההוצאה לפועל (תיקון - קבלת קהל בשעות אחר הצהריים), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-28T15:45:50.753+02:00"
         }
       }
     },
