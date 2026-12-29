@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-29T09:31:42.101Z",
+  "updated_at": "2026-12-29T10:04:11.876Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -345,7 +345,7 @@
       "dependencies": [
         "OPS-001"
       ],
-      "updated_at": "2026-12-29T09:31:42.101Z",
+      "updated_at": "2026-12-29T10:04:11.876Z",
       "updated_by": "chatgpt",
       "test_results": [
         {
@@ -403,6 +403,16 @@
             "https://knesset-power-map.vercel.app/dossiers.html",
             "https://knesset-power-map.vercel.app/meetings.html",
             "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/official_roles_2026-12-29.json"
+          ]
+        },
+        {
+          "checked_at": "2026-12-29T10:04:11.876Z",
+          "deployment": "dpl_DzWLgLVbZB8UQLAKWMHvkuH4dmxr",
+          "rollback": "dpl_DNk1z7uRNydHmGLusqgmJugkegk8",
+          "result": "production_meeting_layout_verified",
+          "observed": "שינוי עיצוב בלבד ב-meeting-strategic-v1.css. בדיקת Chromium באתר הפעיל עם 36 דוגמאות מקומיות, 27 ברבע אחד. ברוחבי 1909,1366,820,390,375 נמדדו ארבעה רבעים שווים, מפריד פיקסל אחד, ללא חפיפה או גלישה אופקית ועם גישה לכרטיס האחרון. נבדקה פתיחת עריכה. לא נבדק Safari פיזי.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/meetings.html"
           ]
         }
       ]
