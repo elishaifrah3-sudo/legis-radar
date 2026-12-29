@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-29T10:08:19.250Z",
+  "updated_at": "2026-12-29T10:13:24.291Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -345,7 +345,7 @@
       "dependencies": [
         "OPS-001"
       ],
-      "updated_at": "2026-12-29T10:08:19.250Z",
+      "updated_at": "2026-12-29T10:13:24.291Z",
       "updated_by": "chatgpt",
       "test_results": [
         {
@@ -422,6 +422,35 @@
           "result": "verified_meeting_center_and_direct_directory",
           "observed": "בייצור Chromium ברוחבים 375,390,820,1366,1909 נבדקו מרכז הנושא, מרכוז שורות וכרטיס יחיד, 36 פגישות בדיקה וגלילה. במחשב נבדקו מעבר כנסת וממשלה, סיעות וועדות, היעדר הכותרות הכפולות ופתיחת עריכה.",
           "evidence": [
+            "https://knesset-power-map.vercel.app/meetings.html"
+          ]
+        },
+        {
+          "checked_at": "2026-12-29T10:13:24.291Z",
+          "deployment": "dpl_95BrMoxBeB24MCqxtXwuNrqSSDVm",
+          "rollback": "dpl_DzWLgLVbZB8UQLAKWMHvkuH4dmxr",
+          "result": "workspace_party_split_and_cards_verified",
+          "observed": "שיוך עבודה לפי הנחיית בעל המערכת, בנפרד מרישום הכנסת ומרשימת הבחירות. בנט בלבד בביחד, 25 ח״כים בישר! ועוד טרנר ואבישר בן חורין ברשומות ממשלה, 7 ח״כים ביש עתיד. אומת בשלושת המסכים. כרטיסים 16px מודגש בכרומיום 390 ו-1440. אין לדרוס שיוך תצוגה בעדכון הרשמי. נא לבדוק בנפרד רישום פורמלי של הפיצול ומקורות לעמדות יש עתיד.",
+          "display_party_by_person_id": {
+            "23511": "ביחד",
+            "23594": "יש עתיד",
+            "30102": "יש עתיד",
+            "30686": "יש עתיד",
+            "30691": "יש עתיד",
+            "30693": "ישר!",
+            "30776": "יש עתיד",
+            "30854": "יש עתיד",
+            "30924": "ישר!",
+            "30925": "ישר!",
+            "30926": "יש עתיד",
+            "30927": "ישר!",
+            "30928": "ישר!",
+            "30990": "ישר!",
+            "31005": "יש עתיד",
+            "31006": "יש עתיד"
+          },
+          "evidence": [
+            "https://knesset-power-map.vercel.app/legacy-index.html",
             "https://knesset-power-map.vercel.app/meetings.html"
           ]
         }
@@ -788,9 +817,38 @@
             "https://knesset-power-map.vercel.app/meetings.html",
             "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/official_roles_2026-12-29.json"
           ]
+        },
+        {
+          "checked_at": "2026-12-29T10:13:24.291Z",
+          "deployment": "dpl_95BrMoxBeB24MCqxtXwuNrqSSDVm",
+          "rollback": "dpl_DzWLgLVbZB8UQLAKWMHvkuH4dmxr",
+          "result": "workspace_party_split_and_cards_verified",
+          "observed": "שיוך עבודה לפי הנחיית בעל המערכת, בנפרד מרישום הכנסת ומרשימת הבחירות. בנט בלבד בביחד, 25 ח״כים בישר! ועוד טרנר ואבישר בן חורין ברשומות ממשלה, 7 ח״כים ביש עתיד. אומת בשלושת המסכים. כרטיסים 16px מודגש בכרומיום 390 ו-1440. אין לדרוס שיוך תצוגה בעדכון הרשמי. נא לבדוק בנפרד רישום פורמלי של הפיצול ומקורות לעמדות יש עתיד.",
+          "display_party_by_person_id": {
+            "23511": "ביחד",
+            "23594": "יש עתיד",
+            "30102": "יש עתיד",
+            "30686": "יש עתיד",
+            "30691": "יש עתיד",
+            "30693": "ישר!",
+            "30776": "יש עתיד",
+            "30854": "יש עתיד",
+            "30924": "ישר!",
+            "30925": "ישר!",
+            "30926": "יש עתיד",
+            "30927": "ישר!",
+            "30928": "ישר!",
+            "30990": "ישר!",
+            "31005": "יש עתיד",
+            "31006": "יש עתיד"
+          },
+          "evidence": [
+            "https://knesset-power-map.vercel.app/legacy-index.html",
+            "https://knesset-power-map.vercel.app/meetings.html"
+          ]
         }
       ],
-      "updated_at": "2026-12-29T09:31:42.101Z",
+      "updated_at": "2026-12-29T10:13:24.291Z",
       "updated_by": "chatgpt"
     },
     {
