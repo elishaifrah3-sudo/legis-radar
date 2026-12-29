@@ -3,7 +3,7 @@
   "project": "מפת ההשפעה",
   "repository": "elishaifrah3-sudo/legis-radar",
   "production_url": "https://knesset-power-map.vercel.app",
-  "updated_at": "2026-12-21T07:12:59.821Z",
+  "updated_at": "2026-12-29T09:31:42.101Z",
   "protocol": {
     "owners": {
       "dot": "מחקר, מודיעין, איכות נתונים, תוכן פגישות ובדיקות עצמאיות",
@@ -27,7 +27,8 @@
     "docs/mk_dossiers/index.json",
     "docs/mk_dossiers/members-*.json",
     "docs/mk_dossiers/economic_profiles.json",
-    "docs/mk_dossiers/historical_bill_leads_25.json"
+    "docs/mk_dossiers/historical_bill_leads_25.json",
+    "docs/official_roles_2026-12-29.json"
   ],
   "tasks": [
     {
@@ -37,8 +38,8 @@
       "priority": "P1",
       "status": "in_progress",
       "dependencies": [],
-      "updated_at": "2026-12-18T07:51:07.321Z",
-      "updated_by": "dot",
+      "updated_at": "2026-12-29T09:31:42.101Z",
+      "updated_by": "chatgpt",
       "test_results": [
         {
           "checked_at": "2026-12-09T09:48:00Z",
@@ -97,6 +98,76 @@
             "https://knesset-power-map.vercel.app/api/dossier-research?id=31001",
             "https://knesset-power-map.vercel.app/api/dossier-research?id=30776",
             "https://www.knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24filter=KnessetNum+eq+26+and+IsCurrent+eq+true+and+%28PositionID+eq+43+or+PositionID+eq+61%29&%24count=true&%24orderby=Id+asc"
+          ]
+        },
+        {
+          "checked_at": "2026-12-29T09:31:42.101Z",
+          "deployment": "dpl_DNk1z7uRNydHmGLusqgmJugkegk8",
+          "result": "production_roster_reconciled_research_gap_open",
+          "observed": "בייצור אומתו 120 חברי כנסת ב-12 סיעות, 109 התאמות מחקר פעילות ו-11 כרטיסים חדשים עם מזהי הכנסת. הכרטיסים ההיסטוריים נשמרו; המדד באתר מציג 109/120, לא 120/120. נדרשת השלמת מחקר ומיזוג אטומי באינדקס ובשברים, ללא דריסת זהויות.",
+          "missing_people": [
+            {
+              "person_id": 31000,
+              "site_id": "k26-official-31000",
+              "name": "ניר חג'בי"
+            },
+            {
+              "person_id": 31004,
+              "site_id": "k26-official-31004",
+              "name": "רון ברקאי"
+            },
+            {
+              "person_id": 31005,
+              "site_id": "k26-official-31005",
+              "name": "אמיר סטרוגו"
+            },
+            {
+              "person_id": 30776,
+              "site_id": "k26-official-30776",
+              "name": "ולדימיר בליאק"
+            },
+            {
+              "person_id": 30854,
+              "site_id": "k26-official-30854",
+              "name": "נאור שירי"
+            },
+            {
+              "person_id": 31006,
+              "site_id": "k26-official-31006",
+              "name": "ניסן זאבי"
+            },
+            {
+              "person_id": 31001,
+              "site_id": "k26-official-31001",
+              "name": "משה רדמן"
+            },
+            {
+              "person_id": 31003,
+              "site_id": "k26-official-31003",
+              "name": "נמרוד שפר"
+            },
+            {
+              "person_id": 31002,
+              "site_id": "k26-official-31002",
+              "name": "סומייה בשיר"
+            },
+            {
+              "person_id": 30722,
+              "site_id": "k26-official-30722",
+              "name": "יבגני סובה"
+            },
+            {
+              "person_id": 30671,
+              "site_id": "k26-official-30671",
+              "name": "יעקב טסלר"
+            }
+          ],
+          "expected": "דוט: להשלים את 11 התיקים לפי המזהים הקבועים במפת הכרטיסים, לשמור את ההיסטוריה ולוודא API חי לכל מזהה. לעדכן גם economic_profiles.json לפי PersonID.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/roster-roles",
+            "https://knesset-power-map.vercel.app/dossiers.html",
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/official_roles_2026-12-29.json"
           ]
         }
       ]
@@ -193,8 +264,8 @@
       "priority": "P1",
       "status": "ongoing",
       "dependencies": [],
-      "updated_at": "2026-12-21T07:12:59.821Z",
-      "updated_by": "dot",
+      "updated_at": "2026-12-29T09:31:42.101Z",
+      "updated_by": "chatgpt",
       "test_results": [
         {
           "result": "partial",
@@ -250,6 +321,18 @@
             "https://knesset-power-map.vercel.app/api/roster-roles"
           ],
           "commit": "8c62a7922f7a1de807073490e0600546fc496ba7"
+        },
+        {
+          "checked_at": "2026-12-29T09:31:42.101Z",
+          "deployment": "dpl_DNk1z7uRNydHmGLusqgmJugkegk8",
+          "result": "public_roles_snapshot_daily_followup_required",
+          "observed": "נוסף צילום מצב רשמי של התפקידים ב-29.12, כולל ממשלה, מנכ״לים, סגל וועדות. יש לבדוק שינויי כהונה, מינויים ושמות בכל מסירה יומית ולהעביר פערים לפי מזהה.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/roster-roles",
+            "https://knesset-power-map.vercel.app/dossiers.html",
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/official_roles_2026-12-29.json"
+          ]
         }
       ]
     },
@@ -262,8 +345,8 @@
       "dependencies": [
         "OPS-001"
       ],
-      "updated_at": "2026-12-09T16:27:10.048Z",
-      "updated_by": "dot",
+      "updated_at": "2026-12-29T09:31:42.101Z",
+      "updated_by": "chatgpt",
       "test_results": [
         {
           "result": "pass",
@@ -307,6 +390,19 @@
           "dependencies_still_open": [
             "DEV-004",
             "DEV-005"
+          ]
+        },
+        {
+          "checked_at": "2026-12-29T09:31:42.101Z",
+          "deployment": "dpl_DNk1z7uRNydHmGLusqgmJugkegk8",
+          "result": "production_browser_verified_roster_and_coverage",
+          "observed": "באתר הפעיל נצפו 120 ח״כים, 12 סיעות, 171 אנשי קשר, 29 ועדות פעילות, 15 חברי ועדת הכלכלה ניתנים לבחירה; נפתח תיק משה רדמן. מדדי כיסוי: 109/120 מחקר, 120/120 תפקיד. הבדיקה לא כללה שמירת פגישה אמיתית או Safari במכשיר. קוד שמר רשומות היסטוריות לצורך שיוך פגישות קיימות.",
+          "rollback": "dpl_AZ5Nss4h82hUY4tGBE3D88Yh7irY",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/roster-roles",
+            "https://knesset-power-map.vercel.app/dossiers.html",
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/official_roles_2026-12-29.json"
           ]
         }
       ]
@@ -584,8 +680,8 @@
       "priority": "P1",
       "status": "open",
       "dependencies": [],
-      "updated_at": "2026-12-21T07:12:59.821Z",
-      "updated_by": "dot",
+      "updated_at": "2026-12-29T09:31:42.101Z",
+      "updated_by": "chatgpt",
       "test_results": [
         {
           "checked_at": "2026-12-10T08:11:26.899Z",
@@ -635,8 +731,74 @@
             "https://github.com/elishaifrah3-sudo/legis-radar/blob/3cc8a5ecdace7c67d427c317080080670e93a0f9/docs/dot_intelligence.json",
             "https://main.knesset.gov.il/APPS/committees/4288/sessions/2248422"
           ]
+        },
+        {
+          "checked_at": "2026-12-29T09:31:42.101Z",
+          "deployment": "dpl_DNk1z7uRNydHmGLusqgmJugkegk8",
+          "result": "committee_directory_identity_updated_calendar_still_open",
+          "observed": "עודכנה רשימת 29 ועדות פעילות והצגת שמות חברים לפי הסגל הרשמי; נבדקה בפועל ועדת הכלכלה. תיקון לוח ישיבות קדימה ונתיב המסירה עדיין לא נבדק בסבב זה ואין לסמן השלמה.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/roster-roles",
+            "https://knesset-power-map.vercel.app/dossiers.html",
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/official_roles_2026-12-29.json"
+          ]
         }
       ]
+    },
+    {
+      "id": "DATA-ROLES",
+      "description": "אימות שוטף של שרים, מנכ״לי משרדים, יושבי ראש ועדות וחברות בוועדות",
+      "owner": "dot",
+      "priority": "P1",
+      "status": "in_progress",
+      "dependencies": [
+        "DATA-001"
+      ],
+      "test_results": [
+        {
+          "checked_at": "2026-12-29T09:31:42.101Z",
+          "result": "handoff",
+          "deployment": "dpl_DNk1z7uRNydHmGLusqgmJugkegk8",
+          "observed": "36 רשומות תפקיד ממשלתיות ו-15 רשומות מנכ״לים (כולל מינוי מאושר או הודעה שטרם אומתה תחילת כהונתם). 29 ועדות פעילות, 11 ללא שמות במקור שנקרא; 26 ח״כים ללא רשומת חברות בוועדה פעילה. אין להסיק שאינם חברים.",
+          "expected": "להשלים כל משרד ומינוי ממקור ממשלתי רשמי כולל תאריך תחילת כהונה, לציין ממלא מקום/הוכרז/אושר/מכהן; לאמת הרכב ויו״רים בכל 29 ועדות, כולל 11 החסרות, לזהות שינויי כהונה מדי יום לפי PersonID, ולעדכן צילום מצב בלי דריסת היסטוריה.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/roster-roles",
+            "https://knesset-power-map.vercel.app/dossiers.html",
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/official_roles_2026-12-29.json"
+          ]
+        }
+      ],
+      "updated_at": "2026-12-29T09:31:42.101Z",
+      "updated_by": "chatgpt"
+    },
+    {
+      "id": "DATA-GRIS-ROSTER",
+      "description": "השלמת התאמת מזהי הסגל במערכת GRIS הנפרדת",
+      "owner": "dot",
+      "priority": "P1",
+      "status": "in_progress",
+      "dependencies": [
+        "DATA-001"
+      ],
+      "test_results": [
+        {
+          "checked_at": "2026-12-29T09:31:42.101Z",
+          "result": "handoff",
+          "deployment": "dpl_DNk1z7uRNydHmGLusqgmJugkegk8",
+          "observed": "בדיקת dry-run של GRIS: 120 נצפו, 119 מיפויים, קונפליקט אחד ב-PersonID 30965 (דבורה בכר, שם אומת במקור הכנסת). לא בוצעה החלה ב-GRIS כדי להימנע מדריסה; באתר Vercel המזהה הרשמי מוצג.",
+          "expected": "לבדוק ישות קיימת מול המזהה הרשמי, להגדיר גשר מיגרציה בטוח ללא איפוס פגישות, להריץ dry-run עם 120 התאמות ולוודא לפני החלה.",
+          "evidence": [
+            "https://knesset-power-map.vercel.app/api/roster-roles",
+            "https://knesset-power-map.vercel.app/dossiers.html",
+            "https://knesset-power-map.vercel.app/meetings.html",
+            "https://github.com/elishaifrah3-sudo/legis-radar/blob/main/docs/official_roles_2026-12-29.json"
+          ]
+        }
+      ],
+      "updated_at": "2026-12-29T09:31:42.101Z",
+      "updated_by": "chatgpt"
     }
   ]
 }
