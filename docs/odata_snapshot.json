@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T01:03:42.217055+00:00",
+  "generated_at": "2026-12-30T08:52:28.802778+00:00",
   "entities": {
     "bills": {
       "1058734": {
-        "hash": "e2248626884ce444efe7272508e8b240b88e75f39106d1232edfd0984ed70471",
+        "hash": "9b23f9a5d5470e3c5bd5db29b21b555091e766352299e6ae22d67d7bc62b934b",
         "record": {
           "Id": 1058734,
           "KnessetNum": 26,
@@ -14,7 +14,7 @@
           "SubTypeDesc": "ממשלתית",
           "PrivateNumber": null,
           "CommitteeID": 4290,
-          "StatusID": 113,
+          "StatusID": 130,
           "Number": 1969,
           "PostponementReasonID": null,
           "PostponementReasonDesc": null,
@@ -27,7 +27,7 @@
           "PageNumber": null,
           "IsContinuationBill": null,
           "SummaryLaw": null,
-          "LastUpdatedDate": "2026-12-21T21:06:23.797+02:00"
+          "LastUpdatedDate": "2026-12-30T10:39:29.09+02:00"
         }
       },
       "1058737": {
@@ -41566,6 +41566,24 @@
       }
     },
     "questions": {
+      "2248756": {
+        "hash": "5c8ccc2033b2c5b9f59fd021166040076b55581423282b38dcbd25db000b2e35",
+        "record": {
+          "Id": 2248756,
+          "Number": 46,
+          "KnessetNum": 26,
+          "Name": "מעצר סיטונאי של קטינים ואכיפה בררנית בהפגנות ימין",
+          "TypeID": 50,
+          "TypeDesc": "דחופה",
+          "StatusID": 12,
+          "PersonID": 30811,
+          "GovMinistryID": 1491,
+          "SubmitDate": "2026-12-28T14:17:28.527+02:00",
+          "ReplyMinisterDate": null,
+          "ReplyDatePlanned": null,
+          "LastUpdatedDate": "2026-12-30T09:45:15.957+02:00"
+        }
+      },
       "2248701": {
         "hash": "e2e2e4663dc6542fa931b7c921ad92bce7be76f58befe060cb70d5509824d73c",
         "record": {
@@ -41582,24 +41600,6 @@
           "ReplyMinisterDate": null,
           "ReplyDatePlanned": "2027-01-19T15:31:14.4526561+02:00",
           "LastUpdatedDate": "2026-12-29T15:31:14.953+02:00"
-        }
-      },
-      "2248756": {
-        "hash": "59bd194626669695d96b6f739c2ecae8efe3814fe029745f7abbd2349e1a440a",
-        "record": {
-          "Id": 2248756,
-          "Number": 46,
-          "KnessetNum": 26,
-          "Name": "מעצר סיטונאי של קטינים ואכיפה בררנית בהפגנות ימין",
-          "TypeID": 50,
-          "TypeDesc": "דחופה",
-          "StatusID": 12,
-          "PersonID": 30811,
-          "GovMinistryID": 1491,
-          "SubmitDate": "2026-12-28T14:17:28.527+02:00",
-          "ReplyMinisterDate": null,
-          "ReplyDatePlanned": null,
-          "LastUpdatedDate": "2026-12-29T10:42:26.173+02:00"
         }
       },
       "2248585": {
@@ -43368,8 +43368,88 @@
       }
     },
     "committee_sessions": {
+      "2248950": {
+        "hash": "5c26f4f27fae51a431cbc56112ef3951c8f3642bdd3b8c3c8f84b8e38ff6e8c8",
+        "record": {
+          "Id": 2248950,
+          "Number": null,
+          "KnessetNum": 26,
+          "TypeID": 160,
+          "TypeDesc": "חסויה",
+          "CommitteeID": 4289,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החוץ והביטחון (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248950",
+          "BroadcastUrl": null,
+          "StartDate": "2027-01-12T13:30:00+02:00",
+          "FinishDate": "2027-01-12T16:00:00+02:00",
+          "Note": "ישיבה חסויה",
+          "LastUpdatedDate": "2026-12-30T10:40:59.8+02:00"
+        }
+      },
+      "2248868": {
+        "hash": "e8e01fc0eded3f5ec34fb7c82880913c1a812cdcb2da0698836105db4751d668",
+        "record": {
+          "Id": 2248868,
+          "Number": null,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4315,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת העלייה, הקליטה והתפוצות (קומה 1, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248868",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-29T12:15:00+02:00",
+          "FinishDate": null,
+          "Note": "בהשתתפות:  \nיו\"ר הכנסת, חה\"כ מתן כהנא\nיו\"ר ועדת הכנסת, חה\"כ רועי פולקמן\nמזכיר הכנסת, עו\"ד דן מרזוק\n\nבכפוף לאישור ועדת הכנסת",
+          "LastUpdatedDate": "2026-12-30T10:28:29.427+02:00"
+        }
+      },
+      "2248934": {
+        "hash": "e7b25a55c681f6e6250cad0697c101c517a2049e5c9003ef35cdd57d90f2cd46",
+        "record": {
+          "Id": 2248934,
+          "Number": null,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4319,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לביקורת המדינה (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248934",
+          "BroadcastUrl": null,
+          "StartDate": "2027-01-04T10:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-30T09:58:39.753+02:00"
+        }
+      },
+      "2248609": {
+        "hash": "f66d87048775e19d8db25a68622b65f4c6e616f6fa3e0063c749b867e8b2cd86",
+        "record": {
+          "Id": 2248609,
+          "Number": 2,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4296,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכלכלה (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248609",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-30T09:30:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-30T09:43:46.077+02:00"
+        }
+      },
       "2248917": {
-        "hash": "2b67423a8f780c993e3a2c2d52c10a145e9c4ef8b2dab73fa0c9d983b3868370",
+        "hash": "de7ec48fd9d3406d7b588797372433ba137b4a5f824d1037b3ff589ddbd77c27",
         "record": {
           "Id": 2248917,
           "Number": 5,
@@ -43385,7 +43465,127 @@
           "StartDate": "2026-12-30T09:30:00+02:00",
           "FinishDate": null,
           "Note": null,
-          "LastUpdatedDate": "2026-12-29T20:25:20.937+02:00"
+          "LastUpdatedDate": "2026-12-30T09:36:34.437+02:00"
+        }
+      },
+      "2248811": {
+        "hash": "679279b1e38557077e6d5a17070008c71b811a0091d0f9981212b2ac696701de",
+        "record": {
+          "Id": 2248811,
+          "Number": 17,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4289,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החוץ והביטחון (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248811",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-30T09:00:00+02:00",
+          "FinishDate": "2026-12-30T09:15:00+02:00",
+          "Note": null,
+          "LastUpdatedDate": "2026-12-30T09:10:59.603+02:00"
+        }
+      },
+      "2248798": {
+        "hash": "f46b6c7db31c9ec43d20003df124d8489506268e4db5e69688ddb96ea9709008",
+        "record": {
+          "Id": 2248798,
+          "Number": 29,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4290,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248798",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-29T12:00:00+02:00",
+          "FinishDate": null,
+          "Note": "* הוועדה תתכנס כ- 10 דקות לאחר תום המליאה - דיון והצבעות",
+          "LastUpdatedDate": "2026-12-30T08:58:14.493+02:00"
+        }
+      },
+      "2248676": {
+        "hash": "b74b7bb3526bf58c60ea85277d7676733d4d1a12a197d094a67013f60af8df6a",
+        "record": {
+          "Id": 2248676,
+          "Number": 3,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4314,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת העבודה והרווחה (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248676",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-30T09:00:00+02:00",
+          "FinishDate": null,
+          "Note": "הישיבה לחברי הוועדה בלבד",
+          "LastUpdatedDate": "2026-12-30T08:51:41.81+02:00"
+        }
+      },
+      "2248555": {
+        "hash": "3dce260d85a30e94ed8694fbd1747f58f8e7b217127ce8352d5fc8c15b6d3bcb",
+        "record": {
+          "Id": 2248555,
+          "Number": 1,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4314,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת העבודה והרווחה (קומה 3, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248555",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-23T17:20:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2026-12-30T08:50:46.207+02:00"
+        }
+      },
+      "2248793": {
+        "hash": "e2c791d7e0a6c42d24e8e2c5d75b8110c045220d1b9aefb8fd3f52c3c39921f2",
+        "record": {
+          "Id": 2248793,
+          "Number": 3,
+          "KnessetNum": 26,
+          "TypeID": 160,
+          "TypeDesc": "חסויה",
+          "CommitteeID": 4317,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם שפרינצק (קומה 1, אגף הסיעות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248793",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-30T09:00:00+02:00",
+          "FinishDate": "2026-12-30T10:55:00+02:00",
+          "Note": "ישיבה חסויה",
+          "LastUpdatedDate": "2026-12-30T07:41:44.57+02:00"
+        }
+      },
+      "2248632": {
+        "hash": "362e92f4dd5c52db9e3136f46ef62391a85f310d74045c8a21164bd1e3fa30d7",
+        "record": {
+          "Id": 2248632,
+          "Number": 3,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4306,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם ועדת החינוך, התרבות והספורט (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248632",
+          "BroadcastUrl": null,
+          "StartDate": "2026-12-30T10:00:00+02:00",
+          "FinishDate": "2026-12-30T11:00:00+02:00",
+          "Note": null,
+          "LastUpdatedDate": "2026-12-30T07:19:32.07+02:00"
         }
       },
       "2248904": {
@@ -43506,26 +43706,6 @@
           "FinishDate": "1984-07-31T12:35:00+03:00",
           "Note": "חוק בתי המשפט (נוסח משולב), התשמ״ד-1984",
           "LastUpdatedDate": "2026-12-29T15:52:30.52+02:00"
-        }
-      },
-      "2248798": {
-        "hash": "709b6ea463b3d0edb5ffd8ca5fb6ee4f3b2041c7f420375ec1cbb2aef5fe48b9",
-        "record": {
-          "Id": 2248798,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4290,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכספים (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248798",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-29T12:00:00+02:00",
-          "FinishDate": null,
-          "Note": "* הוועדה תתכנס כ- 10 דקות לאחר תום המליאה - דיון והצבעות",
-          "LastUpdatedDate": "2026-12-29T15:44:20.233+02:00"
         }
       },
       "2248656": {
@@ -44208,26 +44388,6 @@
           "LastUpdatedDate": "2026-12-29T10:21:58.593+02:00"
         }
       },
-      "2248868": {
-        "hash": "fad7019da9db2ca6d877dcde7f686728a666ee0bab52e725736543009cb8ffac",
-        "record": {
-          "Id": 2248868,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4315,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת העלייה, הקליטה והתפוצות (קומה 1, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248868",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-29T12:15:00+02:00",
-          "FinishDate": null,
-          "Note": "בהשתתפות:  \nיו\"ר הכנסת, חה\"כ מתן כהנא\nיו\"ר ועדת הכנסת, חה\"כ רועי פולקמן\nמזכיר הכנסת, עו\"ד דן מרזוק\n\nבכפוף לאישור ועדת הכנסת",
-          "LastUpdatedDate": "2026-12-29T10:02:37.617+02:00"
-        }
-      },
       "2036686": {
         "hash": "6cb48f297f817f48c71fdb9e77378b1ddf49125a58b95889059f96bbf6665d4a",
         "record": {
@@ -44266,26 +44426,6 @@
           "FinishDate": "1972-02-09T11:00:00+02:00",
           "Note": "חוק יחסי ממון בין בני הזוג",
           "LastUpdatedDate": "2026-12-29T09:58:28.477+02:00"
-        }
-      },
-      "2248609": {
-        "hash": "57343e5fa4a71b72351eeec767167845268dddf4bf8e3c837e1116020e78d2e0",
-        "record": {
-          "Id": 2248609,
-          "Number": 2,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4296,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכלכלה (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248609",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-30T09:30:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2026-12-29T09:47:41.707+02:00"
         }
       },
       "2036683": {
@@ -44406,26 +44546,6 @@
           "FinishDate": "2027-01-04T13:30:00+02:00",
           "Note": "ישיבה חסויה",
           "LastUpdatedDate": "2026-12-29T08:59:25.813+02:00"
-        }
-      },
-      "2248793": {
-        "hash": "7c875e4447fe21a371cb1a37d907546178155041d34d2b970140ba497a44f8b9",
-        "record": {
-          "Id": 2248793,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 160,
-          "TypeDesc": "חסויה",
-          "CommitteeID": 4317,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם שפרינצק (קומה 1, אגף הסיעות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248793",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-30T09:00:00+02:00",
-          "FinishDate": "2026-12-30T10:55:00+02:00",
-          "Note": "ישיבה חסויה",
-          "LastUpdatedDate": "2026-12-29T08:50:40.767+02:00"
         }
       },
       "2248673": {
@@ -45247,131 +45367,89 @@
           "Note": "המשך הדיון בחוק המועצות למוצרי פירות וירקות (ייצור ויבוא ), התש\"ל - 1970",
           "LastUpdatedDate": "2026-12-27T16:16:37.08+02:00"
         }
-      },
-      "2248676": {
-        "hash": "136aef00bb1b64beb3700e443442a6a4f32ca207f0d775036efffcf5cc3d2f82",
-        "record": {
-          "Id": 2248676,
-          "Number": 3,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4314,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת העבודה והרווחה (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248676",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-30T09:00:00+02:00",
-          "FinishDate": null,
-          "Note": "הישיבה לחברי הוועדה בלבד",
-          "LastUpdatedDate": "2026-12-27T15:17:25.67+02:00"
-        }
-      },
-      "2034773": {
-        "hash": "339b889cb0a6e1cdd8dc0494743790a15308067049cb3c8341afc927b0a42376",
-        "record": {
-          "Id": 2034773,
-          "Number": 90,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 269,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034773",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-29T11:00:00+02:00",
-          "FinishDate": "1971-03-29T13:00:00+02:00",
-          "Note": "חוק רשות לתיירות מרפא, התשל\"א -1971",
-          "LastUpdatedDate": "2026-12-27T15:04:18.797+02:00"
-        }
-      },
-      "2034771": {
-        "hash": "04fe671eddac27f4cd67be215cc566888dfec77dccf24f5d5ae6163a18e3239c",
-        "record": {
-          "Id": 2034771,
-          "Number": 88,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 269,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034771",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-23T11:00:00+02:00",
-          "FinishDate": "1971-03-23T12:35:00+02:00",
-          "Note": "חוק מועצת הפירות (ייצור ושיווק), התש\"ל-1970 (המשך דיון)",
-          "LastUpdatedDate": "2026-12-27T14:51:24.36+02:00"
-        }
-      },
-      "2034770": {
-        "hash": "d7a297d3864a8f38ab4a957edc42fc38852b74825db24fd7fe5c3569d2a8ab7f",
-        "record": {
-          "Id": 2034770,
-          "Number": 87,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 269,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034770",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-22T11:00:00+02:00",
-          "FinishDate": "1971-03-22T12:50:00+02:00",
-          "Note": "שיבושים במסירת דברי דואר",
-          "LastUpdatedDate": "2026-12-27T14:49:50.2+02:00"
-        }
-      },
-      "2034769": {
-        "hash": "78e9661acbe4008218caae67194763f2ab4875ec24ad217960e3006a55904c09",
-        "record": {
-          "Id": 2034769,
-          "Number": 86,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 269,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034769",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-17T09:00:00+02:00",
-          "FinishDate": "1971-03-17T11:00:00+02:00",
-          "Note": "המשך הדיון בחוק הפקוח על מצרכים ושירותים (תיקון מס' 2), התש\"ל-1970",
-          "LastUpdatedDate": "2026-12-27T14:48:48.277+02:00"
-        }
-      },
-      "2034768": {
-        "hash": "2c6c98599e4827c244ce473470e3b3be8fb8d8c70e138a77a3c4117957be9d3d",
-        "record": {
-          "Id": 2034768,
-          "Number": 85,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 269,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2034768",
-          "BroadcastUrl": null,
-          "StartDate": "1971-03-16T11:00:00+02:00",
-          "FinishDate": "1971-03-16T12:10:00+02:00",
-          "Note": "חוק מועצת הפירות (ייצור ושיווק), התש\"ל-1970. (המשך הדיון)",
-          "LastUpdatedDate": "2026-12-27T14:46:14.73+02:00"
-        }
       }
     },
     "committee_agenda": {
+      "926593": {
+        "hash": "baff833d09d6823e4057281f7b9f1fe37e8e446d380f2d37067865ce4f693b73",
+        "record": {
+          "Id": 926593,
+          "ItemID": 2233112,
+          "CommitteeSessionID": 2244144,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "הצעת חוק זכויות נפגעי עבירה (תיקון מס' 23) (שמירת ערכות ייעודיות ישנות במשטרת ישראל), התשפ\"ו–2026",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T10:31:44.293+02:00"
+        }
+      },
+      "927766": {
+        "hash": "94832ef1175b79839bdd3a097de640dd62e7a51a26fee31c70352e62655a0c1f",
+        "record": {
+          "Id": 927766,
+          "ItemID": 1058734,
+          "CommitteeSessionID": 2248422,
+          "Ordinal": 2,
+          "StatusID": 141,
+          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T10:30:52.357+02:00"
+        }
+      },
+      "927774": {
+        "hash": "9e080fdaac23370dc998f3dcc27359860aabe3978425aeca150cb9ed0baae2c2",
+        "record": {
+          "Id": 927774,
+          "ItemID": 1058734,
+          "CommitteeSessionID": 2248340,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T10:30:52.357+02:00"
+        }
+      },
+      "927828": {
+        "hash": "75792d7ec2546d6a945c470eb3decef995eea2e0348472df6daf85aa8094bfe2",
+        "record": {
+          "Id": 927828,
+          "ItemID": 1058734,
+          "CommitteeSessionID": 2248659,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T10:30:52.357+02:00"
+        }
+      },
+      "927846": {
+        "hash": "2dde2aa74d4c5ca7f274051cfba395eb26eb6d9c9c0c257924ddb93327181fbb",
+        "record": {
+          "Id": 927846,
+          "ItemID": 1058734,
+          "CommitteeSessionID": 2248798,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T10:30:52.357+02:00"
+        }
+      },
+      "927848": {
+        "hash": "37489935bb51c9adc422194aee4836f0a6aaebc06ff8893275ea78df370f944f",
+        "record": {
+          "Id": 927848,
+          "ItemID": 1058734,
+          "CommitteeSessionID": 2248803,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T10:30:52.357+02:00"
+        }
+      },
       "927886": {
-        "hash": "83020cecf5d55452198df7dfb482a4102910d156fc9aaee14686188b0e6e2067",
+        "hash": "6e2d7794bb25ed2fe1508dd4be4aab2cbe97e38a731cc552449271f92ce68404",
         "record": {
           "Id": 927886,
           "ItemID": 1058734,
@@ -45380,7 +45458,410 @@
           "StatusID": 113,
           "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
           "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T20:25:20.923+02:00"
+          "LastUpdatedDate": "2026-12-30T10:30:52.357+02:00"
+        }
+      },
+      "927894": {
+        "hash": "8a89a30cbc735abb75f9fa574ee2c74e9fe0baef3a9c8773f069583bb8d9c606",
+        "record": {
+          "Id": 927894,
+          "ItemID": 2248935,
+          "CommitteeSessionID": 2248934,
+          "Ordinal": 1,
+          "StatusID": null,
+          "Name": "הצגת חזון ותכניות עבודה של מבקר המדינה, השופט בדימוס יוסף אלרון\n ",
+          "ItemTypeID": 11,
+          "LastUpdatedDate": "2026-12-30T09:58:39.737+02:00"
+        }
+      },
+      "924429": {
+        "hash": "8528b1d53b31cab1b6e4c7d975566187d63fdf475a95453946c30c5d338ae556",
+        "record": {
+          "Id": 924429,
+          "ItemID": 2234108,
+          "CommitteeSessionID": 2240749,
+          "Ordinal": 3,
+          "StatusID": 142,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "925535": {
+        "hash": "d952cde009079b9f12b3289b2f1dc8003f817c39f3b9b1ff4a321e8046361a88",
+        "record": {
+          "Id": 925535,
+          "ItemID": 2234108,
+          "CommitteeSessionID": 2242343,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "925579": {
+        "hash": "b2784c1934bb271e15f26d1f023479fa3c58ae452dbdd9191e021d6d8bb3ebdc",
+        "record": {
+          "Id": 925579,
+          "ItemID": 2234108,
+          "CommitteeSessionID": 2242387,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "925847": {
+        "hash": "74e40ea57c724684e8f0563a90ef7a8e95f1ab5117a01e1e7851655196b1d218",
+        "record": {
+          "Id": 925847,
+          "ItemID": 2234108,
+          "CommitteeSessionID": 2242778,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "926199": {
+        "hash": "3e728b0269256b0684ebc9adaa329ad16124b1c15bc55f618b1caf7e245309f3",
+        "record": {
+          "Id": 926199,
+          "ItemID": 2234108,
+          "CommitteeSessionID": 2243369,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "926200": {
+        "hash": "4eaaa8ea43081a19347dde2b632fadb2508b1e644b8f27b5ddf929877a8b4020",
+        "record": {
+          "Id": 926200,
+          "ItemID": 2234108,
+          "CommitteeSessionID": 2243370,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "925029": {
+        "hash": "f63ade48ab9a4afff0d6e400dbad34cef43eec1828d91769508fdeecb0c4055a",
+        "record": {
+          "Id": 925029,
+          "ItemID": 2240463,
+          "CommitteeSessionID": 2241521,
+          "Ordinal": 2,
+          "StatusID": 113,
+          "Name": "פרק י\"ב (פיקוח על מוצרי עישון לצורכי מס) מתוך הצעת חוק התוכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנת התקציב 2026), התשפ\"ו-2026",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:16:33.367+02:00"
+        }
+      },
+      "925921": {
+        "hash": "70c5e2df13ed808701bcfe64a085646e73859553664d5db3ac3bfb40c7dbd92d",
+        "record": {
+          "Id": 925921,
+          "ItemID": 2240463,
+          "CommitteeSessionID": 2242858,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "פרק י\"ב (פיקוח על מוצרי עישון לצורכי מס) מתוך הצעת חוק התוכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנת התקציב 2026), התשפ\"ו-2026",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:16:33.367+02:00"
+        }
+      },
+      "927889": {
+        "hash": "b35e6f7bcc3a3839178379f7eadd0c63b67b1b284b84ac510bf791d5dadaef27",
+        "record": {
+          "Id": 927889,
+          "ItemID": 2248839,
+          "CommitteeSessionID": 2248917,
+          "Ordinal": 2,
+          "StatusID": null,
+          "Name": "הוספת ממלאי מקום קבועים בוועדות הכנסת",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-30T09:15:35.893+02:00"
+        }
+      },
+      "885192": {
+        "hash": "be574e2afe19ba49da2e3804afbc53de64a1758e145a6a0ea1f897db5759fbcb",
+        "record": {
+          "Id": 885192,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2194809,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "885198": {
+        "hash": "d04f47a242b26ec022172db5b96c41ab74d0371f6819bddbfe48079a7fdc5d9b",
+        "record": {
+          "Id": 885198,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2194829,
+          "Ordinal": 5,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "885199": {
+        "hash": "4171867bce2148f6b8e32474b02cd76decce4d554d7f13540f8bf73ee00dea52",
+        "record": {
+          "Id": 885199,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2194829,
+          "Ordinal": 6,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "890628": {
+        "hash": "f8691337468dc7d0a7e9ebe6edcf9b5c76270cf87ca01af9f84dfd28924b712d",
+        "record": {
+          "Id": 890628,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2205800,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "890769": {
+        "hash": "8a65d1f7c1632cd48c8450bbf893cdb3faea7fd4ed093f42222ae21382831369",
+        "record": {
+          "Id": 890769,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2206213,
+          "Ordinal": 9,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "890934": {
+        "hash": "d6ff39e50cd49da9e69d906a50ff8074f338abd60bf078afd325c7c144bc06da",
+        "record": {
+          "Id": 890934,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2206667,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "891282": {
+        "hash": "bc77d525f199e9ba3ba754dcd604f3e375b80652040a7b352cfb703a42bb813c",
+        "record": {
+          "Id": 891282,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2207516,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "892432": {
+        "hash": "9c4ffb215954afcbac86ac2d7bc95c5dc1be78fcb0536495f8bbe35ab11a8181",
+        "record": {
+          "Id": 892432,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2209245,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "901152": {
+        "hash": "cd35a43ba4daddcb8e6d586232fac0acbcc94bb39e74127d48707e2de583becd",
+        "record": {
+          "Id": 901152,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2215145,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "901892": {
+        "hash": "044c99a24b80f86eeae274bb8666064c78e53a68f3948959fc50b1a933c76be2",
+        "record": {
+          "Id": 901892,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2216002,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "903139": {
+        "hash": "e7708357e3ca6db0ea5dc11702fbea209eeab6924c456aac2aac6c145519ce1c",
+        "record": {
+          "Id": 903139,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2217570,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "903438": {
+        "hash": "7b266353cc54f5c3732940f7ac2a5a7a841c9c452f0e2abe3de27df53962bf6f",
+        "record": {
+          "Id": 903438,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2217782,
+          "Ordinal": 2,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "904135": {
+        "hash": "754d5c9a5858a658c9b038908877b2f06e2b0eae27f03ff1cee70f41cf999fbc",
+        "record": {
+          "Id": 904135,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2218870,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "916736": {
+        "hash": "39aff5587631781f8b9a293c7bacf6554fb244de3359f11120c04ce2c311e1b0",
+        "record": {
+          "Id": 916736,
+          "ItemID": 2192797,
+          "CommitteeSessionID": 2231269,
+          "Ordinal": 1,
+          "StatusID": 118,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "927850": {
+        "hash": "5f780da471bb811364166e62f2d8d23919813966954c3d54386616eeb81bb5b3",
+        "record": {
+          "Id": 927850,
+          "ItemID": 2247020,
+          "CommitteeSessionID": 2248811,
+          "Ordinal": 1,
+          "StatusID": null,
+          "Name": "הצבעה לבחירת ועדת המשנה למודיעין",
+          "ItemTypeID": 11,
+          "LastUpdatedDate": "2026-12-30T09:10:59.59+02:00"
+        }
+      },
+      "892011": {
+        "hash": "50763f8ea49f9938f5d061952c11ad12e12fa1046befcd6d48b7df04d3bef2ea",
+        "record": {
+          "Id": 892011,
+          "ItemID": 2206272,
+          "CommitteeSessionID": 2208641,
+          "Ordinal": 5,
+          "StatusID": 106,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "893161": {
+        "hash": "5af1f4e85ae13baf6e0d4461fce97b46ff194cef88d41f3d9aa40a6e0301a607",
+        "record": {
+          "Id": 893161,
+          "ItemID": 2206272,
+          "CommitteeSessionID": 2210160,
+          "Ordinal": 1,
+          "StatusID": 108,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "902064": {
+        "hash": "c8786fd77c6be8be24f86d4aba0d643c6f852897432dbf19feaf494be0355ccd",
+        "record": {
+          "Id": 902064,
+          "ItemID": 2206272,
+          "CommitteeSessionID": 2216252,
+          "Ordinal": 1,
+          "StatusID": 113,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "ItemTypeID": 2,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "927835": {
+        "hash": "c7c8da8914a118e3cf339283717b7c4313e9bbd0f1e2801837b5102c9d319305",
+        "record": {
+          "Id": 927835,
+          "ItemID": 2248720,
+          "CommitteeSessionID": 2248718,
+          "Ordinal": 3,
+          "StatusID": null,
+          "Name": "הגדלת מספר החברים בוועדת החוץ והביטחון, לפי סעיף 3(ד) לחוק הכנסת",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-30T07:49:10.147+02:00"
+        }
+      },
+      "927773": {
+        "hash": "62a7fb2731d4aafc2e7f4a3e59942e595d7f093c96747e863be702a001bb899a",
+        "record": {
+          "Id": 927773,
+          "ItemID": 2248499,
+          "CommitteeSessionID": 2248481,
+          "Ordinal": 3,
+          "StatusID": null,
+          "Name": "המלצה לבחירת סגנים ליושב ראש הכנסת, לפי סעיף 2(א) לתקנון הכנסת.",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-30T07:48:53.49+02:00"
+        }
+      },
+      "927834": {
+        "hash": "aacd2366d919e2853150c8778e876615dc6182bebb76d47181e2bb904a21360e",
+        "record": {
+          "Id": 927834,
+          "ItemID": 2248499,
+          "CommitteeSessionID": 2248718,
+          "Ordinal": 4,
+          "StatusID": null,
+          "Name": "המלצה לבחירת סגנים ליושב ראש הכנסת, לפי סעיף 2(א) לתקנון הכנסת.",
+          "ItemTypeID": 6000,
+          "LastUpdatedDate": "2026-12-30T07:48:53.49+02:00"
         }
       },
       "903381": {
@@ -46188,490 +46669,408 @@
           "ItemTypeID": 2,
           "LastUpdatedDate": "2026-12-29T15:29:04.723+02:00"
         }
-      },
-      "885334": {
-        "hash": "05b0479bdc03df66b9bcf3b8f801e083435274fa6416fa2b22ceaf9513c310aa",
-        "record": {
-          "Id": 885334,
-          "ItemID": 151461,
-          "CommitteeSessionID": 2047031,
-          "Ordinal": 3,
-          "StatusID": 108,
-          "Name": "הצעת חוק שכר מינימום, התשמ\"ו-1986",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T15:29:04.723+02:00"
-        }
-      },
-      "885339": {
-        "hash": "05021e2ae32533c297b22d90d32a2697f5512e8d5f570d2396e91a32b1ff6dde",
-        "record": {
-          "Id": 885339,
-          "ItemID": 151461,
-          "CommitteeSessionID": 2047034,
-          "Ordinal": 3,
-          "StatusID": 108,
-          "Name": "הצעת חוק שכר מינימום, התשמ\"ו-1986",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T15:29:04.723+02:00"
-        }
-      },
-      "885344": {
-        "hash": "e1a85ab9c2cfd0c63509d0ec609716a797c9b64a5563be9bbebab2a43a1e76f0",
-        "record": {
-          "Id": 885344,
-          "ItemID": 151461,
-          "CommitteeSessionID": 2047038,
-          "Ordinal": 3,
-          "StatusID": 108,
-          "Name": "הצעת חוק שכר מינימום, התשמ\"ו-1986",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T15:29:04.723+02:00"
-        }
-      },
-      "885349": {
-        "hash": "430568b89fe971e505584d4779afd45a16971a695725f5884d6613f2b8aebb3a",
-        "record": {
-          "Id": 885349,
-          "ItemID": 151461,
-          "CommitteeSessionID": 2047043,
-          "Ordinal": 3,
-          "StatusID": 108,
-          "Name": "הצעת חוק שכר מינימום, התשמ\"ו-1986",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T15:29:04.723+02:00"
-        }
-      },
-      "885354": {
-        "hash": "062cb1c8ebec1bac131e028ec04a815edcf0e4b4a187d4938624fb4763b36a3b",
-        "record": {
-          "Id": 885354,
-          "ItemID": 151461,
-          "CommitteeSessionID": 2047056,
-          "Ordinal": 3,
-          "StatusID": 108,
-          "Name": "הצעת חוק שכר מינימום, התשמ\"ו-1986",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T15:29:04.723+02:00"
-        }
-      },
-      "885359": {
-        "hash": "80c2dc4e184cfd086404fc2f18e21b273b746725cbfda5407604bfcf49446dc9",
-        "record": {
-          "Id": 885359,
-          "ItemID": 151461,
-          "CommitteeSessionID": 2047059,
-          "Ordinal": 3,
-          "StatusID": 108,
-          "Name": "הצעת חוק שכר מינימום, התשמ\"ו-1986",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T15:29:04.723+02:00"
-        }
-      },
-      "885364": {
-        "hash": "f20522236c8dfbc831597ecca07ed1f435df166d8c7becd1e1138e8fe8b8cbec",
-        "record": {
-          "Id": 885364,
-          "ItemID": 151461,
-          "CommitteeSessionID": 2047060,
-          "Ordinal": 3,
-          "StatusID": 108,
-          "Name": "הצעת חוק שכר מינימום, התשמ\"ו-1986",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T15:29:04.723+02:00"
-        }
-      },
-      "900605": {
-        "hash": "261d928f9692765c4fa00df67deb77d07a8d3726289897e8d3b1f409ca820b42",
-        "record": {
-          "Id": 900605,
-          "ItemID": 2199820,
-          "CommitteeSessionID": 2214607,
-          "Ordinal": 2,
-          "StatusID": 108,
-          "Name": "הצעת חוק אומנה לילדים (תיקון - אומנת חירום), התשפ\"ג-2023",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T15:15:48.45+02:00"
-        }
-      },
-      "927824": {
-        "hash": "8f0571cba781b8dfe076a458bc16a8e4cc949b761b4e0d138384864351493daf",
-        "record": {
-          "Id": 927824,
-          "ItemID": 2248214,
-          "CommitteeSessionID": 2248655,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "הצעת תקציב משרד מבקר המדינה ונציב תלונות הציבור לשנת 2027",
-          "ItemTypeID": 6000,
-          "LastUpdatedDate": "2026-12-29T14:55:42.877+02:00"
-        }
-      },
-      "927880": {
-        "hash": "03df8fc1a26cc0caaa2652f342fabe210ec2accd5c6c71227a639d31b9eed4c0",
-        "record": {
-          "Id": 927880,
-          "ItemID": 2248890,
-          "CommitteeSessionID": 2248892,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "מצב קהילת יהודי צרפת",
-          "ItemTypeID": 11,
-          "LastUpdatedDate": "2026-12-29T14:26:14.983+02:00"
-        }
-      },
-      "927854": {
-        "hash": "c8acc55833967b3cd5443a1ca91c903e15acbd943ea60f6534e4d9fa8259c22e",
-        "record": {
-          "Id": 927854,
-          "ItemID": 2248758,
-          "CommitteeSessionID": 2248824,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "הצעת תיקון הסכם בדבר מתן סיוע לנפגעים מהאירועים שהתרחשו ביום שבעה באוקטובר 2023",
-          "ItemTypeID": 6000,
-          "LastUpdatedDate": "2026-12-29T14:26:11.61+02:00"
-        }
-      },
-      "927865": {
-        "hash": "004b8368acd9e2d145a93a6b7efb49508fd295e853b4864a81ca6b776db724b7",
-        "record": {
-          "Id": 927865,
-          "ItemID": 2248785,
-          "CommitteeSessionID": 2248859,
-          "Ordinal": 1,
-          "StatusID": 304,
-          "Name": "הצעה לדיון מהיר בנושא: המענים הבריאותיים להלומי הקרב ולבני משפחותיהם",
-          "ItemTypeID": 4,
-          "LastUpdatedDate": "2026-12-29T14:26:04.517+02:00"
-        }
-      },
-      "927855": {
-        "hash": "17ffbc57623cbc1da20b0f3a1403fbf57d319c98465ab533f041a8394f65bf3a",
-        "record": {
-          "Id": 927855,
-          "ItemID": 2248751,
-          "CommitteeSessionID": 2248827,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "הצעת צו הביטוח הלאומי (הארכת תוקף הוראת השעה הקבועה בחוק הביטוח הלאומי (תיקון מס 252 והוראת שעה), התשפ\"ה-2025), התשפ\"ז-2026",
-          "ItemTypeID": 6000,
-          "LastUpdatedDate": "2026-12-29T14:25:57.42+02:00"
-        }
-      },
-      "927879": {
-        "hash": "86228f4de00fe85ea14e5ca4d69d5a31a04131ddb3d7d1ec85c14a3ddb7672da",
-        "record": {
-          "Id": 927879,
-          "ItemID": 2248890,
-          "CommitteeSessionID": 2248891,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "מצב קהילת יהודי צרפת",
-          "ItemTypeID": 11,
-          "LastUpdatedDate": "2026-12-29T14:25:46.373+02:00"
-        }
-      },
-      "927856": {
-        "hash": "76ccf1b70a13042ebb776f1946a9ed21ac96e96e3fbb93e8cc6bf73f1a9f55a1",
-        "record": {
-          "Id": 927856,
-          "ItemID": 2248835,
-          "CommitteeSessionID": 2248836,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "היערכות ומוכנות מדינת ישראל להתמודדות עם רעידות אדמה",
-          "ItemTypeID": 11,
-          "LastUpdatedDate": "2026-12-29T14:19:59.813+02:00"
-        }
-      },
-      "927798": {
-        "hash": "46acedfee2027309c42998a464710810d44f7e6d801ec6052468f7e48fee72af",
-        "record": {
-          "Id": 927798,
-          "ItemID": 2248596,
-          "CommitteeSessionID": 2248600,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "השלטון המקומי בישראל - סוגיות ליבה ואתגרים מרכזיים",
-          "ItemTypeID": 11,
-          "LastUpdatedDate": "2026-12-29T14:19:55+02:00"
-        }
-      },
-      "927849": {
-        "hash": "462f37e754fc6c489515a3d2cd1fa9729759ffb81d4b5b0c19a83320a34b138c",
-        "record": {
-          "Id": 927849,
-          "ItemID": 2248807,
-          "CommitteeSessionID": 2248808,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "השלכות האלימות כלפי נהגי התחבורה הציבורית",
-          "ItemTypeID": 11,
-          "LastUpdatedDate": "2026-12-29T14:07:12.02+02:00"
-        }
-      },
-      "927851": {
-        "hash": "deb4d567917887ad8ac5f31791e2fe684cf545f0629adc40a8036b54edd75e2d",
-        "record": {
-          "Id": 927851,
-          "ItemID": 2248782,
-          "CommitteeSessionID": 2248816,
-          "Ordinal": 1,
-          "StatusID": 304,
-          "Name": "הצעה לדיון מהיר בנושא: נושא\n מניעת ההתייקרות הצפויה במחירי התחבורה הציבורית.",
-          "ItemTypeID": 4,
-          "LastUpdatedDate": "2026-12-29T14:06:46.723+02:00"
-        }
-      },
-      "927878": {
-        "hash": "344daf5adf238ce7915b89cbf5716d452eadf6c1ec9571a4cf49e9868abbfbc1",
-        "record": {
-          "Id": 927878,
-          "ItemID": 2248886,
-          "CommitteeSessionID": 2248877,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "בחירת יושב ראש",
-          "ItemTypeID": 6000,
-          "LastUpdatedDate": "2026-12-29T12:18:10.04+02:00"
-        }
-      },
-      "927877": {
-        "hash": "534765d4f82493937cd0c075e483bfa2a5a83566597237917affe890604a0a15",
-        "record": {
-          "Id": 927877,
-          "ItemID": 2248870,
-          "CommitteeSessionID": 2248871,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "שומעות מהשטח: אתגרים, תובנות וכיווני פעולה לקידום נשים ושוויון מגדרי ",
-          "ItemTypeID": 11,
-          "LastUpdatedDate": "2026-12-29T12:00:17.343+02:00"
-        }
-      },
-      "927872": {
-        "hash": "0f1837d2a13469399d7db7ae09fc10aba23a0130c142ed3da4c80085eaa62a62",
-        "record": {
-          "Id": 927872,
-          "ItemID": 2248867,
-          "CommitteeSessionID": 2248868,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "בחירת יושב ראש ועדת העלייה, הקליטה והתפוצות, לפי סעיף 106(א) לתקנון הכנסת",
-          "ItemTypeID": 6000,
-          "LastUpdatedDate": "2026-12-29T09:50:20.22+02:00"
-        }
-      },
-      "302258": {
-        "hash": "2471ccb06544db47e7cba4826260b66c2d626e9e28110ce6491e70589daa1fc4",
-        "record": {
-          "Id": 302258,
-          "ItemID": 135003,
-          "CommitteeSessionID": 254627,
-          "Ordinal": 13,
-          "StatusID": 106,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "302959": {
-        "hash": "944334a48590130d5a70ee525c9fd9870e9deca2b8018b6dd29c813b794a56b8",
-        "record": {
-          "Id": 302959,
-          "ItemID": 135003,
-          "CommitteeSessionID": 255659,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "317013": {
-        "hash": "d8d0281ec52b520af1ae03ff424fb672ffbac17ffa17b43437e214d0b897e78d",
-        "record": {
-          "Id": 317013,
-          "ItemID": 135003,
-          "CommitteeSessionID": 262687,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "387197": {
-        "hash": "2fe9009ac946b75839da50550bac61562ea8274fd7ddad052802f6c04c4ad275",
-        "record": {
-          "Id": 387197,
-          "ItemID": 135003,
-          "CommitteeSessionID": 272265,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "409241": {
-        "hash": "7886f17ff3731d5160dd2cd28c2ddcc4e9f5f579e61ca30299dab2bc5218cd15",
-        "record": {
-          "Id": 409241,
-          "ItemID": 135003,
-          "CommitteeSessionID": 288691,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "419326": {
-        "hash": "9a08fa40f442345f05e88c0593e022fcf5379b30fa3b7e5cc630861bd08c58ad",
-        "record": {
-          "Id": 419326,
-          "ItemID": 135003,
-          "CommitteeSessionID": 290414,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "927870": {
-        "hash": "15c03c92745c661aa76186d3783317e8747b47ee2cd9b52844737493917dfbb9",
-        "record": {
-          "Id": 927870,
-          "ItemID": 78696,
-          "CommitteeSessionID": 78453,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק התאגידים הביטחוניים (הגנה על אינטרסים ביטחוניים), התשס\"ו-2006",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T09:17:26.397+02:00"
-        }
-      },
-      "927860": {
-        "hash": "a5395fddb975315f37e6ccfff1bd2d769b84e670b85392e141116476cb7e04dd",
-        "record": {
-          "Id": 927860,
-          "ItemID": 2248839,
-          "CommitteeSessionID": 2248838,
-          "Ordinal": 5,
-          "StatusID": null,
-          "Name": "הוספת ממלאי מקום קבועים בוועדות הכנסת",
-          "ItemTypeID": 6000,
-          "LastUpdatedDate": "2026-12-29T09:13:25.543+02:00"
-        }
-      },
-      "927861": {
-        "hash": "41306d7a42fd845f02926f1545f21e17cf636409e9d68d59800082c5c05b5baa",
-        "record": {
-          "Id": 927861,
-          "ItemID": 2248840,
-          "CommitteeSessionID": 2248838,
-          "Ordinal": 6,
-          "StatusID": null,
-          "Name": "חילופי אישים בוועדות משותפות",
-          "ItemTypeID": 6000,
-          "LastUpdatedDate": "2026-12-29T09:13:25.543+02:00"
-        }
-      },
-      "927869": {
-        "hash": "c7ec6c043477594ca506cb908c1242cf82768738218098e66ffc3ed4ab0a801d",
-        "record": {
-          "Id": 927869,
-          "ItemID": 78696,
-          "CommitteeSessionID": 2188516,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק התאגידים הביטחוניים (הגנה על אינטרסים ביטחוניים), התשס\"ו-2006",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T09:11:57.61+02:00"
-        }
-      },
-      "927868": {
-        "hash": "48539386d1e9f5c20946d8e033c74dac006d683342236dd79afa6521a118d860",
-        "record": {
-          "Id": 927868,
-          "ItemID": 78696,
-          "CommitteeSessionID": 2188523,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק התאגידים הביטחוניים (הגנה על אינטרסים ביטחוניים), התשס\"ו-2006",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-29T09:10:54.783+02:00"
-        }
-      },
-      "927777": {
-        "hash": "32aae1ebf06480be0d19c0f212d1c4627e25ac56f25b40821cedeb4c139177cb",
-        "record": {
-          "Id": 927777,
-          "ItemID": 2248531,
-          "CommitteeSessionID": 2248525,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "בחירת יושב ראש הוועדה לענייני ביקורת המדינה",
-          "ItemTypeID": 6000,
-          "LastUpdatedDate": "2026-12-29T08:52:05.427+02:00"
-        }
-      },
-      "875980": {
-        "hash": "e247f68eb57189c543c3faed2846e6706419be5f2d9a83149cdc6807d6c1f31c",
-        "record": {
-          "Id": 875980,
-          "ItemID": 2139622,
-          "CommitteeSessionID": 2150326,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק עבודת נשים (תיקון מס' 62), התשפ\"א-2020",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-28T15:47:20.39+02:00"
-        }
-      },
-      "876108": {
-        "hash": "5e55599c2d10f1220dea80b0b519743665879d406ccd741731c3a5425cfbd4c6",
-        "record": {
-          "Id": 876108,
-          "ItemID": 2139622,
-          "CommitteeSessionID": 2150614,
-          "Ordinal": 1,
-          "StatusID": 108,
-          "Name": "חוק עבודת נשים (תיקון מס' 62), התשפ\"א-2020",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-28T15:47:20.39+02:00"
-        }
-      },
-      "876170": {
-        "hash": "de5dacbd18143116338aabdc9c1d1507209f195f8f358d246098a6f836148baf",
-        "record": {
-          "Id": 876170,
-          "ItemID": 2139622,
-          "CommitteeSessionID": 2150783,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק עבודת נשים (תיקון מס' 62), התשפ\"א-2020",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-28T15:47:20.39+02:00"
-        }
-      },
-      "876317": {
-        "hash": "537c180a1ce025504d53d0cfef729ce7222a63033ef6d12f20675957a169a9e2",
-        "record": {
-          "Id": 876317,
-          "ItemID": 2139622,
-          "CommitteeSessionID": 2151088,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "חוק עבודת נשים (תיקון מס' 62), התשפ\"א-2020",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-28T15:47:20.39+02:00"
-        }
       }
     },
     "positions": {
+      "34929": {
+        "hash": "d24159d03f9e123b1f60dc91354e7c1c29cdba50ec4598d70d744f68a874fe7f",
+        "record": {
+          "Id": 34929,
+          "PersonID": 31004,
+          "PositionID": 67,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-29T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4320,
+          "CommitteeName": "הוועדה לפיקוח על הקרן לאזרחי ישראל",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:59:16.24+02:00"
+        }
+      },
+      "34928": {
+        "hash": "628305d37c807fdf1a2b9a1bb10f0bd33c02205dc99134f587be87dd7a403722",
+        "record": {
+          "Id": 34928,
+          "PersonID": 30702,
+          "PositionID": 66,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-30T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4291,
+          "CommitteeName": "הוועדה המשותפת לתקציב הביטחון",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:38:17.35+02:00"
+        }
+      },
+      "34914": {
+        "hash": "5c5c7adb8aebf4c79d2121538e27d55c1d73328b166eeb16a1d211e4de351b0b",
+        "record": {
+          "Id": 34914,
+          "PersonID": 30941,
+          "PositionID": 42,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-28T00:00:00+02:00",
+          "FinishDate": "2026-12-30T00:00:00+02:00",
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4291,
+          "CommitteeName": "הוועדה המשותפת לתקציב הביטחון",
+          "IsCurrent": false,
+          "LastUpdatedDate": "2026-12-30T09:37:45.973+02:00"
+        }
+      },
+      "34902": {
+        "hash": "30d0bbd337fa4eb986365e4918259e1ed87d027e53f361e62e2ba04238f009e4",
+        "record": {
+          "Id": 34902,
+          "PersonID": 30811,
+          "PositionID": 42,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-23T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4310,
+          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:33:20.663+02:00"
+        }
+      },
+      "34903": {
+        "hash": "71ecf3a4d547006561a90fe486fe7582f76298292fc1a4472c91331ba1d42249",
+        "record": {
+          "Id": 34903,
+          "PersonID": 30867,
+          "PositionID": 42,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-23T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4310,
+          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:32:56.017+02:00"
+        }
+      },
+      "34904": {
+        "hash": "b34014cb7628f02a25d4fe9208f76095f3c7247533202df1a5b678476a6f0918",
+        "record": {
+          "Id": 34904,
+          "PersonID": 30936,
+          "PositionID": 42,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-28T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4310,
+          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:29:56.917+02:00"
+        }
+      },
+      "34901": {
+        "hash": "602fa57d1f790f855c57fe2aa159b96a891d927e1342b16c7f063c04d0935e13",
+        "record": {
+          "Id": 34901,
+          "PersonID": 12951,
+          "PositionID": 42,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-28T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4310,
+          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:29:27.463+02:00"
+        }
+      },
+      "34900": {
+        "hash": "e7b78f67d1f9c6883048a8029fcced21f000d08026d2e0891cee1ca4f66f3834",
+        "record": {
+          "Id": 34900,
+          "PersonID": 30722,
+          "PositionID": 42,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-23T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4310,
+          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:28:35.833+02:00"
+        }
+      },
+      "34927": {
+        "hash": "2fdad970038ab4b891fa7ffe69da0faf210e74baa6d34eb24b4196f2d966fbfa",
+        "record": {
+          "Id": 34927,
+          "PersonID": 23653,
+          "PositionID": 66,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-30T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4292,
+          "CommitteeName": "ועדת המשנה למודיעין, שירותים חשאיים ושו\"ן",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:27:24.063+02:00"
+        }
+      },
+      "34926": {
+        "hash": "50209ced6c9ab005789dff8511a568ee8c1b779016b678ee376bfd1c1746a7cb",
+        "record": {
+          "Id": 34926,
+          "PersonID": 30963,
+          "PositionID": 66,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-30T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4292,
+          "CommitteeName": "ועדת המשנה למודיעין, שירותים חשאיים ושו\"ן",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:26:57.29+02:00"
+        }
+      },
+      "34925": {
+        "hash": "47511f2adc7fb1c28364eefc0b2abeb9119ff97b9edbb0e0e689de8214261a80",
+        "record": {
+          "Id": 34925,
+          "PersonID": 30691,
+          "PositionID": 41,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-30T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4292,
+          "CommitteeName": "ועדת המשנה למודיעין, שירותים חשאיים ושו\"ן",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:26:11.66+02:00"
+        }
+      },
+      "34404": {
+        "hash": "f069da0a485be1e4fc5e4d4b2701a73926d2337cba9e873cd0585b86de77ae7a",
+        "record": {
+          "Id": 34404,
+          "PersonID": 30743,
+          "PositionID": 42,
+          "KnessetNum": 26,
+          "StartDate": "2026-11-18T00:00:00+02:00",
+          "FinishDate": "2026-12-10T00:00:00+02:00",
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4292,
+          "CommitteeName": "ועדת המשנה למודיעין, שירותים חשאיים ושו\"ן",
+          "IsCurrent": false,
+          "LastUpdatedDate": "2026-12-30T09:25:50.503+02:00"
+        }
+      },
+      "34408": {
+        "hash": "f5d23449f24783cb5611e5258e7a21cf6dcf127ec2fd64e7993bf1406d34384f",
+        "record": {
+          "Id": 34408,
+          "PersonID": 30957,
+          "PositionID": 67,
+          "KnessetNum": 26,
+          "StartDate": "2026-11-18T00:00:00+02:00",
+          "FinishDate": "2026-12-10T00:00:00+02:00",
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4292,
+          "CommitteeName": "ועדת המשנה למודיעין, שירותים חשאיים ושו\"ן",
+          "IsCurrent": false,
+          "LastUpdatedDate": "2026-12-30T09:25:37.377+02:00"
+        }
+      },
+      "34402": {
+        "hash": "f72658b0e1d0d8e34207db16aec546fe816157d18c85bffc98e86ce50fe86850",
+        "record": {
+          "Id": 34402,
+          "PersonID": 427,
+          "PositionID": 42,
+          "KnessetNum": 26,
+          "StartDate": "2026-11-18T00:00:00+02:00",
+          "FinishDate": "2026-12-10T00:00:00+02:00",
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4292,
+          "CommitteeName": "ועדת המשנה למודיעין, שירותים חשאיים ושו\"ן",
+          "IsCurrent": false,
+          "LastUpdatedDate": "2026-12-30T09:25:22.953+02:00"
+        }
+      },
+      "34924": {
+        "hash": "eb494a4f7ca60d688f31146cee1974f33ee02df37938476c7a6c1fe7e92eacf5",
+        "record": {
+          "Id": 34924,
+          "PersonID": 30811,
+          "PositionID": 41,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-29T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4310,
+          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:19:22.073+02:00"
+        }
+      },
+      "34923": {
+        "hash": "e6d7a67de40d9b3d7768a0f05511cf9af0a1fb68a858c6b003e2edc7257de90d",
+        "record": {
+          "Id": 34923,
+          "PersonID": 23653,
+          "PositionID": 67,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-29T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4304,
+          "CommitteeName": "ועדת הבריאות",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T09:10:33.117+02:00"
+        }
+      },
+      "34922": {
+        "hash": "5784baa382fce8b062172d22d81ed90ad86d5a2ff718d51a4e140176e110ce06",
+        "record": {
+          "Id": 34922,
+          "PersonID": 30991,
+          "PositionID": 42,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-29T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4320,
+          "CommitteeName": "הוועדה לפיקוח על הקרן לאזרחי ישראל",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T08:46:32.667+02:00"
+        }
+      },
+      "34921": {
+        "hash": "4f29f7b51a86cba4512ba9f04298db537fab24ec140476fd06a142cd3cfc31cd",
+        "record": {
+          "Id": 34921,
+          "PersonID": 30991,
+          "PositionID": 67,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-29T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4305,
+          "CommitteeName": "ועדת החוקה, חוק ומשפט",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T08:39:05.743+02:00"
+        }
+      },
+      "34920": {
+        "hash": "efae93eacdc4d2de35d0ffea45803b4cadcad48cc88bc24f793a370ae6d5cd63",
+        "record": {
+          "Id": 34920,
+          "PersonID": 30966,
+          "PositionID": 67,
+          "KnessetNum": 26,
+          "StartDate": "2026-12-29T00:00:00+02:00",
+          "FinishDate": null,
+          "GovMinistryID": null,
+          "GovMinistryName": null,
+          "DutyDesc": null,
+          "FactionID": null,
+          "FactionName": null,
+          "GovernmentNum": null,
+          "CommitteeID": 4306,
+          "CommitteeName": "ועדת החינוך התרבות והספורט",
+          "IsCurrent": true,
+          "LastUpdatedDate": "2026-12-30T08:28:16.233+02:00"
+        }
+      },
       "34919": {
         "hash": "18f6df96f0095941ce6300293d5e54859f56a3c6eefccb8e6ef0c8561a308023",
         "record": {
@@ -46796,27 +47195,6 @@
           "CommitteeName": "הוועדה המשותפת לתקציב הביטחון",
           "IsCurrent": true,
           "LastUpdatedDate": "2026-12-29T13:20:22.33+02:00"
-        }
-      },
-      "34914": {
-        "hash": "11567d9811bf3e3b8de821074dd6251ad0a0e7d94089bdda0c9273af2dcdc44c",
-        "record": {
-          "Id": 34914,
-          "PersonID": 30941,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-28T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4291,
-          "CommitteeName": "הוועדה המשותפת לתקציב הביטחון",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-29T13:20:02.813+02:00"
         }
       },
       "34913": {
@@ -47216,111 +47594,6 @@
           "CommitteeName": "הוועדה לביטחון לאומי",
           "IsCurrent": false,
           "LastUpdatedDate": "2026-12-29T12:15:20.017+02:00"
-        }
-      },
-      "34904": {
-        "hash": "b8bbe34cc72cd0eb6980665ed0b255d1cb69baf3cbb00044add8610900500dac",
-        "record": {
-          "Id": 34904,
-          "PersonID": 30936,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-29T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4310,
-          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-29T11:33:07.483+02:00"
-        }
-      },
-      "34903": {
-        "hash": "0f0b3210578a87e0a7f30fb633d73fb10d649caa6030e89b2ddf240fd7383f82",
-        "record": {
-          "Id": 34903,
-          "PersonID": 30867,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-29T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4310,
-          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-29T11:32:08.637+02:00"
-        }
-      },
-      "34902": {
-        "hash": "c18c2246cd8ebe84e4005e29bcd84081c76c5afe55c4c283f65862421f29f127",
-        "record": {
-          "Id": 34902,
-          "PersonID": 30811,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-29T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4310,
-          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-29T11:31:52.337+02:00"
-        }
-      },
-      "34901": {
-        "hash": "1b964f22f365d86685aca162551d09aabc2183a3eee06c526aa323ca598e3d61",
-        "record": {
-          "Id": 34901,
-          "PersonID": 12951,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-29T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4310,
-          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-29T11:31:33.253+02:00"
-        }
-      },
-      "34900": {
-        "hash": "30d05a18133d0e7ac2776fca38b94b39d301321fc298a430b1ef3b42bf677e27",
-        "record": {
-          "Id": 34900,
-          "PersonID": 30722,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-29T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4310,
-          "CommitteeName": "הוועדה המיוחדת לזכויות הילד",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-29T11:31:12.017+02:00"
         }
       },
       "34898": {
@@ -48498,293 +48771,20 @@
           "IsCurrent": true,
           "LastUpdatedDate": "2026-12-28T10:43:20.583+02:00"
         }
-      },
-      "34838": {
-        "hash": "5ad3b37d693f5254496b721b92a37b748816e70326f12852b21b292fa38c5a42",
-        "record": {
-          "Id": 34838,
-          "PersonID": 23653,
-          "PositionID": 66,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-28T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4324,
-          "CommitteeName": "הוועדה המשותפת של ועדת הכספים ושל ועדת החוץ והביטחון לתקציב הביטחון",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-28T10:43:03.537+02:00"
-        }
-      },
-      "34837": {
-        "hash": "3e55797eca3b09bd68e6d471b0e074469548b10368666070f778a818b37b3a50",
-        "record": {
-          "Id": 34837,
-          "PersonID": 30974,
-          "PositionID": 66,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-28T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4324,
-          "CommitteeName": "הוועדה המשותפת של ועדת הכספים ושל ועדת החוץ והביטחון לתקציב הביטחון",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-28T10:42:49.827+02:00"
-        }
-      },
-      "34836": {
-        "hash": "51e89b233fdb1afe113321f31d459afeb8a331083ff562fe7b2dd1fdb4300c38",
-        "record": {
-          "Id": 34836,
-          "PersonID": 30963,
-          "PositionID": 66,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-28T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4324,
-          "CommitteeName": "הוועדה המשותפת של ועדת הכספים ושל ועדת החוץ והביטחון לתקציב הביטחון",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-28T10:42:34.953+02:00"
-        }
-      },
-      "34835": {
-        "hash": "9a63b52f519fed0da11bdf491f7f3ee52cc03ef9d007930ed0dc4099433bbcdf",
-        "record": {
-          "Id": 34835,
-          "PersonID": 30811,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-28T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4324,
-          "CommitteeName": "הוועדה המשותפת של ועדת הכספים ושל ועדת החוץ והביטחון לתקציב הביטחון",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-28T10:42:19.87+02:00"
-        }
-      },
-      "34834": {
-        "hash": "85ef030f8b28aa6fd3415b5bcb6521c31e4e04fa50aee2c8a39f80b5ac53cdb0",
-        "record": {
-          "Id": 34834,
-          "PersonID": 30055,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-28T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4324,
-          "CommitteeName": "הוועדה המשותפת של ועדת הכספים ושל ועדת החוץ והביטחון לתקציב הביטחון",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-28T10:42:01.773+02:00"
-        }
-      },
-      "34833": {
-        "hash": "7398a8e8fd0efcaba2f13f7870ab1a30a193f2a80200d252acd6c21cd2b31abd",
-        "record": {
-          "Id": 34833,
-          "PersonID": 30691,
-          "PositionID": 41,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-28T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4324,
-          "CommitteeName": "הוועדה המשותפת של ועדת הכספים ושל ועדת החוץ והביטחון לתקציב הביטחון",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-28T10:41:44.917+02:00"
-        }
-      },
-      "34832": {
-        "hash": "e3a483d2698bde0cb0da3154ae3e33c5894f239fbdd3a265e05b698d6d3280b3",
-        "record": {
-          "Id": 34832,
-          "PersonID": 30691,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-28T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4324,
-          "CommitteeName": "הוועדה המשותפת של ועדת הכספים ושל ועדת החוץ והביטחון לתקציב הביטחון",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-28T10:41:22.587+02:00"
-        }
-      },
-      "34831": {
-        "hash": "146716b224faac9a3833eb2bf59450a466318fa2f316bc19e6a8f54b507d7358",
-        "record": {
-          "Id": 34831,
-          "PersonID": 23558,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-23T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4320,
-          "CommitteeName": "הוועדה לפיקוח על הקרן לאזרחי ישראל",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-28T10:40:53.113+02:00"
-        }
-      },
-      "34830": {
-        "hash": "fc81a2b26cdfd10f490ad1322b01267dadcba72b6aba9e5bed886ef387ee361b",
-        "record": {
-          "Id": 34830,
-          "PersonID": 560,
-          "PositionID": 41,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-23T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4304,
-          "CommitteeName": "ועדת הבריאות",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-24T14:38:39.177+02:00"
-        }
-      },
-      "34829": {
-        "hash": "19dde956d5ac3fb3954e4f3be4f996de5a4d07e4c7da0217f2213663209d918c",
-        "record": {
-          "Id": 34829,
-          "PersonID": 30765,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-23T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4304,
-          "CommitteeName": "ועדת הבריאות",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-24T14:38:09.647+02:00"
-        }
-      },
-      "34828": {
-        "hash": "1ba7ac7cbc899b9b81e103e1d06f146d7a876409b1a348f6730a9df8e58396df",
-        "record": {
-          "Id": 34828,
-          "PersonID": 30849,
-          "PositionID": 66,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-23T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4304,
-          "CommitteeName": "ועדת הבריאות",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-24T14:37:55.93+02:00"
-        }
-      },
-      "34827": {
-        "hash": "a6a1313ea7b14b4c6a136f21e5441c5e30d593ea460b36306f6a49faa467106d",
-        "record": {
-          "Id": 34827,
-          "PersonID": 30947,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-23T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4304,
-          "CommitteeName": "ועדת הבריאות",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-24T14:37:33.243+02:00"
-        }
-      },
-      "34826": {
-        "hash": "a422e94b3c824cb4b9cbdfd8264292010b97686c80c221754042a1ed4c8e318f",
-        "record": {
-          "Id": 34826,
-          "PersonID": 30833,
-          "PositionID": 42,
-          "KnessetNum": 26,
-          "StartDate": "2026-12-23T00:00:00+02:00",
-          "FinishDate": null,
-          "GovMinistryID": null,
-          "GovMinistryName": null,
-          "DutyDesc": null,
-          "FactionID": null,
-          "FactionName": null,
-          "GovernmentNum": null,
-          "CommitteeID": 4304,
-          "CommitteeName": "ועדת הבריאות",
-          "IsCurrent": true,
-          "LastUpdatedDate": "2026-12-24T14:37:16.38+02:00"
-        }
       }
     },
     "plenum_sessions": {
       "2248417": {
-        "hash": "c35222b43d9ed9ee8459f0fc6df4009fbca333f6ec87780a25c2d265f4990a9b",
+        "hash": "ea9dc6fb2e9a6b7e4207a8358a6dc2200db70f7b322b1441a817611d898843ba",
         "record": {
           "Id": 2248417,
           "Number": 22,
           "KnessetNum": 26,
           "Name": "ישיבת מליאה בתאריך 29/12/2026 בשעה 16:00",
           "StartDate": "2026-12-29T16:00:00+02:00",
-          "FinishDate": "2026-12-29T17:00:00+02:00",
+          "FinishDate": "2026-12-29T16:52:17+02:00",
           "IsSpecialMeeting": false,
-          "LastUpdatedDate": "2026-12-29T15:42:57.203+02:00"
+          "LastUpdatedDate": "2026-12-30T07:51:21.32+02:00"
         }
       },
       "436814": {
@@ -50076,6 +50076,606 @@
       }
     },
     "plenum_items": {
+      "104886": {
+        "hash": "d11d9f1a6a89d512add1234448c5bc9bfcaa98a989947d3c04c4b81ce94613af",
+        "record": {
+          "Id": 104886,
+          "ItemID": 2233112,
+          "PlenumSessionID": 2233640,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק זכויות נפגעי עבירה (תיקון מס' 23) (שמירת ערכות ייעודיות ישנות במשטרת ישראל), התשפ\"ו–2026",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T10:31:44.293+02:00"
+        }
+      },
+      "106794": {
+        "hash": "5abea81f66edd263219cfd6e90eeee687153b506698decd25700b55f94db173c",
+        "record": {
+          "Id": 106794,
+          "ItemID": 2233112,
+          "PlenumSessionID": 2243805,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק זכויות נפגעי עבירה (תיקון מס' 23) (שמירת ערכות ייעודיות ישנות במשטרת ישראל), התשפ\"ו–2026",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T10:31:44.293+02:00"
+        }
+      },
+      "169959": {
+        "hash": "8b0c88d70960e6f8cd3365cc2bdb5b6e9f43d48e1d3160806895e1b36c1be2e7",
+        "record": {
+          "Id": 169959,
+          "ItemID": 2233112,
+          "PlenumSessionID": 2243621,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 16,
+          "Name": "הצעת חוק זכויות נפגעי עבירה (תיקון מס' 23) (שמירת ערכות ייעודיות ישנות במשטרת ישראל), התשפ\"ו–2026",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T10:31:44.293+02:00"
+        }
+      },
+      "170114": {
+        "hash": "bfb68853d44c6ec9102f228c521032191a321acd03a3a18228dac27a2c39a07e",
+        "record": {
+          "Id": 170114,
+          "ItemID": 2233112,
+          "PlenumSessionID": 2244869,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 51,
+          "Name": "הצעת חוק זכויות נפגעי עבירה (תיקון מס' 23) (שמירת ערכות ייעודיות ישנות במשטרת ישראל), התשפ\"ו–2026",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T10:31:44.293+02:00"
+        }
+      },
+      "108023": {
+        "hash": "5d5c1e44732dc1aa9fa73401506ad2750497fa75f01f33f1dbf39ac0d7cc1f05",
+        "record": {
+          "Id": 108023,
+          "ItemID": 1058734,
+          "PlenumSessionID": 2248201,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T10:30:52.357+02:00"
+        }
+      },
+      "170401": {
+        "hash": "668386ed01d58a3ed26167a715f3a0000794564a22cfa221e6f24a66bf09c241",
+        "record": {
+          "Id": 170401,
+          "ItemID": 1058734,
+          "PlenumSessionID": 2248201,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 4,
+          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T10:30:52.357+02:00"
+        }
+      },
+      "170441": {
+        "hash": "b4224126449113ea7af0b0d828859bfdf3691aa7885ada9c94f3a72592ccdf63",
+        "record": {
+          "Id": 170441,
+          "ItemID": 2248945,
+          "PlenumSessionID": 2248417,
+          "ItemTypeID": 9,
+          "ItemTypeDesc": "פריטי מליאה",
+          "Ordinal": 4,
+          "Name": "חילופים בוועדות הכנסת",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T10:25:14.127+02:00"
+        }
+      },
+      "170433": {
+        "hash": "86294c5f9cc6a2aa1898ec6916d68d78961eb30952b7c4fefe4824a05e4a1120",
+        "record": {
+          "Id": 170433,
+          "ItemID": 2248857,
+          "PlenumSessionID": 2248417,
+          "ItemTypeID": 9,
+          "ItemTypeDesc": "פריטי מליאה",
+          "Ordinal": 3,
+          "Name": "נאום בכורה של חברת הכנסת נהאיה ושאחי",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T10:23:00.587+02:00"
+        }
+      },
+      "170432": {
+        "hash": "7bc02789b69956883e3189f158d071099002422c1d4469fac1c2e18fdbf92224",
+        "record": {
+          "Id": 170432,
+          "ItemID": 2248856,
+          "PlenumSessionID": 2248417,
+          "ItemTypeID": 9,
+          "ItemTypeDesc": "פריטי מליאה",
+          "Ordinal": 2,
+          "Name": "נאום בכורה של חברת הכנסת והשרה תאיר איפרגן",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T10:22:39.917+02:00"
+        }
+      },
+      "170434": {
+        "hash": "909d6870362129459d3e400260bc9e391c4a3903d4fe2906f9e3238dcca0f2df",
+        "record": {
+          "Id": 170434,
+          "ItemID": 2248858,
+          "PlenumSessionID": 2248417,
+          "ItemTypeID": 9,
+          "ItemTypeDesc": "פריטי מליאה",
+          "Ordinal": 1,
+          "Name": "נאומים בני דקה",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T10:21:46.287+02:00"
+        }
+      },
+      "103973": {
+        "hash": "4c79a47388d963195cf6776eab8e988128b772ebaf97382840e90053d200544c",
+        "record": {
+          "Id": 103973,
+          "ItemID": 2228735,
+          "PlenumSessionID": 2227966,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק להסדרת עסקאות איגוח, התשפ\"ה-2025 ",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T09:17:00.44+02:00"
+        }
+      },
+      "168350": {
+        "hash": "498edfd657e4f2154bb23d6d9bf708d75b7d71730aff293e91d7fd55ad71fb30",
+        "record": {
+          "Id": 168350,
+          "ItemID": 2228735,
+          "PlenumSessionID": 2231738,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 5,
+          "Name": "הצעת חוק להסדרת עסקאות איגוח, התשפ\"ה-2025 ",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:17:00.44+02:00"
+        }
+      },
+      "170440": {
+        "hash": "ef2c1e0c00e2e106162c3678b7cbf1c89382b1a9dcaee069e9e7c9a87c7ea3d6",
+        "record": {
+          "Id": 170440,
+          "ItemID": 2228735,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 6,
+          "Name": "הצעת חוק להסדרת עסקאות איגוח, התשפ\"ה-2025 ",
+          "StatusID": 181,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:17:00.44+02:00"
+        }
+      },
+      "104923": {
+        "hash": "b5c98bba76bbfcac204fe2abcac5d33b261afc4d05e2ac7bca961a51a466d862",
+        "record": {
+          "Id": 104923,
+          "ItemID": 2234108,
+          "PlenumSessionID": 2233145,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "169429": {
+        "hash": "f3c93834ab73e579ba854442231226468b039671141ee01f3d674316fd57a778",
+        "record": {
+          "Id": 169429,
+          "ItemID": 2234108,
+          "PlenumSessionID": 2239585,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 6,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "169549": {
+        "hash": "12582153393d25846ca7d6b78ffc947ab6974994de8317077f10efc6876221f3",
+        "record": {
+          "Id": 169549,
+          "ItemID": 2234108,
+          "PlenumSessionID": 2240196,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 21,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "StatusID": 142,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "170439": {
+        "hash": "e0c57fa11dc3b813f670751206ea52e5938752a1c4326ca453a73e7a2806f451",
+        "record": {
+          "Id": 170439,
+          "ItemID": 2234108,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 5,
+          "Name": "הצעת חוק עסקאות גופים ציבוריים (תיקון מס' 12) (איסור התקשרות עם ספק בשל מעורבות בפשיעה חמורה), התשפ\"ה-2025 ",
+          "StatusID": 181,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:16:48.063+02:00"
+        }
+      },
+      "169603": {
+        "hash": "9159a4c66580f6a03acf523c8a511e8f7a344368fcdb2dbb1b597e054028bb73",
+        "record": {
+          "Id": 169603,
+          "ItemID": 2240463,
+          "PlenumSessionID": 2240937,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 13,
+          "Name": "פרק י\"ב (פיקוח על מוצרי עישון לצורכי מס) מתוך הצעת חוק התוכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנת התקציב 2026), התשפ\"ו-2026",
+          "StatusID": 158,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:16:33.367+02:00"
+        }
+      },
+      "170438": {
+        "hash": "71fdc94d05276167594cd6b2f45fe5df324568d9bd1ca010bb8359c670933450",
+        "record": {
+          "Id": 170438,
+          "ItemID": 2240463,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 4,
+          "Name": "פרק י\"ב (פיקוח על מוצרי עישון לצורכי מס) מתוך הצעת חוק התוכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנת התקציב 2026), התשפ\"ו-2026",
+          "StatusID": 181,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:16:33.367+02:00"
+        }
+      },
+      "82431": {
+        "hash": "c12f68580a5360c0c8ca7c26e38b1bfb1a2c14a9723ec8ef1c8a3d644afe4b38",
+        "record": {
+          "Id": 82431,
+          "ItemID": 2192797,
+          "PlenumSessionID": 2192157,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "97568": {
+        "hash": "4e934d7b929c51aaecf92bd0520d09cdffcb42259ed64fffda19ec2248c3e8e3",
+        "record": {
+          "Id": 97568,
+          "ItemID": 2192797,
+          "PlenumSessionID": 2218830,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "163553": {
+        "hash": "8fced5b52c17221d415e1f7626bae5c217c2030a962329f938d9153ea94702e4",
+        "record": {
+          "Id": 163553,
+          "ItemID": 2192797,
+          "PlenumSessionID": 2194120,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 25,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "164108": {
+        "hash": "8525df134030ed484b4343d46ccac63023f5e532f1dcfa65829547765901d20c",
+        "record": {
+          "Id": 164108,
+          "ItemID": 2192797,
+          "PlenumSessionID": 2201938,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 5,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "StatusID": 181,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "164321": {
+        "hash": "05f2d2f3cdd7cce3c76aeba4d45e65453bac097cb2a58dcf45037c4294df9331",
+        "record": {
+          "Id": 164321,
+          "ItemID": 2192797,
+          "PlenumSessionID": 2203485,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 6,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "StatusID": 120,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "166718": {
+        "hash": "ddffed6f859957087a21e5292688db60d6afa399890fa1e6c2def78366c73ddf",
+        "record": {
+          "Id": 166718,
+          "ItemID": 2192797,
+          "PlenumSessionID": 2219138,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 13,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "166731": {
+        "hash": "0245635b07ae0cab807cfb11eda11d30f7abd1e979d6874a062780f258de9013",
+        "record": {
+          "Id": 166731,
+          "ItemID": 2192797,
+          "PlenumSessionID": 2219138,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 14,
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
+        }
+      },
+      "88908": {
+        "hash": "6703ec75d8c67086025e4ca7cc008caf8a5a08d5bf33ca7dd805c8e827df791c",
+        "record": {
+          "Id": 88908,
+          "ItemID": 2206272,
+          "PlenumSessionID": 2206837,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "StatusID": 104,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "92577": {
+        "hash": "3f8b0dac53dfcee9bfbffd0d7b8599d42a94a37bd6afd05882bf0dc03666da84",
+        "record": {
+          "Id": 92577,
+          "ItemID": 2206272,
+          "PlenumSessionID": 2214486,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "94580": {
+        "hash": "d468227a0d0205d3973465a967981d62c9b9ec2a29bd5c559f997e723f3e1c30",
+        "record": {
+          "Id": 94580,
+          "ItemID": 2206272,
+          "PlenumSessionID": 2216139,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "StatusID": 130,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "164898": {
+        "hash": "16a0bf09e5bca14a7dc7ffe2cd5a820d1bd96b020da8916f64974ced0aaa3bbe",
+        "record": {
+          "Id": 164898,
+          "ItemID": 2206272,
+          "PlenumSessionID": 2207568,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 36,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "StatusID": 150,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "164950": {
+        "hash": "843f702b4dc04a22c6e307c53673965809a235ce512ac68597a940f0c8d22364",
+        "record": {
+          "Id": 164950,
+          "ItemID": 2206272,
+          "PlenumSessionID": 2208049,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 21,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "StatusID": 106,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "166209": {
+        "hash": "53c2c75580bfeb21c024e1f2447d337f3f47cfd897a31b048595372d6290ce97",
+        "record": {
+          "Id": 166209,
+          "ItemID": 2206272,
+          "PlenumSessionID": 2215458,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 10,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "StatusID": 111,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "166354": {
+        "hash": "7b052e880db3ca98df9e782aad4f92309201713364e538f10c1144c8cb5de9b8",
+        "record": {
+          "Id": 166354,
+          "ItemID": 2206272,
+          "PlenumSessionID": 2216352,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 16,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "StatusID": 114,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "166361": {
+        "hash": "eb1c86c006666cf94031e7569b7c520ee57e5773a5089752a5333783a4f5129d",
+        "record": {
+          "Id": 166361,
+          "ItemID": 2206272,
+          "PlenumSessionID": 2216352,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 17,
+          "Name": "חוק איסור פרסומת והגבלת השיווק של מוצרי טבק ועישון (תיקון מס' 9), התשפ\"ד–2024",
+          "StatusID": 117,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T08:41:20.993+02:00"
+        }
+      },
+      "170428": {
+        "hash": "a0dea2d2c3d4fa2ad77001936f12910a0da096c32cf75e942e3ba06c3e7780dd",
+        "record": {
+          "Id": 170428,
+          "ItemID": 2248720,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 12,
+          "Name": "הגדלת מספר החברים בוועדת החוץ והביטחון, לפי סעיף 3(ד) לחוק הכנסת",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T07:49:10.147+02:00"
+        }
+      },
+      "170427": {
+        "hash": "4db26a8c68d6580c48b58122c20ccd90868a9b27a165a4f5d95369801fc2abec",
+        "record": {
+          "Id": 170427,
+          "ItemID": 2248499,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 11,
+          "Name": "המלצה לבחירת סגנים ליושב ראש הכנסת, לפי סעיף 2(א) לתקנון הכנסת.",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T07:48:53.49+02:00"
+        }
+      },
+      "170422": {
+        "hash": "a5099b296591adb10d9cbbb63ba7d4fb50a8035cab7c07c29a1185e4b5453d91",
+        "record": {
+          "Id": 170422,
+          "ItemID": 2248747,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 10,
+          "Name": "הודעת הממשלה בהתאם לסעיף 31(ב) לחוק יסוד: הממשלה, להעביר לשר הכלכלה והתעשייה את הסמכויות הנתונות לראש הממשלה, לפי הסעיפים המפורטים בחוק עקרונות האסדרה, התשפ\"ב-2021",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T07:48:11.17+02:00"
+        }
+      },
+      "170426": {
+        "hash": "3df36e06fd44e3207e4d7a3cb411f7e507aa662a8f7ce9cd0fb576e53f005a9a",
+        "record": {
+          "Id": 170426,
+          "ItemID": 2248754,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 9,
+          "Name": "הודעת הממשלה בהתאם לסעיף 31(ד) לחוק יסוד: הממשלה, להעביר ממשרד ראש הממשלה למשרד הכלכלה והתעשייה את שטח הפעולה: רשות האסדרה",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T07:47:46.137+02:00"
+        }
+      },
+      "170423": {
+        "hash": "cd5087378c71dadb91c9088d488256b4ba270a04a50fbf3cbf0a838d1024aab1",
+        "record": {
+          "Id": 170423,
+          "ItemID": 2248748,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 8,
+          "Name": "הודעת הממשלה בהתאם לסעיף 31(ב) לחוק יסוד: הממשלה, להעביר לשר הכלכלה והתעשייה את הסמכויות שהועברו לשר לשיתוף פעולה אזורי בהחלטת ממשלה מספר 460 (מיום 19.4.2023) לפי מספר חוקים",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T07:46:16.953+02:00"
+        }
+      },
+      "170425": {
+        "hash": "5a67220a4d2f2e85daa106dfc4038c4ba47e86b921e677c731a2f201e07123ea",
+        "record": {
+          "Id": 170425,
+          "ItemID": 2248753,
+          "PlenumSessionID": 2248416,
+          "ItemTypeID": 6000,
+          "ItemTypeDesc": "פעולה על פי חוק",
+          "Ordinal": 7,
+          "Name": "הודעת הממשלה בהתאם לסעיף 31(ד) לחוק יסוד: הממשלה, להעביר ממשרד לשיתוף פעולה אזורי למשרד הכלכלה והתעשייה את שטח הפעולה: רשות החברות הממשלתיות",
+          "StatusID": null,
+          "IsDiscussion": 1,
+          "LastUpdatedDate": "2026-12-30T07:44:48.393+02:00"
+        }
+      },
       "107057": {
         "hash": "b828439c53c76317f301a35409a41f97346ea48a97b97f73c241443c53f47acf",
         "record": {
@@ -50122,14 +50722,14 @@
         }
       },
       "71401": {
-        "hash": "e9ff9754d28d548756d5c86d40169b8f22b27548eeb623d3979fe5320977fb85",
+        "hash": "282571a49ee92d13baaa47c557ee27b4b04ae1d2c79467284362469170cc2ec6",
         "record": {
           "Id": 71401,
           "ItemID": 150411,
           "PlenumSessionID": 436664,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 5,
+          "Ordinal": 6,
           "Name": "הצעת חוק מס הכנסה (הטבות להשקעה בניירות ערך שתמורתם נועדה למחקר מדעי), התשמ\"ג-1983",
           "StatusID": 111,
           "IsDiscussion": 1,
@@ -50166,10 +50766,10 @@
           "LastUpdatedDate": "2026-12-29T18:18:19.5+02:00"
         }
       },
-      "170440": {
-        "hash": "ddcd6ca8fd891680005a434bb38e4310ce48b91f02256672a029ca10d2b583e5",
+      "170437": {
+        "hash": "67a6b9e78061e59912f8c4efcae800a42cbefe4e617e44bfd4c71b266d7c6a85",
         "record": {
-          "Id": 170440,
+          "Id": 170437,
           "ItemID": 150411,
           "PlenumSessionID": 436689,
           "ItemTypeID": 2,
@@ -50542,14 +51142,14 @@
         }
       },
       "71476": {
-        "hash": "8c7bb40d453ea458b3cbe82af08ee6704f2a45f37cd4efe687c3496d88423063",
+        "hash": "1d8d8739a5efa91f130664a92999b0b111190c38bc860623bb51e4a926e1aa85",
         "record": {
           "Id": 71476,
           "ItemID": 150463,
           "PlenumSessionID": 436662,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 5,
+          "Ordinal": 1,
           "Name": "הצעת חוק הרבנות הראשית לישראל (תיקון), התשמ\"ג-1983",
           "StatusID": 111,
           "IsDiscussion": 1,
@@ -50736,10 +51336,10 @@
           "LastUpdatedDate": "2026-12-29T15:59:05.003+02:00"
         }
       },
-      "170439": {
-        "hash": "e598323c1c89383bac1a3e5acbf89aa3d49fc8798676abc91fdad4995a0cea6e",
+      "170436": {
+        "hash": "bcd9ae89ba3007c234db353dae80bbaf5a99f9b835a9455cd985a2553832ad8f",
         "record": {
-          "Id": 170439,
+          "Id": 170436,
           "ItemID": 165060,
           "PlenumSessionID": 161175,
           "ItemTypeID": 2,
@@ -50974,606 +51574,6 @@
           "StatusID": 104,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-29T15:26:25.7+02:00"
-        }
-      },
-      "85650": {
-        "hash": "89e2856dcbfa42c8123bcb5d612860e91e2b0147fbc9997848aa1d40c9aef1b5",
-        "record": {
-          "Id": 85650,
-          "ItemID": 150607,
-          "PlenumSessionID": 436750,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק רשת שנייה - מסחרית בטלוויזיה, התשמ\"ה-1985",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T15:21:09.937+02:00"
-        }
-      },
-      "86730": {
-        "hash": "d6ec7c7df4d995142048cc9277c1c93517a2a2769164ee8bf14fc68788223205",
-        "record": {
-          "Id": 86730,
-          "ItemID": 2199820,
-          "PlenumSessionID": 2200860,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק אומנה לילדים (תיקון - אומנת חירום), התשפ\"ג-2023",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T15:15:48.45+02:00"
-        }
-      },
-      "164927": {
-        "hash": "b1bb49fdb74a94d51ae942fd88ccc1be21e6f5cee71cb3818fa9d69c644439b1",
-        "record": {
-          "Id": 164927,
-          "ItemID": 2199820,
-          "PlenumSessionID": 2207568,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 40,
-          "Name": "הצעת חוק אומנה לילדים (תיקון - אומנת חירום), התשפ\"ג-2023",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T15:15:48.45+02:00"
-        }
-      },
-      "170438": {
-        "hash": "3b5f4f24aefc7ba41907359d65b749e604f58a180ec2a04d64979bd0fd42c98a",
-        "record": {
-          "Id": 170438,
-          "ItemID": 165093,
-          "PlenumSessionID": 436814,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "הצעת חוק הרשות השנייה לטלוויזיה ורדיו, התש\"ן-1990",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T15:06:26.997+02:00"
-        }
-      },
-      "97797": {
-        "hash": "e43e2a0bd9abc009fe0a14d7a90ee8bdc6133618cde872038feb56a6980f3448",
-        "record": {
-          "Id": 97797,
-          "ItemID": 2219225,
-          "PlenumSessionID": 2219416,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק המשטרה (חדירה לחומר מחשב), התשפ\"ד-2024",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T14:53:08.223+02:00"
-        }
-      },
-      "167279": {
-        "hash": "57f1fbc83c549c6612c7d12dff31e07b13d7ecfaddd6c369c4bccaa5c11fa2fb",
-        "record": {
-          "Id": 167279,
-          "ItemID": 2219225,
-          "PlenumSessionID": 2223110,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 8,
-          "Name": "הצעת חוק המשטרה (חדירה לחומר מחשב), התשפ\"ד-2024",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T14:53:08.223+02:00"
-        }
-      },
-      "107261": {
-        "hash": "e04fa0d0b19de35c92f45730d6d3bd0fd394878b6f9e19b021726f51edc7a83d",
-        "record": {
-          "Id": 107261,
-          "ItemID": 2246722,
-          "PlenumSessionID": 2247559,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הביטוח הלאומי (תיקון - ביטוח שאירים לאלמן), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T14:12:41.967+02:00"
-        }
-      },
-      "107192": {
-        "hash": "41e4154691a72d4a98bd486de61d1f056762d1241dc49f149eda0296da549886",
-        "record": {
-          "Id": 107192,
-          "ItemID": 2246248,
-          "PlenumSessionID": 2247250,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק בתי קברות צבאיים (תיקון - קבורה לחיילים שהתאבדו לאחר שירותם עקב הלם קרב), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:50:55.05+02:00"
-        }
-      },
-      "94539": {
-        "hash": "678d6bd03913a74da4fb737de2d39de746f6ef5ac8d5cbfd92a9034101c8a90b",
-        "record": {
-          "Id": 94539,
-          "ItemID": 153986,
-          "PlenumSessionID": 436943,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק רשות השידור (תיקון מס' מס' 7), התשמ\"ח-1987",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:47:14.9+02:00"
-        }
-      },
-      "107234": {
-        "hash": "ebb989cc6ea1d9f6e6de06efe169fe4b5c09cbfed59a11135f44e41e8ff2507c",
-        "record": {
-          "Id": 107234,
-          "ItemID": 2247010,
-          "PlenumSessionID": 2247250,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק-יסוד: הכנסת (תיקון - הצהרת אמונים למדינת ישראל, סמליה והמנונה)",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:46:31.05+02:00"
-        }
-      },
-      "107235": {
-        "hash": "f7102cd7e3b2de12931b9ec131ba269e13c2fb2060866af50754f6ce74a8ba78",
-        "record": {
-          "Id": 107235,
-          "ItemID": 2245620,
-          "PlenumSessionID": 2247250,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הביטוח הלאומי (תיקון - מניעת הטבות הנובעות מריבוי בני זוג), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:46:16.96+02:00"
-        }
-      },
-      "107038": {
-        "hash": "5e53b597f75c3009ef503f07174cb402927ebf77c76dea5dcb0c816c84c3a022",
-        "record": {
-          "Id": 107038,
-          "ItemID": 2245516,
-          "PlenumSessionID": 2246405,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק לביטול הסכם אוסלו, הסכם חברון והסכם ואי, התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:45:48.273+02:00"
-        }
-      },
-      "107222": {
-        "hash": "30784c689c48214ddd30d410697e0a23f6eb6eb7d641cf1bb6e529914aa84e0d",
-        "record": {
-          "Id": 107222,
-          "ItemID": 2247008,
-          "PlenumSessionID": 2247250,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הגנת הצרכן (תיקון - סימון תאריך ייצור ומועד תפוגה עברי), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:45:30.347+02:00"
-        }
-      },
-      "107220": {
-        "hash": "4ba99872deb2467da906fb5fb1d8627db8b36dbffa68b85aa316ee29cafba4d5",
-        "record": {
-          "Id": 107220,
-          "ItemID": 2246364,
-          "PlenumSessionID": 2247250,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק לתיקון פקודת התעבורה (שינוי שיטת החישוב של דמי חניה בחניון), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:45:20.6+02:00"
-        }
-      },
-      "107206": {
-        "hash": "2e61e20ba1b3f0ea612ed73649e51e23eb8ec292444018d381fc6d26a885a096",
-        "record": {
-          "Id": 107206,
-          "ItemID": 2246888,
-          "PlenumSessionID": 2247250,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק רישום קבלנים לעבודות הנדסה בנאיות (תיקון - עיצומים כספיים), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:45:07.89+02:00"
-        }
-      },
-      "107149": {
-        "hash": "837f37f8375b0feb4626968efc952d2152ddf6e16b6f9142e21ac00fe28f9d8a",
-        "record": {
-          "Id": 107149,
-          "ItemID": 2245904,
-          "PlenumSessionID": 2247250,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק זכויות החולה (תיקון - מסירת מידע למניעת פגיעה), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:44:38.43+02:00"
-        }
-      },
-      "107147": {
-        "hash": "0c3cf81afaf20f28ed5c9bce84c57c68509e03a0160d743908e01e06752cfbf1",
-        "record": {
-          "Id": 107147,
-          "ItemID": 2245525,
-          "PlenumSessionID": 2247250,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק שלילת תקציב ממוסדות חינוך המלמדים את תוכנית הלימוד הפלסטינית הכוללת הסתה לטרור (תיקוני חקיקה), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:44:24.693+02:00"
-        }
-      },
-      "107111": {
-        "hash": "1a69c0291a6bb4ab38944fc2af8523480fc4ff2a876bb62cebde7f6d8d83ad8d",
-        "record": {
-          "Id": 107111,
-          "ItemID": 2245692,
-          "PlenumSessionID": 2246405,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הרשות לגיל הרך, התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:44:13.07+02:00"
-        }
-      },
-      "107034": {
-        "hash": "87d73b044089a1932e327ec08c177f4d510580ebd83a1a1d124b2427014b69df",
-        "record": {
-          "Id": 107034,
-          "ItemID": 2246360,
-          "PlenumSessionID": 2246405,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הבטחת הכנסה (תיקון - הצמדת הגמלה בגיל פרישה לשכר הממוצע במשק), התשפ\"ז-2026",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:43:53.163+02:00"
-        }
-      },
-      "107004": {
-        "hash": "4b31c2f7267de91b4abbf49663c779332bde0378494263253c2875195100ef2b",
-        "record": {
-          "Id": 107004,
-          "ItemID": 2246369,
-          "PlenumSessionID": 2246405,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק הביטוח הלאומי (תיקון - גמלת ניידות לילד מונשם מגיל שלושה חודשים), התשפ\"ז-2026 ",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:43:41.17+02:00"
-        }
-      },
-      "40654": {
-        "hash": "6ce2018677923bf0eb158998b3ac4cc73f91d672772283f4671c392734178c49",
-        "record": {
-          "Id": 40654,
-          "ItemID": 151866,
-          "PlenumSessionID": 436935,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק קליטת העליה, התשמ\"ח-1988",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:39:37.713+02:00"
-        }
-      },
-      "74865": {
-        "hash": "573d431f4ad0fce8e20117e2a923e9fa5a6fba8fe55a3abb9e7ef485ba75f984",
-        "record": {
-          "Id": 74865,
-          "ItemID": 151866,
-          "PlenumSessionID": 437008,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 9,
-          "Name": "הצעת חוק קליטת העליה, התשמ\"ח-1988",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T11:39:37.713+02:00"
-        }
-      },
-      "43269": {
-        "hash": "005f73ada9e5912297f2c33d8dd3732c99d61af75018ffcf4b11caa0fd59e624",
-        "record": {
-          "Id": 43269,
-          "ItemID": 151264,
-          "PlenumSessionID": 436789,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק פיצויי פיטורים (תיקון), התשמ\"ה-1985",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T11:32:11.79+02:00"
-        }
-      },
-      "72975": {
-        "hash": "f5d17087a2fbe18e0d19f6a25f555c08d540faf98fccf3aa241760e0af6a5239",
-        "record": {
-          "Id": 72975,
-          "ItemID": 151264,
-          "PlenumSessionID": 159926,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 15,
-          "Name": "הצעת חוק פיצויי פיטורים (תיקון), התשמ\"ה-1985",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T11:32:11.79+02:00"
-        }
-      },
-      "47563": {
-        "hash": "c6f17cf4f278766b15a1959044bce14c91c70d767b7552d8248e993f62138a0b",
-        "record": {
-          "Id": 47563,
-          "ItemID": 151793,
-          "PlenumSessionID": 159987,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק פיצוי פיטורים (תיקון), התשמ\"ז-1986",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T10:52:09.943+02:00"
-        }
-      },
-      "108437": {
-        "hash": "d28c68bb46ec288b9db28cec23425ab79bcca11bc4caf1aff7894f4363899258",
-        "record": {
-          "Id": 108437,
-          "ItemID": 150772,
-          "PlenumSessionID": 159832,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק פיצוי מפוני סיני (תיקון) - די-זהב, התשמ\"ה-1985",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T10:51:01.483+02:00"
-        }
-      },
-      "72128": {
-        "hash": "2a7afe047f442c3d7170817e5a125849576b72e937a2495054effb717edeeb06",
-        "record": {
-          "Id": 72128,
-          "ItemID": 150772,
-          "PlenumSessionID": 159856,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 2,
-          "Name": "הצעת חוק פיצוי מפוני סיני (תיקון) - די-זהב, התשמ\"ה-1985",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T10:49:14.147+02:00"
-        }
-      },
-      "39221": {
-        "hash": "262d0052520bb1b6edc62c8e599c255020a9b6bf3ae80fd0a6af904316e170fc",
-        "record": {
-          "Id": 39221,
-          "ItemID": 151789,
-          "PlenumSessionID": 436886,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק סכסוכי עבודה (איסור התערבות), התשמ\"ז-1986",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T10:46:44.387+02:00"
-        }
-      },
-      "6000": {
-        "hash": "299c0b864a89bc25d9479600d70328f1ca0f492ac429eb920bbbc5a1bf0a86da",
-        "record": {
-          "Id": 6000,
-          "ItemID": 135003,
-          "PlenumSessionID": 141891,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "10131": {
-        "hash": "91799b1f57f6379bcac112954135f64c5c517c624eca4922cf80b2b52b653f5f",
-        "record": {
-          "Id": 10131,
-          "ItemID": 135003,
-          "PlenumSessionID": 253572,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 33,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "11713": {
-        "hash": "6d22bd4817147c532ed5d385dd05f79abca9a72b859e59d52016efcc26182c33",
-        "record": {
-          "Id": 11713,
-          "ItemID": 135003,
-          "PlenumSessionID": 276587,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 17,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "12297": {
-        "hash": "7ee966cd20628b160c0d194d7087cf74ad44ee87baf36176b1cf3269bab54b95",
-        "record": {
-          "Id": 12297,
-          "ItemID": 135003,
-          "PlenumSessionID": 290603,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 32,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "12415": {
-        "hash": "cac42ef9cf0b67665d4420974701e76ec6140d3da5f4b4c3edcdfa63967cfdfd",
-        "record": {
-          "Id": 12415,
-          "ItemID": 135003,
-          "PlenumSessionID": 290603,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 33,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "69958": {
-        "hash": "675e9a838967c103ce939807cc8e90e00d87b6256f4e17d1ad94bfcdd203dbec",
-        "record": {
-          "Id": 69958,
-          "ItemID": 135003,
-          "PlenumSessionID": 290601,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "101047": {
-        "hash": "fa835835ee386f7f06e3cc45dd6973b5458316ddd488675aab30c5ecb0e25f78",
-        "record": {
-          "Id": 101047,
-          "ItemID": 135003,
-          "PlenumSessionID": 273686,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק לעידוד של שילוב וקידום של נשים בעבודה ושל התאמת מקומות עבודה לנשים, התשס\"ח-2008",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-29T09:23:40.467+02:00"
-        }
-      },
-      "170437": {
-        "hash": "312085098dff34be85b8f47259a8c7589ed6e7088f525af73b1d07011744f35b",
-        "record": {
-          "Id": 170437,
-          "ItemID": 2248858,
-          "PlenumSessionID": 2248417,
-          "ItemTypeID": 9,
-          "ItemTypeDesc": "פריטי מליאה",
-          "Ordinal": 1,
-          "Name": "נאומים בני דקה",
-          "StatusID": null,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T08:35:59.013+02:00"
-        }
-      },
-      "170436": {
-        "hash": "2b791c77965e7b805db9dda6a6ee540cc15a9ef44519ba68b1a72a57df594e83",
-        "record": {
-          "Id": 170436,
-          "ItemID": 2248857,
-          "PlenumSessionID": 2248417,
-          "ItemTypeID": 9,
-          "ItemTypeDesc": "פריטי מליאה",
-          "Ordinal": 3,
-          "Name": "נאום בכורה של חברת הכנסת נהאיה ושאחי",
-          "StatusID": null,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T08:35:19.4+02:00"
-        }
-      },
-      "170435": {
-        "hash": "e159380c70b4c415b049fbf49dfb6802389f5e519126f924e8546b05c8c28604",
-        "record": {
-          "Id": 170435,
-          "ItemID": 2248856,
-          "PlenumSessionID": 2248417,
-          "ItemTypeID": 9,
-          "ItemTypeDesc": "פריטי מליאה",
-          "Ordinal": 2,
-          "Name": "נאום בכורה של חברת הכנסת והשרה תאיר איפרגן",
-          "StatusID": null,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T08:33:39.283+02:00"
-        }
-      },
-      "170421": {
-        "hash": "5c2b90578c93e820b4bc615dbcaf285cb1f27d0ce4db632d0d1455a765c8313d",
-        "record": {
-          "Id": 170421,
-          "ItemID": 2248746,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 9,
-          "ItemTypeDesc": "פריטי מליאה",
-          "Ordinal": 3,
-          "Name": "נאום בכורה של חבר הכנסת אחמד דראושה",
-          "StatusID": null,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T00:08:44.083+02:00"
-        }
-      },
-      "170422": {
-        "hash": "c90c1373d9b9380262d3f3118ccb23c7a20a3f67ca9225672136793b0e340a79",
-        "record": {
-          "Id": 170422,
-          "ItemID": 2248747,
-          "PlenumSessionID": 2248416,
-          "ItemTypeID": 6000,
-          "ItemTypeDesc": "פעולה על פי חוק",
-          "Ordinal": 10,
-          "Name": "הודעת הממשלה בהתאם לסעיף 31(ב) לחוק יסוד: הממשלה, להעביר לשר הכלכלה והתעשייה את הסמכויות הנתונות לראש הממשלה, לפי הסעיפים המפורטים בחוק עקרונות האסדרה, התשפ\"ב-2021",
-          "StatusID": null,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-29T00:08:44.003+02:00"
         }
       }
     },
