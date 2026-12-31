@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:36:45.568495+00:00",
+  "generated_at": "2026-12-31T03:18:00.886591+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -86,60 +86,9 @@
     "bills": {
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [],
-      "modified_records": [
-        {
-          "Id": 1058734,
-          "KnessetNum": 26,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "TypeID": 2,
-          "TypeDesc": "הצעת חוק",
-          "SubTypeID": 53,
-          "SubTypeDesc": "ממשלתית",
-          "PrivateNumber": null,
-          "CommitteeID": 4290,
-          "StatusID": 118,
-          "Number": 1969,
-          "PostponementReasonID": null,
-          "PostponementReasonDesc": null,
-          "PublicationDate": null,
-          "PublicationSeriesID": 6071,
-          "PublicationSeriesDesc": "ספר החוקים",
-          "PublicationSeriesFirstCallID": 462,
-          "PublicationSeriesFirstCallDesc": "הצעות חוק הממשלה - 1969 ,מיום 16:00:00",
-          "MagazineNumber": null,
-          "PageNumber": null,
-          "IsContinuationBill": null,
-          "SummaryLaw": null,
-          "LastUpdatedDate": "2026-12-30T21:27:06.277+02:00"
-        },
-        {
-          "Id": 2247010,
-          "KnessetNum": 26,
-          "Name": "הצעת חוק-יסוד: הכנסת (תיקון - הצהרת אמונים למדינת ישראל, סמליה והמנונה)",
-          "TypeID": 2,
-          "TypeDesc": "הצעת חוק",
-          "SubTypeID": 54,
-          "SubTypeDesc": "פרטית",
-          "PrivateNumber": 269,
-          "CommitteeID": null,
-          "StatusID": 104,
-          "Number": null,
-          "PostponementReasonID": null,
-          "PostponementReasonDesc": null,
-          "PublicationDate": null,
-          "PublicationSeriesID": null,
-          "PublicationSeriesDesc": null,
-          "PublicationSeriesFirstCallID": null,
-          "PublicationSeriesFirstCallDesc": null,
-          "MagazineNumber": null,
-          "PageNumber": null,
-          "IsContinuationBill": null,
-          "SummaryLaw": null,
-          "LastUpdatedDate": "2026-12-30T20:02:01.473+02:00"
-        }
-      ],
+      "modified_records": [],
       "added_count": 0,
-      "modified_count": 2,
+      "modified_count": 0,
       "full_id_comparison": true,
       "knesset_term": 26
     },
@@ -154,160 +103,28 @@
     },
     "questions": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 2248715,
-          "Number": 58,
-          "KnessetNum": 26,
-          "Name": "הסתה וקריאות למוות לערבים - אחריות הממשלה והמשטרה",
-          "TypeID": 48,
-          "TypeDesc": "רגילה",
-          "StatusID": 6,
-          "PersonID": 30994,
-          "GovMinistryID": 1496,
-          "SubmitDate": "2026-12-30T18:58:00.5495564+02:00",
-          "ReplyMinisterDate": null,
-          "ReplyDatePlanned": "2027-01-20T18:58:00.5495564+02:00",
-          "LastUpdatedDate": "2026-12-30T18:58:01.05+02:00"
-        }
-      ],
-      "modified_records": [
-        {
-          "Id": 2248701,
-          "Number": 57,
-          "KnessetNum": 26,
-          "Name": "הנדון: המשך החיפושים אחר הנעדר אברהם משה (מוישי) קליינרמן",
-          "TypeID": 48,
-          "TypeDesc": "רגילה",
-          "StatusID": 6,
-          "PersonID": 30470,
-          "GovMinistryID": 1496,
-          "SubmitDate": "2026-12-30T18:49:13.7753133+02:00",
-          "ReplyMinisterDate": null,
-          "ReplyDatePlanned": "2027-01-20T18:49:13.7753133+02:00",
-          "LastUpdatedDate": "2026-12-30T18:49:14.353+02:00"
-        }
-      ],
-      "added_count": 1,
-      "modified_count": 1,
+      "added_to_sample_not_necessarily_new": [],
+      "modified_records": [],
+      "added_count": 0,
+      "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
     "committee_sessions": {
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [],
-      "modified_records": [
-        {
-          "Id": 2248993,
-          "Number": 1,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4325,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם ועדת הכנסת (קומה 3, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2248993",
-          "BroadcastUrl": null,
-          "StartDate": "2026-12-30T19:40:00+02:00",
-          "FinishDate": null,
-          "Note": "הישיבה תחל 10 דקות לאחר סיום ישיבת המליאה",
-          "LastUpdatedDate": "2026-12-30T20:08:41.473+02:00"
-        }
-      ],
+      "modified_records": [],
       "added_count": 0,
-      "modified_count": 1,
+      "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
     "committee_agenda": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 901553,
-          "ItemID": 2198602,
-          "CommitteeSessionID": 2215509,
-          "Ordinal": 2,
-          "StatusID": 108,
-          "Name": "הצעת חוק הירושה (תיקון - פסלות לרשת ומניעת עסקאות בזכות יורש שהמית את המוריש), התשפ\"ג-2023",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-30T18:59:52.367+02:00"
-        },
-        {
-          "Id": 903151,
-          "ItemID": 2198602,
-          "CommitteeSessionID": 2217584,
-          "Ordinal": 2,
-          "StatusID": 108,
-          "Name": "הצעת חוק הירושה (תיקון - פסלות לרשת ומניעת עסקאות בזכות יורש שהמית את המוריש), התשפ\"ג-2023",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-30T18:59:52.367+02:00"
-        }
-      ],
-      "modified_records": [
-        {
-          "Id": 927766,
-          "ItemID": 1058734,
-          "CommitteeSessionID": 2248422,
-          "Ordinal": 2,
-          "StatusID": 141,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 927774,
-          "ItemID": 1058734,
-          "CommitteeSessionID": 2248340,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 927828,
-          "ItemID": 1058734,
-          "CommitteeSessionID": 2248659,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 927846,
-          "ItemID": 1058734,
-          "CommitteeSessionID": 2248798,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 927848,
-          "ItemID": 1058734,
-          "CommitteeSessionID": 2248803,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 927886,
-          "ItemID": 1058734,
-          "CommitteeSessionID": 2248917,
-          "Ordinal": 1,
-          "StatusID": 113,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        }
-      ],
-      "added_count": 2,
-      "modified_count": 6,
+      "added_to_sample_not_necessarily_new": [],
+      "modified_records": [],
+      "added_count": 0,
+      "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
@@ -323,20 +140,9 @@
     "plenum_sessions": {
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [],
-      "modified_records": [
-        {
-          "Id": 2248418,
-          "Number": 23,
-          "KnessetNum": 26,
-          "Name": "ישיבת מליאה בתאריך 30/12/2026 בשעה 11:00",
-          "StartDate": "2026-12-30T11:00:00+02:00",
-          "FinishDate": "2026-12-30T19:30:00+02:00",
-          "IsSpecialMeeting": false,
-          "LastUpdatedDate": "2026-12-30T20:01:48.697+02:00"
-        }
-      ],
+      "modified_records": [],
       "added_count": 0,
-      "modified_count": 1,
+      "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
@@ -344,31 +150,7 @@
       "status": "comparison_available",
       "added_to_sample_not_necessarily_new": [
         {
-          "Id": 170454,
-          "ItemID": 1058734,
-          "PlenumSessionID": 2248418,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 7,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "StatusID": 117,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 107234,
-          "ItemID": 2247010,
-          "PlenumSessionID": 2247250,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק-יסוד: הכנסת (תיקון - הצהרת אמונים למדינת ישראל, סמליה והמנונה)",
-          "StatusID": 104,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-30T20:02:01.473+02:00"
-        },
-        {
-          "Id": 87121,
+          "Id": 87122,
           "ItemID": 2198602,
           "PlenumSessionID": 2201030,
           "ItemTypeID": 2,
@@ -380,31 +162,19 @@
           "LastUpdatedDate": "2026-12-30T18:59:52.367+02:00"
         },
         {
-          "Id": 164434,
-          "ItemID": 2198602,
-          "PlenumSessionID": 2204602,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 20,
-          "Name": "הצעת חוק הירושה (תיקון - פסלות לרשת ומניעת עסקאות בזכות יורש שהמית את המוריש), התשפ\"ג-2023",
-          "StatusID": 150,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-30T18:59:52.367+02:00"
-        },
-        {
-          "Id": 89997,
-          "ItemID": 2207023,
-          "PlenumSessionID": 2208849,
+          "Id": 91881,
+          "ItemID": 2202783,
+          "PlenumSessionID": 2214183,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "הצעת חוק הרחבת האמצעים למאבק בארגוני פשיעה (תיקוני חקיקה), התשפ\"ו–2025",
-          "StatusID": 104,
+          "Name": "חוק פיקוח על בתי ספר (תיקון מס' 11), התשפ\"ד–2024",
+          "StatusID": 141,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-30T12:34:25.39+02:00"
+          "LastUpdatedDate": "2026-12-30T16:03:14.673+02:00"
         },
         {
-          "Id": 99740,
+          "Id": 99741,
           "ItemID": 2220125,
           "PlenumSessionID": 2220708,
           "ItemTypeID": 2,
@@ -414,96 +184,23 @@
           "StatusID": 104,
           "IsDiscussion": 0,
           "LastUpdatedDate": "2026-12-30T12:26:54.55+02:00"
-        }
-      ],
-      "modified_records": [
+        },
         {
-          "Id": 108023,
-          "ItemID": 1058734,
-          "PlenumSessionID": 2248201,
+          "Id": 82432,
+          "ItemID": 2192797,
+          "PlenumSessionID": 2192157,
           "ItemTypeID": 2,
           "ItemTypeDesc": "הצעת חוק",
           "Ordinal": 1,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
+          "Name": "חוק הספורט (תיקון מס' 17), התשפ\"ד-2024 ",
           "StatusID": 141,
           "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 108451,
-          "ItemID": 1058734,
-          "PlenumSessionID": 2248418,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "StatusID": 130,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 170402,
-          "ItemID": 1058734,
-          "PlenumSessionID": 2248201,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 4,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "StatusID": 111,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 170448,
-          "ItemID": 1058734,
-          "PlenumSessionID": 2248418,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 6,
-          "Name": "הצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) (הוראת שעה), התשפ\"ז-2026",
-          "StatusID": 114,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-30T21:27:06.273+02:00"
-        },
-        {
-          "Id": 170432,
-          "ItemID": 2248786,
-          "PlenumSessionID": 2248418,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 5,
-          "Name": "הצעה דחופה לסדר היום בנושא: ההתרעה הביטחונית מיום שבת, 19.12.2026, ומוכנות מערכת הביטחון למניעת אסון\n",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-30T20:01:50.667+02:00"
-        },
-        {
-          "Id": 170433,
-          "ItemID": 2248789,
-          "PlenumSessionID": 2248418,
-          "ItemTypeID": 4,
-          "ItemTypeDesc": "הצעה לסדר היום",
-          "Ordinal": 4,
-          "Name": "הצעה דחופה לסדר היום בנושא: כוונת שרת האוצר להטיל גזרות קשות על מעמד הביניים במסגרת תקציב 2027 וחוק ההסדרים",
-          "StatusID": 305,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-30T20:01:50.51+02:00"
-        },
-        {
-          "Id": 170443,
-          "ItemID": 2248925,
-          "PlenumSessionID": 2248418,
-          "ItemTypeID": 9,
-          "ItemTypeDesc": "פריטי מליאה",
-          "Ordinal": 3,
-          "Name": "חברת הכנסת אלקס ריף",
-          "StatusID": null,
-          "IsDiscussion": 1,
-          "LastUpdatedDate": "2026-12-30T20:01:50.417+02:00"
+          "LastUpdatedDate": "2026-12-30T09:14:17.047+02:00"
         }
       ],
-      "added_count": 6,
-      "modified_count": 7,
+      "modified_records": [],
+      "added_count": 4,
+      "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
