@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:51:31.353803+00:00",
+  "generated_at": "2027-01-01T23:04:44.141102+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
@@ -112,47 +112,18 @@
     },
     "committee_sessions": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 2249009,
-          "Number": null,
-          "KnessetNum": 26,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 4310,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אולם הוועדה לזכויות הילד (קומה 2, אגף הוועדות)",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2249009",
-          "BroadcastUrl": null,
-          "StartDate": "2027-01-06T09:00:00+02:00",
-          "FinishDate": null,
-          "Note": null,
-          "LastUpdatedDate": "2027-01-01T16:07:58.8+02:00"
-        }
-      ],
+      "added_to_sample_not_necessarily_new": [],
       "modified_records": [],
-      "added_count": 1,
+      "added_count": 0,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
     },
     "committee_agenda": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 927923,
-          "ItemID": 2249008,
-          "CommitteeSessionID": 2249009,
-          "Ordinal": 1,
-          "StatusID": null,
-          "Name": "התמודדות הרשויות עם תופעות החרם והשיימינג בקרב ילדים ובני נוער",
-          "ItemTypeID": 11,
-          "LastUpdatedDate": "2027-01-01T16:07:58.767+02:00"
-        }
-      ],
+      "added_to_sample_not_necessarily_new": [],
       "modified_records": [],
-      "added_count": 1,
+      "added_count": 0,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
@@ -177,9 +148,22 @@
     },
     "plenum_items": {
       "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
+      "added_to_sample_not_necessarily_new": [
+        {
+          "Id": 91881,
+          "ItemID": 2197571,
+          "PlenumSessionID": 2214183,
+          "ItemTypeID": 2,
+          "ItemTypeDesc": "הצעת חוק",
+          "Ordinal": 1,
+          "Name": "חוק לתיקון פקודת התעבורה (מס' 136), התשפ\"ה–2024",
+          "StatusID": 141,
+          "IsDiscussion": 0,
+          "LastUpdatedDate": "2026-12-31T14:59:17.303+02:00"
+        }
+      ],
       "modified_records": [],
-      "added_count": 0,
+      "added_count": 1,
       "modified_count": 0,
       "full_id_comparison": false,
       "knesset_term": null
