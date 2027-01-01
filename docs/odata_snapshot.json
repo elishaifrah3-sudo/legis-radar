@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:06:12.874754+00:00",
+  "generated_at": "2027-01-01T17:51:31.353803+00:00",
   "entities": {
     "bills": {
       "1058734": {
@@ -43368,6 +43368,26 @@
       }
     },
     "committee_sessions": {
+      "2249009": {
+        "hash": "bdf00ddd75af345e6ac54440cea9b4a06804c0499324163b3b91387d08b3f39e",
+        "record": {
+          "Id": 2249009,
+          "Number": null,
+          "KnessetNum": 26,
+          "TypeID": 161,
+          "TypeDesc": "פתוחה",
+          "CommitteeID": 4310,
+          "StatusID": 192,
+          "StatusDesc": "פעילה",
+          "Location": "אולם הוועדה לזכויות הילד (קומה 2, אגף הוועדות)",
+          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2249009",
+          "BroadcastUrl": null,
+          "StartDate": "2027-01-06T09:00:00+02:00",
+          "FinishDate": null,
+          "Note": null,
+          "LastUpdatedDate": "2027-01-01T16:07:58.8+02:00"
+        }
+      },
       "2249070": {
         "hash": "225b538fc44a7b59e98bd342a003ace4e148bb11d4ae93a7e2655561a6426724",
         "record": {
@@ -45347,29 +45367,22 @@
           "Note": "חוק הבחירות לכנסת (תיקון), התש\"ל-1970 (הצעת חוק מ'ו של חה\"כ א. מלמד); חוק הבחירות לכנסת (תיקון), התש\"ל-1970(הצעת חוק נ'ג של חה\"כ א. ורטמן); חוק להגנת השם כותל, התשל\"א-1971 (הצעת חוק של חה\"כ מ. פרוש)",
           "LastUpdatedDate": "2026-12-29T14:49:06.713+02:00"
         }
-      },
-      "2036711": {
-        "hash": "634a9dbefcdc1a68bdeef67484d814954d0e30ca0e26f06cfa07ba014c9c74d4",
-        "record": {
-          "Id": 2036711,
-          "Number": 205,
-          "KnessetNum": 7,
-          "TypeID": 161,
-          "TypeDesc": "פתוחה",
-          "CommitteeID": 374,
-          "StatusID": 192,
-          "StatusDesc": "פעילה",
-          "Location": "אחר",
-          "SessionUrl": "http://main.knesset.gov.il/Activity/committees/Pages/AllCommitteesAgenda.aspx?Tab=3&ItemID=2036711",
-          "BroadcastUrl": null,
-          "StartDate": "1972-05-08T09:00:00+03:00",
-          "FinishDate": "1972-05-08T11:10:00+03:00",
-          "Note": "חוק האזרחות (תיקון), התשל\"ב-1971",
-          "LastUpdatedDate": "2026-12-29T14:40:25.997+02:00"
-        }
       }
     },
     "committee_agenda": {
+      "927923": {
+        "hash": "1b9be6fc669434e04ab28823aebe9b85594414239f27b100637d54d39f9c39e8",
+        "record": {
+          "Id": 927923,
+          "ItemID": 2249008,
+          "CommitteeSessionID": 2249009,
+          "Ordinal": 1,
+          "StatusID": null,
+          "Name": "התמודדות הרשויות עם תופעות החרם והשיימינג בקרב ילדים ובני נוער",
+          "ItemTypeID": 11,
+          "LastUpdatedDate": "2027-01-01T16:07:58.767+02:00"
+        }
+      },
       "927766": {
         "hash": "7771e4a400d19c117ab5f09f54df0f61f4d3ad8cbc475ed4979480ce4e992ec0",
         "record": {
@@ -46653,19 +46666,6 @@
           "Ordinal": 1,
           "StatusID": 108,
           "Name": "הצעת חוק זכויות החולה (תיקון - צוואה מחיים), התשס\"ד-2003",
-          "ItemTypeID": 2,
-          "LastUpdatedDate": "2026-12-31T11:58:55.287+02:00"
-        }
-      },
-      "37974": {
-        "hash": "3b98e1e2c881c9b7d1f5c9358b765b5a771cd606dc200044ceb41a166a7ccf35",
-        "record": {
-          "Id": 37974,
-          "ItemID": 75907,
-          "CommitteeSessionID": 80594,
-          "Ordinal": 2,
-          "StatusID": 109,
-          "Name": "הצעת חוק הימנעות מהארכת חיים, התשס\"ג-2003",
           "ItemTypeID": 2,
           "LastUpdatedDate": "2026-12-31T11:58:55.287+02:00"
         }
