@@ -1,181 +1,134 @@
 {
-  "generated_at": "2027-01-02T04:20:46.204072+00:00",
+  "generated_at": "2027-01-02T11:52:46.538620+00:00",
   "first_snapshot": false,
   "source": "Knesset OData V4 where reachable; legacy OData V3 fallback",
   "coverage": {
     "bills": {
-      "status": "ok",
-      "version": "v4",
-      "term": 26,
-      "scope": "KNS_Bill KnessetNum eq 26",
-      "complete_for_id_list": true,
-      "ordered_by_last_update": false,
-      "count_sampled": 1395,
-      "expected_records": 1395,
-      "pages": 14,
-      "truncated_or_more_unchecked": false,
-      "method": "full_stable_id_pagination",
-      "caveat": "Full ID inventory does not prove submission or laying dates; check official bill PDFs and presidium decisions."
+      "status": "error",
+      "scope": "K26 full bills",
+      "errors": [
+        "v4: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Bill?%24format=json&%24filter=KnessetNum+eq+26&%24orderby=Id+asc&%24top=100&%24skip=0&%24count=true",
+        "v3: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill?%24format=json&%24filter=KnessetNum+eq+26&%24orderby=BillID+asc&%24top=100&%24skip=0&%24inlinecount=allpa"
+      ]
     },
     "agendas": {
-      "status": "ok",
-      "version": "v4",
-      "ordered_by_last_update": true,
-      "count_sampled": 100,
-      "truncated_or_more_unchecked": true,
-      "limit": 1200
+      "status": "error",
+      "errors": [
+        "v4/ordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Agenda?%24format=json&%24top=100&%24orderby=LastUpdatedDate+desc",
+        "v4/unordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Agenda?%24format=json&%24top=100",
+        "v3/ordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Agenda?%24format=json&%24top=100&%24orderby=LastUpdatedDate+desc",
+        "v3/unordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Agenda?%24format=json&%24top=100"
+      ]
     },
     "questions": {
-      "status": "ok",
-      "version": "v4",
-      "ordered_by_last_update": true,
-      "count_sampled": 100,
-      "truncated_or_more_unchecked": true,
-      "limit": 1200
+      "status": "error",
+      "errors": [
+        "v4/ordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Query?%24format=json&%24top=100&%24orderby=LastUpdatedDate+desc",
+        "v4/unordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_Query?%24format=json&%24top=100",
+        "v3/ordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Query?%24format=json&%24top=100&%24orderby=LastUpdatedDate+desc",
+        "v3/unordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Query?%24format=json&%24top=100"
+      ]
     },
     "committee_sessions": {
-      "status": "ok",
-      "version": "v4",
-      "ordered_by_last_update": true,
-      "count_sampled": 100,
-      "truncated_or_more_unchecked": true,
-      "limit": 1200
+      "status": "error",
+      "errors": [
+        "v4/ordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24format=json&%24top=100&%24orderby=LastUpdatedDate+de",
+        "v4/unordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CommitteeSession?%24format=json&%24top=100",
+        "v3/ordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_CommitteeSession?%24format=json&%24top=100&%24orderby=LastUpdatedDate+",
+        "v3/unordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_CommitteeSession?%24format=json&%24top=100"
+      ]
     },
     "committee_agenda": {
-      "status": "ok",
-      "version": "v4",
-      "ordered_by_last_update": true,
-      "count_sampled": 100,
-      "truncated_or_more_unchecked": true,
-      "limit": 1200
+      "status": "error",
+      "errors": [
+        "v4/ordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CmtSessionItem?%24format=json&%24top=100&%24orderby=LastUpdatedDate+desc",
+        "v4/unordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_CmtSessionItem?%24format=json&%24top=100",
+        "v3/ordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_CmtSessionItem?%24format=json&%24top=100&%24orderby=LastUpdatedDate+de",
+        "v3/unordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_CmtSessionItem?%24format=json&%24top=100"
+      ]
     },
     "positions": {
-      "status": "ok",
-      "version": "v4",
-      "ordered_by_last_update": true,
-      "count_sampled": 100,
-      "truncated_or_more_unchecked": true,
-      "limit": 1200
+      "status": "error",
+      "errors": [
+        "v4/ordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24format=json&%24top=100&%24orderby=LastUpdatedDate+de",
+        "v4/unordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PersonToPosition?%24format=json&%24top=100",
+        "v3/ordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_PersonToPosition?%24format=json&%24top=100&%24orderby=LastUpdatedDate+",
+        "v3/unordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_PersonToPosition?%24format=json&%24top=100"
+      ]
     },
     "plenum_sessions": {
-      "status": "ok",
-      "version": "v4",
-      "ordered_by_last_update": true,
-      "count_sampled": 100,
-      "truncated_or_more_unchecked": true,
-      "limit": 1200
+      "status": "error",
+      "errors": [
+        "v4/ordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlenumSession?%24format=json&%24top=100&%24orderby=LastUpdatedDate+desc",
+        "v4/unordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlenumSession?%24format=json&%24top=100",
+        "v3/ordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_PlenumSession?%24format=json&%24top=100&%24orderby=LastUpdatedDate+des",
+        "v3/unordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_PlenumSession?%24format=json&%24top=100"
+      ]
     },
     "plenum_items": {
-      "status": "ok",
-      "version": "v4",
-      "ordered_by_last_update": true,
-      "count_sampled": 100,
-      "truncated_or_more_unchecked": true,
-      "limit": 1200
+      "status": "error",
+      "errors": [
+        "v4/ordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlmSessionItem?%24format=json&%24top=100&%24orderby=LastUpdatedDate+desc",
+        "v4/unordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_PlmSessionItem?%24format=json&%24top=100",
+        "v3/ordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_PlmSessionItem?%24format=json&%24top=100&%24orderby=LastUpdatedDate+de",
+        "v3/unordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_PlmSessionItem?%24format=json&%24top=100"
+      ]
     },
     "bill_initiators": {
-      "status": "ok",
-      "version": "v4",
-      "ordered_by_last_update": true,
-      "count_sampled": 100,
-      "truncated_or_more_unchecked": true,
-      "limit": 1200
+      "status": "error",
+      "errors": [
+        "v4/ordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_BillInitiator?%24format=json&%24top=100&%24orderby=LastUpdatedDate+desc",
+        "v4/unordered: 481 Client Error:  for url: https://knesset.gov.il/OdataV4/ParliamentInfo/KNS_BillInitiator?%24format=json&%24top=100",
+        "v3/ordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_BillInitiator?%24format=json&%24top=100&%24orderby=LastUpdatedDate+des",
+        "v3/unordered: 481 Client Error:  for url: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_BillInitiator?%24format=json&%24top=100"
+      ]
     }
   },
   "changes": {
     "bills": {
-      "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
-      "modified_records": [],
-      "added_count": 0,
-      "modified_count": 0,
-      "full_id_comparison": true,
-      "knesset_term": 26
+      "status": "unavailable",
+      "added": [],
+      "changed": []
     },
     "agendas": {
-      "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
-      "modified_records": [],
-      "added_count": 0,
-      "modified_count": 0,
-      "full_id_comparison": false,
-      "knesset_term": null
+      "status": "unavailable",
+      "added": [],
+      "changed": []
     },
     "questions": {
-      "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
-      "modified_records": [],
-      "added_count": 0,
-      "modified_count": 0,
-      "full_id_comparison": false,
-      "knesset_term": null
+      "status": "unavailable",
+      "added": [],
+      "changed": []
     },
     "committee_sessions": {
-      "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
-      "modified_records": [],
-      "added_count": 0,
-      "modified_count": 0,
-      "full_id_comparison": false,
-      "knesset_term": null
+      "status": "unavailable",
+      "added": [],
+      "changed": []
     },
     "committee_agenda": {
-      "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
-      "modified_records": [],
-      "added_count": 0,
-      "modified_count": 0,
-      "full_id_comparison": false,
-      "knesset_term": null
+      "status": "unavailable",
+      "added": [],
+      "changed": []
     },
     "positions": {
-      "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
-      "modified_records": [],
-      "added_count": 0,
-      "modified_count": 0,
-      "full_id_comparison": false,
-      "knesset_term": null
+      "status": "unavailable",
+      "added": [],
+      "changed": []
     },
     "plenum_sessions": {
-      "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
-      "modified_records": [],
-      "added_count": 0,
-      "modified_count": 0,
-      "full_id_comparison": false,
-      "knesset_term": null
+      "status": "unavailable",
+      "added": [],
+      "changed": []
     },
     "plenum_items": {
-      "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [
-        {
-          "Id": 91882,
-          "ItemID": 2197571,
-          "PlenumSessionID": 2214183,
-          "ItemTypeID": 2,
-          "ItemTypeDesc": "הצעת חוק",
-          "Ordinal": 1,
-          "Name": "חוק לתיקון פקודת התעבורה (מס' 136), התשפ\"ה–2024",
-          "StatusID": 141,
-          "IsDiscussion": 0,
-          "LastUpdatedDate": "2026-12-31T14:59:17.303+02:00"
-        }
-      ],
-      "modified_records": [],
-      "added_count": 1,
-      "modified_count": 0,
-      "full_id_comparison": false,
-      "knesset_term": null
+      "status": "unavailable",
+      "added": [],
+      "changed": []
     },
     "bill_initiators": {
-      "status": "comparison_available",
-      "added_to_sample_not_necessarily_new": [],
-      "modified_records": [],
-      "added_count": 0,
-      "modified_count": 0,
-      "full_id_comparison": false,
-      "knesset_term": null
+      "status": "unavailable",
+      "added": [],
+      "changed": []
     }
   },
   "business_bills_added_to_sample": [],
